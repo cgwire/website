@@ -1,15 +1,15 @@
 {
-  "lastUpdate": "2026-10-01",
+  "lastUpdate": "2026-11-01",
   "currency": "EUR",
   "seriesStart": "2018-07",
   "note": "Snapshot imported from metrics.cg-wire.com. Amounts in EUR. Salaries are French net (taxes excluded).",
-  "selfHostedSetups": 534,
+  "selfHostedSetups": 550,
   "instances": {
-    "allTime": { "counts": [119, 266, 91, 58], "biggestUsers": 1402, "activeUsers": 26211 },
-    "last6Months": { "counts": [60, 143, 53, 32], "biggestUsers": 530, "activeUsers": 13942 },
-    "cloud": { "counts": [35, 35, 7, 5, 15], "biggestUsers": 205, "activeUsers": 3819 }
+    "allTime": { "counts": [124, 273, 91, 62], "biggestUsers": 1402, "activeUsers": 26756 },
+    "last6Months": { "counts": [62, 145, 51, 37], "biggestUsers": 530, "activeUsers": 14398 },
+    "cloud": { "counts": [35, 35, 7, 5, 14], "biggestUsers": 205, "activeUsers": 3819 }
   },
-  "revenueByRegion": [76.3, 13.9, 4.5, 2.4, 1.8, 1.1],
+  "revenueByRegion": [78.6, 11.4, 4.8, 1.4, 2.4, 1.5],
   "revenue": {
     "monthly": {
       "values": [
@@ -112,7 +112,8 @@
         17097,
         59614,
         162873,
-        29889
+        29889,
+        22094
       ]
     },
     "quarterly": {
@@ -150,7 +151,7 @@
         86263,
         105653,
         239584,
-        29889
+        51983
       ]
     },
     "yearly": {
@@ -163,7 +164,7 @@
         460290,
         502242,
         516673,
-        461389
+        483483
       ]
     }
   },
@@ -268,7 +269,8 @@
       33788,
       34273,
       36936,
-      34615
+      34615,
+      34412
     ]
   },
   "customers": {
@@ -372,6 +374,7 @@
       97,
       99,
       101,
+      97,
       97
     ]
   },
@@ -476,7 +479,8 @@
       33781,
       23460,
       75609,
-      107666
+      107666,
+      60009
     ],
     "outgoing": [
       8670,
@@ -578,7 +582,8 @@
       48784,
       46782,
       58965,
-      50649
+      50649,
+      50712
     ]
   },
   "moneyInBank": {
@@ -682,7 +687,8 @@
       186723,
       163501,
       179155,
-      231777
+      231777,
+      243653
     ]
   },
   "employees": {
@@ -749,6 +755,7 @@
       6,
       6,
       6,
+      5,
       5,
       5,
       5,
@@ -964,7 +971,7 @@
   ],
   "servers": {
     "provider": "OVH public cloud",
-    "lastMonthCost": 7444,
+    "lastMonthCost": 7566,
     "vms": 200,
     "storage": "70 TB"
   },
