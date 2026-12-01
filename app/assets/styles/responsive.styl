@@ -176,6 +176,27 @@
             width 100%
             margin-right 0
 
+    // The picture of a home page block has a fixed width: beside it, the
+    // text is a few words wide on an iPad in portrait. The block stacks as
+    // on a phone.
+    .landing-block.content:not(.customer-story)
+        .flexrow
+            flex-direction column
+
+        .flexrow.reverse
+            flex-direction column-reverse
+
+        .flexrow-item
+            width 100%
+            margin-right 0
+
+        .landing-text
+            margin-bottom 2em
+
+            h2.subtitle
+            p
+                max-width 100%
+
     .kitsu-page
         .modules
             flex-direction column
