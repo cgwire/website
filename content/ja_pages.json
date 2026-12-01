@@ -325,6 +325,34 @@
         "cta": "新機能に投票する"
       }
     },
+    "tutorials": {
+      "title": "Kitsu 動画チュートリアル",
+      "slug": "tutorials",
+      "subtitle": "Kitsuを一歩ずつ学ぶ",
+      "tagline": "Kitsu 動画チュートリアル",
+      "explanationOne": "2026年、YouTubeチャンネルで新しい動画ガイドのシリーズを公開しました。各動画はKitsuの一つの機能を取り上げ、制作の最初のシーケンス作成からチームの権限設定までを解説します。今まさに設定している内容に合ったプレイリストから始めてください。",
+      "cta": "プレイリストをすべて見る",
+      "playlists": [
+        {
+          "title": "2026年ガイド",
+          "explanation": "Kitsuで制作を始めるための入門ガイドです。最初の動画では、プロジェクトのシーケンスの作成と管理の方法を紹介します。",
+          "videoId": "Y5Fx6jlgQok",
+          "playlistId": "PLEkjmylVJeIU"
+        },
+        {
+          "title": "ワークフロー設定チュートリアル",
+          "explanation": "パイプラインに合わせてKitsuを設定します。最初の動画では、アセットタイプの作成と管理の方法を説明します。",
+          "videoId": "Mgnenq75Wv0",
+          "playlistId": "PLBFHfyTnaTlQ"
+        },
+        {
+          "title": "チーム管理チュートリアル",
+          "explanation": "メンバーごとに適切なアクセス権を付与します。最初の動画では、アーティスト、ベンダー、スーパーバイザー、プロダクションマネージャー、マネージャー、クライアントの各権限ロールを説明します。",
+          "videoId": "hPXF4dGz7AQ",
+          "playlistId": "PLP7CjDDFiBxI"
+        }
+      ]
+    },
     "contact": {
       "title": "連絡先",
       "slug": "contact",

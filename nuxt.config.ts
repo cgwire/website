@@ -97,7 +97,7 @@ function buildPrerenderRoutes() {
   }
 
   // Localized standalone pages declared in i18n/routes.js (linked from the nav).
-  for (const key of ['productions', 'metrics', 'kitsu-summit-2027']) {
+  for (const key of ['productions', 'metrics', 'kitsu-summit-2027', 'tutorials']) {
     const patterns = i18nRoutes[key]
     if (!patterns) continue
     for (const lang of PRERENDER_LANGS) {

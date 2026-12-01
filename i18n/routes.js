@@ -59,6 +59,11 @@ export const routes = {
     fr: '/communaute',
     ja: '/利用者コミュニティ'
   },
+  tutorials: {
+    en: '/tutorials',
+    fr: '/tutoriels',
+    ja: '/動画チュートリアル'
+  },
   'self-hosted': {
     en: '/self-hosted',
     fr: '/auto-heberge',

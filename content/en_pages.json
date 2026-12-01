@@ -325,6 +325,34 @@
         "cta": "Vote for new features"
       }
     },
+    "tutorials": {
+      "title": "Kitsu Video Tutorials",
+      "slug": "tutorials",
+      "subtitle": "Learn Kitsu step by step",
+      "tagline": "Kitsu Video Tutorials",
+      "explanationOne": "In 2026 we recorded a new series of video guides on our YouTube channel. Each video covers one part of Kitsu, from the first sequences of a production to the permissions of your team. Start with the playlist that matches what you are setting up today.",
+      "cta": "Watch the full playlist",
+      "playlists": [
+        {
+          "title": "2026 Guides",
+          "explanation": "Beginner guides to set up a production in Kitsu. The first video shows how to create and manage the sequences of your project.",
+          "videoId": "Y5Fx6jlgQok",
+          "playlistId": "PLEkjmylVJeIU"
+        },
+        {
+          "title": "Workflow Setup Tutorials",
+          "explanation": "Configure Kitsu to match your pipeline. The first video explains how to create and manage asset types.",
+          "videoId": "Mgnenq75Wv0",
+          "playlistId": "PLBFHfyTnaTlQ"
+        },
+        {
+          "title": "Team Management Tutorials",
+          "explanation": "Give each person the right access. The first video explains the permission roles: artist, vendor, supervisor, production manager, manager and client.",
+          "videoId": "hPXF4dGz7AQ",
+          "playlistId": "PLP7CjDDFiBxI"
+        }
+      ]
+    },
     "contact": {
       "title": "Our Contact Information",
       "slug": "contact",

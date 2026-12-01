@@ -104,11 +104,9 @@
         <p class="footer-title">{{ $t('header.title.resources') }}</p>
         <ul class="footer-links">
           <li>
-            <a
-              href="https://www.youtube.com/playlist?list=PLEkjmylVJeIU"
-            >
+            <nuxt-link :to="$localePath('tutorials')">
               {{ $t('header.title.tutorials') }}
-            </a>
+            </nuxt-link>
           </li>
           <li>
             <a href="https://blog.cg-wire.com">{{ $t('header.title.blog') }}</a>

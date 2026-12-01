@@ -325,6 +325,34 @@
         "cta": "Votez pour des fonctionnalités"
       }
     },
+    "tutorials": {
+      "title": "Tutoriels vidéo Kitsu",
+      "slug": "tutorials",
+      "subtitle": "Apprenez Kitsu pas à pas",
+      "tagline": "Tutoriels vidéo Kitsu",
+      "explanationOne": "En 2026, nous avons enregistré une nouvelle série de guides vidéo sur notre chaîne YouTube. Chaque vidéo couvre une partie de Kitsu, des premières séquences d'une production jusqu'aux permissions de votre équipe. Commencez par la playlist qui correspond à ce que vous mettez en place aujourd'hui.",
+      "cta": "Voir toute la playlist",
+      "playlists": [
+        {
+          "title": "Guides 2026",
+          "explanation": "Des guides pour débuter une production dans Kitsu. La première vidéo montre comment créer et gérer les séquences de votre projet.",
+          "videoId": "Y5Fx6jlgQok",
+          "playlistId": "PLEkjmylVJeIU"
+        },
+        {
+          "title": "Configuration du workflow",
+          "explanation": "Configurez Kitsu selon votre pipeline. La première vidéo explique comment créer et gérer les types d'assets.",
+          "videoId": "Mgnenq75Wv0",
+          "playlistId": "PLBFHfyTnaTlQ"
+        },
+        {
+          "title": "Gestion d'équipe",
+          "explanation": "Donnez à chacun les bons accès. La première vidéo explique les rôles : artiste, prestataire, superviseur, chargé de production, manager et client.",
+          "videoId": "hPXF4dGz7AQ",
+          "playlistId": "PLP7CjDDFiBxI"
+        }
+      ]
+    },
     "contact": {
       "title": "Contacts",
       "slug": "contact",
