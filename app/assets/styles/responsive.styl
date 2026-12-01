@@ -234,3 +234,29 @@
     .navbar-item.kitsu
         padding-bottom 0
         margin-left 3px
+
+// ========================================================================
+// RESPONSIVE: COLLAPSED MENU (max-width: 1215px)
+// ========================================================================
+
+// In the open menu, every row starts on the same line as the link titles
+// (24px from the edge).
+@media(max-width: 1215px)
+    header .navbar
+        .navbar-start
+            margin-left 24px
+
+        a.navbar-lang-item
+            margin 0 1em 0 0
+            text-align left
+            width auto
+
+        .search-trigger
+            margin-left 10px
+
+        .navbar-item.signin
+            padding-left 20px
+
+        .navbar-item.signup
+            margin 0.5em 1rem
+            text-align center
