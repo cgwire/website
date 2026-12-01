@@ -438,6 +438,10 @@ shadow-medium = 0 4px 20px rgba(0, 0, 0, 0.15)
     max-width: 600px
     margin: 0 auto
 
+// The hero is scaled up (transform), so it goes past both sides of the screen.
+.kitsu-summit-page
+  overflow-x: clip
+
 // ========================================
 // HERO SECTION
 // ========================================
@@ -968,6 +972,9 @@ shadow-medium = 0 4px 20px rgba(0, 0, 0, 0.15)
   .access-section
     .access-venue-info
       flex-direction: column
+
+    .access-venue-info-content
+      min-width: 0
 
     .access-hotels
       width: 100%
