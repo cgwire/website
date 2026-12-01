@@ -535,6 +535,11 @@ function downloadOutput() {
   margin: 0;
 }
 
+/* Bulma pulls a subtitle up under a title: on two lines they overlap. */
+.header .title + .subtitle {
+  margin-top: 0;
+}
+
 /* ── Drop Zone ───────────────────────────────────────────────────────────── */
 .drop-zone {
   border: 2px dashed #2a2a38;
