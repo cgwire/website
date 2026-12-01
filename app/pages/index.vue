@@ -43,7 +43,13 @@
 
     <UserLogos />
 
-    <div class="production-success" id="flow" :style="flowBackground">
+    <div class="production-success" id="flow">
+      <NuxtImg
+        class="production-cover"
+        src="/images/backgrounds/flow.png"
+        format="webp"
+        alt=""
+      />
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
         <path
           fill="#fff"
@@ -98,11 +104,14 @@
           <NuxtImg
             class="only-light"
             src="/images/illustrations/kitsu-decisions-animated.svg"
+            style="aspect-ratio: auto 1440 / 891; width: 1440px"
             alt=""
+            loading="lazy"
           />
           <NuxtImg
             class="only-dark"
             src="/images/illustrations/kitsu-decisions-animated-dark.svg"
+            style="aspect-ratio: auto 1440 / 891; width: 1440px"
             alt=""
             loading="lazy"
           />
@@ -116,11 +125,14 @@
           <NuxtImg
             class="only-light"
             src="/images/illustrations/kitsu-everywhere-animated.svg"
+            style="aspect-ratio: auto 1440 / 803; width: 1440px"
             alt=""
+            loading="lazy"
           />
           <NuxtImg
             class="only-dark"
             src="/images/illustrations/kitsu-everywhere-animated-dark.svg"
+            style="aspect-ratio: auto 1440 / 803; width: 1440px"
             alt=""
             loading="lazy"
           />
@@ -150,11 +162,14 @@
           <NuxtImg
             class="only-light"
             src="/images/illustrations/kitsu-start-animated.svg"
+            style="aspect-ratio: auto 1440 / 885; width: 1440px"
             alt=""
+            loading="lazy"
           />
           <NuxtImg
             class="only-dark"
             src="/images/illustrations/kitsu-start-animated-dark.svg"
+            style="aspect-ratio: auto 1440 / 885; width: 1440px"
             alt=""
             loading="lazy"
           />
@@ -162,11 +177,14 @@
       </div>
     </section>
 
-    <div
-      class="production-success"
-      id="sevenbears"
-      :style="sevenbearsBackground"
-    >
+    <div class="production-success" id="sevenbears">
+      <NuxtImg
+        class="production-cover"
+        src="/images/backgrounds/sevenbears.png"
+        format="webp"
+        alt=""
+        loading="lazy"
+      />
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
         <path
           fill="#fff"
@@ -270,6 +288,7 @@
                   src="/images/screenshots/kitsu-todos-animated.svg"
                   style="aspect-ratio: auto 792 / 552"
                   alt=""
+                  loading="lazy"
                 />
                 <NuxtImg
                   class="only-dark"
@@ -384,6 +403,7 @@
                 :src="testimonial.meta.image"
                 :alt="testimonial.meta.interviewee"
                 format="webp"
+                loading="lazy"
               />
               {{ testimonial.meta.interviewee }},
               {{
@@ -434,7 +454,14 @@
       </p>
     </section>
 
-    <div class="production-success" id="mushmush" :style="mushmushBackground">
+    <div class="production-success" id="mushmush">
+      <NuxtImg
+        class="production-cover"
+        src="/images/backgrounds/mushmush.jpg"
+        format="webp"
+        alt=""
+        loading="lazy"
+      />
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
         <path
           fill="#fff"
@@ -480,6 +507,8 @@
                 alt="CNC"
                 format="webp"
                 width="180"
+                style="aspect-ratio: auto 1 / 1"
+                loading="lazy"
               />
             </a>
           </li>
@@ -490,6 +519,8 @@
                 alt="Epic Games"
                 format="webp"
                 width="200"
+                style="aspect-ratio: auto 1 / 1"
+                loading="lazy"
               />
             </a>
           </li>
@@ -500,6 +531,8 @@
                 alt="Blender Studio"
                 format="webp"
                 width="250"
+                style="aspect-ratio: auto 1 / 1"
+                loading="lazy"
               />
             </a>
           </li>
@@ -538,15 +571,6 @@ useSEO({
 })
 
 const img = useImage()
-
-const cover = path => ({
-  background: `url('${img(path, { format: 'webp' })}')`,
-  backgroundSize: 'cover',
-  backgroundPosition: 'center center'
-})
-const flowBackground = cover('/images/backgrounds/flow.png')
-const mushmushBackground = cover('/images/backgrounds/mushmush.jpg')
-const sevenbearsBackground = cover('/images/backgrounds/sevenbears.png')
 
 const poster = path => img(path, { format: 'webp', width: 376, height: 376 })
 const videoPoster = poster('/images/screenshots/teaser.png')
@@ -746,6 +770,22 @@ div.body
 @media(max-width 1120px)
     .production-type
         display none
+
+// The covers are images and not CSS backgrounds, to load the ones under
+// the fold lazily.
+.production-success
+    position relative
+
+    .production-cover
+        position absolute
+        inset 0
+        width 100%
+        height 100%
+        max-width none
+        object-fit cover
+
+    svg
+        position relative
 
 .second-wave
     position relative
