@@ -73,7 +73,7 @@ defineProps({
 })
 
 function useAsset(path) {
-  const assets = import.meta.glob('~/assets/images/illustrations/*', {
+  const assets = import.meta.glob('~/assets/images/illustrations/*.webm', {
     eager: true,
     import: 'default'
   })

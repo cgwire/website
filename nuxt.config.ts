@@ -237,6 +237,11 @@ export default defineNuxtConfig({
     hostname: 'https://www.cg-wire.com',
     zeroRuntime: true
   },
+  vitalizer: {
+    // Vite lists every imported image and video as a prefetch link: several
+    // MB per page that the visitor may never look at.
+    disablePrefetchLinks: true
+  },
   aos: {
     startEvent: 'DOMContentLoaded',
     useClassNames: false
