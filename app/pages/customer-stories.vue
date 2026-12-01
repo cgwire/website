@@ -107,6 +107,10 @@ useSEO({
 </script>
 
 <style lang="stylus" scoped>
+// No section around these labels: this padding is their side gutter.
+.section-subtitle
+  padding 0 1em
+
 .subtitle
   font-size 2em
   font-weight bold
