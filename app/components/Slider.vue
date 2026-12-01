@@ -6,6 +6,7 @@
     <input
       class="slider"
       type="range"
+      :aria-label="label.split('|').pop().trim()"
       :min="min"
       :max="max"
       :value="modelValue"

@@ -7,6 +7,7 @@
       :class="{ 'is-active': modelValue }"
       @click="$emit('update:modelValue', !modelValue)"
       :aria-checked="modelValue"
+      :aria-label="label || null"
     >
       <span class="toggle-slider"></span>
     </button>
