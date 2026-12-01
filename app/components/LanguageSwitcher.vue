@@ -37,10 +37,25 @@ const { isReady } = await useI18NSlug()
 
     .navbar-lang-current
       display block
-      cursor default
+      position relative
+      cursor pointer
       font-size 0.8em
-      padding 3px 0.5em 0
+      padding 3px 1.5em 0 0.5em
       color #BBB
+
+      // Same arrow as the menus of the bar: without it nothing shows that
+      // the code opens a list.
+      &::after
+        content ''
+        position absolute
+        top 50%
+        right 0.5em
+        width 0.45em
+        height 0.45em
+        margin-top -0.2em
+        border-bottom 2px solid
+        border-left 2px solid
+        transform rotate(-45deg)
 
     .navbar-langs-list
       display none
