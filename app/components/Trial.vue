@@ -52,6 +52,11 @@ defineProps({
   margin-bottom 4em
 
 @media(max-width: 600px)
+  // On a phone the animals of the illustration are under the button: the
+  // margin keeps the button above them.
+  .button.is-large
+    margin-bottom 5em
+
   .button.is-large.is-big
     font-size 1.4em
 </style>
