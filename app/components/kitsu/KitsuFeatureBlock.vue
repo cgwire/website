@@ -198,6 +198,8 @@ const featurePath = computed(() =>
 @media (max-width: 768px)
   .kitsu-feature-block
     flex-direction: column-reverse
+    // The page section already gives the side gutter.
+    padding: 1em 0
 
   .kitsu-feature-block-content
     margin-right: 0
@@ -210,7 +212,8 @@ const featurePath = computed(() =>
     width: 100%
 
   .feature-img-wrapper
-    padding: 16px
+    border-width: 6px
+    padding: 8px
     width: 100%
 
   .flexrow-reverse

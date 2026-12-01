@@ -355,13 +355,21 @@ div.body
 
     .kitsu-header.flexrow
       flex-direction column
+      padding 2em 1em
 
+      // No padding of its own: the title would be wider than a 360px screen.
       .main-title
-        padding 2em
+        padding 0
+
+    // The FAQ and the story cards sit in the page section: its gutter is
+    // enough, so they line up with the module cards.
+    section.use-case
+      padding-left 0
+      padding-right 0
 
     .stories
         flex-direction column
 
         section.customer-story
-            margin 0 1em 1em 1em
+            margin 0 0 1em 0
 </style>
