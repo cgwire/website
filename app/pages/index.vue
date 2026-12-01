@@ -666,6 +666,10 @@ div.body
             max-width 1200px
             padding 0 1.5rem
 
+        // The margin of the last card moved the centered row to the left.
+        .stories section.customer-story:last-child
+            margin-right 0
+
     @media(min-width 1024px)
         .landing-block.flexcolumn
             padding 0 3rem

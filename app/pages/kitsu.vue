@@ -354,11 +354,13 @@ div.body
     .stories section.customer-story
       min-width 0
 
-      &:last-child
-        margin-right 0
-
       :deep(img)
         max-width 100%
+
+  // The margin of the last card moved the centered row to the left.
+  @media(min-width: 801px)
+    .stories section.customer-story:last-child
+      margin-right 0
 
   @media(max-width: 800px)
     section
