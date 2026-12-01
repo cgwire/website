@@ -656,11 +656,19 @@ div.body
     .watch-button
         display none
 
-    // The stories block has no section padding: between the phone layout
-    // and the width where it is centered, its title touches both edges.
-    @media(min-width 801px) and (max-width 1215px)
+    // The stories block is not a .section: it gets the same gutter and
+    // the same width, else its title and its text (a long line in
+    // Japanese) touch both edges of the screen.
+    @media(min-width 801px)
         .landing-block.flexcolumn
+            margin-left auto
+            margin-right auto
+            max-width 1200px
             padding 0 1.5rem
+
+    @media(min-width 1024px)
+        .landing-block.flexcolumn
+            padding 0 3rem
 
     @media(max-width 800px)
 
