@@ -62,6 +62,30 @@ header
             .navbar-link:not(.is-arrowless)
                 padding-right 2em
 
+            // The French and Japanese labels are longer than the English
+            // ones: with the same spacing the sign up button went past the
+            // 1200px container, and off the screen of a laptop.
+            &:lang(fr)
+            &:lang(ja)
+                .navbar-start
+                    margin-left 0.25rem
+                    margin-right 0.25rem
+
+                .navbar-item
+                    margin-right 0
+
+                .navbar-item.top
+                    margin-left 0
+
+                .navbar-link:not(.is-arrowless)
+                    padding-right 1.5em
+
+                .navbar-item.signup
+                    margin-left 0.25em
+                    margin-right 0
+                    padding-left 0.75em
+                    padding-right 0.75em
+
         .navbar-link
         .navbar-item-title
             font-size 16px
