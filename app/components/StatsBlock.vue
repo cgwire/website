@@ -53,6 +53,9 @@ div.body
         .number-block
             align-items center
             justify-content center
+            // The grid gap spaces the blocks: the margin of a flex row item
+            // moves each number off the middle of its column.
+            margin-right 0
 
         .number-block-title
             color #888
