@@ -5,7 +5,7 @@ import i18nRoutes from './i18n/routes.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 
-const PRERENDER_LANGS = ['en', 'fr', 'ja']
+const PRERENDER_LANGS = ['en', 'fr', 'ja', 'es', 'de', 'zh', 'ko']
 const PRERENDER_DEFAULT_LANG = 'en'
 
 function readJson(relPath) {
@@ -141,6 +141,11 @@ export default defineNuxtConfig({
         },
         { property: 'og:locale', content: 'en_US' },
         { property: 'og:locale:alternate', content: 'fr_FR' },
+        { property: 'og:locale:alternate', content: 'ja_JP' },
+        { property: 'og:locale:alternate', content: 'es_ES' },
+        { property: 'og:locale:alternate', content: 'de_DE' },
+        { property: 'og:locale:alternate', content: 'zh_CN' },
+        { property: 'og:locale:alternate', content: 'ko_KR' },
         {
           property: 'og:image',
           content: 'https://www.cg-wire.com/images/logo.svg'
@@ -210,7 +215,11 @@ export default defineNuxtConfig({
         code: 'ja',
         language: 'ja-JP',
         file: 'ja.json'
-      }
+      },
+      { code: 'es', language: 'es-ES', file: 'es.json' },
+      { code: 'de', language: 'de-DE', file: 'de.json' },
+      { code: 'zh', language: 'zh-CN', file: 'zh.json' },
+      { code: 'ko', language: 'ko-KR', file: 'ko.json' }
     ],
     lazy: true,
     langDir: 'locales/',
@@ -281,10 +290,10 @@ export default defineNuxtConfig({
         ].map(name => `/_ipx/f_webp/images/screenshots/${name}.png`)
       ],
       // Since Nuxt 4.4 the crawler discovers locale-prefixed sitemap aliases
-      // (/fr/sitemap.xml, /ja/sitemap.xml) that @nuxtjs/sitemap does not serve
+      // (/fr/sitemap.xml, /ja/sitemap.xml, ...) that @nuxtjs/sitemap does not serve
       // (they 500). The real localized sitemaps are /__sitemap__/<locale>.xml,
       // referenced from /sitemap_index.xml, so these aliases are safe to skip.
-      ignore: [/^\/(fr|ja)\/sitemap\.xml$/]
+      ignore: [/^\/(fr|ja|es|de|zh|ko)\/sitemap\.xml$/]
     }
   },
   experimental: {

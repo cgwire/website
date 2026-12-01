@@ -1,6 +1,6 @@
-// Fails the build early if a prerendered EN slug/page has no FR/JA counterpart.
+// Fails the build early if a prerendered EN slug/page has no translation.
 //
-// The prerenderer (nuxt.config.ts) generates FR/JA routes from the EN slug list,
+// The prerenderer (nuxt.config.ts) generates localized routes from the EN slug list,
 // and each dynamic page throws createError(404) when its query returns nothing.
 // With failOnError:true that aborts the whole build with a cryptic message. This
 // check surfaces the real cause (a missing translation) before `nuxt generate`.
@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 
-const TARGET_LANGS = ['fr', 'ja']
+const TARGET_LANGS = ['fr', 'ja', 'es', 'de', 'zh', 'ko']
 const JSON_COLLECTIONS = ['pages', 'features', 'alternatives', 'audiences', 'studios']
 const MD_FOLDERS = ['faq', 'tools']
 
@@ -61,10 +61,10 @@ if (problems.length) {
   console.error(`\n✖ Content parity check failed (${problems.length} issue(s)):`)
   for (const p of problems) console.error(`  - ${p}`)
   console.error(
-    '\nEvery prerendered EN slug/page must exist in FR and JA, otherwise the ' +
+    '\nEvery prerendered EN slug/page must exist in every target language, otherwise the ' +
       'localized route 404s and aborts the build.\n'
   )
   process.exit(1)
 }
 
-console.log('✓ Content parity OK: every EN slug/page is present in FR and JA.')
+console.log('✓ Content parity OK: every EN slug/page is present in every target language.')

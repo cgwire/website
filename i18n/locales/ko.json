@@ -1,0 +1,286 @@
+{
+  "footers": {
+    "link": {
+      "about": "회사 소개",
+      "contact": "문의",
+      "carbon": "탄소 배출",
+      "manifesto": "AI 선언문",
+      "metrics": "지표 ",
+      "privacy": "개인정보 처리방침",
+      "terms": "이용약관",
+      "hosting": "자체 호스팅, 파트너 또는 클라우드"
+    },
+    "title": {
+      "company": "회사"
+    },
+    "rights": "All rights reserved."
+  },
+  "header": {
+    "signIn": "로그인",
+    "toggleTheme": "라이트 / 다크 테마 전환",
+    "signUp": "무료로 시작하기",
+    "text": {
+      "blog": "프로덕션 모범 사례 읽기",
+      "casting-management": "캐스팅을 구성하고 샷 준비 시점 파악",
+      "changelog": "최신 기능 소식",
+      "community": "기여하고 다른 사용자와 만나는 공간",
+      "conferences": "모범 사례에 관한 컨퍼런스",
+      "customer-stories": "사용자 성공 사례 알아보기",
+      "dev": "도구를 Kitsu에 연결하는 가이드와 API 레퍼런스",
+      "documentation": "Kitsu 사용을 위한 종합 가이드",
+      "elite-hosting": "강력한 보안, 높은 가동률, 자동 업데이트",
+      "feature-films": "협력사를 한 방향으로 맞춰 높은 품질의 결과물 확보",
+      "production-tracker": "프로젝트 일정 수립, 진행 상황 추적, 프로덕션 리포트 작성",
+      "review-engine": "프리뷰를 모으고 협업 피드백 세션 진행",
+      "schools": "학생 교육 강화",
+      "shorts": "여러 하이엔드 단편 프로젝트 관리",
+      "software-integrations": "프로덕션 데이터를 주요 도구와 연결합니다.",
+      "spreadsheets": "스프레드시트 템플릿",
+      "studio-database": "프로덕션 데이터를 파이프라인에 직접 통합",
+      "studios": "Kitsu를 사용하는 스튜디오와 프로덕션",
+      "tailor-made-architecture": "멀티 인스턴스, 인증 연동, 오브젝트 스토리지",
+      "team-collaboration": "태스크 할당, 상태 공유, 아티스트와 소통",
+      "top-notch-support": "업계 전문가가 제공하는 사용자 지원",
+      "tutorials": "Kitsu 사용을 돕는 짧은 영상",
+      "tvshows": "TV 시리즈 프로덕션의 요구 사항 관리",
+      "video-games": "전 세계 아티스트와 함께 에셋 제작 효율화",
+      "vfx": "입찰 견적과 작업 시간 추적, 프레임 단위 샷 리뷰",
+      "productions": "Kitsu로 관리한 영화와 시리즈"
+    },
+    "title": {
+      "dev": "개발자 문서",
+      "blog": "블로그",
+      "casting-management": "캐스팅 관리",
+      "changelog": "변경 사항",
+      "community": "커뮤니티",
+      "conferences": "컨퍼런스",
+      "customer-stories": "고객 사례",
+      "docker": "Docker",
+      "documentation": "문서",
+      "elite-hosting": "엘리트 호스팅",
+      "feature-films": "장편 영화",
+      "pricing": "요금제",
+      "product": "제품",
+      "production-tracker": "프로덕션 트래커",
+      "resources": "리소스",
+      "review-engine": "리뷰 엔진",
+      "schools": "애니메이션 학교",
+      "shorts": "단편 및 광고",
+      "software-integrations": "소프트웨어 연동",
+      "solutions": "솔루션",
+      "spreadsheets": "스프레드시트",
+      "studio-database": "스튜디오 데이터베이스",
+      "studios": "Kitsu 사용 스튜디오",
+      "productions": "프로덕션",
+      "tailor-made-architecture": "맞춤형 아키텍처",
+      "team-collaboration": "팀 협업",
+      "top-notch-support": "전문 지원",
+      "translations": "번역",
+      "tutorials": "튜토리얼",
+      "tvshows": "TV 시리즈",
+      "usecase": "활용 사례",
+      "video-games": "비디오 게임",
+      "vfx": "VFX"
+    },
+    "navigation": "메인 내비게이션",
+    "menu": "메뉴"
+  },
+  "productions": {
+    "title": "Kitsu로 관리한 프로덕션",
+    "subtitle": "장편 영화, 시리즈, 단편"
+  },
+  "main": {
+    "cookies": {
+      "consent": "지원 채팅(Crisp)과 익명 분석(Matomo)을 위해 쿠키를 사용합니다. 동의하십니까?",
+      "accept": "동의",
+      "decline": "거부"
+    },
+    "plans": {
+      "cta": "지금 Kitsu 사용해 보기"
+    },
+    "explanation": {
+      "trusted": "전 세계 스튜디오와 학교가 신뢰하는 도구"
+    },
+    "customerStory": "고객 사례:",
+    "roleAt": "{studio} {role}",
+    "video": {
+      "loading": "고객 사례를 불러오는 중…",
+      "empty": "아직 고객 사례가 없습니다.",
+      "play": "동영상 재생",
+      "pause": "동영상 일시정지",
+      "player": "YouTube 동영상 플레이어"
+    }
+  },
+  "pricing": {
+    "faq": {
+      "title": "자주 묻는 질문"
+    }
+  },
+  "kitsu": {
+    "cta": "Kitsu 사용에 관심이 있으신가요?"
+  },
+  "usecase": {
+    "demo": "Kitsu로 관리한 스튜디오:"
+  },
+  "tabs": {
+    "2D": "2D",
+    "3D": "3D",
+    "VFX": "VFX",
+    "Games": "게임",
+    "Schools": "학교"
+  },
+  "tailor-made-architecture": {
+    "header": {
+      "tagline": "맞춤형 아키텍처"
+    },
+    "onpremise": {
+      "title": "자체 서버에 Kitsu 설치"
+    },
+    "multiinstance": {
+      "title": "모든 프로덕션을 분리 운영"
+    },
+    "extra": {
+      "title": "설치 환경 맞춤 설정"
+    }
+  },
+  "elite-hosting": {
+    "header": {
+      "tagline": "엘리트 호스팅"
+    },
+    "security": {
+      "title": "데이터를 안전하게 보호"
+    },
+    "performance": {
+      "title": "빠른 데이터 액세스"
+    },
+    "availability": {
+      "title": "언제나 가동되는 Kitsu"
+    }
+  },
+  "top-notch-support": {
+    "header": {
+      "tagline": "전문 지원"
+    },
+    "chat": {
+      "title": "필요할 때 받는 지원"
+    },
+    "experts": {
+      "title": "전문가의 도움"
+    },
+    "fast": {
+      "title": "빠른 응답 시간"
+    }
+  },
+  "faq-section": {
+    "title": "자주 묻는 질문",
+    "more": "더 많은 질문",
+    "subtitle": ""
+  },
+  "search": {
+    "open": "Open Search Modal",
+    "placeholder": "Search",
+    "hint": "0 results",
+    "resultsCount": "result | results",
+    "close": "Close Search Modal"
+  },
+  "studio": {
+    "visitWebsite": "웹사이트 방문",
+    "viewCaseStudy": "사례 연구 보기",
+    "metaDescription": "{name}은(는) CGWire의 Kitsu를 사용합니다. 고객 인터뷰를 읽어 보세요."
+  },
+  "error": {
+    "notFound": "찾으시는 페이지를 찾을 수 없습니다...",
+    "generic": "오류가 발생했습니다 ({code})",
+    "home": "홈페이지로 이동"
+  },
+  "tools": {
+    "description": "파이프라인 툴킷에 추가할 수 있는 무료 온라인 도구입니다.",
+    "eyebrow": "CGWire 파이프라인 툴킷",
+    "title": "무료 온라인 도구",
+    "cta": "도구 열기 →",
+    "converter": {
+      "badge": "브라우저 기반, 업로드 없음",
+      "subtitle": "mediabunny와 WebCodecs 기반 클라이언트 측 변환",
+      "dropTitle": "{format} 파일을 여기에 놓으세요",
+      "dropBrowse": "또는 클릭하여 찾아보기",
+      "changeFile": "클릭하여 파일 변경",
+      "converting": "변환 중…",
+      "done": "변환 완료!",
+      "failed": "변환 실패",
+      "convertTo": "{format}(으)로 변환",
+      "download": "{format} 다운로드",
+      "convertAnother": "다른 파일 변환",
+      "tryAgain": "다시 시도",
+      "privacyNote": "모든 처리는 브라우저에서 로컬로 이루어집니다. 파일이 기기 밖으로 전송되지 않습니다.",
+      "removeFile": "파일 제거"
+    }
+  },
+  "trial": {
+    "talk": "상담하기"
+  },
+  "seo": {
+    "customerStories": "애니메이션, VFX, 게임 스튜디오가 Kitsu로 프로덕션을 운영하는 방법을 프로듀서, 슈퍼바이저, 파이프라인 팀이 직접 전합니다.",
+    "contact": "CGWire 팀 연락처: 영업 및 지원 이메일 주소, 회사 주소와 식별 정보.",
+    "studios": "Kitsu로 프로덕션을 운영하는 전 세계 애니메이션, VFX, 게임 스튜디오와 학교.",
+    "productions": "CGWire가 만든 프로덕션 트래커 Kitsu로 제작된 장편 영화, 시리즈, 단편.",
+    "terms": "CGWire가 제공하는 Kitsu 호스팅 서비스 이용 시 적용되는 서비스 약관입니다.",
+    "privacy": "CGWire가 웹사이트와 서비스에서 수집하는 개인정보, 그 이용 방법과 법적 근거, 권리 행사 방법을 안내합니다.",
+    "selfHosted": "스튜디오에 맞는 방식으로 Kitsu를 운영하십시오: 무료 자체 호스팅, Kitsu Studio Partners 또는 관리형 클라우드.",
+    "home": "CGWire는 애니메이션, VFX, 게임 스튜디오를 위한 오픈 소스 프로덕션 트래커 Kitsu를 개발합니다. Kitsu는 팀과 도구를 한곳에 모읍니다.",
+    "kitsu": "Kitsu는 애니메이션, VFX, 게임 스튜디오를 위한 협업 플랫폼입니다. 팀이 더 높은 품질의 콘텐츠를 제작하도록 돕습니다.",
+    "about": "CGWire는 애니메이션, VFX, 게임 스튜디오가 즐겁게 작업하면서 하이엔드 비주얼을 완성할 수 있도록 Kitsu를 만듭니다. 그 뒤에 있는 팀을 소개합니다.",
+    "community": "Kitsu 커뮤니티에 참여하십시오: 전 세계 스튜디오의 TD와 프로덕션 매니저가 온라인과 오프라인에서 팁과 모범 사례를 공유합니다.",
+    "spreadsheets": "Creative Commons 라이선스로 제공되는 애니메이션 스튜디오용 무료 스프레드시트 템플릿입니다. 워크플로를 시작하거나 프로덕션 전체에 활용하십시오.",
+    "integrations": "Kitsu를 파이프라인에 연결하십시오: 아티스트의 DCC 툴에서 퍼블리시하고, 채팅 앱으로 알림을 보내고, API 클라이언트로 워크플로를 확장할 수 있습니다.",
+    "summit": "첫 번째 Kitsu Summit: 프로덕션 전문가, 테크니컬 디렉터, 스튜디오 매니저가 애니메이션과 게임 프로덕션에서 Kitsu를 활용하는 방법을 공유합니다.",
+    "carbon2024": "CGWire 2024 탄소 보고서: 주요 배출원, 개선 여지가 있는 부분, 배출량 감축을 위한 구체적인 조치.",
+    "carbon2025": "CGWire 2025 탄소 보고서: 주로 항공 이동을 줄인 덕분에 2024년 대비 배출량 40% 감소, 주요 배출원과 진행 중인 조치.",
+    "features": {
+      "casting-management": "Kitsu는 모든 샷에 체계적인 캐스팅을 제공합니다. 씬 구성 담당자는 이메일을 뒤질 필요 없이 준비된 것, 부족한 것, 다음 할 일을 파악할 수 있습니다.",
+      "elite-hosting": "EU 또는 원하는 지역의 OVH에 호스팅되는 전용 Kitsu 인스턴스를 CGWire가 처음부터 끝까지 운영합니다. 보안, 가동률, 성능, 업데이트를 대신 관리합니다.",
+      "production-tracker": "Kitsu의 일정 관리, 작업 시간 추적, 쿼터 모니터링, 예산 예측으로 프로덕션 문제를 조기에 발견하고 모든 회의에 정확한 데이터를 가져갈 수 있습니다.",
+      "review-engine": "Kitsu에서 리뷰를 한곳에 모으십시오: 팀과 클라이언트가 모든 제출물에 정확하고 맥락 있는 피드백을 남기고, 버전, 결정, 이력이 함께 보관됩니다.",
+      "studio-database": "Kitsu의 HTTP API를 통해 스튜디오의 모든 도구에서 에셋, 샷, 태스크, 할당 정보를 조회할 수 있어 파이프라인이 한곳과 소통합니다.",
+      "tailor-made-architecture": "데이터 주권, 엄격한 접근 제어, 프로덕션 격리가 필요한 스튜디오를 위해 CGWire가 자체 하드웨어 또는 격리된 클라우드에 Kitsu를 배포하고 운영합니다.",
+      "team-collaboration": "Kitsu는 태스크, 프리뷰, 피드백을 하나의 워크플로로 묶어 아티스트, 슈퍼바이저, 디렉터가 사내에서든 원격으로든 같은 정보를 기준으로 작업하게 합니다.",
+      "top-notch-support": "전직 프로덕션 매니저로 구성된 팀이 인앱 채팅으로 평균 30분 내에 답변합니다. 모든 대화는 저장되고 추적됩니다."
+    }
+  },
+  "slugs": {
+    "tailor-made-architecture": "tailor-made-architecture",
+    "casting-management": "casting-management",
+    "elite-hosting": "elite-hosting",
+    "production-tracker": "production-tracker",
+    "review-engine": "review-engine",
+    "studio-database": "studio-database",
+    "team-collaboration": "team-collaboration",
+    "top-notch-support": "top-notch-support",
+    "schools": "schools",
+    "shorts": "shorts",
+    "tvshows": "tvshows",
+    "video-games": "video-games",
+    "vfx": "vfx",
+    "feature-films": "feature-films",
+    "shotgrid": "shotgrid",
+    "ftrack": "ftrack",
+    "ip-protection": "ip-protection",
+    "migration": "migration",
+    "change-management": "change-management",
+    "custom-integration": "custom-integration",
+    "mp4-to-webm-file-converter": "mp4-to-webm-file-converter",
+    "can-kitsu-scale-with-us": "can-kitsu-scale-with-us",
+    "do-we-lose-control-over-our-production-pipeline": "do-we-lose-control-over-our-production-pipeline",
+    "how-long-until-we-see-value": "how-long-until-we-see-value",
+    "is-kitsu-too-complicated-for-our-team": "is-kitsu-too-complicated-for-our-team",
+    "is-kitsu-worth-the-cost": "is-kitsu-worth-the-cost",
+    "what-happens-if-something-breaks": "what-happens-if-something-breaks",
+    "who-else-is-using-kitsu": "who-else-is-using-kitsu",
+    "why-not-just-use-spreadsheets-or-notion": "why-not-just-use-spreadsheets-or-notion",
+    "will-kitsu-slow-us-down": "will-kitsu-slow-us-down",
+    "should-you-self-host": "should-you-self-host",
+    "fost": "fost",
+    "miyu": "miyu",
+    "makuta": "makuta",
+    "autour-de-minuit": "autour-de-minuit"
+  }
+}

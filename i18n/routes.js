@@ -106,4 +106,9 @@ export const routes = {
   }
 }
 
+// These locales keep the English URLs, under their /<code> prefix.
+for (const patterns of Object.values(routes)) {
+  for (const lang of ['es', 'de', 'zh', 'ko']) patterns[lang] = patterns.en
+}
+
 export default routes

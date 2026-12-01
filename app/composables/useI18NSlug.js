@@ -9,7 +9,7 @@ export async function useI18NSlug() {
     return { isReady }
   }
 
-  const SUPPORTED_LOCALES = ['fr', 'ja']
+  const SUPPORTED_LOCALES = ['fr', 'ja', 'es', 'de', 'zh', 'ko']
   await Promise.all(SUPPORTED_LOCALES.map(loadLocaleMessages))
 
   const translateSlug = (key, loc) => {

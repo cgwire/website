@@ -10,7 +10,7 @@ import { z } from 'zod'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 
-const LANGUAGES = ['en', 'fr', 'ja']
+const LANGUAGES = ['en', 'fr', 'ja', 'es', 'de', 'zh', 'ko']
 
 const COLLECTIONS = [
   { key: 'pages' },
