@@ -60,6 +60,16 @@
         .section-subtitle
             margin-bottom 0
 
-        .customers-item
-            width 7.95rem
-            height 7.95rem
+    // Two columns in the middle of the screen. A flex row leaves one logo
+    // per line on the audience pages and the rows stay on the left.
+    .customers
+        display grid
+        grid-template-columns repeat(2, 7.95rem)
+        gap 2em
+        justify-content center
+        padding 1em 0
+
+    .customers-item
+        width 7.95rem
+        height 7.95rem
+        margin 0
