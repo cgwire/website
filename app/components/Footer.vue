@@ -266,6 +266,11 @@ const { data: faqPages } = await useAsyncData(
   font-size 0.875rem
   color darkgrey
 
+  // Bulma already pads the footer by 1.5rem on each side: on a phone it is
+  // the only gutter, the same one as the page sections.
+  @media (max-width 560px)
+    padding-bottom 2rem
+
 // ── Main grid ─────────────────────────────────────────────────────────────────
 // Row 1: brand (220px) | company | resources
 // Row 2: FAQ spanning all 3 columns
@@ -285,7 +290,7 @@ const { data: faqPages } = await useAsyncData(
 
   @media (max-width 560px)
     grid-template-columns 1fr
-    padding 2rem 1.25rem 1.5rem
+    padding 0 0 1.5rem
 
 // ── Brand column ──────────────────────────────────────────────────────────────
 .footer-brand
@@ -380,7 +385,7 @@ const { data: faqPages } = await useAsyncData(
   @media (max-width 560px)
     flex-direction column
     align-items flex-start
-    padding 0.85rem 1.25rem
+    padding 0.85rem 0
 
 .footer-copyright
   margin 0
