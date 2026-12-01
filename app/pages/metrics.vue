@@ -1168,6 +1168,13 @@ $border-soft = var(--pg-border, #e4e9ef)
 // --- RESPONSIVE ---
 // Keep this block last: at equal specificity the base rules above would
 // override it otherwise.
+
+// On an iPad in landscape the corner art leaves less than the 720px of the
+// lead: the text was drawn over the pictures.
+@media (min-width: 861px) and (max-width: 1140px)
+  .hero-lead
+    max-width: calc(100vw - 420px)
+
 @media (max-width: 860px)
   .pie-cards
     grid-template-columns: 1fr
