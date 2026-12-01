@@ -87,13 +87,13 @@ const isOpen = ref(false)
 const query = ref('')
 const inputRef = ref(null)
 
-// Prebuilt at build time (/search-index.json), fetched on the client on demand.
+// Prebuilt at build time (/search-index.json), fetched when the search opens.
 // Avoids running queryCollection in the browser (keeps the Content SQLite WASM
 // off the client bundle).
-const { data: searchIndex } = await useFetch('/search-index.json', {
-  server: false,
-  lazy: true
-})
+const { data: searchIndex, execute: loadIndex } = useFetch(
+  '/search-index.json',
+  { server: false, lazy: true, immediate: false }
+)
 const posts = computed(() => searchIndex.value?.[locale.value] ?? [])
 
 const fuse = computed(
@@ -182,6 +182,7 @@ const displayResults = computed(() =>
 
 const openModal = () => {
   isOpen.value = true
+  if (!searchIndex.value) loadIndex()
   nextTick(() => inputRef.value?.focus())
 }
 
