@@ -78,6 +78,20 @@ In `content.config.ts`, `pagesSource.getItem` returns a JSON-stringified payload
 - **JSON content edits do not hot-reload** the collections in dev. Restart the dev server after editing `*_pages.json`.
 - **Slug translations are bidirectional** in `i18n/locales/{lang}.json`: `slugs.casting-management` maps to the FR slug, and `slugs.gestion-des-castings` maps back to the canonical EN slug. Both directions are required for the URL → query lookup.
 
+## Responsive layout
+
+Rules that come from the phone, tablet and laptop passes of December 2026. The `responsive-pass` skill holds the method and the audit scripts.
+
+- **A class of device is not a breakpoint.** The layout switches at 800px (phone layout), 960px (tablet block of `responsive.styl`), 1024px (Bulma `.section` padding goes from 1.5rem to 3rem) and 1216px (the navbar collapses under it, a local change in `bulma.css`). An iPad at 768px gets the phone layout, one at 810 to 834px gets the desktop layout. Check a visual change at 390, 768, 820, 1024 and 1280px at least, and just above each switch point it touches.
+- **One gutter per page.** The page `.section` gives the side padding (24px under 1024px, 48px above). A component or a nested `.section` inside it adds none. A block outside any `.section` needs its own gutter. The footer uses the padding Bulma gives to `.footer`.
+- **Nothing has a width the screen cannot take.** No `min-width` or fixed `width` without an override for small screens; an `<img>` with a `width` attribute needs `max-width: 100%` where its box can shrink; a row of fixed-size cards must shrink or wrap; a markdown table scrolls in its own box (`ProseTable.vue`); a hero under `transform: scale()` needs `overflow-x: clip` on the page.
+- **A grid spaces its items with `gap`.** The `margin-right` of `.flexrow-item`, or of the last card of a centered row, moves the content off the middle: reset it.
+- **The desktop bar must fit its 1200px container in English, French and Japanese** from 1216px up. After a new menu entry or a longer label, measure the right edge of the sign up button against the navbar at 1216 and 1280px in the three languages. The tighter spacing for French and Japanese lives in `header.styl` (`&:lang(fr)`, `&:lang(ja)`).
+- **A responsive fix stays in its range.** A rule written for tablets with only `max-width` also applies to phones, and a rule on a shared component also applies to desktop. Bound it (`@media (min-width: 801px) and (max-width: N)`) or report the change it makes on the other screens. After a fix, measure the other classes of screens again.
+- **Where the rule goes**: the component's scoped block for a component, the page for its layout, `responsive.styl` for blocks shared by several pages. The global sheets are nested under `html, body, div.body`, so a scoped rule that must win starts with `div.body`. A scoped rule reaches the root element of a child component, not its inner elements (`:deep()`).
+- **Gotchas**: a `<header>` element in a page takes the fixed navbar styles (use a `div`); in Stylus, `background ... center / 28px` is parsed as a division and drops the declaration (write the longhand properties); Bulma navbar items are `display: block` when the menu is collapsed; `rem` is 16px and the body text 18px, so `1.5rem` is 24px and `1em` is 18px.
+- **Proof**: no page may scroll sideways (`document.documentElement.scrollWidth` equals the viewport width). Measure it; do not judge from the diff.
+
 ## Editorial conventions
 
 For user-facing copy on this site:
