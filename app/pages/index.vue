@@ -594,15 +594,19 @@ useHead({
 const teasers = ref(null)
 let teaserObserver
 onMounted(() => {
+  const videos = teasers.value.querySelectorAll('video')
+  // The visitors who ask for less motion get the controls and no autoplay.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    for (const video of videos) video.controls = true
+    return
+  }
   teaserObserver = new IntersectionObserver(entries => {
     for (const { target, isIntersecting } of entries) {
       if (isIntersecting) target.play().catch(() => {})
       else target.pause()
     }
   })
-  for (const video of teasers.value.querySelectorAll('video')) {
-    teaserObserver.observe(video)
-  }
+  for (const video of videos) teaserObserver.observe(video)
 })
 onBeforeUnmount(() => teaserObserver?.disconnect())
 

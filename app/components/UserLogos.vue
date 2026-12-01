@@ -7,7 +7,12 @@
     <div class="brand-wheel-container">
       <div class="brand-wheel">
         <div class="brand-slide">
-          <div v-for="(logo, i) in marqueeLogos" :key="i" class="logo-div">
+          <div
+            v-for="(logo, i) in marqueeLogos"
+            :key="i"
+            class="logo-div"
+            :class="{ duplicate: i >= brands.length }"
+          >
             <NuxtImg
               :src="logo.src"
               :alt="i < brands.length ? logo.name : ''"
@@ -122,6 +127,43 @@ const marqueeLogos = [...brands, ...brands]
     opacity 0
   100%
     opacity 1
+
+// For the visitors who ask for less motion: one static set of logos on
+// several rows, in place of the scrolling one. The rows keep the height of
+// the scrolling band, which cuts the empty top and bottom of the square logos.
+@media (prefers-reduced-motion: reduce)
+  .brand-wheel
+    height auto
+
+    &::before
+    &::after
+      display none
+
+  .brand-slide
+    animation none
+    position static
+    width 100%
+    flex-wrap wrap
+    justify-content center
+
+  .logo-div
+    height 80px
+    align-items center
+    overflow hidden
+
+    &.duplicate
+      display none
+
+// Three smaller logos per row on a phone, else the block is six rows tall.
+@media (prefers-reduced-motion: reduce) and (max-width: 800px)
+  .logo-div
+    height 60px
+    padding 0 10px
+
+    img
+      width 90px
+      max-width 90px
+      min-width 90px
 
 @media (max-width: 768px)
   .trusted

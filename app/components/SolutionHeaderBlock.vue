@@ -46,6 +46,7 @@
       </div>
       <div class="tile is-6 is-child">
         <video
+          ref="video"
           :src="useAsset(pageKey + '.webm')"
           autoplay
           muted
@@ -70,6 +71,15 @@ defineProps({
   isVideo: Boolean,
   pageKey: String,
   quote: Object
+})
+
+// The visitors who ask for less motion get the controls and no looping video.
+const video = ref(null)
+onMounted(() => {
+  if (video.value && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    video.value.pause()
+    video.value.controls = true
+  }
 })
 
 function useAsset(path) {

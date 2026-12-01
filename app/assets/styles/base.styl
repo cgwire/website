@@ -208,3 +208,13 @@ h2.subtitle.tagline
 
 .button.is-large
     font-size 1.2em
+
+// Motion
+
+// The blocks that fade in on scroll (AOS) are shown at once for the visitors
+// who ask for less motion.
+@media (prefers-reduced-motion: reduce)
+    [data-aos]
+        opacity 1 !important
+        transform none !important
+        transition none !important
