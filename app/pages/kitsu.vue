@@ -343,6 +343,23 @@ const tabStories = computed(() =>
   margin-top 4em
 
 div.body
+  // Above 800px the page section has no gutter: on an iPad its content
+  // touches the edges of the screen, and three story cards are wider than
+  // the screen. The section gets a gutter and the cards shrink to fit.
+  @media(min-width: 801px) and (max-width: 1150px)
+    .kitsu-page > section
+      padding-left 1em
+      padding-right 1em
+
+    .stories section.customer-story
+      min-width 0
+
+      &:last-child
+        margin-right 0
+
+      :deep(img)
+        max-width 100%
+
   @media(max-width: 800px)
     section
       padding 1em
