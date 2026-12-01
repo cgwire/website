@@ -224,57 +224,17 @@
     <section class="mt4 features">
       <div class="tabs flexcolumn">
         <div class="flexrow tab-list">
-          <div
-            :class="{
-              tab: true,
-              'flexrow-item': true,
-              selected: featureTab === 'forecast'
-            }"
-            @click="featureTab = 'forecast'"
+          <button
+            v-for="tab in featureTabs"
+            :key="tab"
+            type="button"
+            class="tab flexrow-item"
+            :class="{ selected: featureTab === tab }"
+            :aria-pressed="featureTab === tab"
+            @click="featureTab = tab"
           >
-            {{ page.meta.kitsu.scale.forecast }}
-          </div>
-
-          <div
-            :class="{
-              tab: true,
-              'flexrow-item': true,
-              selected: featureTab === 'todos'
-            }"
-            @click="featureTab = 'todos'"
-          >
-            {{ page.meta.kitsu.scale.todos }}
-          </div>
-          <div
-            :class="{
-              tab: true,
-              'flexrow-item': true,
-              selected: featureTab === 'reviews'
-            }"
-            @click="featureTab = 'reviews'"
-          >
-            {{ page.meta.kitsu.scale.reviews }}
-          </div>
-          <div
-            :class="{
-              tab: true,
-              'flexrow-item': true,
-              selected: featureTab === 'reports'
-            }"
-            @click="featureTab = 'reports'"
-          >
-            {{ page.meta.kitsu.scale.reports }}
-          </div>
-          <div
-            :class="{
-              tab: true,
-              'flexrow-item': true,
-              selected: featureTab === 'api'
-            }"
-            @click="featureTab = 'api'"
-          >
-            {{ page.meta.kitsu.scale.api }}
-          </div>
+            {{ page.meta.kitsu.scale[tab] }}
+          </button>
         </div>
         <div class="tab-info">
           <Transition name="fade" mode="out-in">
@@ -610,6 +570,7 @@ onMounted(() => {
 })
 onBeforeUnmount(() => teaserObserver?.disconnect())
 
+const featureTabs = ['forecast', 'todos', 'reviews', 'reports', 'api']
 const featureTab = ref('todos')
 
 const { queryCustomerStories } = useCustomerStories(locale)
@@ -683,6 +644,17 @@ div.body
 
     .tab-list
         margin auto
+
+    // The tabs are buttons, to be reached with the keyboard: they keep the
+    // look of the text they were.
+    .tabs .tab
+        background none
+        border-top 0
+        border-left 0
+        border-right 0
+        font-family inherit
+        line-height inherit
+        padding 0
 
     .tabs
         .tab-info
