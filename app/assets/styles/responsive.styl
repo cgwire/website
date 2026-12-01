@@ -4,7 +4,6 @@
 
 @media(max-width: 800px)
     .main-logo
-        margin-left .5em
         width 110px
 
     header .navbar .navbar-item.subnav-element.flexcolumn
@@ -242,6 +241,11 @@
 // In the open menu, every row starts on the same line as the link titles
 // (24px from the edge).
 @media(max-width: 1215px)
+    // No container around the navbar under this width: the logo keeps a
+    // margin from the edge of the screen.
+    .main-logo
+        margin-left .5em
+
     header .navbar
         .navbar-start
             margin-left 24px
