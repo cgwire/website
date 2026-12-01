@@ -1054,7 +1054,8 @@
       "title": "Kitsu-Cloud-Tarife für Studios jeder Größe",
       "slug": "pricing",
       "billed": {
-        "annualy": "jährliche Abrechnung"
+        "annualy": "jährliche Abrechnung",
+        "toggle": "Jährliche Abrechnung, 20 % sparen"
       },
       "button": {
         "contactcta": "Kontakt",

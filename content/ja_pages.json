@@ -1035,7 +1035,8 @@
       "title": "あらゆる規模のスタジオ向けのKitsu Cloudプラン",
       "slug": "pricing",
       "billed": {
-        "annualy": "年払い"
+        "annualy": "年払い",
+        "toggle": "年払いで20%割引"
       },
       "button": {
         "contactcta": "お問い合わせ",

@@ -1035,7 +1035,8 @@
       "title": "Kitsu Cloud plans for studios of all sizes",
       "slug": "pricing",
       "billed": {
-        "annualy": "billed annually"
+        "annualy": "billed annually",
+        "toggle": "Billed annually, save 20%"
       },
       "button": {
         "contactcta": "Contact us",

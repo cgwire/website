@@ -1054,7 +1054,8 @@
       "title": "适合各种规模工作室的 Kitsu Cloud 方案",
       "slug": "pricing",
       "billed": {
-        "annualy": "按年计费"
+        "annualy": "按年计费",
+        "toggle": "按年计费，节省 20%"
       },
       "button": {
         "contactcta": "联系我们",

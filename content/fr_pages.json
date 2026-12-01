@@ -1035,7 +1035,8 @@
       "title": "Offres Kitsu Cloud pour tous les types de studios",
       "slug": "pricing",
       "billed": {
-        "annualy": "facturés annuellement"
+        "annualy": "facturés annuellement",
+        "toggle": "Facturation annuelle, 20% de réduction"
       },
       "kitsu": {
         "subtitle": "Connectez vos équipes",

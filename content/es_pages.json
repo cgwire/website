@@ -1054,7 +1054,8 @@
       "title": "Planes de Kitsu Cloud para estudios de todos los tamaños",
       "slug": "pricing",
       "billed": {
-        "annualy": "facturado anualmente"
+        "annualy": "facturado anualmente",
+        "toggle": "Facturación anual, ahorre un 20%"
       },
       "button": {
         "contactcta": "Contáctenos",

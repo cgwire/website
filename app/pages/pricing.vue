@@ -13,7 +13,7 @@
       </p>
 
       <div class="has-text-centered mt1">
-        <ToggleButton label="Billed annually, save 20%" v-model="yearly" />
+        <ToggleButton :label="page.meta.billed.toggle" v-model="yearly" />
       </div>
     </section>
 
