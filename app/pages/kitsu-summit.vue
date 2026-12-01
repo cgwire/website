@@ -949,8 +949,11 @@ shadow-medium = 0 4px 20px rgba(0, 0, 0, 0.15)
     .hero-logo
       margin-top 4rem
 
+    // The hero is scaled up: without this padding the title touches both
+    // edges of an iPad screen.
     .hero-title
       font-size: 2.5rem
+      padding: 0 2rem
 
     .hero-details
       flex-direction: column
@@ -1003,9 +1006,6 @@ shadow-medium = 0 4px 20px rgba(0, 0, 0, 0.15)
   .schedule-break-content
     grid-column: auto
     padding: 0
-
-  .sponsors-grid
-    grid-template-columns: repeat(2, 1fr)
 
 @media (max-width: 600px)
   .hero-section
