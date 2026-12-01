@@ -1183,8 +1183,9 @@ $border-soft = var(--pg-border, #e4e9ef)
     width: calc(100% - 1.5rem)
     border-radius: 20px
 
+  // With the section padding, the gutter is 1.5rem.
   .container
-    padding: 0 1.25rem
+    padding: 0 0.5rem
 
   .hero-title
     font-size: 2.2rem
