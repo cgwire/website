@@ -226,7 +226,6 @@ export default defineNuxtConfig({
     detectBrowserLanguage: false
   },
   plugins: [
-    { src: '~/plugins/youtube', mode: 'client', ssr: false },
     { src: '~/plugins/crisp.js', mode: 'client' },
     { src: '~/plugins/matomo.js', mode: 'client', ssr: false }
   ],
