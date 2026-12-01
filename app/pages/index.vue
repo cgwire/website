@@ -14,7 +14,7 @@
             <span>{{ page.meta.kitsu.watch.cta }}</span>
           </a>
         </div>
-        <div class="flexrow-item introduction-picture">
+        <div class="flexrow-item introduction-picture" ref="teasers">
           <video
             class="only-light"
             src="~/assets/images/screenshots/teaser.webm"
@@ -22,10 +22,9 @@
             loop
             muted
             playsinline
-            preload="metadata"
+            preload="none"
             width="800"
             height="800"
-            autoplay
           />
           <video
             class="only-dark"
@@ -34,10 +33,9 @@
             loop
             muted
             playsinline
-            preload="metadata"
+            preload="none"
             width="800"
             height="800"
-            autoplay
           />
         </div>
       </div>
@@ -565,6 +563,24 @@ useHead({
     }
   ]
 })
+
+// Only the teaser of the active theme is fetched and played: with autoplay on
+// both, the hidden one was downloaded too. A hidden video never intersects,
+// so the observer also follows the theme toggle.
+const teasers = ref(null)
+let teaserObserver
+onMounted(() => {
+  teaserObserver = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) {
+      if (isIntersecting) target.play().catch(() => {})
+      else target.pause()
+    }
+  })
+  for (const video of teasers.value.querySelectorAll('video')) {
+    teaserObserver.observe(video)
+  }
+})
+onBeforeUnmount(() => teaserObserver?.disconnect())
 
 const featureTab = ref('todos')
 
