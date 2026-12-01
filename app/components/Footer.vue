@@ -284,6 +284,12 @@ const { data: faqPages } = await useAsyncData(
   margin 0 auto
   padding 3rem 1.5rem 2rem
 
+  // Under 1024px the page sections have a 1.5rem gutter, the one Bulma
+  // already gives to the footer.
+  @media (max-width 1023px)
+    padding-left 0
+    padding-right 0
+
   @media (max-width 900px)
     grid-template-columns 1fr 1fr
     column-gap 1.5rem
