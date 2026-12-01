@@ -34,6 +34,9 @@ const { isReady } = await useI18NSlug()
 @media (min-width: 1216px)
   div.body header .navbar-langs
     position relative
+    // Less than the 2em of .flexrow-item: with the padding of the theme
+    // toggle, the same space as between the toggle and the Discord icon.
+    margin-right 0.5rem
 
     .navbar-lang-current
       display block

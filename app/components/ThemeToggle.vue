@@ -82,7 +82,8 @@ function toggleTheme() {
 html.has-dark-mode .theme-toggle
   display flex
 
-// Mobile menu: the locales have their own line, keep the toggle at its end.
+// Mobile menu: the locales have their own line, keep the toggle at its end
+// (it comes before the Discord link in the markup, hence the order).
 // Selector matches the specificity of the header's .navbar-item rules, which
 // would otherwise make the icon near black. Same grey as the locales.
 html.has-dark-mode div.body header .navbar .navbar-item.top.theme-toggle
@@ -94,6 +95,7 @@ html.has-dark-mode div.body header .navbar .navbar-item.top.theme-toggle
 
   @media (max-width: 1215px)
     margin-left auto
+    order 1
 
 html.theme-dark .theme-toggle
   .icon-sun

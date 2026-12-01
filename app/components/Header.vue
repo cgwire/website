@@ -39,6 +39,7 @@
       <div class="navbar-menu" :class="{ 'is-active': navOn }" id="top-menu">
         <div class="navbar-start flexrow">
           <LanguageSwitcher />
+          <ThemeToggle />
           <a
             href="https://discord.gg/kitsu-community"
             target="_blank"
@@ -53,7 +54,6 @@
               />
             </span>
           </a>
-          <ThemeToggle />
         </div>
 
         <nuxt-link
