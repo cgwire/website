@@ -169,6 +169,33 @@ export default defineNuxtConfig({
         {
           innerHTML:
             "try{var t=localStorage.getItem('theme');if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('theme-dark')}catch(e){}"
+        },
+        {
+          type: 'application/ld+json',
+          innerHTML: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'Organization',
+                '@id': 'https://www.cg-wire.com/#organization',
+                name: 'CGWire',
+                url: 'https://www.cg-wire.com',
+                logo: 'https://www.cg-wire.com/images/logo.png',
+                sameAs: [
+                  'https://www.linkedin.com/company/cgwire/',
+                  'https://instagram.com/cgwire',
+                  'https://github.com/cgwire'
+                ]
+              },
+              {
+                '@type': 'WebSite',
+                '@id': 'https://www.cg-wire.com/#website',
+                name: 'CGWire',
+                url: 'https://www.cg-wire.com',
+                publisher: { '@id': 'https://www.cg-wire.com/#organization' }
+              }
+            ]
+          })
         }
       ],
       link: [{ rel: 'icon', href: '/favicon.png' }],
