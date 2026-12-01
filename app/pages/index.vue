@@ -613,8 +613,11 @@ const homeTestimonials = computed(() => {
 
 <style lang="stylus" scoped>
 div.body
+    // The weight is set here: the title of the stories block is not in a
+    // .content section and was thinner than the other ones.
     h2.subtitle.main-tagline
         font-size 4em
+        font-weight 600
         margin-bottom 0.5em
 
     h2.subtitle.tagline
