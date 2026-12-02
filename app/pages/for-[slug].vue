@@ -148,62 +148,93 @@
 </template>
 
 <script setup>
-const { t, locale } = useI18n()
+const PAGE_TYPE = 'audiences'
 
-import { ref } from 'vue'
+const { t, locale, locales } = useI18n()
+const route = useRoute()
+const setI18nParams = useSetI18nParams()
 
-const { slug } = await useI18NSlug()
+// The slug in the URL is the localized one, stored in the page's JSON.
+const slug = computed(() => route.params.slug)
 
-const { data: audience } = await useAsyncData(
-  () => `audience-${locale.value}-${slug.value}`,
-  () =>
-    queryCollection('jsonPages')
-      .where('lang', '=', locale.value)
-      .where('pageType', '=', 'audiences')
-      .where('slug', '=', slug.value)
-      .first(),
-  { watch: [locale, slug] }
-)
+// Audience page
+const { data: audience } = await usePage(locale, slug, { pageType: PAGE_TYPE })
 
 if (!audience.value) {
   throw createError({ statusCode: 404, statusMessage: 'Audience not found' })
 }
 
-const audiencePage = audience.value.meta
+const audiencePage = computed(() => audience.value?.meta)
 
-const type = computed(() => slug.value)
+// Language-independent key shared by every translation of this page
+// (e.g. `animation-studios` for `audiences/fr/animation-studios.json`).
+const filename = computed(() => getPageFilename(audience.value))
 
-const { buildStudiosQuery } = useStudios(locale, type)
+// Localized slugs for the language switcher
+const localeCodes = locales.value.map(l => (typeof l === 'string' ? l : l.code))
+const pageLocale = locale.value
+const otherLocales = localeCodes.filter(loc => loc !== pageLocale)
 
-const { data: studios } = await useAsyncData(
-  () => `studios-${type.value}-${locale.value}`,
-  buildStudiosQuery,
-  { watch: [locale, type] }
+const translations = await Promise.all(
+  otherLocales.map(loc =>
+    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
+  )
 )
+
+const i18nParams = Object.fromEntries([
+  [pageLocale, { slug: slug.value }],
+  ...otherLocales.map((loc, i) => [
+    loc,
+    { slug: translations[i].data.value?.slug }
+  ])
+])
+
+setI18nParams(i18nParams)
+
+// Studios
+const { data: studios } = await usePages(locale, { pageType: 'studios' })
+
+// A studio's `type` is a string or an array of audience keys. It is matched
+// against the filename rather than the slug: the slug is now localized, the
+// filename is the same in every language.
+const audienceStudios = computed(() => {
+  const key = filename.value
+  const all = studios.value || []
+  if (!key) return all
+
+  return all.filter(studio => {
+    const studioType = studio.meta?.type
+    return studioType === key || studioType?.includes?.(key)
+  })
+})
 
 // The audience's optional `studios` array is a curated ranking: studios
 // listed there come first, in that order. The rest keep their natural order.
 const orderedStudios = computed(() => {
-  const order = audiencePage.studios || []
+  const order = audiencePage.value?.studios || []
   const rank = studio => {
     const index = order.indexOf(studio.meta.elementKey)
     return index === -1 ? order.length : index
   }
-  return [...(studios.value || [])].sort((a, b) => rank(a) - rank(b))
+  return [...audienceStudios.value].sort((a, b) => rank(a) - rank(b))
 })
 
+// SEO
 useSEO({
-  title: `CGWire | Kitsu / ${audiencePage.i18n.title}`,
-  description: audiencePage.i18n.metaDescription,
-  // public/og/<slug>.png is generated from the matching header icon in app/assets/icons
-  imagePath: `${slug.value}.png`
+  title: `CGWire | Kitsu / ${audiencePage.value.i18n.title}`,
+  description: audiencePage.value.i18n.metaDescription,
+  // public/og/<filename>.png is generated from the matching header icon in
+  // app/assets/icons
+  imagePath: `${filename.value}.png`
 })
 
+// Tabs
 const panel = ref(null)
 
 watchEffect(() => {
-  if (audiencePage.panels?.length) {
-    panel.value = audiencePage.panels[0].id
+  const panels = audiencePage.value?.panels
+  if (panels?.length) {
+    panel.value = panels[0].id
   }
 })
 

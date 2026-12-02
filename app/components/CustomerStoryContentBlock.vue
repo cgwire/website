@@ -1,5 +1,5 @@
 <template>
-  <section
+  <!-- <section
     class="section content landing-block customer-story mt2"
     data-aos="fade-up"
   >
@@ -28,7 +28,7 @@
         </div>
       </div>
     </a>
-  </section>
+  </section> -->
 </template>
 
 <script setup>
@@ -37,15 +37,10 @@ const props = defineProps({
 })
 
 const { locale } = useI18n()
-const slug = computed(() => props.slug)
 
-const { queryCustomerStory } = useCustomerStory(slug, locale)
-
-const { data: customerStory } = await useAsyncData(
-  `customer-story-content-block-${locale.value}-${slug.value}`,
-  queryCustomerStory,
-  { watch: [locale, slug] }
-)
+const { data: customerStory } = await usePage(locale, () => props.slug, {
+    pageType: 'customer_stories'
+  })
 </script>
 
 <style lang="stylus" scoped></style>

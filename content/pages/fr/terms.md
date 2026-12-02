@@ -1,6 +1,6 @@
 ---
 title: "Conditions d'utilisation"
-slug: "terms"
+slug: "conditions-generales"
 ---
 
 # Conditions d'utilisation

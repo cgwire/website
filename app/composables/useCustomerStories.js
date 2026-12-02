@@ -1,12 +1,20 @@
 export function useCustomerStories(locale) {
-  async function queryCustomerStories() {
-    const res = await queryCollection('jsonPages')
-      .where('lang', '=', locale.value)
+  function baseQuery() {
+    return queryCollection('jsonPages')
+      .where('lang', '=', toValue(locale))
       .where('pageType', '=', 'customer_stories')
-      .all()
-
-    return res
   }
 
-  return { queryCustomerStories }
+  async function queryCustomerStories() {
+    return await baseQuery().all()
+  }
+
+  async function queryCustomerStory(slug) {
+    const stories = await baseQuery().all()
+    const target = toValue(slug)
+
+    return stories.find(story => story.stem.split('/')[2] === target)
+  }
+
+  return { queryCustomerStories, queryCustomerStory }
 }

@@ -170,7 +170,13 @@ export default defineContentConfig({
     }),
     faq: defineCollection({
       type: 'page',
-      source: 'faq/**/*.md'
+      source: 'faq/**/*.md',
+      // `slug` is the localized URL slug; the filename is the shared key
+      // across locales (faq/<lang>/<filename>.md).
+      schema: z.object({
+        slug: z.string()
+      }),
+      indexes: [{ columns: ['slug'] }]
     }),
     tools: defineCollection({
       type: 'page',

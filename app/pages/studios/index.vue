@@ -48,14 +48,46 @@
 </template>
 
 <script setup>
-const { locale } = useI18n()
 const slug = ref('studios')
-const { pageQuery } = usePage(locale, slug)
-const { data: page } = await useAsyncData(
-  `${slug.value}-${locale.value}`,
-  pageQuery,
-  { watch: [slug, locale] }
+const LOCALES = ['en', 'fr', 'ja']
+const PAGE_TYPE = 'pages'
+
+const { locale } = useI18n()
+const setI18nParams = useSetI18nParams()
+
+const { data: page } = await usePage(locale, slug, {
+  pageType: PAGE_TYPE
+})
+
+if (!page.value) {
+  throw createError({
+    statusCode: 404,
+    statusMessage: 'Page not found',
+    fatal: true
+  })
+}
+
+// Translations of a page share the same filename (e.g. `pages/fr/about.json`).
+const filename = computed(() => getPageFilename(page.value))
+
+const translations = await Promise.all(
+  LOCALES.map((loc) =>
+    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
+  )
 )
+
+setI18nParams(
+  Object.fromEntries(
+    LOCALES.map((loc, i) => [
+      loc,
+      {
+        slug:
+          loc === locale.value ? slug.value : translations[i].data.value?.slug
+      }
+    ])
+  )
+)
+
 useSEO({
   title: 'CGWire | Kitsu / ' + page.value.title,
   description: page.value.title,

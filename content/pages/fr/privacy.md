@@ -1,6 +1,6 @@
 ---
 title: "Politique de confidentialité"
-slug: "privacy"
+slug: "confidentialite"
 ---
 
 # Politique de confidentialité

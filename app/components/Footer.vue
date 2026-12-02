@@ -252,13 +252,8 @@
 
 <script setup>
 const { locale } = useI18n()
-const slug = ref('index')
 
-const { pageQuery } = usePage(locale, slug)
-
-const { data: page } = await useAsyncData(`index-${locale.value}`, pageQuery, {
-  watch: [slug, locale]
-})
+const { data: page } = await usePage(locale, 'index')
 
 const { data: faqPages } = await useAsyncData(
   `faq-footer-index-${locale.value}`,

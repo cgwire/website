@@ -82,24 +82,47 @@
 </template>
 
 <script setup>
-const { locale } = useI18n()
+const PAGE_TYPE = 'alternatives'
 
-const { slug } = await useI18NSlug()
+const route = useRoute()
+const { locale, locales } = useI18n()
+const setI18nParams = useSetI18nParams()
 
-const { data: comparison } = await useAsyncData(
-  () => `alternatives-${locale.value}-${slug.value}`,
-  () =>
-    queryCollection('jsonPages')
-      .where('lang', '=', locale.value)
-      .where('pageType', '=', 'alternatives')
-      .where('slug', '=', slug.value)
-      .first(),
-  { watch: [locale, slug] }
-)
+// The localized slug comes straight from the URL (/fr/<slug>-alternative).
+const slug = computed(() => route.params.slug)
+
+const { data: comparison } = await usePage(locale, slug, {
+  pageType: PAGE_TYPE
+})
 
 if (!comparison.value) {
   throw createError({ statusCode: 404, statusMessage: 'Comparison not found' })
 }
+
+// Translations of a page share the same filename across locale folders
+// (e.g. alternatives/en/ftrack.json <-> alternatives/fr/ftrack.json).
+const filename = computed(() => getPageFilename(comparison.value))
+
+const pageLocale = locale.value
+const otherLocales = locales.value
+  .map((l) => (typeof l === 'string' ? l : l.code))
+  .filter((code) => code !== pageLocale)
+
+const translations = await Promise.all(
+  otherLocales.map((loc) =>
+    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
+  )
+)
+
+setI18nParams({
+  [pageLocale]: { slug: slug.value },
+  ...Object.fromEntries(
+    otherLocales.map((loc, i) => [
+      loc,
+      { slug: translations[i].data.value?.slug }
+    ])
+  )
+})
 
 useSEO({
   title: `CGWire | Kitsu vs ${comparison.value.meta.tool}`,

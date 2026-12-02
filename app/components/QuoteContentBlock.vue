@@ -27,13 +27,8 @@ const props = defineProps({
 const { locale } = useI18n()
 const slug = computed(() => props.slug)
 
-const { queryTestimonial } = useTestimonial(slug, locale)
+const { data: quote } = await useTestimonial(() => props.slug, locale)
 
-const { data: quote } = await useAsyncData(
-  `quote-content-block-${locale.value}-${slug.value}`,
-  queryTestimonial,
-  { watch: [locale, slug] }
-)
 </script>
 
 <style lang="stylus" scoped>

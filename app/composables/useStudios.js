@@ -1,21 +1,31 @@
+import { toValue } from 'vue'
+
 export function useStudios(locale, type) {
-  async function buildStudiosQuery() {
-    let res = await queryCollection('jsonPages')
-      .where('lang', '=', locale.value)
+  function fetchStudios() {
+    return queryCollection('jsonPages')
+      .where('lang', '=', toValue(locale))
       .where('pageType', '=', 'studios')
       .all()
-
-    if (type.value) {
-      res = res.filter(studio => {
-        return (
-          studio.meta.type === type.value ||
-          studio.meta.type.includes(type.value)
-        )
-      })
-    }
-
-    return res
   }
 
-  return { buildStudiosQuery }
+  async function buildStudiosQuery() {
+    const studios = await fetchStudios()
+    const t = toValue(type)
+
+    if (!t) return studios
+
+    return studios.filter(studio => {
+      const studioType = studio.meta?.type
+      return studioType === t || studioType?.includes?.(t)
+    })
+  }
+
+  async function queryStudio(slug) {
+    const studios = await fetchStudios()
+    const s = toValue(slug)
+
+    return studios.find(studio => studio.stem.split('/')[2] === s)
+  }
+
+  return { buildStudiosQuery, queryStudio }
 }
