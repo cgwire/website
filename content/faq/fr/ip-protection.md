@@ -1,6 +1,11 @@
 ---
 title: "Peut-on mettre notre IP dans le cloud ?"
+<<<<<<< HEAD
 slug: "protection-ip"
+=======
+slug: "ip-protection"
+description: "Comment Kitsu protège votre IP dans le cloud : propriété des données, hébergement chiffré sous droit européen, accès par rôle et auto-hébergement si besoin."
+>>>>>>> main
 subtitle: "Un regard pratique sur la façon dont Kitsu protège votre travail sans ralentir votre pipeline"
 summary: "Les studios n'ont pas à choisir entre la commodité du cloud et le contrôle de leur IP. Kitsu offre une pleine propriété des données, un hébergement chiffré soumis aux lois européennes de protection des données, des contrôles d'accès granulaires basés sur les rôles, ainsi que la possibilité d'un auto-hébergement sur site pour une isolation réseau complète. Étant open source, il n'y a aucune boîte noire — et partir reste toujours sans friction."
 image: "security-kitsu-cloud.png"
@@ -88,10 +93,7 @@ Cette concentration se reflète dans la façon dont Kitsu est conçu.
 
 La plateforme est un hub vivant où les tâches, les assets, les révisions, les plannings et les communications sont connectés. Cette centralisation réduit le nombre d'endroits où des données sensibles pourraient être dupliquées ou perdues.
 
-Des studios dans plus de 50 pays utilisent Kitsu dans de vrais environnements de production, comme élément central de leur pipeline.
-
-::minimalist-user-logos
-::
+Des studios dans plus de 30 pays utilisent Kitsu dans de vrais environnements de production, comme élément central de leur pipeline.
 
 ## Ce qu'il faut retenir
 

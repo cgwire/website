@@ -4,9 +4,10 @@
     id="cookie-consent"
     class="cookie-consent"
     role="dialog"
+    aria-labelledby="cookie-text"
     aria-live="polite"
   >
-    <p class="cookie-text">{{ $t('main.cookies.consent') }}</p>
+    <p id="cookie-text" class="cookie-text">{{ $t('main.cookies.consent') }}</p>
     <div class="cookie-actions">
       <button id="cookie-ko" class="cookie-button decline" @click="decline">
         {{ $t('main.cookies.decline') }}

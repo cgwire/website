@@ -1,11 +1,12 @@
 <template>
-  <div class="first-wave">
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 40 1440 160"
-      v-if="feature.colored"
-    >
-      <path :fill="topWaveColor" fill-opacity="1" :d="topPath"></path>
+  <div class="first-wave" v-if="feature.colored">
+    <svg viewBox="0 40 1440 160">
+      <path
+        class="feature-wave"
+        :fill="topWaveColor"
+        :style="waveStyle(topWaveColor)"
+        :d="topPath"
+      />
     </svg>
   </div>
   <section
@@ -19,9 +20,8 @@
   >
     <section class="section">
       <div
+        class="tile flex-aic"
         :class="{
-          tile: true,
-          'flex-aic': true,
           content: !feature.reverted,
           'content-reverse': feature.reverted
         }"
@@ -45,35 +45,45 @@
           data-aos-delay="200"
         >
           <NuxtImg
-            :class="{ screenshot: feature.shadow }"
+            :class="{
+              screenshot: feature.shadow,
+              'only-light': feature.imageDark
+            }"
             :src="'/images/screenshots/' + feature.image"
             :alt="feature.title"
-            format="webp"
+            :format="feature.image.endsWith('.svg') ? undefined : 'webp'"
+          />
+          <NuxtImg
+            class="only-dark"
+            :class="{ screenshot: feature.shadow }"
+            :src="'/images/screenshots/' + feature.imageDark"
+            :alt="feature.title"
+            :format="feature.imageDark.endsWith('.svg') ? undefined : 'webp'"
+            v-if="feature.imageDark"
           />
         </div>
       </div>
     </section>
   </section>
   <svg
-    xmlns="http://www.w3.org/2000/svg"
     viewBox="0 40 1440 160"
     :class="{ 'wave-last': last }"
     v-if="feature.colored"
   >
-    <path :fill="bottomWaveColor" fill-opacity="1" :d="bottomPath"></path>
+    <path
+      class="feature-wave"
+      :fill="bottomWaveColor"
+      :style="waveStyle(bottomWaveColor)"
+      :d="bottomPath"
+    />
   </svg>
 </template>
 
 <script setup>
-import { computed } from 'vue'
-
 const props = defineProps({
   feature: Object,
   last: Boolean
 })
-
-const feature = props.feature
-const last = props.last
 
 // Open curves, closed into a filled shape below (top wave) or above (bottom
 // wave). Consecutive blocks share a curve: the wave closing block N and the one
@@ -87,7 +97,8 @@ const CURVES = [
 ]
 
 const waveIndex = computed(() => {
-  const step = typeof feature.gradient === 'number' ? feature.gradient : 1
+  const step =
+    typeof props.feature.gradient === 'number' ? props.feature.gradient : 1
   return step - 1
 })
 
@@ -100,7 +111,7 @@ const bottomPath = computed(
 )
 
 const gradientStep = computed(() => {
-  if (typeof feature.gradient === 'number') return feature.gradient
+  if (typeof props.feature.gradient === 'number') return props.feature.gradient
   return null
 })
 
@@ -114,8 +125,22 @@ const bottomWaveColor = computed(() => {
   if (gradientStep.value === 1) return '#F6F7FE'
   if (gradientStep.value === 2) return '#F7F7FE'
   if (gradientStep.value === 3) return '#F9F6FD'
-  if (feature.gradient === true) return '#F9F6FD'
+  if (props.feature.gradient === true) return '#F9F6FD'
   return '#F4F8FF'
+})
+
+// Dark theme counterparts of the wave colors, matching the band gradients
+// defined in app/assets/styles/dark.styl.
+const DARK_WAVE_COLORS = {
+  '#F4F8FF': '#2B4160',
+  '#F6F7FE': '#333E60',
+  '#F7F7FE': '#3C3A60',
+  '#F9F6FD': '#453760'
+}
+
+const waveStyle = color => ({
+  '--wave-light': color,
+  '--wave-dark': DARK_WAVE_COLORS[color]
 })
 </script>
 
@@ -148,4 +173,7 @@ svg.wave-last
 
 .screenshot
   border-radius 10px
+
+.feature-wave
+  fill var(--wave-light)
 </style>

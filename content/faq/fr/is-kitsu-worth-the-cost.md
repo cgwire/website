@@ -1,6 +1,12 @@
 ---
+<<<<<<< HEAD
 title: "\"Kitsu vaut-il le coût ?\""
 slug: "kitsu-vaut-il-le-cout"
+=======
+title: "Kitsu vaut-il le coût ?"
+slug: "is-kitsu-worth-the-cost"
+description: "Les coûts cachés d'un suivi dans des tableurs, des e-mails et Slack, et comment les tableaux de bord, reviews et notifications de Kitsu les éliminent."
+>>>>>>> main
 subtitle: ""
 summary: "Les studios qui s'appuient sur des tableurs, des fils d'e-mails et Slack pour le suivi de production font face à des coûts cachés qui s'accumulent rapidement — des coordinateurs qui passent 4 à 8 heures par semaine à relancer des mises à jour de statut, aux retouches dues à la confusion des versions, en passant par l'intégration lente des freelances et les mauvaises communications entre départements qui gaspillent jusqu'à 20 % de la capacité de l'équipe. Kitsu remplace ce flux de travail fragmenté par une source unique de vérité : tableaux de bord en temps réel, outils de révision de playlist, notifications automatisées et intégrations DCC qui éliminent des catégories entières de surcharge. Les estimations prudentes situent les coûts cachés mensuels à 1 700 – 2 500 € et plus, ce qui rend l'abonnement à Kitsu facile à justifier — les studios peuvent calculer leur propre retour sur investissement en totalisant les heures de coordination, le temps de retouche et le coût d'une seule échéance manquée."
 image: "change-management-kitsu.png"
@@ -36,13 +42,13 @@ Ce ne sont pas des hypothèses. Ce sont des tendances que nous observons systém
 
 Pas besoin d'un diplôme en finance. Commencez ici :
 
-| Catégorie de gaspillage | Estimation | Votre studio |
-|---|---|---|
-| Heures coordinateur sur les mises à jour de statut (h/semaine × taux horaire) | ~6 h × 40 € = 240 €/semaine | |
-| Reprises dues aux erreurs de version (h/semaine × taux artiste) | ~4 h × 35 € = 140 €/semaine | |
-| Surcoût d'intégration des freelances (embauches/mois × temps senior) | 2 embauches × 3 h × 50 € = 300 €/mois | |
-| Pénalités pour retard de livraison ou reprises de tournage | Variable | |
-| Coût caché mensuel (estimation basse) | ~1 700 €–2 500 €+ | |
+| Catégorie de gaspillage | Estimation |
+|---|---|
+| Heures coordinateur sur les mises à jour de statut (h/semaine × taux horaire) | ~6 h × 40 € = 240 €/semaine |
+| Reprises dues aux erreurs de version (h/semaine × taux artiste) | ~4 h × 35 € = 140 €/semaine |
+| Surcoût d'intégration des freelances (embauches/mois × temps senior) | 2 embauches × 3 h × 50 € = 300 €/mois |
+| Pénalités pour retard de livraison ou reprises de tournage | Variable |
+| Coût caché mensuel (estimation basse) | ~1 700 €–2 500 €+ |
 
 Un abonnement Kitsu commence bien en dessous de ce chiffre, et les gains d'efficacité ont tendance à croître à mesure que votre équipe prend ses habitudes sur la plateforme.
 
@@ -68,7 +74,4 @@ Si vous construisez un argumentaire pour votre directeur de studio ou votre équ
 Le calcul se résout généralement de lui-même. Combien de temps pouvez-vous vous permettre d'attendre ?
 
 ::customer-story-content-block{slug="miyu"}
-::
-
-::minimalist-user-logos
 ::

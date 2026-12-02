@@ -13,11 +13,13 @@
         <h1 class="hero-title">{{ m.hero.title }}</h1>
         <p class="hero-lead">{{ m.hero.lead }}</p>
         <div class="hero-cta">
-          <NuxtLink class="btn btn-primary" :to="$localePath('about')"
-            >{{ m.hero.cta }}</NuxtLink
-          >
+          <NuxtLink class="btn btn-primary" :to="$localePath('about')">{{
+            m.hero.cta
+          }}</NuxtLink>
         </div>
-        <p class="hero-updated">{{ m.hero.lastUpdate.replace('{date}', lastUpdate) }}</p>
+        <p class="hero-updated">
+          {{ m.hero.lastUpdate.replace('{date}', lastUpdate) }}
+        </p>
       </div>
     </section>
     <div class="hero-fade">&nbsp;</div>
@@ -105,6 +107,42 @@
             <p class="metric-text">{{ m.customers.selfhostedText }}</p>
           </div>
         </div>
+        <h2 class="content-title pie-heading">{{ m.customers.sizeTitle }}</h2>
+        <div class="pie-cards">
+          <div
+            v-for="p in instancePies"
+            :key="p.title"
+            class="chart-card pie-card"
+            :class="{ 'pie-card-total': p.total }"
+          >
+            <h3 class="pie-title">{{ p.title }}</h3>
+            <MetricsPie
+              :labels="p.labels"
+              :values="p.counts"
+              :aria-label="p.title"
+            />
+            <p v-if="p.activeUsers" class="pie-foot">
+              <span v-if="p.biggestUsers"
+                >{{ m.customers.sizeBiggest }}:
+                <strong>{{ p.biggestUsers }}</strong> -
+              </span>
+              {{ m.customers.sizeActiveUsers }}:
+              <strong>{{ p.activeUsers }}</strong>
+            </p>
+          </div>
+        </div>
+        <h2 class="content-title pie-heading">{{ m.customers.regionTitle }}</h2>
+        <div class="pie-cards pie-cards-single">
+          <div class="chart-card pie-card">
+            <h3 class="pie-title">{{ m.customers.regionCard }}</h3>
+            <MetricsPie
+              :labels="m.customers.regions"
+              :values="metrics.revenueByRegion"
+              :aria-label="m.customers.regionTitle"
+              percent
+            />
+          </div>
+        </div>
       </div>
     </section>
 
@@ -126,9 +164,9 @@
           <div v-for="s in metrics.salaries" :key="s.role" class="pay-row">
             <span class="pay-role">
               {{ s.role }}
-              <span v-if="s.partTime" class="pay-badge"
-                >{{ m.team.partTime.replace('{fraction}', s.partTime) }}</span
-              >
+              <span v-if="s.partTime" class="pay-badge">{{
+                m.team.partTime.replace('{fraction}', s.partTime)
+              }}</span>
             </span>
             <span class="pay-amount">{{ euro(s.netPerMonth) }}</span>
           </div>
@@ -204,13 +242,14 @@
             </div>
             <div class="bill-row">
               <dt>{{ m.servers.scale }}</dt>
-              <dd>{{ metrics.servers.vms }} VMs · {{ metrics.servers.storage }}</dd>
+              <dd>
+                {{ metrics.servers.vms }} VMs - {{ metrics.servers.storage }}
+              </dd>
             </div>
           </dl>
         </div>
       </div>
     </section>
-
 
     <!-- TOOLS -->
     <section class="section band-light">
@@ -227,6 +266,47 @@
             <span v-for="t in list" :key="t" class="tool-pill">{{ t }}</span>
           </div>
         </div>
+        <p class="has-text-centered mt-5">
+          <button
+            class="btn btn-outline"
+            :aria-expanded="showCosts"
+            aria-controls="software-costs"
+            @click="showCosts = !showCosts"
+          >
+            {{ m.tools.cta }}
+          </button>
+        </p>
+        <div v-if="showCosts" id="software-costs" class="costs-wrapper">
+          <table class="costs-table">
+            <thead>
+              <tr>
+                <th>{{ m.tools.columns.name }}</th>
+                <th>{{ m.tools.columns.type }}</th>
+                <th>{{ m.tools.columns.company }}</th>
+                <th class="num">{{ m.tools.columns.monthly }}</th>
+                <th class="num">{{ m.tools.columns.yearly }}</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr v-for="s in metrics.softwareCosts" :key="s.name">
+                <td class="cost-name">{{ s.name }}</td>
+                <td>
+                  <span class="cost-type">{{ s.type }}</span>
+                </td>
+                <td class="cost-muted">{{ s.company }}</td>
+                <td class="num cost-muted">{{ euro(s.yearly / 12) }}</td>
+                <td class="num cost-yearly">{{ euro(s.yearly) }}</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <th colspan="3">{{ m.tools.columns.total }}</th>
+                <td class="num">{{ euro(costsTotal / 12) }}</td>
+                <td class="num">{{ euro(costsTotal) }}</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
       </div>
     </section>
 
@@ -240,8 +320,12 @@
             'is-collapsed':
               !showAllFunding && metrics.funding.length > fundingLimit
           }"
-        > 
-          <li v-for="f in visibleFunding" :key="f.date + f.label" class="funding-row">
+        >
+          <li
+            v-for="f in visibleFunding"
+            :key="f.date + f.label"
+            class="funding-row"
+          >
             <span class="funding-date">{{ fundingDate(f.date) }}</span>
             <span class="funding-label">{{ f.label }}</span>
             <span class="funding-amount">{{ euro(f.amount) }}</span>
@@ -290,14 +374,16 @@
         <div class="carbon-promo-text">
           <h2 class="content-title left">{{ m.carbon.title }}</h2>
           <p class="content-description left">{{ m.carbon.text }}</p>
-          <NuxtLink class="btn btn-primary" :to="$localePath('carbon-report')"
+          <NuxtLink
+            class="btn btn-primary"
+            :to="$localePath('carbon-report')"
             >{{ m.carbon.cta }}</NuxtLink
           >
         </div>
         <img
           class="carbon-promo-img"
           src="~/assets/images/carbon-report/carbon-header-illustration.png"
-          alt="Carbon report illustration"
+          alt=""
         />
       </div>
     </section>
@@ -373,10 +459,13 @@ const euro = n =>
 
 const fundingDate = d => {
   const [y, mo] = d.split('-')
-  return new Date(Number(y), Number(mo) - 1, 1).toLocaleDateString(locale.value, {
-    year: 'numeric',
-    month: 'long'
-  })
+  return new Date(Number(y), Number(mo) - 1, 1).toLocaleDateString(
+    locale.value,
+    {
+      year: 'numeric',
+      month: 'long'
+    }
+  )
 }
 
 const lastUpdate = computed(() =>
@@ -387,8 +476,42 @@ const lastUpdate = computed(() =>
   })
 )
 
+const showCosts = ref(false)
+const costsTotal = metrics.softwareCosts.reduce((t, s) => t + s.yearly, 0)
 const latestCustomers = metrics.customers.values.at(-1)
 const employeesCount = metrics.employees.values.at(-1)
+const instancePies = computed(() => {
+  const c = m.value.customers
+  return [
+    {
+      title: c.sizeAllTime,
+      labels: c.sizeBuckets,
+      ...metrics.instances.allTime
+    },
+    {
+      title: c.sizeRecent,
+      labels: c.sizeBuckets,
+      ...metrics.instances.last6Months
+    },
+    {
+      title: c.sizeCloud,
+      labels: [...c.sizeBuckets, c.sizeSchools],
+      ...metrics.instances.cloud
+    },
+    {
+      title: c.sizeCombined,
+      total: true,
+      labels: [...c.sizeBuckets, c.sizeSchools],
+      // last 6 months self-hosted + cloud, bucket by bucket (schools are cloud only)
+      counts: metrics.instances.cloud.counts.map(
+        (v, i) => v + (metrics.instances.last6Months.counts[i] || 0)
+      ),
+      activeUsers:
+        metrics.instances.cloud.activeUsers +
+        metrics.instances.last6Months.activeUsers
+    }
+  ]
+})
 
 // Every time series starts at metrics.seriesStart: labels are derived from it
 // and the series length, so appending a value in the JSON needs no new label.
@@ -403,7 +526,8 @@ const quarterLabels = n =>
     const q = Math.floor((startMonth - 1) / 3) + i
     return `${startYear + Math.floor(q / 4)}-Q${(q % 4) + 1}`
   })
-const yearLabels = n => Array.from({ length: n }, (_, i) => String(startYear + i))
+const yearLabels = n =>
+  Array.from({ length: n }, (_, i) => String(startYear + i))
 
 // Revenue period toggle
 const revenuePeriods = computed(() => [
@@ -412,7 +536,11 @@ const revenuePeriods = computed(() => [
   { key: 'yearly', label: m.value.period.yearly }
 ])
 const revenuePeriod = ref('quarterly')
-const labelsFor = { monthly: monthLabels, quarterly: quarterLabels, yearly: yearLabels }
+const labelsFor = {
+  monthly: monthLabels,
+  quarterly: quarterLabels,
+  yearly: yearLabels
+}
 const revenue = computed(() => {
   const { values } = metrics.revenue[revenuePeriod.value]
   return { labels: labelsFor[revenuePeriod.value](values.length), values }
@@ -456,15 +584,15 @@ const why = computed(() => [
 </script>
 
 <style lang="stylus" scoped>
-$text-color = #1b1e24
-$text-light = #54656f
-$light-green = #ecffd9
-$light-band = lightblue
-$hero-top = #e3eefc  // light tint of the CGWire blue
-$border-soft = #e4e9ef
+$text-color = var(--pg-text, #1b1e24)
+$text-light = var(--pg-text-light, text-slate)
+$light-green = var(--pg-green, #ecffd9)
+$light-band = var(--pg-blue, lightblue)
+$hero-top = var(--pg-hero-blue, #e3eefc)  // light tint of the CGWire blue
+$border-soft = var(--pg-border, #e4e9ef)
 
 .metrics-page
-  background: #fff
+  background: var(--pg-card, #fff)
   color: $text-color
 
 .container
@@ -488,7 +616,7 @@ $border-soft = #e4e9ef
 
 // --- HERO ---
 .hero
-  background-image: var(--art-left), var(--art-right), linear-gradient(180deg, $hero-top 0%, #fff 100%)
+  background-image: var(--art-left), var(--art-right), linear-gradient(180deg, $hero-top 0%, var(--pg-bg, #fff) 100%)
   background-repeat: no-repeat, no-repeat, no-repeat
   background-position: top left, top right, center
   // Size the corner art by a fixed HEIGHT (not width %): the images are tall, so a
@@ -525,7 +653,7 @@ $border-soft = #e4e9ef
 .hero-lead
   font-size: 1.2rem
   line-height: 1.6
-  color: #3a4149
+  color: var(--pg-text-mid, #3a4149)
   max-width: 720px
   margin: 0 auto 2rem
 
@@ -564,10 +692,10 @@ $border-soft = #e4e9ef
   color: $text-light
 
   &:hover
-    background: #fff
+    background: var(--pg-card, #fff)
 
 .btn-outline
-  background: #fff
+  background: var(--pg-card, #fff)
   color: cgwiregreen
   border: 2px solid cgwiregreen
 
@@ -590,7 +718,7 @@ $border-soft = #e4e9ef
 .content-description
   font-size: 1.15rem
   line-height: 1.6
-  color: #3a4149
+  color: var(--pg-text-mid, #3a4149)
   max-width: 720px
   margin: 0 auto 2.5rem
 
@@ -614,7 +742,7 @@ $border-soft = #e4e9ef
   padding: 1.5rem
   border: 1px solid $border-soft
   border-radius: 16px
-  background: #fff
+  background: var(--pg-card, #fff)
   text-align: left
   transition: transform 0.2s ease, box-shadow 0.2s ease
 
@@ -640,7 +768,7 @@ $border-soft = #e4e9ef
 
 // --- CHARTS ---
 .chart-card
-  background: #fff
+  background: var(--pg-card, #fff)
   border: 1px solid $border-soft
   border-radius: 20px
   padding: 1.5rem 1.25rem 1rem
@@ -673,7 +801,7 @@ $border-soft = #e4e9ef
   border: 1px solid $border-soft
   border-radius: 18px
   padding: 1.75rem
-  background: #fff
+  background: var(--pg-card, #fff)
   text-align: left
   transition: transform 0.2s ease
 
@@ -703,8 +831,38 @@ $border-soft = #e4e9ef
   gap: 1.5rem
   text-align: left
 
+.pie-cards
+  display: grid
+  grid-template-columns: repeat(2, 1fr)
+  gap: 1.5rem
+  margin-top: 1.5rem
+  text-align: left
+
+.pie-cards-single
+  grid-template-columns: minmax(0, 560px)
+  justify-content: center
+
+.pie-heading
+  margin-top: 3rem
+
+.pie-card
+  padding: 1.5rem 1.75rem
+
+.pie-card-total
+  border: 2px solid cgwiregreen
+
+.pie-title
+  font-size: 1.15rem
+  font-weight: 700
+  margin-bottom: 1.25rem
+
+.pie-foot
+  margin: 1.25rem 0 0
+  font-size: 0.9rem
+  color: $text-light
+
 .metric-block
-  background: #fff
+  background: var(--pg-card, #fff)
   border: 1px solid $border-soft
   border-radius: 18px
   padding: 2rem
@@ -744,7 +902,7 @@ $border-soft = #e4e9ef
 .pay-panel
   flex: 1.1
   min-width: 0
-  background: #fff
+  background: var(--pg-card, #fff)
   border: 1px solid $border-soft
   border-radius: 20px
   padding: 1rem 1.75rem
@@ -795,7 +953,7 @@ $border-soft = #e4e9ef
 .server-bill
   flex: 1
   min-width: 0
-  background: #fff
+  background: var(--pg-card, #fff)
   border: 1px solid $border-soft
   border-radius: 20px
   padding: 2rem
@@ -871,10 +1029,71 @@ $border-soft = #e4e9ef
 .tool-pill
   padding: 0.35rem 0.85rem
   border-radius: 50px
-  background: #fff
+  background: var(--pg-card, #fff)
   border: 1px solid $border-soft
   font-size: 0.9rem
-  color: #3a4149
+  color: var(--pg-text-mid, #3a4149)
+
+.costs-wrapper
+  max-width: 900px
+  margin: 2rem auto 0
+  overflow-x: auto
+  background: var(--pg-card, #fff)
+  border: 1px solid $border-soft
+  border-radius: 20px
+  box-shadow: 0 4px 18px rgba(20, 30, 50, 0.05)
+
+.costs-table
+  width: 100%
+  border-collapse: collapse
+  text-align: left
+
+  th, td
+    padding: 0.75rem 1.25rem
+    color: $text-color
+
+  thead th
+    padding-top: 1.25rem
+    font-size: 0.75rem
+    text-transform: uppercase
+    letter-spacing: 0.08em
+    color: $text-light
+    border-bottom: 1px solid $border-soft
+
+  tbody tr + tr td
+    border-top: 1px solid $border-soft
+
+  tbody tr:hover td
+    background: var(--pg-card-alt, #f7f9fb)
+
+  tfoot th, tfoot td
+    padding-block: 1.25rem
+    font-weight: 800
+    border-top: 2px solid $border-soft
+
+  tfoot td:last-child
+    font-size: 1.25rem
+    color: cgwiregreen
+
+  .num
+    text-align: right
+    white-space: nowrap
+
+.cost-name
+  font-weight: 700
+
+.cost-muted
+  color: $text-light !important
+
+.cost-type
+  padding: 0.2rem 0.65rem
+  border-radius: 50px
+  border: 1px solid $border-soft
+  font-size: 0.8rem
+  white-space: nowrap
+
+.cost-yearly
+  font-weight: 700
 
 // --- FUNDING ---
 .funding-list
@@ -891,7 +1110,7 @@ $border-soft = #e4e9ef
     right: 0
     bottom: 0
     height: 150px
-    background: linear-gradient(to bottom, rgba(255, 255, 255, 0), #fff)
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0), var(--pg-bg, #fff))
     pointer-events: none
 
 .funding-row
@@ -901,7 +1120,7 @@ $border-soft = #e4e9ef
   gap: 1rem
   padding: 1.1rem 1.5rem
   margin-bottom: 0.5rem
-  background: lightblue
+  background: var(--pg-blue, lightblue)
   border-radius: 10px
   text-align: left
 
@@ -923,7 +1142,7 @@ $border-soft = #e4e9ef
   white-space: nowrap
 
 .see-all
-  background: #fff
+  background: var(--pg-card, #fff)
   border: 2px solid $border-soft
 
 // --- WHY ---
@@ -938,7 +1157,7 @@ $border-soft = #e4e9ef
   padding: 1.5rem
   border: 1px solid $border-soft
   border-radius: 18px
-  background: #fff
+  background: var(--pg-card, #fff)
   text-align: center
 
 .why-title
@@ -977,7 +1196,7 @@ $border-soft = #e4e9ef
   border-radius: 50px
   border: 2px solid $border-soft
   padding: 4px
-  background: #fff
+  background: var(--pg-card, #fff)
 
   .btn
     padding: 0.7rem 1.5rem
@@ -985,9 +1204,19 @@ $border-soft = #e4e9ef
 // --- RESPONSIVE ---
 // Keep this block last: at equal specificity the base rules above would
 // override it otherwise.
+
+// On an iPad in landscape the corner art leaves less than the 720px of the
+// lead: the text was drawn over the pictures.
+@media (min-width: 861px) and (max-width: 1140px)
+  .hero-lead
+    max-width: calc(100vw - 420px)
+
 @media (max-width: 860px)
+  .pie-cards
+    grid-template-columns: 1fr
+
   .hero
-    background-image: linear-gradient(180deg, $hero-top 0%, #fff 100%)
+    background-image: linear-gradient(180deg, $hero-top 0%, var(--pg-bg, #fff) 100%)
     background-size: cover
     background-position: center
     min-height: auto
@@ -997,8 +1226,9 @@ $border-soft = #e4e9ef
     width: calc(100% - 1.5rem)
     border-radius: 20px
 
+  // With the section padding, the gutter is 1.5rem.
   .container
-    padding: 0 1.25rem
+    padding: 0 0.5rem
 
   .hero-title
     font-size: 2.2rem

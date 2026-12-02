@@ -19,12 +19,12 @@
         "badge": "四半期レポート",
         "link": "記事を読む →",
         "item1": {
-          "title": "Build in public：2026年6月",
-          "url": "https://blog.cg-wire.com/build-in-public-june-2026-update/"
+          "title": "Build in public：2026年9月",
+          "url": "https://blog.cg-wire.com/build-in-public-september-2026"
         },
         "item2": {
-          "title": "Build in public：2026年3月",
-          "url": "https://blog.cg-wire.com/build-in-public-march-2026"
+          "title": "Build in public：2026年6月",
+          "url": "https://blog.cg-wire.com/build-in-public-june-2026-update/"
         }
       },
       "revenue": {
@@ -45,7 +45,19 @@
         "activeTitle": "アクティブな顧客",
         "activeText": "有効なサブスクリプションを持つスタジオ。オープンソース利用者はここには含まれません。",
         "selfhostedTitle": "稼働中のセルフホスト環境",
-        "selfhostedText": "当社のクラウドとは別に、自社サーバーでKitsuを運用しているチーム。"
+        "selfhostedText": "当社のクラウドとは別に、自社サーバーでKitsuを運用しているチーム。",
+        "sizeTitle": "チーム規模別のインスタンス",
+        "sizeAllTime": "セルフホスト（累計）",
+        "sizeRecent": "セルフホスト（過去6か月に更新）",
+        "sizeBuckets": ["1〜10ユーザー", "10〜50ユーザー", "50〜100ユーザー", "100ユーザー以上"],
+        "sizeBiggest": "最大のインスタンス",
+        "sizeActiveUsers": "アクティブユーザー",
+        "sizeCloud": "クラウド顧客（学校は別枠）",
+        "sizeSchools": "学校",
+        "sizeCombined": "過去6か月に更新されたセルフホスト環境とクラウド顧客の合計",
+        "regionTitle": "地域別の売上",
+        "regionCard": "顧客売上の割合",
+        "regions": ["ヨーロッパ", "北米", "アジア", "アフリカ", "南米", "オセアニア"]
       },
       "team": {
         "eyebrow": "チーム",
@@ -67,7 +79,9 @@
       },
       "tools": {
         "title": "私たちのツール",
-        "text": "私たちが利用している製品とサービス。"
+        "text": "私たちが利用している製品とサービス。",
+        "cta": "各ツールの費用を見る",
+        "columns": { "name": "ツール", "type": "用途", "company": "企業形態", "monthly": "月額", "yearly": "年額", "total": "合計" }
       },
       "servers": {
         "eyebrow": "インフラ",
@@ -100,8 +114,8 @@
         }
       },
       "carbon": {
-        "title": "2024年カーボンレポートを見る",
-        "text": "透明性はお金だけの話ではありません。私たちは活動の環境負荷も測定し、公開しています。2024年のレポートでは、主な排出源、改善できる点、そして環境負荷を減らすために私たちが取っている具体的な行動を明らかにしています。",
+        "title": "2025年カーボンレポートを見る",
+        "text": "透明性はお金だけの話ではありません。私たちは活動の環境負荷も測定し、公開しています。2025年のレポートでは、主な排出源、改善できる点、そして環境負荷を減らすために私たちが取っている具体的な行動を明らかにしています。",
         "cta": "レポートを読む"
       },
       "chart": {
@@ -159,13 +173,13 @@
           "frank": {
             "name": "Frank Rousseau（フランク・ルソー）",
             "key": "frank",
-            "role": "コミュニケーション・戦略・バックエンドマネージャー",
-            "description": "CGWireに入社する前、Frankはスタジオに勤務し、スタートアップを共同設立しました。技術系企業で15年の経験があります。現在、彼はKitsu APIの保守と改善を担当し、CGWireとKitsuを構築するために適切な人材を集めています。"
+            "role": "創業者、戦略・バックエンドマネージャー",
+            "description": "Frankはソフトウェア企業と製品の開発において20年の経験があります。CGWireを創業する前は、アニメーションスタジオ向けの制作ツールを開発し、CTOとしてCozy Cloudを共同創業しました。現在はCGWireの戦略を定め、Kitsu APIの開発を主導しています。"
           },
           "gwen": {
             "name": "Gwenaëlle Dupré（グウェナエル・デュプレ）",
             "key": "gwen",
-            "role": "製品および営業マネージャー",
+            "role": "共同創業者、製品および営業マネージャー",
             "description": "Gwenaëlleは、分散チームのプロダクションマネージャーとして10年以上の経験があります。CGWireでは、すべての製品管理と営業面を担当し、あらゆるKitsu実装の成功を確実にしています。"
           },
           "nicolas": {
@@ -259,6 +273,27 @@
         "travelDetails": "2名様 7日間",
         "warning": "+対策を講じない場合、2026年の潜在的排出量は57％増加する"
       },
+      "report2025": {
+        "explanationOne": "CGWireでは、私たちの活動が環境に与える実際の影響を測定しています。2025年の報告書では、主に飛行機での移動が減ったことにより、排出量が2024年比で40％減少しました。主な排出源と、フットプリント削減のための取り組みも紹介しています。",
+        "consumptionExplanation": "飛行機による出張は2025年の排出量の18％を占めています（2024年は50％）。他のカテゴリーを比較するために、計算から除外することもできます。",
+        "categoriesExplanation": "現在、クラウドホスティングが最大の排出源で、全体の56％を占めています。2025年にバックアップストレージを2倍にしたため、13％増加しました。",
+        "legend": {
+          "cloud": "クラウドインフラ",
+          "plane": "交通（飛行機）",
+          "meal": "食事",
+          "immobilisation": "固定資産（コンピューター）",
+          "accommodation": "宿泊",
+          "goods": "物品購入",
+          "other": "その他",
+          "commute": "通勤",
+          "train": "交通（電車）"
+        },
+        "anticipationTitle": "2026年・2027年のプロジェクト：影響削減の見通し",
+        "pooling": "サーバーの共有化",
+        "poolingDetails": "クライアントサーバーの共有とバックアップのライフサイクル管理",
+        "poolingValue": "-1〜-3",
+        "warning": "対策を講じない場合、2026年の潜在的排出量は47％増加します"
+      },
       "conclusion": {
         "title": "当社は文化・クリエイティブ産業分野の企業です。",
         "explanation": "私たちは、スタジオがより良いコラボレーションを行い、より良い結果を出せるようにします。この貢献を持続可能なものにするため、私たちはオープンソースソフトウェア、透明性の高い会計、環境への影響分析など、あらゆる面でコミュニティ生活のベストプラクティスを適用するよう努めています。目標は、私たちの社会と環境に可能な限り私たちの会社を含めることです。",
@@ -289,6 +324,34 @@
         "explanation": "フィードバックやコメントを投稿し、既存の機能リクエストに投票できます。開発中のものを確認し、コミュニティと共にKitsuの未来を形作る手助けをしてください。",
         "cta": "新機能に投票する"
       }
+    },
+    "tutorials": {
+      "title": "Kitsu 動画チュートリアル",
+      "slug": "tutorials",
+      "subtitle": "Kitsuを一歩ずつ学ぶ",
+      "tagline": "Kitsu 動画チュートリアル",
+      "explanationOne": "2026年、YouTubeチャンネルで新しい動画ガイドのシリーズを公開しました。各動画はKitsuの一つの機能を取り上げ、制作の最初のシーケンス作成からチームの権限設定までを解説します。今まさに設定している内容に合ったプレイリストから始めてください。",
+      "cta": "プレイリストをすべて見る",
+      "playlists": [
+        {
+          "title": "2026年ガイド",
+          "explanation": "Kitsuで制作を始めるための入門ガイドです。最初の動画では、プロジェクトのシーケンスの作成と管理の方法を紹介します。",
+          "videoId": "Y5Fx6jlgQok",
+          "playlistId": "PLEkjmylVJeIU"
+        },
+        {
+          "title": "ワークフロー設定チュートリアル",
+          "explanation": "パイプラインに合わせてKitsuを設定します。最初の動画では、アセットタイプの作成と管理の方法を説明します。",
+          "videoId": "Mgnenq75Wv0",
+          "playlistId": "PLBFHfyTnaTlQ"
+        },
+        {
+          "title": "チーム管理チュートリアル",
+          "explanation": "メンバーごとに適切なアクセス権を付与します。最初の動画では、アーティスト、ベンダー、スーパーバイザー、プロダクションマネージャー、マネージャー、クライアントの各権限ロールを説明します。",
+          "videoId": "hPXF4dGz7AQ",
+          "playlistId": "PLP7CjDDFiBxI"
+        }
+      ]
     },
     "contact": {
       "title": "連絡先",
@@ -364,7 +427,7 @@
           "storiesReadMore": "他のお客様事例を読む"
         },
         "stats": {
-          "title": "500以上のスタジオに信頼されている",
+          "title": "400以上のスタジオに信頼されている",
           "text": "世界中のクリエーターがKitsuを利用して制作物を管理している。",
           "activeUsers": "アクティブユーザー",
           "videoReviews": "kitsuスタッツビデオレビュー",
@@ -388,27 +451,27 @@
         "subtitle": "プロダクションのユースケースを考慮して設計されています"
       },
       "2d": {
-        "title": "2Dアニメーションのキツ",
+        "title": "2DアニメーションのKitsu",
         "content": "2Dアニメーション制作では、短期間で多くのショットを高品質に保ちながら納品する必要があります。Kitsuを使えば、ショットのスケジュール管理、発送、レビューが簡単に行えます。これにより、最高の作品を期限通りに納品できます。"
       },
       "3d": {
-        "title": "3Dアニメーションのキツ",
+        "title": "3DアニメーションのKitsu",
         "content": "3Dアニメーション制作では、多くのアセットと反復作業を伴う複雑なショットの制作が求められます。Kitsuを使えば、こうした混乱を整理し、チームは最高の作品を提供することに集中できます。"
       },
       "vfx": {
-        "title": "VFXのキツ",
+        "title": "VFXのKitsu",
         "content": "VFXプロダクションでは、多くの修正ショットを何度も繰り返し、分散したチームで対応します。Kitsuを使えば、混乱や時間の浪費を避ける方法でプロダクションを整理することができます。チームは生産性をフルに発揮できます。"
       },
       "games": {
-        "title": "ビデオゲームのキツ",
+        "title": "ビデオゲームのKitsu",
         "content": "ビデオゲーム制作では、シネマティックスを制作しながら、多くのゲーム内アセットを扱う必要があります。アーティストは世界中から雇用されており、円滑なコラボレーションが求められます。Kitsuを使えば、すべてのアセットとイテレーションを簡単に追跡し、全員が同じ認識を共有できます。"
       },
       "schools": {
-        "title": "学校向けキツ",
+        "title": "学校向けKitsu",
         "content": "学校は、学校とスタジオの間に橋渡しをする必要があります。Kitsuを利用すれば、生徒たちは業界と同様の枠組みの中でプロジェクトに取り組むことができます。チームプレーヤーとして、自らの芸術的ビジョンを表現することができます。教師は生徒の進捗状況を把握し、効率的にフィードバックを提供することができます。"
       },
       "services": {
-        "subtitle": "卓越したユーザー体験",
+        "subtitle": "サポート、ホスティング、アーキテクチャ",
         "title": "プロダクションをサポートする堅牢なサービス",
         "description": "プロダクションデータベースは、適切なサポートによって繁栄します。業界経験豊富な弊社のサポートチームがいつでもお客様をサポ​​ートし、すべてがスムーズかつ安全に実行されることを保証します。"
       },
@@ -473,13 +536,109 @@
       },
       "supporters": {
         "content": "Kitsu で追跡された作品は、アカデミー賞、エミー賞、カンヌ パルム ドール、アヌシー クリスタル、セザール賞など、主要な賞をすべて受賞しました。",
-        "games": "Kitsu で追跡されたビデオ ゲーム作品は、世界で最も多くプレイされている作品の 1 つです。",
-        "schools": "フランスのトップクラスのアニメーション学校ではすでに Kitsu を使用して学生をトレーニングしています。",
+        "games": "Studio MDHR、Metacore、Virtuos Sparx などのゲームスタジオが、Kitsu で制作を管理しています。",
+        "schools": "Gobelins、Méliès、Rubika などのフランスのアニメーション学校が、Kitsu で学生を指導しています。",
         "subtitle": "あなたの野望を実現する",
-        "title": "キツはあなたの成功の最大のサポーターです",
+        "title": "Kitsuはあなたの成功を支えます",
         "vfx": "Kitsuと共同制作したVFXプロダクションは、劇場で大成功を収めました。あなたも同様の成功を収められるよう、私たちは全力でサポートいたします。"
       },
       "cta": "Interested in using Kitsu?"
+    },
+    "kitsu-summit-2027": {
+      "title": "Kitsu Summit 2027",
+      "slug": "kitsu-summit-2027",
+      "hero": {
+        "title": "今回はオンラインで開催",
+        "date": "2027年2月17日",
+        "time": "パリ時間 14:00〜18:30",
+        "talks": "6件の講演",
+        "cta": "Discordで最新情報を確認"
+      },
+      "about": {
+        "title": "Kitsu Summitをオンラインで",
+        "description": "パリでの初開催に続き、Kitsu Summitはオンラインで開催します。移動の必要はなく、スタジオの所在地を問わずご参加いただけます。",
+        "videos": {
+          "intro": "Kitsu Summitの雰囲気を知りたい方へ。2026年の講演をYouTubeでご覧いただけます。",
+          "cta": "2026年の講演を見る"
+        },
+        "illustrationAlt": "Kitsu Summitのイラスト：ステージと客席の動物たち"
+      },
+      "speakers": {
+        "title": "登壇者",
+        "description": "他の登壇者は近日公開します。"
+      },
+      "schedule": {
+        "title": "スケジュール",
+        "description": "CGWireチームによる3件の講演と、外部コントリビューターによる3件の講演を予定しています。詳細は近日公開します。時間はパリ時間（UTC+1）です。",
+        "schedule": [
+          {
+            "time": "14:00",
+            "company": "CGWire",
+            "speaker": "Frank Rousseau",
+            "title": "基調講演",
+            "role": "CGWire CEO",
+            "file": "summit/frank.jpg",
+            "subtitle": "変化の速い世界でKitsuが成長し続ける理由"
+          },
+          {
+            "time": "14:45",
+            "company": "外部コントリビューター",
+            "speaker": "登壇者は近日公開",
+            "title": "テーマは近日公開",
+            "role": "外部コントリビューター",
+            "initials": "?"
+          },
+          {
+            "time": "15:30",
+            "company": "Xilam - パリ第8大学",
+            "speaker": "Swann Martinez",
+            "title": "テーマは近日公開",
+            "role": "Xilam - パリ第8大学",
+            "file": "summit/swann.jpg"
+          },
+          {
+            "time": "16:15",
+            "company": "CGWire",
+            "speaker": "Nicolas Ledez",
+            "title": "動画インフラのスケーリング",
+            "subtitle": "負荷の急増、エッジケース、長編映画のビルド",
+            "role": "CGWire ホスティングインフラストラクチャマネージャー",
+            "file": "team/nicolas.png"
+          },
+          {
+            "time": "17:00",
+            "company": "外部コントリビューター",
+            "speaker": "登壇者は近日公開",
+            "title": "テーマは近日公開",
+            "role": "外部コントリビューター",
+            "initials": "?"
+          },
+          {
+            "time": "17:45",
+            "company": "CGWire",
+            "speaker": "Gwénaëlle Dupré",
+            "title": "基調講演",
+            "role": "CGWire CPO",
+            "file": "summit/gwen.png",
+            "subtitle": "Kitsuの未来とロードマップ"
+          }
+        ]
+      },
+      "previous": {
+        "title": "2026年の振り返り",
+        "description": "第1回Kitsu Summitは2026年2月12日にパリのCap Digitalで開催され、70名が参加しました。",
+        "cta": "開催レポートを読む",
+        "photos": [
+          "Cap Digitalのメイン会場を埋める参加者。後方で立ち見の方も",
+          "ステージでKitsuの機能を紹介するCGWireのGwénaëlle Dupré",
+          "第2会場でアニメーション作品を観客に見せる登壇者"
+        ]
+      },
+      "next": {
+        "title": "2028年はパリで",
+        "date": "2028年2月18日",
+        "description": "Kitsu Summitは2028年、再びパリで開催します。"
+      }
     },
     "kitsu-submit": {
       "title": "制作コラボレーションの未来に参加しませんか",
@@ -492,7 +651,7 @@
         "registerCta": "チケットを入手する"
       },
       "about": {
-        "title": "キツサミット2026について",
+        "title": "Kitsuサミット2026について",
         "description": "初の Kitsu サミットでは、制作のプロフェッショナル、テクニカル ディレクター、スタジオ マネージャーが集まり、アニメーションやビデオ ゲームの制作に Kitsu を使用した経験を共有します。",
         "stats": {
           "conferences": "専門家会議",
@@ -570,8 +729,8 @@
             "time": "17:45",
             "speaker": "Céline Durieux",
             "company": "Fost",
-            "title": "キツとともに成長する",
-            "description": "フォストがスタジオを成長させるためにキツをどのように使い、キツがどのように改良されたのか。",
+            "title": "Kitsuとともに成長する",
+            "description": "フォストがスタジオを成長させるためにKitsuをどのように使い、Kitsuがどのように改良されたのか。",
             "category": "animation2d",
             "categoryLabel": "2D",
             "file": "celine.png"
@@ -640,7 +799,7 @@
             "time": "18:00",
             "speaker": "Frank Rousseau",
             "company": "CGWire CEO",
-            "title": "なぜキツなのか",
+            "title": "なぜKitsuなのか",
             "description": "Kitsuの起源、実績、そしてビジョン。",
             "category": "kitsu",
             "categoryLabel": "Kitsu",
@@ -650,7 +809,7 @@
             "time": "18:00",
             "speaker": "Gwénaëlle Dupré",
             "company": "CGWire CPO",
-            "title": "キツの未来",
+            "title": "Kitsuの未来",
             "description": "来年のロードマップ。",
             "category": "kitsu",
             "categoryLabel": "Kitsu",
@@ -677,7 +836,7 @@
               {
                 "company": "CGWire",
                 "speaker": "Frank Rousseau",
-                "title": "なぜキツなのか"
+                "title": "なぜKitsuなのか"
               }
             ],
             "room2": []
@@ -768,7 +927,7 @@
               {
                 "company": "CGWire",
                 "speaker": "Gwénaëlle Dupré",
-                "title": "キツの未来"
+                "title": "Kitsuの未来"
               }
             ],
             "room2": []
@@ -803,7 +962,7 @@
               {
                 "company": "Fost",
                 "speaker": "Céline Durieux",
-                "title": "キツとともに成長する"
+                "title": "Kitsuとともに成長する"
               }
             ]
           },
@@ -850,7 +1009,7 @@
         "benefits": {
           "access": "全12回の会議へのアクセス",
           "lunch": "朝食、昼食、そして閉会のカクテル",
-          "swag": "キツサミット限定商品",
+          "swag": "Kitsuサミット限定商品",
           "networking": "業界の同業者とのネットワーキングの機会"
         },
         "price": {
@@ -876,7 +1035,8 @@
       "title": "あらゆる規模のスタジオ向けのKitsu Cloudプラン",
       "slug": "pricing",
       "billed": {
-        "annualy": "年払い"
+        "annualy": "年払い",
+        "toggle": "年払いで20%割引"
       },
       "button": {
         "contactcta": "お問い合わせ",
@@ -1123,80 +1283,88 @@
             "rows": [
               [
                 {
-                  "alt": "Blender ロゴ",
-                  "href": "https://github.com/cgwire/kitsu-publisher-next#readme",
-                  "image": "/images/integrations/logo-blender.png",
-                  "imageClass": "w75pe"
+                  "alt": "OpenRV ロゴ",
+                  "href": "https://github.com/cgwire/openrv",
+                  "image": "/images/integrations/openrv.png"
                 },
                 {
-                  "alt": "Harmony ロゴ",
-                  "href": "https://github.com/cgwire/kitsu-publisher-next#readme",
-                  "image": "/images/integrations/logo-harmony.png",
-                  "imageClass": "w75pe"
+                  "alt": "Blender ロゴ",
+                  "image": "/images/integrations/logo-blender.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "TVPaint ロゴ",
+                  "image": "/images/integrations/logo-tvpaint.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "Krita ロゴ",
+                  "image": "/images/integrations/logo-krita.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "Photoshop ロゴ",
+                  "image": "/images/integrations/logo-photoshop.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "After Effects ロゴ",
+                  "image": "/images/integrations/logo-after-effects.png",
+                  "comingSoon": true
                 },
                 {
                   "alt": "Unreal Engine",
-                  "href": "https://github.com/cgwire/kitsu-publisher-next#readme",
                   "image": "/images/integrations/logo-unreal-engine.png",
-                  "imageClass": "w75pe"
+                  "comingSoon": true
+                },
+                {
+                  "alt": "Harmony ロゴ",
+                  "image": "/images/integrations/logo-harmony.png",
+                  "comingSoon": true
                 }
               ],
               [
-                {
-                  "alt": "Houdini ロゴ",
-                  "href": "https://github.com/Chantology/kitsu-houdini-plugin",
-                  "image": "/images/integrations/houdini.png",
-                  "imageClass": "w75pe",
-                  "community": true,
-                  "authors": [
-                    {
-                      "username": "Chantology"
-                    }
-                  ]
-                },
-                {
-                  "alt": "OpenRV ロゴ",
-                  "href": "https://github.com/cgwire/openrv",
-                  "image": "/images/integrations/openrv.png",
-                  "imageClass": "w75pe"
-                },
                 {
                   "alt": "Blender ロゴ",
                   "href": "https://github.com/Chantology/kitsu-blender-plugin",
                   "image": "/images/integrations/logo-blender.png",
-                  "imageClass": "w75pe",
                   "community": true,
                   "authors": [
                     {
                       "username": "Chantology"
                     }
                   ]
-                }
-              ],
-              [
-                {
-                  "alt": "Prism ロゴ",
-                  "href": "https://github.com/EmberLightVFX/Kitsu-for-Prism",
-                  "image": "/images/integrations/logo-prism.png",
-                  "imageClass": "w75pe",
-                  "community": true,
-                  "authors": [
-                    {
-                      "username": "EmberLightVFX"
-                    }
-                  ]
-                }
-              ],
-              [
+                },
                 {
                   "alt": "Maya ロゴ",
                   "href": "https://github.com/Chantology/kitsu-maya-plugin",
                   "image": "/images/integrations/maya.png",
-                  "imageClass": "w75pe",
                   "community": true,
                   "authors": [
                     {
                       "username": "Chantology"
+                    }
+                  ]
+                },
+                {
+                  "alt": "Houdini ロゴ",
+                  "href": "https://github.com/Chantology/kitsu-houdini-plugin",
+                  "image": "/images/integrations/houdini.png",
+                  "community": true,
+                  "authors": [
+                    {
+                      "username": "Chantology"
+                    }
+                  ]
+                },
+                {
+                  "alt": "Prism ロゴ",
+                  "href": "https://github.com/EmberLightVFX/Kitsu-for-Prism",
+                  "image": "/images/integrations/logo-prism.png",
+                  "community": true,
+                  "authors": [
+                    {
+                      "username": "EmberLightVFX"
                     }
                   ]
                 }
@@ -1211,20 +1379,17 @@
                 {
                   "alt": "Slack ロゴ",
                   "href": "https://kitsu.cg-wire.com/slack/",
-                  "image": "/images/integrations/logo-slack.png",
-                  "imageClass": "w75pe"
+                  "image": "/images/integrations/logo-slack.png"
                 },
                 {
                   "alt": "Mattermost ロゴ",
                   "href": "https://kitsu.cg-wire.com/mattermost/",
-                  "image": "/images/integrations/logo-mattermost.png",
-                  "imageClass": "w75pe"
+                  "image": "/images/integrations/logo-mattermost.png"
                 },
                 {
                   "alt": "Discord ロゴ",
                   "href": "https://kitsu.cg-wire.com/discord/",
-                  "image": "/images/integrations/logo-discord.png",
-                  "imageClass": "w75pe"
+                  "image": "/images/integrations/logo-discord.png"
                 }
               ]
             ]
@@ -1237,21 +1402,20 @@
                 {
                   "alt": "Python ロゴ",
                   "href": "https://gazu.cg-wire.com",
-                  "image": "/images/integrations/logo-python.png",
-                  "imageClass": "w50pe"
+                  "image": "/images/integrations/logo-python.png"
                 },
                 {
                   "alt": "Javascript ロゴ",
                   "href": "https://github.com/cgwire/kitsu-client-js",
-                  "image": "/images/integrations/logo-javascript.png",
-                  "imageClass": "w25pe"
+                  "image": "/images/integrations/logo-javascript.png"
                 }
               ]
             ]
           }
         ]
       },
-      "communityContribution": "コミュニティによる貢献"
+      "communityContribution": "コミュニティによる貢献",
+      "comingSoon": "近日公開"
     },
     "spreadsheets": {
       "title": "スプレッドシート",
@@ -1289,25 +1453,25 @@
           "title": "各ショットに何が必要かを把握する",
           "subtitle": "ブレイクダウン一覧",
           "content": "各ショットのキャストアセットをタイプ別に整理したブレイクダウンテーブルを作成します。すべてのエントリに直接メタデータを追加することで、シーンビルダーがファイルを開く前から必要なものをすべて揃えられます。",
-          "image": "kitsu-tables.png",
+          "image": "kitsu-tables-animated.svg",
+          "imageDark": "kitsu-tables-animated-dark.svg",
           "gradient": 1,
-          "shadow": true,
           "colored": true
         },
         {
           "title": "アセットのリンク",
           "subtitle": "何と何が対応するかを自動で追跡する",
           "content": "アセットを接続して関係を定義します。セットを構成したり、キャラクターにプロップを付けたり、ワークフローに合った依存関係をモデル化したりできます。",
-          "image": "kitsu-asset-links.png",
-          "shadow": true,
+          "image": "kitsu-asset-links-animated.svg",
+          "imageDark": "kitsu-asset-links-animated-dark.svg",
           "reverted": true
         },
         {
           "title": "キャスティングのエクスポート",
           "subtitle": "データを持ち運び可能にする",
           "content": "キャスティングデータをフラットな.csvまたは列ビューとして数秒でエクスポートします。手動のステップを完全にスキップして、シーンビルダーをAPIに直接接続することもできます。",
-          "image": "kitsu-export.png",
-          "shadow": true,
+          "image": "kitsu-export-animated.svg",
+          "imageDark": "kitsu-export-animated-dark.svg",
           "colored": true,
           "gradient": 2
         },
@@ -1315,17 +1479,17 @@
           "title": "ショットの準備状況インジケーター",
           "subtitle": "アセットがいつ利用可能になるかを把握する",
           "content": "キャスティングの完成度に基づいてショットごとの準備状況統計を取得します。ボトルネックになる前にギャップを見つけ、自信を持ってシーンビルダーに引き渡します。",
-          "image": "kitsu-readiness.png",
-          "reverted": true,
-          "shadow": true
+          "image": "kitsu-readiness-animated.svg",
+          "imageDark": "kitsu-readiness-animated-dark.svg",
+          "reverted": true
         },
         {
           "title": "アセットライブラリ",
           "subtitle": "アセット制作を最適化する",
           "content": "共有ライブラリから取得して、既に存在し検証済みのアセットをチームが再作成しないようにします。全員が同じ信頼できる情報源を参照します。",
-          "image": "kitsu-library.png",
+          "image": "kitsu-library-animated.svg",
+          "imageDark": "kitsu-library-animated-dark.svg",
           "colored": true,
-          "shadow": true,
           "gradient": 3
         }
       ],
@@ -1333,7 +1497,7 @@
         "studioName": "Autour De Minuit",
         "story": "adm",
         "interviewee": "Fiona Cohen, Production Manager",
-        "imagePath": "photo-customer-story-adm.jpg",
+        "imagePath": "adm.jpg",
         "storyUrl": "https://blog.cg-wire.com/customer-story-autour-de-minuit/",
         "quote": "私たちには、タスクとビジュアル納品物をリンクさせるツールが必要でした。チームにとって実用的で快適なソフトウェアを求めていたのです。特に映画制作者には、いつでもショットをエンドツーエンドでアクセスできる必要がありました。そしてもちろん、プロダクションマネージャーが進捗状況を簡単に追跡できることも重要です。"
       }
@@ -1367,9 +1531,9 @@
           "title": "侵害やコンプライアンスの心配から解放されましょう",
           "subtitle": "エンタープライズグレードのセキュリティ",
           "content": "インスタンスへのアクセスはすべて暗号化された接続を経由し、シークレットは専用のボールトで管理され、インストールは常に最新に保たれます。誰がインフラストラクチャを運用しているかを正確に把握できます。匿名の部署ではなく、顔の見える少人数のチームです。セキュリティドキュメントはリクエストに応じて提供されます。",
-          "image": "kitsu-security.png",
+          "image": "kitsu-security-animated.svg",
+          "imageDark": "kitsu-security-animated-dark.svg",
           "gradient": 1,
-          "shadow": true,
           "colored": true
         },
         {
@@ -1377,8 +1541,8 @@
           "title": "締め切りを脅かす計画外の停止を防ぎます",
           "subtitle": "プロアクティブな監視",
           "content": "自動監視がすべてのインスタンスを継続的に見守り、指標に異変があればすぐにチームへ通知します。ほとんどの問題は、プロダクションパイプラインに影響が及ぶ前に解決されます。インスタンスは毎日バックアップされ、完全な復元は通常、インシデントの深刻度に応じて数時間で完了します。",
-          "image": "kitsu-availability.png",
-          "shadow": true,
+          "image": "kitsu-availability-animated.svg",
+          "imageDark": "kitsu-availability-animated-dark.svg",
           "reverted": true
         },
         {
@@ -1386,7 +1550,8 @@
           "title": "高速なサービスを利用できます",
           "subtitle": "最適化されたアクセス",
           "content": "インスタンスは専用リソース上で動作し、他のスタジオから分離され、欧州連合内（またはお客様の地域）のOVHデータセンターでホストされます。プロダクションデータは欧州の法域内に留まります。ビデオ処理は別のマシンで実行されるため、大きなプレイリストがワークフローを遅くすることはありません。",
-          "image": "kitsu-performance.png",
+          "image": "kitsu-performance-animated.svg",
+          "imageDark": "kitsu-performance-animated-dark.svg",
           "colored": true,
           "gradient": 2,
           "shadow": false
@@ -1402,7 +1567,7 @@
           "title": "常に最新の状態を保てます",
           "subtitle": "中断のないアップデート",
           "content": "CGWireのチームが、Kitsuと運用スタック全体のすべてのアップデートとセキュリティパッチを代わりに適用します。メンテナンスウィンドウのスケジュール設定や、エンジニアを本番作業から引き離すことなく、最新バージョンを維持できます。",
-          "image": "kitsu-updates.png",
+          "image": "kitsu-updates-animated.svg",
           "colored": true,
           "gradient": 3
         }
@@ -1424,8 +1589,8 @@
           "title": "プロダクションの現状を把握する",
           "subtitle": "データの360度ビュー",
           "content": "すべてのプロジェクトにわたって、ハイレベルなサマリーからタスクレベルの詳細まで、正確な進捗統計を取得します。組み込みのエクスポートツールを使用して、Kitsuから直接クライアントやプロデューサーとレポートを共有します。",
-          "image": "kitsu-report.png",
-          "shadow": true,
+          "image": "kitsu-report-animated.svg",
+          "imageDark": "kitsu-report-animated-dark.svg",
           "colored": true,
           "gradient": 1
         },
@@ -1433,16 +1598,16 @@
           "title": "作業をスケジュールする",
           "subtitle": "競合の検出",
           "content": "プロジェクト期間を定義し、マイルストーンを設定し、チーム全体に作業がどのように分散しているかを確認します。過負荷とギャップを早期に発見して、プロダクションを遅らせる前に調整できます。",
-          "image": "kitsu-schedule.png",
-          "shadow": true,
+          "image": "kitsu-schedule-animated.svg",
+          "imageDark": "kitsu-schedule-animated-dark.svg",
           "reverted": true
         },
         {
           "title": "納期に遅れる前に、助けが必要な人を見つける",
           "subtitle": "出力目標",
           "content": "日次または週次の出力目標を設定し、全員が同じ計画を共有できるようにします。誰かが遅れ始めたら早い段階で気づき、手遅れになる前にサポートを提供したり作業量を再配分したりできます。",
-          "image": "kitsu-quotas.png",
-          "shadow": true,
+          "image": "kitsu-quotas-animated.svg",
+          "imageDark": "kitsu-quotas-animated-dark.svg",
           "colored": true,
           "gradient": 2
         },
@@ -1450,16 +1615,16 @@
           "title": "誰が何を担当しているかを把握",
           "subtitle": "チームスケジュール",
           "content": "プロジェクトに割り当てられた部門内のすべてのアーティストのスケジュールを確認できます。誰に余裕があるのか、誰に負荷が集中しているのか、作業がチーム内でどのように分配されているのかを把握できます。確信を持って人員配置を決定し、予期せぬ問題を防ぎながら制作を円滑に進めましょう。",
-          "image": "kitsu-team-schedule.png",
-          "shadow": true,
+          "image": "kitsu-team-schedule-animated.svg",
+          "imageDark": "kitsu-team-schedule-animated-dark.svg",
           "reverted": true
         },
         {
           "title": "費やした時間とコストを追跡する",
           "subtitle": "タイムシート",
           "content": "アーティストはKitsuに直接時間を記録します。アーティスト、アセット、またはショット別の明確な内訳を取得して、プロダクション時間が実際にどこに使われているかを常に把握でき、支出超過を事前に予測できます。",
-          "image": "kitsu-timesheets.png",
-          "shadow": true,
+          "image": "kitsu-timesheets-animated.svg",
+          "imageDark": "kitsu-timesheets-animated-dark.svg",
           "colored": true,
           "gradient": 3
         },
@@ -1467,8 +1632,8 @@
           "title": "予算超過を予測する",
           "subtitle": "予測",
           "content": "プロダクションのあらゆる時点で現在の支出を予算と比較します。意思決定前にコストシナリオを実行して、まだ選択肢がある間に軌道修正できるようにします。",
-          "image": "kitsu-budget.png",
-          "shadow": true,
+          "image": "kitsu-budget-animated.svg",
+          "imageDark": "kitsu-budget-animated-dark.svg",
           "reverted": true
         }
       ],
@@ -1476,7 +1641,7 @@
         "studioName": "Fost studio",
         "story": "fost",
         "interviewee": "Céline Durieux, Head Of Studio",
-        "imagePath": "photo-customer-story-fost.png",
+        "imagePath": "fost.png",
         "storyUrl": "https://blog.cg-wire.com/customer-story-fost-studio/",
         "quote": "Kitsuを使うと、人々はまず時間の節約を考えますが、私にとってもっと重要なのは、すべてが整っていることで得られる安心感です。これにより、脳にゆとりができプロダクションの他の要素に集中できました。"
       }
@@ -1497,8 +1662,7 @@
           "title": "連続したショットをレビューする",
           "subtitle": "プレイリスト機能",
           "content": "レビュープレイリストを作成して、すべてのショットを1つの継続したセッションで進めます。プレーヤーから離れることなくコメントとアノテーションを追加します。プレイリストをクライアントと直接共有するか、チームとリアルタイムで実行します。",
-          "image": "kitsu-playlists.png",
-          "shadow": true,
+          "image": "kitsu-playlists-animated.svg",
           "colored": true,
           "gradient": 1
         },
@@ -1506,16 +1670,14 @@
           "subtitle": "プレビュー比較",
           "title": "バージョン間で何が変わったかを捉える",
           "content": "2つのバージョンを並べて配置するか、オーバーレイとして重ねます。別々のファイルを探し回ることなく、リグレッションを見つけ、修正を確認し、リビジョンを検証します。",
-          "image": "kitsu-compare.png",
-          "shadow": true,
+          "image": "kitsu-compare-animated.svg",
           "reverted": true
         },
         {
           "title": "チームレビューを実施する",
           "subtitle": "オンラインレビュールーム",
           "content": "同期されたレビューセッションを実行して、すべての参加者が同じ時刻に同じフレームを見られるようにします。異なるカットをレビューした人からの矛盾したノートはもうありません。",
-          "image": "kitsu-room.png",
-          "shadow": true,
+          "image": "kitsu-room-animated.svg",
           "colored": true,
           "gradient": 2
         },
@@ -1523,16 +1685,14 @@
           "title": "面倒なやり取りなしでクライアントにアクセスを提供",
           "subtitle": "共有リンク",
           "content": "任意のレビュー用プレイリストの共有リンクを生成し、クライアント、スーパーバイザー、または外部関係者に送信できます。全員が同じシーケンスを確認でき、フィードバック、バージョン管理、承認履歴はすべて一か所に集約されます。",
-          "image": "kitsu-playlists-share.png",
-          "shadow": true,
+          "image": "kitsu-playlists-share-animated.svg",
           "reverted": true
         },
         {
           "title": "正確な指示を与える",
           "subtitle": "フレーム注釈",
           "content": "任意のフレームに直接描画、ハイライト、書き込みを行います。アノテーションは特定のバージョンに固定され、チーム全体に表示されるため、何も伝達に失われることはありません。",
-          "image": "kitsu-annotations.png",
-          "shadow": true,
+          "image": "kitsu-annotations-animated.svg",
           "colored": true,
           "gradient": 3
         },
@@ -1540,8 +1700,8 @@
           "title": "何が納品されたかを記録する",
           "subtitle": "完全なバージョン履歴",
           "content": "提出されたすべてのプレビューが保存されてアクセス可能です。任意の以前のバージョンを再訪して、ショットがどのように進化したかを追跡し、論争を解決し、以前のフィードバックが対処されたことを確認します。",
-          "image": "kitsu-versions.png",
-          "shadow": true,
+          "image": "kitsu-versions-animated.svg",
+          "imageDark": "kitsu-versions-animated-dark.svg",
           "reverted": true
         }
       ],
@@ -1549,7 +1709,7 @@
         "studioName": "Makuta VFX (RRR Movie)",
         "story": "makuta",
         "interviewee": "Pete Draper, Head of VFX",
-        "imagePath": "photo-customer-story-makuta.png",
+        "imagePath": "makuta.png",
         "storyUrl": "https://blog.cg-wire.com/customer-story-makuta-vfx-studio/",
         "quote": "Kitsuはほぼすべてを統一し、アーティストだけでなく、プロダクション、管理、クライアントとの間のコミュニケーションをより整然としたものにしています。"
       }
@@ -1567,7 +1727,7 @@
             "label": "ダウンロード"
           },
           {
-            "value": "500",
+            "value": "400",
             "label": "稼働中のインスタンス"
           },
           {
@@ -1586,7 +1746,7 @@
           "title": "自動化されたワークフロー",
           "subtitle": "実データに基づくパイプライン",
           "content": "プロダクションデータが1か所にあると、ダウンストリームのすべてを自動化できます。ツール間でデータを同期し、DCCから直接プレビューを公開し、任意のイベントでカスタムスクリプトをトリガーします。以前は手動での調整が必要だったことが自動で実行されます。",
-          "image": "kitsu-boost.png",
+          "image": "kitsu-boost-animated.svg",
           "gradient": 1,
           "colored": true,
           "shadow": false
@@ -1603,8 +1763,7 @@
           "subtitle": "Pythonクライアント SDK",
           "title": "クリーンなAPIで開発時間を節約",
           "content": "Kitsu Pythonクライアント gazu は、毎回リクエストロジックを再構築することなくプロダクションデータを取得するための直感的な関数を提供します。生のクライアントは必要に応じて複雑なクエリを処理し、組み込みキャッシュはレスポンスタイムを高速に保ちます。PyPIから直接インストールして作業を開始します。",
-          "image": "kitsu-python.png",
-          "shadow": true,
+          "image": "kitsu-python-animated.svg",
           "colored": true,
           "gradient": 2
         },
@@ -1612,15 +1771,15 @@
           "subtitle": "イベント駆動スクリプト",
           "title": "パイプラインをリアクティブにする",
           "content": "ステータスが変更されたとき、プレビューが公開されたとき、またはタスクがアサインされたときに何が起こるかを定義します。スクリプトは自動的に実行されます。以前は誰かが気づいて行動する必要があった繰り返しのパイプラインステップは、イベントが発生した瞬間に処理されます。",
-          "image": "kitsu-events.png",
+          "image": "kitsu-events-animated.svg",
           "reverted": true,
-          "shadow": true
+          "imageDark": "kitsu-events-animated-dark.svg"
         },
         {
           "subtitle": "チャット統合",
           "title": "プロダクションの更新を共有する",
           "content": "KitsuをSlackまたはDiscordに接続し、チームがすでにコミュニケーションをとっている場所にタスクの更新とプロダクションアラートを配信します。重要な情報は、誰かが探しに行くことなく即座に適切な人々に届きます。",
-          "image": "kitsu-slack.png",
+          "image": "kitsu-slack-animated.svg",
           "colored": true,
           "gradient": 3
         }
@@ -1635,7 +1794,7 @@
         "subtitle": "妥協のないエンタープライズインフラストラクチャ",
         "stats": [
           {
-            "value": "200 VMs · 70 TB",
+            "value": "200 VMs - 70 TB",
             "label": "運用中"
           },
           {
@@ -1713,8 +1872,8 @@
           "subtitle": "タスク、コメント、プレビュー",
           "title": "情報をスムーズに流す",
           "content": "アーティストにタスクをアサインし、レビュー準備ができたら作業をKitsuに直接公開させます。プロデューサー、スーパーバイザー、ディレクターは同じプラットフォームで反復し、すべてのコメントとバージョンがコンテキスト内で追跡されます。リアルタイム通知により、誰もすでに持っているべき情報を待つことはありません。",
-          "image": "kitsu-tasks.png",
-          "shadow": true,
+          "image": "kitsu-tasks-animated.svg",
+          "imageDark": "kitsu-tasks-animated-dark.svg",
           "colored": true,
           "gradient": 1
         },
@@ -1723,8 +1882,8 @@
           "subtitle": "Todoリスト",
           "title": "アーティストの優先順位を決める",
           "content": "各アーティストは自分に何がアサインされているか、どの順序で、どの段階かを正確に確認できます。スーパーバイザーに指示を求めることなく進捗を更新できます。やり取りが少なくなるということは、重要な作業に費やす時間が増えることを意味します。",
-          "image": "kitsu-todos.png",
-          "shadow": true,
+          "image": "kitsu-todos-animated.svg",
+          "imageDark": "kitsu-todos-animated-dark.svg",
           "reverted": true
         },
         {
@@ -1732,8 +1891,8 @@
           "subtitle": "日次スーパービジョンタスク",
           "title": "スーパーバイザーに明確な全体像を示す",
           "content": "スーパーバイザーは、日次スーパービジョンタスクページから部門全体の制作状況を即座に確認できます。これにより、アーティストから個別に状況を収集することなく、進捗状況を把握し、制作を円滑に進めることができます。",
-          "image": "kitsu-supervision.png",
-          "shadow": true,
+          "image": "kitsu-supervision-animated.svg",
+          "imageDark": "kitsu-supervision-animated-dark.svg",
           "colored": true,
           "gradient": 2
         },
@@ -1742,16 +1901,15 @@
           "subtitle": "ニュースフィード",
           "title": "問題を早期に発見する",
           "content": "ニュースフィードはリアルタイムでプロダクション全体のすべてのコメント、ステータス変更、新しいプレビューを表示します。スーパーバイザーとプロデューサーは問題が悪化する前に早期に発見します。誰かがメッセージを見逃したために何も見落とされることはありません。",
-          "image": "kitsu-news.png",
-          "shadow": true,
+          "image": "kitsu-news-animated.svg",
+          "imageDark": "kitsu-news-animated-dark.svg",
           "reverted": true
         },
         {
           "subtitle": "SlackとDiscordの通知",
           "title": "関連する更新を目立たせる",
           "content": "Kitsuのアクティビティをチームがすでに監視しているチャンネルにルーティングします。コメント、ステータス変更、新しいプレビューがSlackまたはDiscordに直接表示されるため、適切な人が別のプラットフォームをチェックすることなく対応できます。",
-          "image": "kitsu-slack.png",
-          "shadow": true,
+          "image": "kitsu-slack-animated.svg",
           "colored": true,
           "gradient": 3
         }
@@ -1760,7 +1918,7 @@
         "studioName": "Miyu studio",
         "story": "miyu",
         "interviewee": "Carole Faure, Production Manager",
-        "imagePath": "photo-customer-story-miyu.png",
+        "imagePath": "miyu.png",
         "storyUrl": "https://blog.cg-wire.com/customer-story-miyu-studio/",
         "quote": "プロダクションの運営に必要なすべての機能を理解するには、数日もあれば十分です。スタジオの誰もがすぐに使い始め、特にアーティストたちはKitsuを心から楽しんでいます。以前使っていたツールでは、このような熱意は見られませんでした。"
       }
@@ -1800,8 +1958,8 @@
           "title": "返信を何日も待つのをやめる",
           "subtitle": "迅速な応答時間",
           "content": "平均30分以内に返答します。特定のメニューを見つける手助けが必要な場合でも、ワークフローを見直したい場合でも、チームが前進できるように迅速に明確な回答を提供します。",
-          "image": "kitsu-fast.png",
-          "shadow": true,
+          "image": "kitsu-fast-animated.svg",
+          "imageDark": "kitsu-fast-animated-dark.svg",
           "colored": true,
           "gradient": 1
         },
@@ -1810,8 +1968,8 @@
           "title": "あなたに合った方法でお問い合わせください",
           "subtitle": "必要なときのサポート",
           "content": "Kitsu内直接、Discord、またはZoom経由でサポートにアクセスします。問題に関わらず、あなたの状況に合ったチャンネルを通じてご利用いただけます。",
-          "image": "kitsu-chat.png",
-          "shadow": true,
+          "image": "kitsu-chat-animated.svg",
+          "imageDark": "kitsu-chat-animated-dark.svg",
           "reverted": true
         },
         {
@@ -1819,8 +1977,8 @@
           "title": "あなたの仕事を経験した人と話す",
           "subtitle": "専門家によるサポート",
           "content": "サポートチームは実際のパイプラインを管理したプロダクションのベテランで構成されています。あなたが置かれているプレッシャーを理解し、あなたの言葉で話し、Kitsuを最大限に活用できるよう助けます。",
-          "image": "kitsu-experts.png",
-          "shadow": true,
+          "image": "kitsu-experts-animated.svg",
+          "imageDark": "kitsu-experts-animated-dark.svg",
           "colored": true,
           "gradient": 2
         },
@@ -1828,15 +1986,15 @@
           "title": "リクエストを追跡する",
           "subtitle": "忘れられる問題はありません",
           "content": "すべてのサポート会話が保存され、統合されたチケットシステムを通じてエスカレーションできます。最初のコンタクトから解決まで、常に状況を把握できます。",
-          "image": "illustration-handshake.png",
+          "image": "kitsu-issues-animated.svg",
           "reverted": true
         },
         {
           "title": "私たちと一緒に製品を形作る",
           "subtitle": "ロードマップへの影響力",
           "content": "Kitsuが特定のニーズをカバーしていない場合、私たちは単にチケットを記録するだけではありません。機能の範囲を定義して構築するためにあなたと一緒に取り組みます。あなたのプロダクション要件が次に構築されるものを直接形作ります。",
-          "image": "kitsu-roadmap.png",
-          "shadow": true,
+          "image": "kitsu-roadmap-animated.svg",
+          "imageDark": "kitsu-roadmap-animated-dark.svg",
           "colored": true,
           "gradient": 3
         }
@@ -2098,9 +2256,9 @@
         "avatar": "petedraper.png"
       },
       "video": {
-        "vimeoId": "756453236",
-        "partnerName": "Mediawan",
-        "partnerUrl": "https://www.mediawan.com"
+        "youtubeId": "e4RrOe8IbI8",
+        "partnerName": "Remembers (Arco)",
+        "partnerUrl": "https://blog.cg-wire.com/remembers-kitsu-arco-production"
       },
       "panels": [
         {
@@ -2201,7 +2359,7 @@
       "video": {
         "vimeoId": "465411602",
         "partnerName": "Gobelins",
-        "partnerUrl": "__https://www.gobelins.fr/__"
+        "partnerUrl": "https://www.gobelins.fr/"
       },
       "panels": [
         {
@@ -2242,7 +2400,7 @@
           "組み込みのコメントシステムで生徒とのやり取りを効率化"
         ],
         "cta": "無料で試す",
-        "ctaUrl": "__https://account.cg-wire.com/signup__"
+        "ctaUrl": "https://account.cg-wire.com/signup"
       },
       "studios": [
         "gobelins",
@@ -2282,7 +2440,7 @@
       "video": {
         "vimeoId": "896197533",
         "partnerName": "Miyu Productions",
-        "partnerUrl": "__https://miyu-prod.cg-wire.com/__"
+        "partnerUrl": "https://miyu-prod.cg-wire.com/"
       },
       "panels": [
         {
@@ -2336,7 +2494,7 @@
           "レビューと最終プロジェクトをクライアントゲートウェイ経由で送信"
         ],
         "cta": "無料で試す",
-        "ctaUrl": "__https://account.cg-wire.com/signup__"
+        "ctaUrl": "https://account.cg-wire.com/signup"
       },
       "studios": [
         "blender",
@@ -2401,7 +2559,7 @@
         "title": "TVシリーズ用のKitsu"
       },
       "quote": {
-        "text": "52x11'シリーズの仕事をする場合、非常に多くの納品物に対応しなければならない。幸いなことに、キツではすべてがスムーズに運んだ。",
+        "text": "52x11'シリーズの仕事をする場合、非常に多くの納品物に対応しなければならない。幸いなことに、Kitsuではすべてがスムーズに運んだ。",
         "author": "Cube Creativeスタジオ責任者、Cécile Hergaux氏",
         "avatar": "cecilehergaux.png"
       },
@@ -2565,7 +2723,6 @@
         "ltt",
         "digikore",
         "stim",
-        "hogarth",
         "prpvfx",
         "cousin-bizarre",
         "the-marmalade",
@@ -2588,16 +2745,16 @@
     "video-games": {
       "slug": "video-games",
       "i18n": {
-        "title": "ビデオゲーム用キツ",
-        "metaTitle": "ビデオゲーム用キツ",
+        "title": "ビデオゲーム用Kitsu",
+        "metaTitle": "ビデオゲーム用Kitsu",
         "metaDescription": "Kitsuはゲームスタジオのクリエイティブアセット、予告編、シネマティクスを管理。アセットライブラリのバージョン管理、明確な指示、レビューを一元化します。"
       },
       "hero": {
         "subtitle": "クリエイティブ・アセット、予告編、シネマティクス",
-        "title": "ビデオゲーム用キツ"
+        "title": "ビデオゲーム用Kitsu"
       },
       "quote": {
-        "text": "キツの別の機能を知るたびに、よりパワフルなツールになっていく。キツは驚きに満ちている。これからも学び、適応させ、拡張していくだろうから、常に提供できるものがある！",
+        "text": "Kitsuの別の機能を知るたびに、よりパワフルなツールになっていく。Kitsuは驚きに満ちている。これからも学び、適応させ、拡張していくだろうから、常に提供できるものがある！",
         "author": "アリエル・マッケイ 、MDHR制作アシスタント",
         "avatar": "arielmckay.png"
       },
@@ -3011,13 +3168,6 @@
       "name": "RIOdePost",
       "type": "vfx"
     },
-    "hogarth": {
-      "link": "https://www.hogarth.com/",
-      "elementKey": "hogarth",
-      "slug": "hogarth",
-      "name": "Hogarth",
-      "type": "vfx"
-    },
     "jam-media": {
       "link": "https://www.jammedia.com/",
       "elementKey": "jam-media",
@@ -3059,6 +3209,12 @@
       "slug": "studio-liddell",
       "name": "Studio Liddell",
       "type": "tvshows"
+    },
+    "redknuckles": {
+      "link": "https://www.redknuckles.co.uk/",
+      "elementKey": "redknuckles",
+      "name": "Red Knuckles",
+      "type": ["shorts", "vfx"]
     },
     "caribara": {
       "link": "https://www.caribara-animation.com/",
@@ -3278,13 +3434,6 @@
       "elementKey": "mdhr",
       "slug": "mdhr",
       "name": "Studio MDHR",
-      "type": "video-games"
-    },
-    "metacore": {
-      "link": "https://metacoregames.com/",
-      "elementKey": "metacore",
-      "slug": "metacore",
-      "name": "Metacore",
       "type": "video-games"
     },
     "mikrofilm": {
@@ -4183,14 +4332,14 @@
       "studio": "Tant Mieux Prod",
       "interviewee": "Tristan Mercier",
       "role": "プロダクションディレクター",
-      "image": "/images/photo-customer-story-tant-mieux.png",
+      "image": "/images/customer-stories/tant-mieux.png",
       "quote": "リモートスタジオとのコミュニケーションが簡素化されました。特定のアセットやタスクについて、メールを10通やり取りすることなく議論できます。疑問があれば、プラットフォームに記載されている内容を参照するだけで解決します。"
     },
     "miyu": {
       "studio": "MIYU Studio",
       "interviewee": "Carole Faure",
       "role": "プロダクションマネージャー",
-      "image": "/images/photo-customer-story-miyu.png",
+      "image": "/images/customer-stories/miyu.png",
       "quote": "制作に必要なすべての機能を理解するのに、数日もあれば十分です。スタジオ全員がすぐに使いこなせるようになり、特にアーティストたちはKitsuをとても気に入っています。以前使用していたツールでは、このような熱意は見られませんでした。"
     },
     "miyu-2": {
@@ -4295,7 +4444,7 @@
       "studio": "Autour de Minuit",
       "interviewee": "Fiona Cohen",
       "role": "プロダクションマネージャー",
-      "image": "/images/photo-customer-story-adm.jpg",
+      "image": "/images/customer-stories/adm.jpg",
       "quote": "タスクとビジュアル納品物をつなぐツールが必要でした。チームにとって実用的で使いやすいソフトウェアを求めていました。特に映像作家がいつでもショットをエンドツーエンドで確認できること、そしてプロダクションマネージャーが進捗を簡単に把握できることが重要でした。"
     },
     "makuta": {
@@ -4438,7 +4587,7 @@
       "interviewee": "Tristan Mercier",
       "role": "プロダクションディレクター",
       "link": "https://blog.cg-wire.com/customer-story-tant-mieux-prod/",
-      "image": "/images/photo-customer-story-tant-mieux.png",
+      "image": "/images/customer-stories/tant-mieux.png",
       "quote": "リモートスタジオとのコミュニケーションが簡素化されました。特定のアセットやタスクについて、メールを10通やり取りすることなく議論できます。疑問があれば、プラットフォームに記載されている内容を参照するだけで解決します。",
       "category": "TVシリーズ（2D）"
     },
@@ -4447,7 +4596,7 @@
       "interviewee": "Carole Faure",
       "role": "プロダクションマネージャー",
       "link": "https://blog.cg-wire.com/customer-story-miyu-studio/",
-      "image": "/images/photo-customer-story-miyu.png",
+      "image": "/images/customer-stories/miyu.png",
       "quote": "制作に必要なすべての機能を理解するのに、数日もあれば十分です。スタジオ全員がすぐに使いこなせるようになり、特にアーティストたちはKitsuをとても気に入っています。以前使用していたツールでは、このような熱意は見られませんでした。",
       "category": "長編映画・短編映画（2D）"
     },
@@ -4456,7 +4605,7 @@
       "interviewee": "Céline Durieux",
       "role": "スタジオヘッド",
       "link": "https://blog.cg-wire.com/customer-story-fost-studio/",
-      "image": "/images/photo-customer-story-fost.png",
+      "image": "/images/customer-stories/fost.png",
       "quote": "Kitsuを使うと、まず時間の節約を思い浮かべますが、私にとってより重要なのは、すべてが整理されることで得られる安心感です。制作の他の要素に集中するための心の余裕が生まれます。",
       "category": "TVシリーズ（2D）"
     },
@@ -4465,7 +4614,7 @@
       "interviewee": "Fiona Cohen",
       "role": "プロダクションマネージャー",
       "link": "https://blog.cg-wire.com/customer-story-autour-de-minuit/",
-      "image": "/images/photo-customer-story-adm.jpg",
+      "image": "/images/customer-stories/adm.jpg",
       "quote": "タスクとビジュアル納品物をつなぐツールが必要でした。チームにとって実用的で使いやすいソフトウェアを求めていました。特に映像作家がいつでもショットをエンドツーエンドで確認できること、そしてプロダクションマネージャーが進捗を簡単に把握できることが重要でした。",
       "category": "TVシリーズ・長編映画（2D・3D）"
     },
@@ -4474,7 +4623,7 @@
       "interviewee": "Pete Draper",
       "role": "VFXヘッド",
       "link": "https://blog.cg-wire.com/customer-story-makuta-vfx-studio/",
-      "image": "/images/photo-customer-story-makuta.png",
+      "image": "/images/customer-stories/makuta.png",
       "quote": "Kitsuはほぼすべてを統合し、アーティスト間だけでなく、制作・管理・クライアントとのコミュニケーションもよりスムーズにしています。",
       "category": "長編映画（VFX）"
     },
@@ -4483,7 +4632,7 @@
       "interviewee": "Pete Draper",
       "role": "VFXスーパーバイザー",
       "link": "https://blog.cg-wire.com/how-vfx-supervisor-manages-hundreds-of-projects-with-kitsu/",
-      "image": "/images/photo-customer-story-pete-draper.jpg",
+      "image": "/images/customer-stories/pete-draper.jpg",
       "quote": "Kitsuはわかりやすくシンプルでした。他のツールのようにコンピューターサイエンスの学位は必要ありません。",
       "category": "広告"
     },
@@ -4492,9 +4641,76 @@
       "interviewee": "Audrey Tondre",
       "role": "プロダクションディレクター",
       "link": "https://blog.cg-wire.com/remembers-kitsu-arco-production",
-      "image": "/images/photo-customer-story-audrey-tondre.jpg",
+      "image": "/images/customer-stories/audrey-tondre.jpg",
       "quote": "新しいツールを導入するなら、既存のチームがまだ気づいていないニーズに応えるものでなければならないと分かっていました。最初の課題は、チームを制約しないことでした。",
       "category": "長編映画（2D）"
+    },
+    "cube": {
+      "studio": "Cube Creative",
+      "interviewee": "Axel Tillement",
+      "role": "CGスーパーバイザー",
+      "link": "https://blog.cg-wire.com/ja/cube-creative-kitsu",
+      "image": "/images/customer-stories/cube.jpg",
+      "quote": "Kitsuはプロジェクトの集合的な記憶です。",
+      "category": "TVシリーズ（3D）"
+    },
+    "normaal": {
+      "studio": "Normaal",
+      "interviewee": "Félix David",
+      "role": "パイプラインヘッド",
+      "link": "https://blog.cg-wire.com/ja/normaal-oss-pipeline-ja",
+      "image": "/images/customer-stories/normaal.jpg",
+      "quote": "制作のトラッキングには、チームはKitsuを選びました。",
+      "category": "TVシリーズ（3D）"
+    },
+    "sparx": {
+      "studio": "Virtuos Sparx",
+      "interviewee": "",
+      "role": "",
+      "link": "https://blog.cg-wire.com/how-sparx-built-a-production-infrastructure-that-could-keep-up-with-its-ambitions",
+      "image": "/images/customer-stories/sparx.jpg",
+      "quote": "",
+      "category": "ビデオゲーム"
+    }
+  },
+  "video_testimonials": {
+    "wizz": {
+      "url": "https://www.youtube.com/embed/_cotJ52cfD8"
+    },
+    "miyu-1": {
+      "url": "https://www.youtube.com/embed/8yJVP2aI2gE"
+    },
+    "miyu-2": {
+      "url": "https://www.youtube.com/embed/6_2sJYksR9U"
+    },
+    "fees": {
+      "url": "https://www.youtube.com/embed/4mDWlwm6oU0"
+    },
+    "normaal": {
+      "url": "https://www.youtube.com/embed/3wWdfLDWBPM"
+    },
+    "remembers": {
+      "url": "https://www.youtube.com/embed/eBl-z8kdfSs"
+    }
+  },
+  "video_customer_stories": {
+    "wizz": {
+      "url": "https://www.youtube.com/embed/DLstftZIZ_s"
+    },
+    "miyu-1": {
+      "url": "https://www.youtube.com/embed/s784-XMgeLA"
+    },
+    "miyu-2": {
+      "url": "https://www.youtube.com/embed/qX8s9Wy_hnU"
+    },
+    "fees": {
+      "url": "https://www.youtube.com/embed/m4YqTqWusSs?si=GPvxX1pXrQHqtJM4&amp;controls=0"
+    },
+    "normaal": {
+      "url": "https://www.youtube.com/embed/S3FDuitepJc"
+    },
+    "remembers": {
+      "url": "https://www.youtube.com/embed/W1q7AobU1lw"
     }
   }
 }

@@ -2,7 +2,7 @@
   <div class="kitsu-page content">
     <div class="kitsu-header flexrow">
       <div class="main-title">
-        <span>{{ page.title }}</span>
+        <h1>{{ page.title }}</h1>
 
         <div class="kitsu-explanation">
           {{ page.description }}
@@ -74,33 +74,33 @@
 
       <!-- Every tab stays mounted (v-show, not v-if) so @nuxt/image prerenders
            all of their images at build time. The v-show sits on a wrapper div
-           because KitsuVFX/VideoGames/Schools have multiple root nodes, and
-           v-show cannot apply display:none to a multi-root component. -->
-      <div v-show="currentTab === '2D'">
+           because the tab components have multiple root nodes, and v-show
+           cannot apply display:none to a multi-root component. -->
+      <div class="features" v-show="currentTab === '2D'">
         <KitsuTwoD
           :supporters="page.meta.supporters"
           :features="page.meta.features"
         />
       </div>
-      <div v-show="currentTab === '3D'">
+      <div class="features" v-show="currentTab === '3D'">
         <KitsuThreeD
           :supporters="page.meta.supporters"
           :features="page.meta.features"
         />
       </div>
-      <div v-show="currentTab === 'VFX'">
+      <div class="features" v-show="currentTab === 'VFX'">
         <KitsuVFX
           :supporters="page.meta.supporters"
           :features="page.meta.features"
         />
       </div>
-      <div v-show="currentTab === 'Games'">
+      <div class="features" v-show="currentTab === 'Games'">
         <KitsuVideoGames
           :supporters="page.meta.supporters"
           :features="page.meta.features"
         />
       </div>
-      <div v-show="currentTab === 'Schools'">
+      <div class="features" v-show="currentTab === 'Schools'">
         <KitsuSchools
           :supporters="page.meta.supporters"
           :features="page.meta.features"
@@ -148,11 +148,12 @@
 
       <!-- contenus -->
 
-      <!-- chiffres -->
+      <div data-aos="fade-up">
+        <TextBlock :title="stats.title" :content="stats.text" />
+        <StatsBlock :stats="stats" />
+      </div>
 
-      <!-- faq -->
-
-      <div data-aos="fade-up" v-if="['2D', '3D', 'VFX'].includes(currentTab)">
+      <div data-aos="fade-up" v-if="tabStories.length">
         <TextBlock
           :subtitle="page.meta.stories.subtitle"
           :title="page.meta.stories.title"
@@ -160,57 +161,25 @@
         />
       </div>
 
-      <div
-        class="mt4 mb1"
-        data-aos="fade-up"
-        v-if="['2D', '3D', 'VFX'].includes(currentTab)"
-      >
-        <div class="flexrow stories" v-if="currentTab === '2D'">
+      <div class="mt4 mb1" data-aos="fade-up" v-if="tabStories.length">
+        <div class="flexrow stories">
           <CustomerStorySmallBlock
-            studio-name="Tant mieux Prod"
-            story-key="tant-mieux"
-            image-path="photo-customer-story-tant-mieux.png"
-            interviewee="Tristan Mercier, Production Director"
-            story-url="https://blog.cg-wire.com/customer-story-tant-mieux-prod/"
-          />
-
-          <CustomerStorySmallBlock
-            studio-name="Fost studio"
-            story-key="fost"
-            image-path="photo-customer-story-fost.png"
-            interviewee="Céline Durieux, Head Of Studio"
-            story-url="https://blog.cg-wire.com/customer-story-fost-studio/"
-          />
-
-          <CustomerStorySmallBlock
-            studio-name="Miyu studio"
-            story-key="miyu"
-            image-path="photo-customer-story-miyu.png"
-            interviewee="Carole Faure, Production Manager"
-            story-url="https://blog.cg-wire.com/customer-story-miyu-studio/"
-          />
-        </div>
-
-        <div class="flexrow stories" v-if="currentTab === '3D'">
-          <CustomerStorySmallBlock
-            studio-name="Autour de minuit"
-            story-key="adm"
-            image-path="photo-customer-story-adm.jpg"
-            interviewee="Fiona Cohen, Production Manager"
-            story-url="https://blog.cg-wire.com/customer-story-autour-de-minuit/"
-          />
-        </div>
-
-        <div class="flexrow stories" v-if="currentTab === 'VFX'">
-          <CustomerStorySmallBlock
-            studio-name="Makuta VFX"
-            story-key="makuta"
-            image-path="photo-customer-story-makuta.png"
-            interviewee="Pete Draper, Head of VFX"
-            story-url="https://blog.cg-wire.com/customer-story-makuta-vfx-studio/"
+            v-for="story in tabStories"
+            :key="story.stem"
+            :studio-name="story.meta.studio"
+            :story-key="story.stem.split('/')[2]"
+            :image-path="story.meta.image.split('/').pop()"
+            :interviewee="
+              story.meta.interviewee
+                ? `${story.meta.interviewee}, ${story.meta.role}`
+                : story.meta.category
+            "
+            :story-url="story.meta.link"
           />
         </div>
       </div>
+
+      <FAQSection :slugs="FAQ_SLUGS" />
     </section>
   </div>
 
@@ -262,9 +231,29 @@ setI18nParams(
   )
 )
 
+// The figures are the ones of the home page, kept in a single place.
+const { pageQuery: indexPageQuery } = usePage(locale, ref('index'))
+const { data: indexPage } = await useAsyncData(
+  `index-${locale.value}`,
+  indexPageQuery,
+  { watch: [locale] }
+)
+const stats = computed(() => indexPage.value.meta.kitsu.stats)
+
+// Questions a studio asks when it evaluates the product. The footer lists
+// every question.
+const FAQ_SLUGS = [
+  'is-kitsu-too-complicated-for-our-team',
+  'why-not-just-use-spreadsheets-or-notion',
+  'how-long-until-we-see-value',
+  'can-kitsu-scale-with-us',
+  'migration',
+  'custom-integration'
+]
+
 useSEO({
   title: 'CGWire | ' + page.value.title,
-  description: page.value.description,
+  description: t('seo.kitsu'),
   imagePath: 'teaser.png'
 })
 
@@ -286,6 +275,31 @@ const toggleTab = tab => {
   currentTab.value = tab
   router.push({ query: { tab } })
 }
+
+// Customer stories shown under each tab, by key in the customer_stories
+// collection. A tab without stories hides the section.
+const TAB_STORIES = {
+  '2D': ['tant-mieux', 'fost', 'miyu'],
+  '3D': ['adm', 'cube', 'normaal'],
+  VFX: ['makuta'],
+  Games: ['sparx']
+}
+
+const { queryCustomerStories } = useCustomerStories(locale)
+
+const { data: customerStories } = await useAsyncData(
+  `kitsu-customer-stories-${locale.value}`,
+  queryCustomerStories,
+  { watch: [locale] }
+)
+
+const tabStories = computed(() =>
+  (TAB_STORIES[currentTab.value] || [])
+    .map(key =>
+      customerStories.value.find(story => story.stem.split('/')[2] === key)
+    )
+    .filter(Boolean)
+)
 </script>
 
 <style lang="stylus" scoped>
@@ -309,14 +323,20 @@ const toggleTab = tab => {
 .kitsu-page
   padding-top 0
 
+// Same gap above the first feature block on every tab.
+.features
+  margin-top 8em
+
 .kitsu-header-wrapper
   background-image url('~/assets/images/illustrations/kitsu-header.webp')
   background-size 100%
-  background-position: 0px 0px
-  height 600px
-  background-repeat: no-repeat
-  padding-bottom 3em
-  padding-top 3em
+  background-position 0 0
+  // The box ends where the picture ends (2400 by 900), so the shadow sits
+  // right under it.
+  height 37.5vw
+  max-height 600px
+  background-repeat no-repeat
+  box-shadow 0 12px 14px -12px rgba(0, 0, 0, 0.35)
 
 .stories
   justify-content center
@@ -333,64 +353,44 @@ const toggleTab = tab => {
         margin-top 1em
         margin-bottom 1em
 
-    span
-        flex 1
+    h1
         font-size 3em
         font-weight bold
         line-height 1.2em
-        margin-bottom 1em
-
-    .logo-wrapper
-        min-width 150px
-        margin-right 2em
-        .logo
-            width 200px
-
-        h2.logo-name
-          font-size 2em
-          font-weight bold
-          text-align center
-          text-transform uppercase
-          margin-top 0.5em
-
-
-.slogan
-    max-width 700px
-    font-size 4.5em
-    font-weight bold
-    line-height 1.2em
-    text-transform uppercase
-    text-align center
-    margin auto
-    margin-top 2em
-    margin-bottom 2em
+        margin-bottom 0
 
 .modules
     display inline-flex
     margin-bottom 10px
 
 .kitsu-header.flexrow
-  padding: 2em
-  margin: auto
+  padding 2em
+  margin auto
   text-align center
-  margin-bottom: 10em
+  margin-bottom 10em
 
 .main-title
   margin-top 4em
 
-
 div.body
-  @media(max-width: 1200px)
-    .kitsu-header-wrapper
-      height 500px
+  // Above 800px the page section has no gutter: on an iPad its content
+  // touches the edges of the screen, and three story cards are wider than
+  // the screen. The section gets a gutter and the cards shrink to fit.
+  @media(min-width: 801px) and (max-width: 1150px)
+    .kitsu-page > section
+      padding-left 1em
+      padding-right 1em
 
-  @media(max-width: 500px)
-    .kitsu-header-wrapper
-      height 300px
+    .stories section.customer-story
+      min-width 0
 
-  @media(max-width: 600px)
-    .kitsu-header-wrapper
-      height 400px
+      :deep(img)
+        max-width 100%
+
+  // The margin of the last card moved the centered row to the left.
+  @media(min-width: 801px)
+    .stories section.customer-story:last-child
+      margin-right 0
 
   @media(max-width: 800px)
     section
@@ -398,21 +398,27 @@ div.body
 
     .kitsu-header-wrapper
       background-size 200%
-      background-position: 80%
+      background-position 80%
+      height 75vw
+      max-height 500px
 
     .kitsu-header.flexrow
       flex-direction column
+      padding 2em 1em
 
+      // No padding of its own: the title would be wider than a 360px screen.
       .main-title
-        padding 2em
+        padding 0
 
-    .modules
-      .small-block
-        margin-bottom 1em
+    // The FAQ and the story cards sit in the page section: its gutter is
+    // enough, so they line up with the module cards.
+    section.use-case
+      padding-left 0
+      padding-right 0
 
     .stories
         flex-direction column
 
         section.customer-story
-            margin 0 1em 1em 1em
+            margin 0 0 1em 0
 </style>

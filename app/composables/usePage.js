@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 /**
  * Fetches a single page from the `jsonPages` collection.
  *
@@ -20,6 +21,15 @@ export function usePage(locale, slug, { pageType } = {}) {
       if (pageType) {
         query = query.where('pageType', '=', pageType)
       }
+=======
+export function usePage(locale, slug) {
+  function pageQuery() {
+    return queryCollection('jsonPages')
+      .where('lang', '=', locale.value)
+      .where('slug', '=', slug.value)
+      .first()
+  }
+>>>>>>> main
 
       return query.first()
     },

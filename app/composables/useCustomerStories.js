@@ -1,8 +1,16 @@
 export function useCustomerStories(locale) {
+<<<<<<< HEAD
   function baseQuery() {
     return queryCollection('jsonPages')
       .where('lang', '=', toValue(locale))
       .where('pageType', '=', 'customer_stories')
+=======
+  function queryCustomerStories() {
+    return queryCollection('jsonPages')
+      .where('lang', '=', locale.value)
+      .where('pageType', '=', 'customer_stories')
+      .all()
+>>>>>>> main
   }
 
   async function queryCustomerStories() {

@@ -19,12 +19,12 @@
         "badge": "Rapport trimestriel",
         "link": "Lire l'article →",
         "item1": {
-          "title": "Build in public : juin 2026",
-          "url": "https://blog.cg-wire.com/build-in-public-june-2026-update/"
+          "title": "Build in public : septembre 2026",
+          "url": "https://blog.cg-wire.com/build-in-public-september-2026"
         },
         "item2": {
-          "title": "Build in public : mars 2026",
-          "url": "https://blog.cg-wire.com/build-in-public-march-2026"
+          "title": "Build in public : juin 2026",
+          "url": "https://blog.cg-wire.com/build-in-public-june-2026-update/"
         }
       },
       "revenue": {
@@ -45,7 +45,19 @@
         "activeTitle": "Clients actifs",
         "activeText": "Les studios avec un abonnement en cours. Les utilisateurs open source ne sont pas comptés ici.",
         "selfhostedTitle": "Installations auto-hébergées actives",
-        "selfhostedText": "Les équipes qui font tourner Kitsu sur leurs propres serveurs, indépendamment de notre offre cloud."
+        "selfhostedText": "Les équipes qui font tourner Kitsu sur leurs propres serveurs, indépendamment de notre offre cloud.",
+        "sizeTitle": "Instances par taille d'équipe",
+        "sizeAllTime": "Auto-hébergées, depuis le début",
+        "sizeRecent": "Auto-hébergées, mises à jour sur les 6 derniers mois",
+        "sizeBuckets": ["1 à 10 utilisateurs", "10 à 50 utilisateurs", "50 à 100 utilisateurs", "100 utilisateurs et plus"],
+        "sizeBiggest": "Plus grande instance",
+        "sizeActiveUsers": "Utilisateurs actifs",
+        "sizeCloud": "Clients cloud, écoles à part",
+        "sizeSchools": "Écoles",
+        "sizeCombined": "Auto-hébergées mises à jour sur 6 mois plus clients cloud",
+        "regionTitle": "Chiffre d'affaires par région",
+        "regionCard": "Part du chiffre d'affaires clients",
+        "regions": ["Europe", "Amérique du Nord", "Asie", "Afrique", "Amérique du Sud", "Océanie"]
       },
       "team": {
         "eyebrow": "L'équipe",
@@ -67,14 +79,16 @@
       },
       "tools": {
         "title": "Nos outils",
-        "text": "Les produits et services que nous utilisons."
+        "text": "Les produits et services que nous utilisons.",
+        "cta": "Voir ce qu’ils nous coûtent",
+        "columns": { "name": "Outil", "type": "Usage", "company": "Type d’entreprise", "monthly": "Mensuel", "yearly": "Annuel", "total": "Total" }
       },
       "servers": {
         "eyebrow": "Infrastructure",
         "title": "Nos serveurs",
         "text": "Tout tourne sur le cloud public OVH, facturé mensuellement et dimensionné selon notre usage. Les équipes qui s'auto-hébergent utilisent leurs propres serveurs, hors de cette facture.",
         "cta": "Découvrir notre infrastructure",
-        "billLabel": "Le mois dernier · infrastructure",
+        "billLabel": "Le mois dernier - infrastructure",
         "perMonth": "/mois",
         "provider": "Fournisseur",
         "scale": "Échelle"
@@ -100,8 +114,8 @@
         }
       },
       "carbon": {
-        "title": "Découvrez notre bilan carbone 2024",
-        "text": "La transparence ne concerne pas que l'argent. Nous mesurons et partageons aussi l'empreinte environnementale de notre activité. Le rapport 2024 détaille nos principaux postes d'émission, nos marges de progrès et les actions concrètes que nous engageons pour réduire notre empreinte.",
+        "title": "Découvrez notre bilan carbone 2025",
+        "text": "La transparence ne concerne pas que l'argent. Nous mesurons et partageons aussi l'empreinte environnementale de notre activité. Le rapport 2025 détaille nos principaux postes d'émission, nos marges de progrès et les actions concrètes que nous engageons pour réduire notre empreinte.",
         "cta": "Lire le rapport"
       },
       "chart": {
@@ -159,13 +173,13 @@
           "frank": {
             "name": "Frank Rousseau",
             "key": "frank",
-            "role": "Responsable Communication, Stratégie et Backend",
-            "description": "Avant CGWire, Frank a travaillé pour des studios d'animation et a co-fondé une entreprise. Aujourd'hui il maintient et fait évoluer l'API de Kitsu et réunit les bonnes personnes pour construire CGWire et Kitsu."
+            "role": "Fondateur, Responsable Stratégie et Backend",
+            "description": "Frank a 20 ans d'expérience dans la création de produits et d'entreprises tech. Avant de fonder CGWire, il a développé des outils de production pour des studios d'animation et a co-fondé Cozy Cloud en tant que CTO. Aujourd'hui, il définit la stratégie de CGWire et dirige le développement de l'API de Kitsu."
           },
           "gwen": {
             "name": "Gwenaëlle Dupré",
             "key": "gwen",
-            "role": "Responsable Produit et Ventes",
+            "role": "Co-fondatrice, Responsable Produit et Ventes",
             "description": "Gwenaëlle Dupré a travaillé plus de 10 ans en tant que directrice de production. Chez CGWire, elle s'occupe de tous les aspects du produit et ventes. Elle s'assure que l'implémentation de Kitsu dans votre studio soit toujours un succès."
           },
           "nicolas": {
@@ -259,6 +273,27 @@
         "travelDetails": "2 personnes sur 7 jours",
         "warning": "+57% d'émissions potentielles en 2026 si aucune action n'est menée"
       },
+      "report2025": {
+        "explanationOne": "Chez CG Wire, nous mesurons l'impact réel de notre activité sur l'environnement. Notre rapport 2025 montre une baisse de 40 % de nos émissions par rapport à 2024, principalement parce que nous avons moins pris l'avion. Il présente aussi nos principaux postes d'émission et les actions que nous menons pour réduire notre empreinte.",
+        "consumptionExplanation": "Nos voyages d'affaires en avion représentent 18 % de nos émissions 2025, contre 50 % en 2024. Vous pouvez les retirer des calculs pour comparer les autres catégories.",
+        "categoriesExplanation": "L'hébergement cloud est désormais notre premier poste d'émission, avec 56 % du total. Il a augmenté de 13 % car nous avons doublé notre stockage de sauvegarde en 2025.",
+        "legend": {
+          "cloud": "Infrastructure cloud",
+          "plane": "Transport (avion)",
+          "meal": "Repas",
+          "immobilisation": "Immobilisations (ordinateurs)",
+          "accommodation": "Hébergement",
+          "goods": "Achats de biens",
+          "other": "Autres",
+          "commute": "Trajets domicile-travail",
+          "train": "Transport (train)"
+        },
+        "anticipationTitle": "Nos projets pour 2026 et 2027 : anticiper pour mieux réduire notre impact",
+        "pooling": "Mutualisation des serveurs",
+        "poolingDetails": "Serveurs clients partagés et cycle de vie des sauvegardes",
+        "poolingValue": "-1 à -3",
+        "warning": "+47 % d'émissions potentielles en 2026 si aucune action n'est menée"
+      },
       "conclusion": {
         "title": "Nous sommes une entreprise du secteur des industries culturelles et créatives",
         "explanation": "Nous permettons aux studios créatifs de mieux collaborer pour faire de meilleures réalisations. Pour que cet apport soit durable, nous nous efforçons d'appliquer au mieux les bonnes pratiques de vie en communauté sur tous les plans: logiciel open-source, transparence comptable et analyse de notre impact environnemental. Note but est d'inclure au mieux notre entreprise dans notre société et notre environnement.",
@@ -290,6 +325,34 @@
         "cta": "Votez pour des fonctionnalités"
       }
     },
+    "tutorials": {
+      "title": "Tutoriels vidéo Kitsu",
+      "slug": "tutorials",
+      "subtitle": "Apprenez Kitsu pas à pas",
+      "tagline": "Tutoriels vidéo Kitsu",
+      "explanationOne": "En 2026, nous avons enregistré une nouvelle série de guides vidéo sur notre chaîne YouTube. Chaque vidéo couvre une partie de Kitsu, des premières séquences d'une production jusqu'aux permissions de votre équipe. Commencez par la playlist qui correspond à ce que vous mettez en place aujourd'hui.",
+      "cta": "Voir toute la playlist",
+      "playlists": [
+        {
+          "title": "Guides 2026",
+          "explanation": "Des guides pour débuter une production dans Kitsu. La première vidéo montre comment créer et gérer les séquences de votre projet.",
+          "videoId": "Y5Fx6jlgQok",
+          "playlistId": "PLEkjmylVJeIU"
+        },
+        {
+          "title": "Configuration du workflow",
+          "explanation": "Configurez Kitsu selon votre pipeline. La première vidéo explique comment créer et gérer les types d'assets.",
+          "videoId": "Mgnenq75Wv0",
+          "playlistId": "PLBFHfyTnaTlQ"
+        },
+        {
+          "title": "Gestion d'équipe",
+          "explanation": "Donnez à chacun les bons accès. La première vidéo explique les rôles : artiste, prestataire, superviseur, chargé de production, manager et client.",
+          "videoId": "hPXF4dGz7AQ",
+          "playlistId": "PLP7CjDDFiBxI"
+        }
+      ]
+    },
     "contact": {
       "title": "Contacts",
       "slug": "contact",
@@ -320,7 +383,7 @@
       "title": "Kitsu, le suivi de production open source",
       "slug": "index",
       "main": {
-        "title": "Nous connectons les esprits créatifs",
+        "title": "Connectez les esprits créatifs",
         "subtitle": "CGWire développe Kitsu, le suivi de production open source pour les studios d'animation, de VFX et de jeux vidéo, qui réunit équipes et outils en un seul endroit. Collaborez, gérez vos livrables et faites vos revues depuis partout.",
         "tagline": "Amenez Vos Productions à La Prochaine Étape",
         "explanation": {
@@ -364,7 +427,7 @@
           "storiesReadMore": "Découvrir d'autres témoignages clients"
         },
         "stats": {
-          "title": "Plus de 500 studios nous font confiance",
+          "title": "Plus de 400 studios nous font confiance",
           "text": "Les créatifs du monde entiers utilisent Kitsu pour leurs productions",
           "activeUsers": "Utilisateurs actifs",
           "videoReviews": "Vidéos validées / jour",
@@ -408,7 +471,7 @@
         "content": "Les écoles doivent créer un lien entre l'école et les studios. Avec Kitsu, les étudiants peuvent travailler sur leurs projets dans un cadre similaire à celui de l'industrie. Ils peuvent exprimer leur vision artistique tout en travaillant en équipe. Les enseignants peuvent suivre leurs progrès et leur fournir un feedback efficace."
       },
       "services": {
-        "subtitle": "Une expérience utilisateur hors du commun",
+        "subtitle": "Support, hébergement et architecture",
         "title": "De puissants services au service de votre production",
         "description": "Une application web est utilisée à son plein potentiel seulement utilisé avec une vraie assistance. À travers nos offers, notre équipe est toujours là pour vous. Nous pouvons votre expérience plus sûr et plus fluide."
       },
@@ -473,13 +536,109 @@
       },
       "supporters": {
         "content": "Les productions suivies avec Kitsu ont remporté toutes les récompenses majeures : Oscars, Emmys, Palme d'Or de Cannes, Cristal d'Annecy, César, et bien d'autres.",
-        "games": "Les productions de jeux vidéo suivies avec Kitsu sont parmi les plus jouées au monde.",
-        "schools": "Les meilleures écoles d'animation françaises utilisent déjà Kitsu pour former leurs étudiants.",
+        "games": "Des studios de jeux vidéo comme Studio MDHR, Metacore et Virtuos Sparx suivent leurs productions avec Kitsu.",
+        "schools": "Des écoles d'animation françaises comme Gobelins, Méliès et Rubika forment leurs étudiants avec Kitsu.",
         "subtitle": "Réalisez vos ambitions",
-        "title": "Kitsu est le plus grand soutien de votre réussite",
+        "title": "Kitsu accompagne votre réussite",
         "vfx": "Les productions d'effets visuels réalisées avec Kitsu ont rencontré un franc succès au cinéma. Nous vous accompagnerons pour atteindre le même objectif."
       },
       "cta": "Interested in using Kitsu?"
+    },
+    "kitsu-summit-2027": {
+      "title": "Kitsu Summit 2027",
+      "slug": "kitsu-summit-2027",
+      "hero": {
+        "title": "Cette fois, en ligne",
+        "date": "17 février 2027",
+        "time": "14:00 à 18:30, heure de Paris",
+        "talks": "6 présentations",
+        "cta": "Suivre les annonces sur Discord"
+      },
+      "about": {
+        "title": "Le Kitsu Summit vient à vous",
+        "description": "Après une première édition à Paris, le Kitsu Summit passe en ligne. Participez depuis votre studio, où qu'il soit, sans avoir à vous déplacer.",
+        "videos": {
+          "intro": "Envie de voir à quoi ressemble le summit ? Des présentations de l'édition 2026 sont disponibles sur YouTube.",
+          "cta": "Voir les présentations de 2026"
+        },
+        "illustrationAlt": "Illustration du Kitsu Summit : des animaux sur scène et dans le public"
+      },
+      "speakers": {
+        "title": "Intervenants",
+        "description": "D'autres intervenants seront annoncés prochainement."
+      },
+      "schedule": {
+        "title": "Programme",
+        "description": "Trois présentations par l'équipe CGWire et trois par des contributeurs externes. Plus de détails bientôt. Horaires à l'heure de Paris (UTC+1).",
+        "schedule": [
+          {
+            "time": "14:00",
+            "company": "CGWire",
+            "speaker": "Frank Rousseau",
+            "title": "Keynote",
+            "role": "CGWire CEO",
+            "file": "summit/frank.jpg",
+            "subtitle": "Comment Kitsu prospère dans un monde en évolution rapide"
+          },
+          {
+            "time": "14:45",
+            "company": "Contributeur externe",
+            "speaker": "Intervenant à venir",
+            "title": "Sujet à venir",
+            "role": "Contributeur externe",
+            "initials": "?"
+          },
+          {
+            "time": "15:30",
+            "company": "Xilam - Université Paris 8",
+            "speaker": "Swann Martinez",
+            "title": "Sujet à venir",
+            "role": "Xilam - Université Paris 8",
+            "file": "summit/swann.jpg"
+          },
+          {
+            "time": "16:15",
+            "company": "CGWire",
+            "speaker": "Nicolas Ledez",
+            "title": "Faire passer à l'échelle une infrastructure vidéo",
+            "subtitle": "Pics de charge, cas limites et builds de films complets",
+            "role": "Responsable Infrastructure CGWire",
+            "file": "team/nicolas.png"
+          },
+          {
+            "time": "17:00",
+            "company": "Contributeur externe",
+            "speaker": "Intervenant à venir",
+            "title": "Sujet à venir",
+            "role": "Contributeur externe",
+            "initials": "?"
+          },
+          {
+            "time": "17:45",
+            "company": "CGWire",
+            "speaker": "Gwénaëlle Dupré",
+            "title": "Keynote",
+            "role": "CGWire CPO",
+            "file": "summit/gwen.png",
+            "subtitle": "L'avenir de Kitsu et sa feuille de route"
+          }
+        ]
+      },
+      "previous": {
+        "title": "Retour sur 2026",
+        "description": "Le premier Kitsu Summit a eu lieu le 12 février 2026 à Cap Digital, à Paris, avec 70 participants.",
+        "cta": "Lire le compte rendu",
+        "photos": [
+          "Le public remplit la salle principale de Cap Digital, certains debout au fond",
+          "Gwénaëlle Dupré de CGWire présentant les fonctionnalités de Kitsu sur scène",
+          "Présentation d'un film d'animation au public dans la deuxième salle"
+        ]
+      },
+      "next": {
+        "title": "Rendez-vous à Paris en 2028",
+        "date": "18 février 2028",
+        "description": "Le Kitsu Summit revient à Paris pour son édition 2028."
+      }
     },
     "kitsu-submit": {
       "title": "Découvrez l'avenir de la collaboration créative",
@@ -876,14 +1035,15 @@
       "title": "Offres Kitsu Cloud pour tous les types de studios",
       "slug": "tarifs",
       "billed": {
-        "annualy": "facturés annuellement"
+        "annualy": "facturés annuellement",
+        "toggle": "Facturation annuelle, 20% de réduction"
       },
       "kitsu": {
         "subtitle": "Connectez vos équipes",
         "title": "Offres Kitsu Cloud pour tous les types de studios"
       },
       "cloud": {
-        "explanation": "Nous fournsissons une installation cloud adaptée avec le support utilisateur et des fonctionnalités supplémentaires."
+        "explanation": "Nous fournissons une installation cloud adaptée avec le support utilisateur et des fonctionnalités supplémentaires."
       },
       "features": {
         "common": {
@@ -1123,80 +1283,88 @@
             "rows": [
               [
                 {
-                  "alt": "Logo Blender",
-                  "href": "https://github.com/cgwire/kitsu-publisher-next#readme",
-                  "image": "/images/integrations/logo-blender.png",
-                  "imageClass": "w75pe"
+                  "alt": "Logo OpenRV",
+                  "href": "https://github.com/cgwire/openrv",
+                  "image": "/images/integrations/openrv.png"
                 },
                 {
-                  "alt": "Logo Harmony",
-                  "href": "https://github.com/cgwire/kitsu-publisher-next#readme",
-                  "image": "/images/integrations/logo-harmony.png",
-                  "imageClass": "w75pe"
+                  "alt": "Logo Blender",
+                  "image": "/images/integrations/logo-blender.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "Logo TVPaint",
+                  "image": "/images/integrations/logo-tvpaint.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "Logo Krita",
+                  "image": "/images/integrations/logo-krita.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "Logo Photoshop",
+                  "image": "/images/integrations/logo-photoshop.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "Logo After Effects",
+                  "image": "/images/integrations/logo-after-effects.png",
+                  "comingSoon": true
                 },
                 {
                   "alt": "Unreal Engine",
-                  "href": "https://github.com/cgwire/kitsu-publisher-next#readme",
                   "image": "/images/integrations/logo-unreal-engine.png",
-                  "imageClass": "w75pe"
+                  "comingSoon": true
+                },
+                {
+                  "alt": "Logo Harmony",
+                  "image": "/images/integrations/logo-harmony.png",
+                  "comingSoon": true
                 }
               ],
               [
-                {
-                  "alt": "Logo Houdini",
-                  "href": "https://github.com/Chantology/kitsu-houdini-plugin",
-                  "image": "/images/integrations/houdini.png",
-                  "imageClass": "w75pe",
-                  "community": true,
-                  "authors": [
-                    {
-                      "username": "Chantology"
-                    }
-                  ]
-                },
-                {
-                  "alt": "Logo OpenRV",
-                  "href": "https://github.com/cgwire/openrv",
-                  "image": "/images/integrations/openrv.png",
-                  "imageClass": "w75pe"
-                },
                 {
                   "alt": "Logo Blender",
                   "href": "https://github.com/Chantology/kitsu-blender-plugin",
                   "image": "/images/integrations/logo-blender.png",
-                  "imageClass": "w75pe",
                   "community": true,
                   "authors": [
                     {
                       "username": "Chantology"
                     }
                   ]
-                }
-              ],
-              [
-                {
-                  "alt": "Logo Prism",
-                  "href": "https://github.com/EmberLightVFX/Kitsu-for-Prism",
-                  "image": "/images/integrations/logo-prism.png",
-                  "imageClass": "w75pe",
-                  "community": true,
-                  "authors": [
-                    {
-                      "username": "EmberLightVFX"
-                    }
-                  ]
-                }
-              ],
-              [
+                },
                 {
                   "alt": "Logo Maya",
                   "href": "https://github.com/Chantology/kitsu-maya-plugin",
                   "image": "/images/integrations/maya.png",
-                  "imageClass": "w75pe",
                   "community": true,
                   "authors": [
                     {
                       "username": "Chantology"
+                    }
+                  ]
+                },
+                {
+                  "alt": "Logo Houdini",
+                  "href": "https://github.com/Chantology/kitsu-houdini-plugin",
+                  "image": "/images/integrations/houdini.png",
+                  "community": true,
+                  "authors": [
+                    {
+                      "username": "Chantology"
+                    }
+                  ]
+                },
+                {
+                  "alt": "Logo Prism",
+                  "href": "https://github.com/EmberLightVFX/Kitsu-for-Prism",
+                  "image": "/images/integrations/logo-prism.png",
+                  "community": true,
+                  "authors": [
+                    {
+                      "username": "EmberLightVFX"
                     }
                   ]
                 }
@@ -1211,20 +1379,17 @@
                 {
                   "alt": "Logo Slack",
                   "href": "https://kitsu.cg-wire.com/slack/",
-                  "image": "/images/integrations/logo-slack.png",
-                  "imageClass": "w75pe"
+                  "image": "/images/integrations/logo-slack.png"
                 },
                 {
                   "alt": "Logo Mattermost",
                   "href": "https://kitsu.cg-wire.com/mattermost/",
-                  "image": "/images/integrations/logo-mattermost.png",
-                  "imageClass": "w75pe"
+                  "image": "/images/integrations/logo-mattermost.png"
                 },
                 {
                   "alt": "Logo Discord",
                   "href": "https://kitsu.cg-wire.com/discord/",
-                  "image": "/images/integrations/logo-discord.png",
-                  "imageClass": "w75pe"
+                  "image": "/images/integrations/logo-discord.png"
                 }
               ]
             ]
@@ -1237,21 +1402,20 @@
                 {
                   "alt": "Logo Python",
                   "href": "https://gazu.cg-wire.com",
-                  "image": "/images/integrations/logo-python.png",
-                  "imageClass": "w50pe"
+                  "image": "/images/integrations/logo-python.png"
                 },
                 {
                   "alt": "Logo Javascript",
                   "href": "https://github.com/cgwire/kitsu-client-js",
-                  "image": "/images/integrations/logo-javascript.png",
-                  "imageClass": "w25pe"
+                  "image": "/images/integrations/logo-javascript.png"
                 }
               ]
             ]
           }
         ]
       },
-      "communityContribution": "Contribution de la communauté"
+      "communityContribution": "Contribution de la communauté",
+      "comingSoon": "Bientôt disponible"
     },
     "spreadsheets": {
       "title": "Tableurs",
@@ -1289,25 +1453,25 @@
           "title": "Sachez ce qui appartient à chaque plan",
           "subtitle": "Liste de breakdown",
           "content": "Créez des tableaux de décomposition montrant les assets de casting pour chaque plan, organisés par type. Ajoutez des métadonnées directement à chaque entrée pour que votre constructeur de scènes dispose de tout ce dont il a besoin avant même d'ouvrir un fichier.",
-          "image": "kitsu-tables.png",
+          "image": "kitsu-tables-animated.svg",
+          "imageDark": "kitsu-tables-animated-dark.svg",
           "gradient": 1,
-          "shadow": true,
           "colored": true
         },
         {
           "title": "Liaison des assets",
           "subtitle": "Suivez automatiquement ce qui va avec quoi",
           "content": "Connectez les assets pour définir leurs relations : peuplez des décors, attachez des accessoires aux personnages ou modélisez toute dépendance adaptée à votre flux de travail.",
-          "image": "kitsu-asset-links.png",
-          "shadow": true,
+          "image": "kitsu-asset-links-animated.svg",
+          "imageDark": "kitsu-asset-links-animated-dark.svg",
           "reverted": true
         },
         {
           "title": "Export du casting",
           "subtitle": "Rendez vos données portables",
           "content": "Exportez les données de casting en fichier .csv plat ou en vue colonnes en quelques secondes. Ou ignorez complètement l'étape manuelle et connectez votre constructeur de scènes directement à l'API.",
-          "image": "kitsu-export.png",
-          "shadow": true,
+          "image": "kitsu-export-animated.svg",
+          "imageDark": "kitsu-export-animated-dark.svg",
           "colored": true,
           "gradient": 2
         },
@@ -1315,17 +1479,17 @@
           "title": "Indicateurs de disponibilité des plans",
           "subtitle": "Sachez quand les assets sont disponibles",
           "content": "Obtenez des statistiques de disponibilité par plan basées sur la complétude du casting. Repérez les lacunes avant qu'elles ne deviennent un goulot d'étranglement, et transmettez à votre constructeur de scènes en toute confiance.",
-          "image": "kitsu-readiness.png",
-          "reverted": true,
-          "shadow": true
+          "image": "kitsu-readiness-animated.svg",
+          "imageDark": "kitsu-readiness-animated-dark.svg",
+          "reverted": true
         },
         {
           "title": "Bibliothèque d'assets",
           "subtitle": "Optimisez la création d'assets",
           "content": "Puisez dans une bibliothèque partagée pour éviter que les équipes recréent des assets qui existent déjà et ont été validés. Tout le monde fait référence à la même source de vérité.",
-          "image": "kitsu-library.png",
+          "image": "kitsu-library-animated.svg",
+          "imageDark": "kitsu-library-animated-dark.svg",
           "colored": true,
-          "shadow": true,
           "gradient": 3
         }
       ],
@@ -1333,7 +1497,7 @@
         "studioName": "Autour De Minuit",
         "story": "adm",
         "interviewee": "Fiona Cohen, Production Manager",
-        "imagePath": "photo-customer-story-adm.jpg",
+        "imagePath": "adm.jpg",
         "storyUrl": "https://blog.cg-wire.com/customer-story-autour-de-minuit/",
         "quote": "Nous voulions un outil pour lier les tâches et les livrables visuels. Nous voulions quelque chose de simple et plaisant pour les équipes. Notamment pour les réalisateurs, qui devaient accéder aux bout-à-bout des plans tout le temps. Et bien sûr, tout en permettant aux chargés de production de faire leur suivi aisément."
       }
@@ -1367,9 +1531,9 @@
           "title": "Arrêtez de vous inquiéter des violations et de la conformité",
           "subtitle": "Sécurité de niveau entreprise",
           "content": "Tous les accès à votre instance passent par des connexions chiffrées, les secrets vivent dans un coffre-fort dédié, et les installations sont maintenues à jour. Vous savez exactement qui opère votre infrastructure : une petite équipe identifiée, pas un service anonyme. Un document de sécurité est disponible sur demande.",
-          "image": "kitsu-security.png",
+          "image": "kitsu-security-animated.svg",
+          "imageDark": "kitsu-security-animated-dark.svg",
           "gradient": 1,
-          "shadow": true,
           "colored": true
         },
         {
@@ -1377,8 +1541,8 @@
           "title": "Évitez les pannes imprévues qui tuent les délais",
           "subtitle": "Surveillance proactive",
           "content": "Chaque instance est surveillée en continu par un monitoring automatisé qui alerte l'équipe dès qu'un indicateur dérive. La plupart des incidents sont résolus avant d'atteindre votre pipeline de production. Les instances sont sauvegardées quotidiennement, et une restauration complète prend en général quelques heures, selon la gravité de l'incident.",
-          "image": "kitsu-availability.png",
-          "shadow": true,
+          "image": "kitsu-availability-animated.svg",
+          "imageDark": "kitsu-availability-animated-dark.svg",
           "reverted": true
         },
         {
@@ -1386,7 +1550,8 @@
           "title": "Profitez de services rapides",
           "subtitle": "Accès optimisé",
           "content": "Votre instance s'exécute sur des ressources dédiées, isolées des autres studios, dans les datacenters OVH de l'Union européenne (ou dans votre région) : vos données de production restent sous juridiction européenne. Le traitement vidéo s'exécute sur une machine séparée pour que les grandes playlists ne ralentissent jamais votre flux de travail.",
-          "image": "kitsu-performance.png",
+          "image": "kitsu-performance-animated.svg",
+          "imageDark": "kitsu-performance-animated-dark.svg",
           "colored": true,
           "gradient": 2,
           "shadow": false
@@ -1402,7 +1567,7 @@
           "title": "Restez toujours à jour",
           "subtitle": "Mises à jour sans interruption",
           "content": "L'équipe de CGWire applique chaque mise à jour et correctif de sécurité à votre place, pour Kitsu et toute la pile logicielle. Vous restez sur la dernière version sans planifier de fenêtres de maintenance ni détourner des ingénieurs du travail de production.",
-          "image": "kitsu-updates.png",
+          "image": "kitsu-updates-animated.svg",
           "colored": true,
           "gradient": 3
         }
@@ -1424,8 +1589,8 @@
           "title": "Sachez où en est votre production",
           "subtitle": "Vue à 360° de vos données",
           "content": "Obtenez des statistiques de progression précises sur tous vos projets, des résumés de haut niveau aux détails au niveau des tâches. Partagez des rapports avec les clients ou les producteurs directement depuis Kitsu grâce aux outils d'exportation intégrés.",
-          "image": "kitsu-report.png",
-          "shadow": true,
+          "image": "kitsu-report-animated.svg",
+          "imageDark": "kitsu-report-animated-dark.svg",
           "colored": true,
           "gradient": 1
         },
@@ -1433,16 +1598,16 @@
           "title": "Planifiez votre travail",
           "subtitle": "Détection des conflits",
           "content": "Définissez les durées des projets, fixez des jalons et voyez comment le travail est réparti dans votre équipe. Repérez les surcharges et les lacunes tôt pour pouvoir ajuster avant qu'elles ne ralentissent la production.",
-          "image": "kitsu-schedule.png",
-          "shadow": true,
+          "image": "kitsu-schedule-animated.svg",
+          "imageDark": "kitsu-schedule-animated-dark.svg",
           "reverted": true
         },
         {
           "title": "Repérez qui a besoin d'aide avant de manquer le délai",
           "subtitle": "Objectifs de production",
           "content": "Fixez des objectifs de production quotidiens ou hebdomadaires pour que chacun partage le même plan. Quand quelqu'un commence à prendre du retard, vous le voyez tôt et pouvez lui apporter de l'aide ou rééquilibrer la charge, plutôt que de découvrir l'écart quand il est trop tard pour agir.",
-          "image": "kitsu-quotas.png",
-          "shadow": true,
+          "image": "kitsu-quotas-animated.svg",
+          "imageDark": "kitsu-quotas-animated-dark.svg",
           "colored": true,
           "gradient": 2
         },
@@ -1450,16 +1615,16 @@
           "title": "Voyez qui travaille sur quoi",
           "subtitle": "Planning de l'équipe",
           "content": "Consultez le planning complet de chaque artiste de votre département affecté à votre projet. Identifiez les disponibilités, les surcharges de travail et la répartition des tâches au sein de l’équipe. Prenez vos décisions de staffing en toute confiance et maintenez la production sur les rails, sans mauvaises surprises.",
-          "image": "kitsu-team-schedule.png",
-          "shadow": true,
+          "image": "kitsu-team-schedule-animated.svg",
+          "imageDark": "kitsu-team-schedule-animated-dark.svg",
           "reverted": true
         },
         {
           "title": "Suivez le temps passé et les coûts",
           "subtitle": "Feuilles de temps",
           "content": "Les artistes enregistrent le temps directement dans Kitsu. Vous obtenez une répartition claire par artiste, asset ou plan pour savoir toujours où vont réellement vos heures de production, et vous pouvez anticiper les dépassements de coûts.",
-          "image": "kitsu-timesheets.png",
-          "shadow": true,
+          "image": "kitsu-timesheets-animated.svg",
+          "imageDark": "kitsu-timesheets-animated-dark.svg",
           "colored": true,
           "gradient": 3
         },
@@ -1467,8 +1632,8 @@
           "title": "Anticipez les dépassements de budget",
           "subtitle": "Prévisions",
           "content": "Comparez les dépenses actuelles à votre budget à tout moment de la production. Effectuez des scénarios de coûts avant de prendre des décisions pour pouvoir corriger le tir tant que vous avez encore des options.",
-          "image": "kitsu-budget.png",
-          "shadow": true,
+          "image": "kitsu-budget-animated.svg",
+          "imageDark": "kitsu-budget-animated-dark.svg",
           "reverted": true
         }
       ],
@@ -1476,7 +1641,7 @@
         "studioName": "Fost studio",
         "story": "fost",
         "interviewee": "Céline Durieux, Head Of Studio",
-        "imagePath": "photo-customer-story-fost.png",
+        "imagePath": "fost.png",
         "storyUrl": "https://blog.cg-wire.com/customer-story-fost-studio/",
         "quote": "On pense souvent au temps gagné avec Kitsu mais ce qui compte le plus pour moi c'est la sérénité qu'il fournit en ayant tout au clair. Cela soulage le cerveau et permet de se concentrer sur les autres éléments de la production."
       }
@@ -1497,8 +1662,7 @@
           "title": "Révisez des plans consécutifs",
           "subtitle": "Système de playlists",
           "content": "Créez des playlists de révision et parcourez tous les plans en une session continue. Ajoutez des commentaires et des annotations sans quitter le lecteur. Partagez les playlists directement avec les clients ou exécutez-les avec votre équipe en temps réel.",
-          "image": "kitsu-playlists.png",
-          "shadow": true,
+          "image": "kitsu-playlists-animated.svg",
           "colored": true,
           "gradient": 1
         },
@@ -1506,16 +1670,14 @@
           "subtitle": "Comparaison de previews",
           "title": "Détectez ce qui a changé entre les versions",
           "content": "Placez deux versions côte à côte ou superposez-les en surimpression. Repérez les régressions, confirmez les corrections et validez les révisions sans chercher dans des fichiers séparés.",
-          "image": "kitsu-compare.png",
-          "shadow": true,
+          "image": "kitsu-compare-animated.svg",
           "reverted": true
         },
         {
           "title": "Faites vos validations en équipe",
           "subtitle": "Salle de review en ligne",
           "content": "Lancez des sessions de révision synchronisées pour que chaque participant regarde la même image au même moment. Plus de notes contradictoires de personnes qui ont révisé des coupes différentes.",
-          "image": "kitsu-room.png",
-          "shadow": true,
+          "image": "kitsu-room-animated.svg",
           "colored": true,
           "gradient": 2
         },
@@ -1523,16 +1685,14 @@
           "title": "Donnez accès à vos clients sans allers-retours inutiles",
           "subtitle": "Liens de partage",
           "content": "Générez un lien partageable pour n’importe quelle playlist de révision et envoyez-le à vos clients, superviseurs ou parties prenantes externes. Tout le monde consulte la même séquence, tandis que les retours, versions et validations sont centralisés au même endroit.",
-          "image": "kitsu-playlists-share.png",
-          "shadow": true,
+          "image": "kitsu-playlists-share-animated.svg",
           "reverted": true
         },
         {
           "title": "Donnez des directions précises",
           "subtitle": "Annotation d'image",
           "content": "Dessinez, surlignez et écrivez directement sur n'importe quelle image. Les annotations sont épinglées à la version spécifique et visibles par toute l'équipe, afin que rien ne se perde dans la traduction.",
-          "image": "kitsu-annotations.png",
-          "shadow": true,
+          "image": "kitsu-annotations-animated.svg",
           "colored": true,
           "gradient": 3
         },
@@ -1540,8 +1700,8 @@
           "title": "Gardez la trace de ce qui a été livré",
           "subtitle": "Historique complet des versions",
           "content": "Chaque aperçu soumis est stocké et accessible. Revisitez n'importe quelle version antérieure pour suivre l'évolution d'un plan, résoudre des litiges et confirmer que les retours précédents ont été pris en compte.",
-          "image": "kitsu-versions.png",
-          "shadow": true,
+          "image": "kitsu-versions-animated.svg",
+          "imageDark": "kitsu-versions-animated-dark.svg",
           "reverted": true
         }
       ],
@@ -1549,7 +1709,7 @@
         "studioName": "Makuta VFX (RRR Movie)",
         "story": "makuta",
         "interviewee": "Pete Draper, Head of VFX",
-        "imagePath": "photo-customer-story-makuta.png",
+        "imagePath": "makuta.png",
         "storyUrl": "https://blog.cg-wire.com/customer-story-makuta-vfx-studio/",
         "quote": "Kitsu a unifié nos communications et a permis de les rendre plus claires, que ce soit pour les artistes, pour la production, pour les superviseurs ou les clients."
       }
@@ -1567,7 +1727,7 @@
             "label": "téléchargements"
           },
           {
-            "value": "500",
+            "value": "400",
             "label": "instances actives"
           },
           {
@@ -1586,7 +1746,7 @@
           "title": "Workflow automatisé",
           "subtitle": "Une pipeline nourrie de vraies données",
           "content": "Quand les données de production se trouvent au même endroit, tout ce qui est en aval peut être automatisé. Synchronisez les données entre les outils, publiez des aperçus directement depuis votre DCC et déclenchez des scripts personnalisés sur n'importe quel événement. Ce qui nécessitait auparavant une coordination manuelle fonctionne tout seul.",
-          "image": "kitsu-boost.png",
+          "image": "kitsu-boost-animated.svg",
           "gradient": 1,
           "colored": true,
           "shadow": false
@@ -1603,8 +1763,7 @@
           "subtitle": "SDK client Python",
           "title": "Gagnez du temps de développement avec une API propre",
           "content": "Le client Python de Kitsu, gazu, vous offre des fonctions intuitives pour récupérer les données de production sans reconstruire la logique de requête à chaque fois. Un client brut gère les requêtes complexes si nécessaire, et un cache intégré maintient des temps de réponse rapides. Installez-le directement depuis PyPI et commencez à travailler.",
-          "image": "kitsu-python.png",
-          "shadow": true,
+          "image": "kitsu-python-animated.svg",
           "colored": true,
           "gradient": 2
         },
@@ -1612,15 +1771,15 @@
           "subtitle": "Scripts pilotés par événements",
           "title": "Rendez votre pipeline réactive",
           "content": "Définissez ce qui se passe quand un statut change, un aperçu est publié ou une tâche est assignée. Vos scripts s'exécutent automatiquement. Les étapes de pipeline répétitives qui nécessitaient auparavant que quelqu'un remarque et agisse sont traitées au moment où l'événement se produit.",
-          "image": "kitsu-events.png",
+          "image": "kitsu-events-animated.svg",
           "reverted": true,
-          "shadow": true
+          "imageDark": "kitsu-events-animated-dark.svg"
         },
         {
           "subtitle": "Intégrations de messagerie",
           "title": "Partagez vos mises à jour de production",
           "content": "Connectez Kitsu à Slack ou Discord et transmettez les mises à jour de tâches et les alertes de production là où votre équipe communique déjà. Les informations critiques atteignent les bonnes personnes immédiatement, sans que personne n'ait à les chercher.",
-          "image": "kitsu-slack.png",
+          "image": "kitsu-slack-animated.svg",
           "colored": true,
           "gradient": 3
         }
@@ -1635,7 +1794,7 @@
         "subtitle": "Infrastructure d'entreprise, sans compromis",
         "stats": [
           {
-            "value": "200 VMs · 70 TB",
+            "value": "200 VMs - 70 TB",
             "label": "en production"
           },
           {
@@ -1713,8 +1872,8 @@
           "subtitle": "Tâches, commentaires et aperçus",
           "title": "Faites circuler l'information",
           "content": "Assignez des tâches aux artistes et faites-leur publier leur travail directement dans Kitsu quand il est prêt pour révision. Les producteurs, superviseurs et réalisateurs itèrent sur la même plateforme, avec chaque commentaire et version suivis en contexte. Les notifications en temps réel signifient que personne n'attend des informations qu'il devrait déjà avoir.",
-          "image": "kitsu-tasks.png",
-          "shadow": true,
+          "image": "kitsu-tasks-animated.svg",
+          "imageDark": "kitsu-tasks-animated-dark.svg",
           "colored": true,
           "gradient": 1
         },
@@ -1723,8 +1882,8 @@
           "subtitle": "Listes de tâches",
           "title": "Définissez les priorités des artistes",
           "content": "Chaque artiste voit exactement ce qui lui est assigné, dans quel ordre et à quelle étape. Ils peuvent mettre à jour leur progression sans courir après un superviseur pour obtenir des instructions. Moins d'allers-retours signifie plus de temps sur le travail qui compte.",
-          "image": "kitsu-todos.png",
-          "shadow": true,
+          "image": "kitsu-todos-animated.svg",
+          "imageDark": "kitsu-todos-animated-dark.svg",
           "reverted": true
         },
         {
@@ -1732,8 +1891,8 @@
           "subtitle": "Tâches quotidiennes de supervision",
           "title": "Donnez à vos superviseurs une vue d'ensemble claire",
           "content": "Les superviseurs peuvent accéder instantanément à une vue globale de la production à l’échelle du département grâce à la page des tâches quotidiennes de supervision. Cela facilite le suivi de l’avancement et le maintien du flux de production sans avoir à collecter manuellement les mises à jour auprès des artistes.",
-          "image": "kitsu-supervision.png",
-          "shadow": true,
+          "image": "kitsu-supervision-animated.svg",
+          "imageDark": "kitsu-supervision-animated-dark.svg",
           "colored": true,
           "gradient": 2
         },
@@ -1742,16 +1901,15 @@
           "subtitle": "Fil d'actualité",
           "title": "Détectez les problèmes tôt",
           "content": "Le fil d'actualité fait remonter chaque commentaire, changement de statut et nouvel aperçu à travers la production en temps réel. Les superviseurs et les producteurs repèrent les problèmes tôt, avant qu'ils ne s'aggravent. Rien ne passe à travers les mailles car quelqu'un a manqué un message.",
-          "image": "kitsu-news.png",
-          "shadow": true,
+          "image": "kitsu-news-animated.svg",
+          "imageDark": "kitsu-news-animated-dark.svg",
           "reverted": true
         },
         {
           "subtitle": "Notifications Slack et Discord",
           "title": "Faites ressortir les mises à jour pertinentes",
           "content": "Redirigez l'activité Kitsu vers les canaux que votre équipe surveille déjà. Les commentaires, changements de statut et nouveaux aperçus apparaissent directement dans Slack ou Discord pour que les bonnes personnes répondent sans avoir à consulter une plateforme séparée.",
-          "image": "kitsu-slack.png",
-          "shadow": true,
+          "image": "kitsu-slack-animated.svg",
           "colored": true,
           "gradient": 3
         }
@@ -1760,7 +1918,7 @@
         "studioName": "Miyu studio",
         "story": "miyu",
         "interviewee": "Carole Faure, Production Manager",
-        "imagePath": "photo-customer-story-miyu.png",
+        "imagePath": "miyu.png",
         "storyUrl": "https://blog.cg-wire.com/customer-story-miyu-studio/",
         "quote": "La prise en main pour gérer une production se fait en quelques jours. Tous les départements ont démarré rapidement, les artistes ont vraiment apprécié. Nous n'avions pas vu cet enthousiasme avec les outils que nous utilisions auparavant."
       }
@@ -1800,8 +1958,8 @@
           "title": "Arrêtez d'attendre des jours pour une réponse",
           "subtitle": "Temps de réponse rapide",
           "content": "Nous répondons en 30 minutes en moyenne. Que vous ayez besoin d'aide pour trouver un menu spécifique ou que vous souhaitiez repenser un flux de travail, vous obtenez une réponse claire rapidement pour que votre équipe puisse continuer à avancer.",
-          "image": "kitsu-fast.png",
-          "shadow": true,
+          "image": "kitsu-fast-animated.svg",
+          "imageDark": "kitsu-fast-animated-dark.svg",
           "colored": true,
           "gradient": 1
         },
@@ -1810,8 +1968,8 @@
           "title": "Contactez-nous là où ça vous convient",
           "subtitle": "Support quand vous en avez besoin",
           "content": "Accédez au support directement dans Kitsu, sur Discord ou par Zoom. Quel que soit le problème, nous sommes disponibles via le canal qui convient à votre situation.",
-          "image": "kitsu-chat.png",
-          "shadow": true,
+          "image": "kitsu-chat-animated.svg",
+          "imageDark": "kitsu-chat-animated-dark.svg",
           "reverted": true
         },
         {
@@ -1819,8 +1977,8 @@
           "title": "Parlez à des personnes qui ont fait votre travail",
           "subtitle": "Assistance experte",
           "content": "Notre équipe de support est composée de vétérans de la production qui ont géré de vraies pipelines. Ils comprennent la pression sous laquelle vous vous trouvez, parlent votre langue et vous aident à tirer le meilleur parti de Kitsu.",
-          "image": "kitsu-experts.png",
-          "shadow": true,
+          "image": "kitsu-experts-animated.svg",
+          "imageDark": "kitsu-experts-animated-dark.svg",
           "colored": true,
           "gradient": 2
         },
@@ -1828,15 +1986,15 @@
           "title": "Suivez vos demandes",
           "subtitle": "Aucun problème oublié",
           "content": "Chaque conversation de support est sauvegardée et peut être escaladée via un système de tickets intégré. Vous savez toujours où en sont les choses, du premier contact à la résolution.",
-          "image": "illustration-handshake.png",
+          "image": "kitsu-issues-animated.svg",
           "reverted": true
         },
         {
           "title": "Façonnez le produit avec nous",
           "subtitle": "Influence sur la feuille de route",
           "content": "Quand Kitsu ne couvre pas un besoin spécifique, nous ne nous contentons pas d'enregistrer un ticket. Nous travaillons avec vous pour définir et construire la fonctionnalité. Vos exigences de production façonnent directement ce qui sera construit ensuite.",
-          "image": "kitsu-roadmap.png",
-          "shadow": true,
+          "image": "kitsu-roadmap-animated.svg",
+          "imageDark": "kitsu-roadmap-animated-dark.svg",
           "colored": true,
           "gradient": 3
         }
@@ -2098,9 +2256,9 @@
         "avatar": "petedraper.png"
       },
       "video": {
-        "vimeoId": "756453236",
-        "partnerName": "Mediawan",
-        "partnerUrl": "https://www.mediawan.com"
+        "youtubeId": "AD78-oph9wA",
+        "partnerName": "Remembers (Arco)",
+        "partnerUrl": "https://blog.cg-wire.com/remembers-kitsu-arco-production"
       },
       "panels": [
         {
@@ -2589,7 +2747,6 @@
         "ltt",
         "digikore",
         "stim",
-        "hogarth",
         "prpvfx",
         "cousin-bizarre",
         "the-marmalade",
@@ -3035,13 +3192,6 @@
       "name": "RIOdePost",
       "type": "vfx"
     },
-    "hogarth": {
-      "link": "https://www.hogarth.com/",
-      "elementKey": "hogarth",
-      "slug": "hogarth",
-      "name": "Hogarth",
-      "type": "vfx"
-    },
     "jam-media": {
       "link": "https://www.jammedia.com/",
       "elementKey": "jam-media",
@@ -3083,6 +3233,12 @@
       "slug": "studio-liddell",
       "name": "Studio Liddell",
       "type": "tvshows"
+    },
+    "redknuckles": {
+      "link": "https://www.redknuckles.co.uk/",
+      "elementKey": "redknuckles",
+      "name": "Red Knuckles",
+      "type": ["shorts", "vfx"]
     },
     "caribara": {
       "link": "https://www.caribara-animation.com/",
@@ -3302,13 +3458,6 @@
       "elementKey": "mdhr",
       "slug": "mdhr",
       "name": "Studio MDHR",
-      "type": "video-games"
-    },
-    "metacore": {
-      "link": "https://metacoregames.com/",
-      "elementKey": "metacore",
-      "slug": "metacore",
-      "name": "Metacore",
       "type": "video-games"
     },
     "mikrofilm": {
@@ -4207,14 +4356,14 @@
       "studio": "Tant Mieux Prod",
       "interviewee": "Tristan Mercier",
       "role": "Directeur de Production",
-      "image": "/images/photo-customer-story-tant-mieux.png",
+      "image": "/images/customer-stories/tant-mieux.png",
       "quote": "La communication avec les studios distants a été simplifiée. Nous pouvons discuter d'un asset ou d'une tâche spécifique sans échanger 10 emails. En cas de doute, nous pouvons nous fier à ce qui est indiqué sur la plateforme."
     },
     "miyu": {
       "studio": "MIYU Studio",
       "interviewee": "Carole Faure",
       "role": "Responsable de Production",
-      "image": "/images/photo-customer-story-miyu.png",
+      "image": "/images/customer-stories/miyu.png",
       "quote": "Quelques jours suffisent pour comprendre toutes les fonctionnalités nécessaires au lancement d'une production. Tout le monde dans le studio démarre rapidement, en particulier les artistes qui apprécient vraiment Kitsu. Nous n'avions pas remarqué cet enthousiasme avec les outils précédemment utilisés."
     },
     "miyu-2": {
@@ -4319,7 +4468,7 @@
       "studio": "Autour de Minuit",
       "interviewee": "Fiona Cohen",
       "role": "Responsable de Production",
-      "image": "/images/photo-customer-story-adm.jpg",
+      "image": "/images/customer-stories/adm.jpg",
       "quote": "Nous avions besoin d'un outil pour relier les tâches et les livraisons visuelles. Nous voulions un logiciel pratique et agréable pour les équipes. Notamment pour les réalisateurs, qui devaient accéder aux plans de bout en bout à tout moment. Et bien sûr, tout en permettant aux responsables de production de suivre l'avancement facilement."
     },
     "makuta": {
@@ -4462,7 +4611,7 @@
       "interviewee": "Tristan Mercier",
       "role": "Directeur de Production",
       "link": "https://blog.cg-wire.com/customer-story-tant-mieux-prod/",
-      "image": "/images/photo-customer-story-tant-mieux.png",
+      "image": "/images/customer-stories/tant-mieux.png",
       "quote": "La communication avec les studios distants a été simplifiée. Nous pouvons discuter d'un asset ou d'une tâche spécifique sans échanger 10 emails. En cas de doute, nous pouvons nous fier à ce qui est indiqué sur la plateforme.",
       "category": "Série TV (2D)"
     },
@@ -4471,7 +4620,7 @@
       "interviewee": "Carole Faure",
       "role": "Responsable de Production",
       "link": "https://blog.cg-wire.com/customer-story-miyu-studio/",
-      "image": "/images/photo-customer-story-miyu.png",
+      "image": "/images/customer-stories/miyu.png",
       "quote": "Quelques jours suffisent pour comprendre toutes les fonctionnalités nécessaires au lancement d'une production. Tout le monde dans le studio démarre rapidement, en particulier les artistes qui apprécient vraiment Kitsu. Nous n'avions pas remarqué cet enthousiasme avec les outils précédemment utilisés.",
       "category": "Longs métrages, Courts métrages (2D)"
     },
@@ -4480,7 +4629,7 @@
       "interviewee": "Céline Durieux",
       "role": "Directrice de Studio",
       "link": "https://blog.cg-wire.com/customer-story-fost-studio/",
-      "image": "/images/photo-customer-story-fost.png",
+      "image": "/images/customer-stories/fost.png",
       "quote": "Avec Kitsu, on pense d'abord au temps gagné, mais ce qui compte le plus pour moi, c'est la sérénité que l'on obtient en ayant tout en ordre. Ça libère de l'espace mental pour se concentrer sur d'autres aspects de la production.",
       "category": "Série TV (2D)"
     },
@@ -4489,7 +4638,7 @@
       "interviewee": "Fiona Cohen",
       "role": "Responsable de Production",
       "link": "https://blog.cg-wire.com/customer-story-autour-de-minuit/",
-      "image": "/images/photo-customer-story-adm.jpg",
+      "image": "/images/customer-stories/adm.jpg",
       "quote": "Nous avions besoin d'un outil pour relier les tâches et les livraisons visuelles. Nous voulions un logiciel pratique et agréable pour les équipes. Notamment pour les réalisateurs, qui devaient accéder aux plans de bout en bout à tout moment. Et bien sûr, tout en permettant aux responsables de production de suivre l'avancement facilement.",
       "category": "Séries TV, Longs métrages (2D, 3D)"
     },
@@ -4498,7 +4647,7 @@
       "interviewee": "Pete Draper",
       "role": "Responsable des Effets Visuels",
       "link": "https://blog.cg-wire.com/customer-story-makuta-vfx-studio/",
-      "image": "/images/photo-customer-story-makuta.png",
+      "image": "/images/customer-stories/makuta.png",
       "quote": "Kitsu a pratiquement tout unifié et encourage une communication plus rigoureuse, non seulement entre les artistes, mais aussi entre la production, la direction et les clients.",
       "category": "Longs métrages (VFX)"
     },
@@ -4507,7 +4656,7 @@
       "interviewee": "Pete Draper",
       "role": "Superviseur des Effets Visuels",
       "link": "https://blog.cg-wire.com/how-vfx-supervisor-manages-hundreds-of-projects-with-kitsu/",
-      "image": "/images/photo-customer-story-pete-draper.jpg",
+      "image": "/images/customer-stories/pete-draper.jpg",
       "quote": "Kitsu était simple et intuitif. Pas besoin d'un doctorat en informatique comme avec les alternatives.",
       "category": "Publicité"
     },
@@ -4516,9 +4665,76 @@
       "interviewee": "Audrey Tondre",
       "role": "Directrice de Production",
       "link": "https://blog.cg-wire.com/remembers-kitsu-arco-production",
-      "image": "/images/photo-customer-story-audrey-tondre.jpg",
+      "image": "/images/customer-stories/audrey-tondre.jpg",
       "quote": "Je savais que si j'introduisais un nouvel outil, je devais répondre à un besoin qui n'avait pas encore été identifié par l'équipe en place. Le principal défi dès le départ était de ne pas les contraindre.",
       "category": "Longs métrages (2D)"
+    },
+    "cube": {
+      "studio": "Cube Creative",
+      "interviewee": "Axel Tillement",
+      "role": "Superviseur CG",
+      "link": "https://blog.cg-wire.com/fr/cube-creative-kitsu",
+      "image": "/images/customer-stories/cube.jpg",
+      "quote": "Kitsu est la mémoire collective du projet.",
+      "category": "Série TV (3D)"
+    },
+    "normaal": {
+      "studio": "Normaal",
+      "interviewee": "Félix David",
+      "role": "Responsable Pipeline",
+      "link": "https://blog.cg-wire.com/fr/normaal-oss-pipeline-fr",
+      "image": "/images/customer-stories/normaal.jpg",
+      "quote": "Pour le suivi de production, l'équipe a choisi Kitsu.",
+      "category": "Série TV (3D)"
+    },
+    "sparx": {
+      "studio": "Virtuos Sparx",
+      "interviewee": "",
+      "role": "",
+      "link": "https://blog.cg-wire.com/how-sparx-built-a-production-infrastructure-that-could-keep-up-with-its-ambitions",
+      "image": "/images/customer-stories/sparx.jpg",
+      "quote": "",
+      "category": "Jeux vidéo"
+    }
+  },
+  "video_testimonials": {
+    "wizz": {
+      "url": "https://www.youtube.com/embed/_cotJ52cfD8"
+    },
+    "miyu-1": {
+      "url": "https://www.youtube.com/embed/8yJVP2aI2gE"
+    },
+    "miyu-2": {
+      "url": "https://www.youtube.com/embed/6_2sJYksR9U"
+    },
+    "fees": {
+      "url": "https://www.youtube.com/embed/4mDWlwm6oU0"
+    },
+    "normaal": {
+      "url": "https://www.youtube.com/embed/3wWdfLDWBPM"
+    },
+    "remembers": {
+      "url": "https://www.youtube.com/embed/eBl-z8kdfSs"
+    }
+  },
+  "video_customer_stories": {
+    "wizz": {
+      "url": "https://www.youtube.com/embed/DLstftZIZ_s"
+    },
+    "miyu-1": {
+      "url": "https://www.youtube.com/embed/s784-XMgeLA"
+    },
+    "miyu-2": {
+      "url": "https://www.youtube.com/embed/qX8s9Wy_hnU"
+    },
+    "fees": {
+      "url": "https://www.youtube.com/embed/m4YqTqWusSs?si=GPvxX1pXrQHqtJM4&amp;controls=0"
+    },
+    "normaal": {
+      "url": "https://www.youtube.com/embed/S3FDuitepJc"
+    },
+    "remembers": {
+      "url": "https://www.youtube.com/embed/W1q7AobU1lw"
     }
   }
 }

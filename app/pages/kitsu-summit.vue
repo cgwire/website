@@ -7,7 +7,7 @@
           <div class="hero-content">
             <div class="hero-logo">
               <img
-                src="~/assets/images/logo-kitsu.png"
+                src="~/assets/images/brand/logo-kitsu.png"
                 alt="Kitsu Summit 2026"
               />
             </div>
@@ -27,14 +27,6 @@
               <div class="detail-item">
                 <span>{{ page.meta.hero.conferences }}</span>
               </div>
-            </div>
-            <div class="hero-cta">
-              <a
-                class="btn-primary btn-green"
-                href="https://www.eventbrite.fr/e/kitsu-summit-tickets-1652069266649"
-              >
-                {{ page.meta.hero.registerCta }}
-              </a>
             </div>
           </div>
         </div>
@@ -95,7 +87,7 @@
             <a href="https://tvpaint.com/" target="_blank">
               <NuxtImg
                 src="/images/summit/logo-tvpaint.png"
-                alt="Wizz"
+                alt="TVPaint"
                 format="webp"
               />
             </a>
@@ -121,7 +113,7 @@
             <div class="conference-content">
               <NuxtImg
                 :src="'/images/summit/' + conference.file"
-                :alt="conference.speaker + 'photo'"
+                :alt="conference.speaker"
                 v-if="conference.file"
               />
               <p class="conference-speaker">
@@ -263,14 +255,6 @@
             <!--div>
               <span class="price-label">{{ $t('kitsu-summit.price.availability') }}</span>
             </div-->
-            <div class="registration-buttons mt1">
-              <a
-                class="btn-primary btn-green"
-                href="https://www.eventbrite.fr/e/kitsu-summit-tickets-1652069266649"
-              >
-                {{ page.meta.hero.registerCta }}
-              </a>
-            </div>
             <div class="food">
               <h2>{{ page.meta.registration.food.title }}</h2>
               <div>
@@ -349,6 +333,7 @@
             <img
               width="300"
               src="~/assets/images/community/citizen.jpg"
+              alt=""
             /><br />
             Citizen Hotel - 100€ /
             {{ page.meta.access.night }}
@@ -357,6 +342,7 @@
             <img
               width="300"
               src="~/assets/images/community/le-robinet-dor.jpg"
+              alt=""
             /><br />
             Le Robinet Dor - 200€ /
             {{ page.meta.access.night }}
@@ -365,6 +351,7 @@
             <img
               width="300"
               src="~/assets/images/community/generator.jpg"
+              alt=""
             /><br />
             Generator Hostel - 20€-100€ /
             {{ page.meta.access.night }}
@@ -383,14 +370,6 @@
         <div class="cta-content">
           <h2>{{ page.meta.cta.title }}</h2>
           <p>{{ page.meta.cta.description }}</p>
-          <div class="cta-buttons">
-            <a
-              class="btn-primary btn-green"
-              href="https://www.eventbrite.fr/e/kitsu-summit-tickets-1652069266649"
-            >
-              {{ page.meta.hero.registerCta }}
-            </a>
-          </div>
         </div>
         <div class="cta-image mt2">
           <img
@@ -453,7 +432,7 @@ const schedule = page.value.meta.schedule.schedule
 
 useSEO({
   title: 'CGWire | ' + page.value.title,
-  description: page.value.meta.about.description,
+  description: t('seo.summit'),
   imagePath: 'kitsu-summit.png'
 })
 </script>
@@ -462,13 +441,11 @@ useSEO({
 // ========================================
 // VARIABLES
 // ========================================
-accent-color = #FF6B35
-text-dark = #2C3E50
-text-light = #7F8C8D
-border-color = #E5E7EB
+text-dark = var(--pg-text, #2C3E50)
+text-light = var(--pg-text-light, #7F8C8D)
+border-color = var(--pg-border, #E5E7EB)
 shadow-light = 0 2px 10px rgba(0, 0, 0, 0.1)
 shadow-medium = 0 4px 20px rgba(0, 0, 0, 0.15)
-shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
 
 // ========================================
 // LAYOUT COMPONENTS
@@ -494,53 +471,9 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
     max-width: 600px
     margin: 0 auto
 
-// ========================================
-// BUTTONS
-// ========================================
-.btn-primary
-  color: #2C3E50
-  border: none
-  padding: 1rem 2rem
-  border-radius: 8px
-  font-weight: 600
-  cursor: pointer
-  transition: all 0.3s ease
-  text-decoration: none
-  display: inline-block
-  box-shadow: 0 4px 15px rgba(194, 240, 171, 0.3)
-
-  &.btn-green
-    background: cgwiregreen
-    color: white
-    box-shadow: 0 4px 15px rgba(194, 240, 171, 0.3)
-
-  &:hover
-    transform: translateY(-2px)
-    box-shadow: 0 6px 20px rgba(194, 240, 171, 0.4)
-
-.btn-secondary
-  background: transparent
-  color: cgwiregreen
-  border: 2px solid cgwiregreen
-  padding: 1rem 2rem
-  border-radius: 8px
-  font-weight: 600
-  cursor: pointer
-  transition: all 0.3s ease
-  text-decoration: none
-  display: inline-block
-
-  &:hover
-    background: cgwiregreen
-    color: white
-    transform: translateY(-2px)
-
-.btn-large
-  padding: 1.2rem 2.5rem
-  font-size: 1.1rem
-
-.btn-full
-  width: 100%
+// The hero is scaled up (transform), so it goes past both sides of the screen.
+.kitsu-summit-page
+  overflow-x: clip
 
 // ========================================
 // HERO SECTION
@@ -554,7 +487,7 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
   backdrop-filter: blur(3px)
 
   .hero-logo
-    background: white
+    background: var(--pg-card, white)
     border-radius: 50%
     box-shadow: 0 4px 15px rgba(194, 240, 171, 0.3)
     width: 200px
@@ -570,16 +503,12 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
     max-width: 800px
     width: 100%
 
-
   .blur-background
     background: rgba(10, 10, 10, 0.3)
-    padding: 2rem
     padding: 6rem 0
-
 
 .hero-content
   text-align: center
-
 
   .hero-logo
     img
@@ -588,8 +517,8 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
 
   .hero-badge
     display: inline-block
-    background: white
-    color: #2C3E50
+    background: var(--pg-card, white)
+    color: var(--pg-text, #2C3E50)
     padding: 1rem 1.5rem
     border-radius: 20px
     font-size: 3.5rem
@@ -609,13 +538,6 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
     margin-bottom: 1.5rem
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7)
 
-  .hero-description
-    font-size: 1.3rem
-    color: white
-    line-height: 1.6
-    margin-bottom: 2rem
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8)
-
 .hero-details
   display: flex
   gap: 2rem
@@ -631,31 +553,12 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
     color: white
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8)
 
-    .icon
-      font-size: 1.2rem
-
-.hero-cta
-  margin auto
-
-  a
-    border: 3px solid cgwiregreen
-    background: white
-
-
 // ========================================
 // ABOUT SECTION
 // ========================================
-
-.about-description
-  font-size: 1.2rem
-  color: text-light
-  max-width: 600px
-  margin: 0 auto
-  text-align: center
-
 .about-section
   padding: 6rem 0
-  background: white
+  background: var(--pg-card, white)
 
 .stats-grid
   display: grid
@@ -665,7 +568,7 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
 .stat-item
   text-align: center
   padding: 2rem
-  background: lightblue
+  background: var(--pg-blue, lightblue)
   border-radius: 15px
   transition: transform 0.3s ease
 
@@ -687,16 +590,15 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
 // ========================================
 .conferences-section
   padding: 6rem 0
-  background: #F8F9FA
+  background: var(--pg-card-alt, #F8F9FA)
 
 .conferences-grid
   display: grid
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr))
   gap: 2rem
 
-
 .conference-card
-  background: white
+  background: var(--pg-card, white)
   border-radius: 15px
   padding: 2rem
   box-shadow: shadow-light
@@ -704,42 +606,16 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
   position: relative
   overflow: hidden
 
-  img
-    margin: auto
-    display: block
-
-  .conference-content
-    .conference-speaker
-      text-align: center
-    .conference-company
-      text-align: center
-
   &:hover
     transform: translateY(-5px)
     box-shadow: shadow-medium
 
-  &.conference-cgwire
-    .conference-content
-      flex-direction: row
-
-      div:first-child
-        margin-right: 1rem
-
   img
+    margin: auto
+    display: block
     border-radius: 50%
     width: 150px
     height: 150px
-
-  .conference-time
-    position: absolute
-    top: 1rem
-    right: 1rem
-    background: cgwiregreen
-    color: white
-    padding: 0.5rem 1rem
-    border-radius: 20px
-    font-weight: 600
-    font-size: 0.9rem
 
   .conference-content
     margin-bottom: 1rem
@@ -754,10 +630,12 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
       margin-bottom: 0.5rem
 
     .conference-speaker
+      text-align: center
       font-weight: 600
       color: cgwiregreen
 
     .conference-company
+      text-align: center
       color: text-light
       font-size: 0.9rem
       margin-bottom: 1rem
@@ -779,24 +657,23 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
 
     &.animation2d
       color: #1976D2
-      background: #DBEAFE
+      background: var(--pg-blue, #DBEAFE)
 
     &.animation3d
       color: cgwiregreen
-      background: #E8F5E8
+      background: var(--pg-green, #E8F5E8)
 
     &.vfx
       color: text-dark
-      background: lightblue
+      background: var(--pg-blue, lightblue)
 
     &.ai
       color: cgwiregreen
-      background: #E8F5E8
+      background: var(--pg-green, #E8F5E8)
 
     &.kitsu
       color: #F57C00
-      background: #FFF3E0
-
+      background: var(--pg-warm, #FFF3E0)
 
 // ========================================
 // REGISTRATION SECTION
@@ -816,7 +693,7 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
 
 .registration-section
   padding: 6rem 0
-  background: white
+  background: var(--pg-card, white)
 
 .registration-content
   display: grid
@@ -840,9 +717,7 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
       color: text-dark
       font-weight: 500
 
-
 .registration-content
-
   .price-label
     font-size: 1.2rem
     color: text-light
@@ -858,35 +733,9 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
     font-weight: 800
     color: cgwiregreen
 
-.registration-form
-  background: lightblue
-  padding: 2rem
-  border-radius: 15px
-
-  .form-group
-    margin-bottom: 1.5rem
-
-    label
-      display: block
-      font-weight: 600
-      color: text-dark
-      margin-bottom: 0.5rem
-
-    input, select
-      width: 100%
-      padding: 0.75rem
-      border: 2px solid border-color
-      border-radius: 8px
-      font-size: 1rem
-      transition: border-color 0.3s ease
-
-      &:focus
-        outline: none
-        border-color: cgwiregreen
-
 .access-section
   padding: 6rem 0
-  background: #F8F9FA
+  background: var(--pg-card-alt, #F8F9FA)
 
   p
     margin-bottom: 1rem
@@ -935,7 +784,6 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
     img
       border-radius: 15px
 
-
 .sponsors-title
   margin-top: 5rem
 
@@ -961,16 +809,12 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
       box-shadow: shadow-light
       border-radius: 15px
 
-  .tvpaint
-    img
-      border-radius: 15px
-
 // ========================================
 // CTA SECTION
 // ========================================
 .cta-section
   padding: 4em 0 0 0
-  background: #d4e5f7
+  background: var(--pg-blue, #d4e5f7)
   text-align: center
 
   .cta-content
@@ -984,30 +828,12 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
       margin-bottom: 2rem
       opacity: 0.9
 
-  .cta-buttons
-    display: flex
-    gap: 1rem
-    justify-content: center
-
-    .btn-primary
-      font-size: 1.5rem
-      box-shadow: 0 4px 15px rgba(194, 240, 171, 0.3)
-
-    .btn-secondary
-      border-color: white
-      color: white
-
-      &:hover
-        background: white
-        color: cgwiregreen
-
-
 // ========================================
 // SCHEDULE SECTION
 // ========================================
 .schedule-section
   padding: 6rem 0
-  background: white
+  background: var(--pg-card, white)
 
 .schedule-container
   max-width: 1000px
@@ -1019,7 +845,7 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
 .schedule-header
   display: grid
   grid-template-columns: 120px 1fr 1fr
-  background: #e4e9ff
+  background: var(--pg-blue, #e4e9ff)
   color: #668
   font-weight: 700
   padding: 1.5rem
@@ -1044,7 +870,7 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
     border-bottom: none
 
   &:nth-child(even)
-    background: #FAFAFA
+    background: var(--pg-card-alt, #FAFAFA)
 
 .schedule-time
   font-weight: 700
@@ -1064,7 +890,7 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
     padding-left: 1rem
 
 .schedule-item
-  background: lightblue
+  background: var(--pg-blue, lightblue)
   padding: 1rem
   border-bottom-right-radius: 10px
   border-top-right-radius: 10px
@@ -1074,7 +900,6 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
 
   &:hover
     transform: translateX(5px)
-    box-shadow: shadow-light
 
 .schedule-company
   font-weight: 700
@@ -1097,7 +922,7 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
   grid-column: 1 / -1
   text-align: center
   padding: 1.5rem
-  background: #F0F0F0
+  background: var(--pg-card-alt, #F0F0F0)
   border-bottom: 1px solid border-color
   font-weight: 700
   font-size: 1.1rem
@@ -1119,7 +944,7 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
     font-weight: 600
 
 .background-transition-section
-  background: linear-gradient(rgb(248, 249, 250), #d4e5f7)
+  background: linear-gradient(rgb(248, 249, 250), var(--pg-blue, #d4e5f7))
   height: 100px
 
 .food
@@ -1127,7 +952,7 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
   text-align left
 
   h2
-    color #999
+    color var(--pg-text-light, #999)
     font-size 0.9rem
     font-weight bold
     text-transform uppercase
@@ -1154,22 +979,18 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
     padding: 0 1rem
 
   .hero-section
-    .container
-      grid-template-columns: 1fr
-      gap: 2rem
-
     .hero-logo
       margin-top 4rem
 
+    // The hero is scaled up: without this padding the title touches both
+    // edges of an iPad screen.
     .hero-title
       font-size: 2.5rem
+      padding: 0 2rem
 
     .hero-details
       flex-direction: column
       gap: 1rem
-
-    .hero-cta
-      flex-direction: column
 
     .detail-item
       span
@@ -1184,21 +1005,12 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
   .registration-content
     grid-template-columns: 1fr
 
-  .cta-buttons
-    flex-direction: column
-
-  .conference-cgwire
-    .conference-content
-      display flex
-      flex-direction column
-      gap: 0.5rem
-
-      div
-        flex 1
-
   .access-section
     .access-venue-info
       flex-direction: column
+
+    .access-venue-info-content
+      min-width: 0
 
     .access-hotels
       width: 100%
@@ -1228,12 +1040,8 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
     grid-column: auto
     padding: 0
 
-  .sponsors-grid
-    grid-template-columns: repeat(2, 1fr)
-
 @media (max-width: 600px)
   .hero-section
-
     .hero-badge
       font-size: 1.5rem
 
@@ -1246,5 +1054,4 @@ shadow-heavy = 0 8px 30px rgba(0, 0, 0, 0.2)
 
   .sponsors-grid
     grid-template-columns: 1fr
-    justify-items: center
 </style>

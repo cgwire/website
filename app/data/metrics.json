@@ -1,9 +1,15 @@
 {
-  "lastUpdate": "2026-08-01",
+  "lastUpdate": "2026-11-01",
   "currency": "EUR",
   "seriesStart": "2018-07",
   "note": "Snapshot imported from metrics.cg-wire.com. Amounts in EUR. Salaries are French net (taxes excluded).",
-  "selfHostedSetups": 446,
+  "selfHostedSetups": 550,
+  "instances": {
+    "allTime": { "counts": [124, 273, 91, 62], "biggestUsers": 1402, "activeUsers": 26756 },
+    "last6Months": { "counts": [62, 145, 51, 37], "biggestUsers": 530, "activeUsers": 14398 },
+    "cloud": { "counts": [35, 35, 7, 5, 14], "biggestUsers": 205, "activeUsers": 3819 }
+  },
+  "revenueByRegion": [78.6, 11.4, 4.8, 1.4, 2.4, 1.5],
   "revenue": {
     "monthly": {
       "values": [
@@ -104,7 +110,10 @@
         42004,
         44625,
         17097,
-        59614
+        59614,
+        162873,
+        29889,
+        22094
       ]
     },
     "quarterly": {
@@ -141,7 +150,8 @@
         124206,
         86263,
         105653,
-        76711
+        239584,
+        51983
       ]
     },
     "yearly": {
@@ -154,7 +164,7 @@
         460290,
         502242,
         516673,
-        268827
+        483483
       ]
     }
   },
@@ -257,7 +267,10 @@
       35721,
       33668,
       33788,
-      34273
+      34273,
+      36936,
+      34615,
+      34412
     ]
   },
   "customers": {
@@ -358,6 +371,10 @@
       96,
       96,
       96,
+      97,
+      99,
+      101,
+      97,
       97
     ]
   },
@@ -460,7 +477,10 @@
       124936,
       104296,
       33781,
-      23460
+      23460,
+      75609,
+      107666,
+      60009
     ],
     "outgoing": [
       8670,
@@ -560,7 +580,10 @@
       79436,
       75287,
       48784,
-      46782
+      46782,
+      58965,
+      50649,
+      50712
     ]
   },
   "moneyInBank": {
@@ -662,7 +685,10 @@
       179215,
       201823,
       186723,
-      163501
+      163501,
+      179155,
+      231777,
+      243653
     ]
   },
   "employees": {
@@ -729,6 +755,9 @@
       6,
       6,
       6,
+      5,
+      5,
+      5,
       5,
       5,
       5,
@@ -942,7 +971,7 @@
   ],
   "servers": {
     "provider": "OVH public cloud",
-    "lastMonthCost": 7182,
+    "lastMonthCost": 7566,
     "vms": 200,
     "storage": "70 TB"
   },
@@ -997,5 +1026,43 @@
     "Video": [
       "Youtube"
     ]
-  }
+  },
+  "softwareCosts": [
+    {"name":"Claude","type":"Tech","company":"VC Backed","yearly":6480},
+    {"name":"Chargebee","type":"Accounting","company":"VC Backed","yearly":4500},
+    {"name":"Payfit","type":"Accounting","company":"VC Backed","yearly":2640},
+    {"name":"Qonto","type":"Banking","company":"VC Backed","yearly":1500},
+    {"name":"Crisp","type":"Support","company":"Indie","yearly":1200},
+    {"name":"Discord","type":"Community","company":"VC Backed","yearly":1200},
+    {"name":"Chatgpt","type":"Tech","company":"VC Backed","yearly":1200},
+    {"name":"Pipedrive","type":"Sales","company":"VC Backed","yearly":1080},
+    {"name":"Canny","type":"Product","company":"Indie","yearly":1044},
+    {"name":"Notion","type":"Collaboration","company":"VC Backed","yearly":960},
+    {"name":"Docker","type":"Tech","company":"VC Backed","yearly":920},
+    {"name":"Slack","type":"Collaboration","company":"VC Backed","yearly":792},
+    {"name":"Netlify","type":"Tech","company":"VC Backed","yearly":600},
+    {"name":"Heroku","type":"Tech","company":"Public","yearly":600},
+    {"name":"Ghost","type":"Communication","company":"Indie","yearly":512},
+    {"name":"Fastmail","type":"Collaboration","company":"Indie","yearly":480},
+    {"name":"Grammarly","type":"Communication","company":"VC Backed","yearly":480},
+    {"name":"Buffer","type":"Communication","company":"Indie","yearly":460},
+    {"name":"Mailgun","type":"Tech","company":"VC Backed","yearly":420},
+    {"name":"Mailerlite","type":"Marketing","company":"Indie","yearly":414},
+    {"name":"BNP","type":"Banking","company":"Public","yearly":360},
+    {"name":"Yousign","type":"Legal","company":"VC Backed","yearly":260},
+    {"name":"Bump","type":"Tech","company":"VC Backed","yearly":260},
+    {"name":"1password","type":"Security","company":"VC Backed","yearly":240},
+    {"name":"Meetup","type":"Community","company":"VC Backed","yearly":200},
+    {"name":"Zoom","type":"Support / Sales","company":"VC Backed","yearly":144},
+    {"name":"Blender studio","type":"Learning","company":"Non-Profit","yearly":120},
+    {"name":"Discourse","type":"Community","company":"Indie","yearly":120},
+    {"name":"Innocraft","type":"Marketing","company":"Indie","yearly":108},
+    {"name":"Calendly","type":"Sales","company":"VC Backed","yearly":96},
+    {"name":"Slides","type":"Communication","company":"Indie","yearly":76},
+    {"name":"Pcloud","type":"Security","company":"VC Backed","yearly":36},
+    {"name":"Github","type":"Tech","company":"Public","yearly":0},
+    {"name":"Gitlab","type":"Tech","company":"VC Backed","yearly":0},
+    {"name":"Kitsu","type":"Collaboration","company":"Indie","yearly":0},
+    {"name":"Nextcloud","type":"Collaboration","company":"Indie","yearly":0}
+  ]
 }

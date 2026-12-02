@@ -100,13 +100,29 @@
           <p class="partners-founders-intro">
             {{ t.foundersIntro }}
           </p>
-          <ul class="partners-founders-list">
-            <li v-for="(studio, i) in foundingPartners" :key="i">
-              <a :href="studio.url" target="_blank" rel="noopener">
-                {{ studio.name }}
-              </a>
-            </li>
-          </ul>
+          <div
+            v-for="tier in visibleTiers"
+            :key="tier.key"
+            :class="['partners-tier', `partners-tier--${tier.key}`]"
+          >
+            <p class="partners-tier-lbl">{{ t.tierNames[tier.key] }}</p>
+            <ul class="partners-founders-list">
+              <li v-for="(studio, i) in tier.studios" :key="i">
+                <a
+                  :href="studio.url"
+                  target="_blank"
+                  rel="noopener"
+                  :title="studio.name"
+                >
+                  <img
+                    :src="`/images/partners/logo-${studio.logo}.png`"
+                    :alt="studio.name"
+                    loading="lazy"
+                  />
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
       </article>
     </section>
@@ -124,14 +140,67 @@ const { locale } = useI18n()
 const mailto =
   'mailto:partners@cg-wire.com?subject=Kitsu%20Studio%20Partners%20Program'
 
-// Studios are universal across locales, so this list stays shared.
-const foundingPartners = [
-  { name: 'Cousin Bizarre', url: 'https://cousinbizarre.com/' },
-  { name: 'Moon Studio', url: 'https://moon-studio.io/' },
-  { name: 'Normaal', url: 'https://normaal.fr/' },
-  { name: 'Terminus Studio', url: 'https://terminus-studio.com/' },
-  { name: 'TNZPV', url: 'https://www.tnzpv.com/' }
+// Studios are universal across locales, so these lists stay shared.
+// Tiers are rendered in this order; empty tiers are hidden.
+const partnerTiers = [
+  {
+    key: 'platinum',
+    studios: [
+      {
+        name: 'Caribara Animation',
+        url: 'https://www.caribara-animation.com/',
+        logo: 'caribara'
+      }
+    ]
+  },
+  {
+    key: 'gold',
+    studios: [
+      {
+        name: 'Cousin Bizarre',
+        url: 'https://cousinbizarre.com/',
+        logo: 'cousin-bizarre'
+      },
+      {
+        name: 'Ellipse Animation',
+        url: 'https://www.ellipseanimation.com/',
+        logo: 'ellipse'
+      },
+      {
+        name: 'Normaal',
+        url: 'https://normaal.fr/',
+        logo: 'normaal'
+      },
+      {
+        name: 'Passion Pictures',
+        url: 'https://www.passion-pictures.com/',
+        logo: 'passion-pictures'
+      },
+      {
+        name: 'TNZPV',
+        url: 'https://www.tnzpv.com/',
+        logo: 'tnzpv'
+      }
+    ]
+  },
+  {
+    key: 'silver',
+    studios: [
+      {
+        name: 'Moon Studio',
+        url: 'https://moon-studio.io/',
+        logo: 'moon-studio'
+      },
+      {
+        name: 'Terminus Studio',
+        url: 'https://terminus-studio.com/',
+        logo: 'terminus'
+      }
+    ]
+  }
 ]
+
+const visibleTiers = partnerTiers.filter(tier => tier.studios.length)
 
 const content = {
   en: {
@@ -187,6 +256,7 @@ const content = {
     sigLine: 'Paris, still five of us, still building.',
     foundersLabel: 'Founding Partners',
     foundersIntro: 'The studios who joined first and made this program real:',
+    tierNames: { platinum: 'Platinum', gold: 'Gold', silver: 'Silver' },
     seoTitle: 'Kitsu Studio Partners Program',
     seoDescription: 'Kitsu is yours. Help keep it open source.'
   },
@@ -245,6 +315,7 @@ const content = {
     foundersLabel: 'Partenaires fondateurs',
     foundersIntro:
       'Les studios qui ont rejoint les premiers et ont rendu ce programme réel :',
+    tierNames: { platinum: 'Platinum', gold: 'Gold', silver: 'Silver' },
     seoTitle: 'Programme Kitsu Studio Partners',
     seoDescription: 'Kitsu est à vous. Aidez-nous à le garder open source.'
   }
@@ -252,7 +323,7 @@ const content = {
 
 const t = computed(() => content[locale.value] || content.en)
 
-const partnersImage = 'https://www.cg-wire.com/teaser.png'
+const partnersImage = 'https://www.cg-wire.com/og/teaser.png'
 const partnersUrl = computed(() =>
   locale.value === 'en'
     ? 'https://www.cg-wire.com/partners'
@@ -264,11 +335,11 @@ useHead(() => ({
   meta: [
     { name: 'robots', content: 'noindex' },
     { name: 'description', content: t.value.seoDescription },
-    { name: 'og:title', content: t.value.seoTitle },
-    { name: 'og:description', content: t.value.seoDescription },
-    { name: 'og:type', content: 'website' },
-    { name: 'og:url', content: partnersUrl.value },
-    { name: 'og:image', content: partnersImage },
+    { property: 'og:title', content: t.value.seoTitle },
+    { property: 'og:description', content: t.value.seoDescription },
+    { property: 'og:type', content: 'website' },
+    { property: 'og:url', content: partnersUrl.value },
+    { property: 'og:image', content: partnersImage },
     { name: 'twitter:card', content: 'summary_large_image' },
     { name: 'twitter:title', content: t.value.seoTitle },
     { name: 'twitter:description', content: t.value.seoDescription },
@@ -285,10 +356,8 @@ useHead(() => ({
 
 <style lang="stylus" scoped>
 // Design tokens used only on this page
-cgwire-green = #00B242
-cgwire-green-alt = #67BE4B
 cgwire-green-dark = #008732
-paper-bg = #EFEEEA
+paper-bg = var(--pg-bg, #EFEEEA)
 
 .partners-page
   background paper-bg
@@ -299,14 +368,14 @@ paper-bg = #EFEEEA
   margin 0 auto
   padding 40px 24px 80px
 
-// === V1 · Founder's note ===
+// === V1 - Founder's note ===
 .partners-paper
-  background #fff
+  background var(--pg-card, #fff)
   border-radius 16px
   padding 56px 64px 48px
   box-shadow 0 24px 60px rgba(31, 31, 40, 0.08), 0 2px 0 rgba(0, 0, 0, 0.02)
-  border 1px solid #ECEAE3
-  color #1F1F28
+  border 1px solid var(--pg-border, #ECEAE3)
+  color var(--pg-text, darkgrey)
   font-size 17px
   line-height 1.55
   font-family 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif
@@ -317,18 +386,11 @@ paper-bg = #EFEEEA
   gap 8px
   font-size 0.78rem
   font-weight 700
-  color #666
-  background #F6F8F4
+  color var(--pg-text-light, #666)
+  background var(--pg-card-alt, #F6F8F4)
   padding 6px 12px
   border-radius 999px
   margin-bottom 24px
-
-.dot
-  display inline-block
-  width 8px
-  height 8px
-  border-radius 50%
-  background cgwire-green
 
 .partners-title
   font-size 2.4rem
@@ -340,15 +402,16 @@ paper-bg = #EFEEEA
 
 .partners-body p
   font-size 1.06rem
-  color #2b2b34
+  color var(--pg-text, #2b2b34)
   margin 0 0 14px
   line-height 1.65
 
+// !important: ".partners-body p" above is more specific and sets both.
 .partners-emph
   font-size 1.15rem !important
   padding 18px 22px
-  background #F4FFF8
-  border-left 4px solid cgwire-green
+  background var(--pg-green, lightgreen)
+  border-left 4px solid cgwiregreen
   border-radius 0 10px 10px 0
   margin-top 20px !important
 
@@ -361,14 +424,14 @@ paper-bg = #EFEEEA
   grid-template-columns 1fr 1fr
   gap 40px
   padding-top 32px
-  border-top 1px dashed #E0DED6
+  border-top 1px dashed var(--pg-border, #E0DED6)
 
 .partners-deal-lbl
   font-size 0.7rem
   font-weight 800
   letter-spacing 0.22em
   text-transform uppercase
-  color cgwire-green
+  color cgwiregreen
   margin 0 0 14px
 
 .partners-deal-lbl--spaced
@@ -392,7 +455,7 @@ paper-bg = #EFEEEA
     svg
       flex 0 0 18px
       margin-top 3px
-      color cgwire-green
+      color cgwiregreen
 
 .partners-prices
   display flex
@@ -404,33 +467,33 @@ paper-bg = #EFEEEA
   justify-content space-between
   align-items baseline
   padding 10px 14px
-  border 1px solid #ECEAE3
+  border 1px solid var(--pg-border, #ECEAE3)
   border-radius 10px
-  background #FBFAF6
+  background var(--pg-card-alt, #FBFAF6)
 
 .partners-price--featured
-  border-color cgwire-green
-  background #F4FFF8
+  border-color cgwiregreen
+  background var(--pg-green, lightgreen)
 
 .partners-price-name
   font-size 0.9rem
-  color #555
+  color var(--pg-text-mid, #555)
   font-weight 600
 
 .partners-price-num
   font-weight 900
   font-size 1.15rem
   font-variant-numeric tabular-nums
-  color #1F1F28
+  color var(--pg-text, darkgrey)
 
   span
     font-weight 500
-    color #888
+    color var(--pg-text-light, #888)
     font-size 0.82rem
 
 .partners-deal-sub
   font-size 0.82rem
-  color #888
+  color var(--pg-text-light, #888)
   margin 10px 0 0
 
 .partners-nots
@@ -443,23 +506,38 @@ paper-bg = #EFEEEA
 
   li
     font-size 0.86rem
-    color #555
+    color var(--pg-text-mid, #555)
     line-height 1.5
     padding-left 14px
-    border-left 2px solid #E0DED6
+    border-left 2px solid var(--pg-border, #E0DED6)
 
   strong
-    color #1F1F28
+    color var(--pg-text, darkgrey)
 
 .partners-founders
   margin-top 36px
   padding-top 32px
-  border-top 1px dashed #E0DED6
+  border-top 1px dashed var(--pg-border, #E0DED6)
+  text-align center
 
 .partners-founders-intro
   font-size 0.95rem
-  color #555
+  color var(--pg-text-mid, #555)
   margin 0 0 16px
+
+.partners-tier
+  margin-top 52px
+
+  &:first-of-type
+    margin-top 40px
+
+.partners-tier-lbl
+  font-size 0.72rem
+  font-weight 800
+  letter-spacing 0.18em
+  text-transform uppercase
+  margin 0 0 14px
+  color var(--pg-text-light, #777)
 
 .partners-founders-list
   list-style none
@@ -467,34 +545,96 @@ paper-bg = #EFEEEA
   margin 0
   display flex
   flex-wrap wrap
+  justify-content center
   gap 10px
 
   li a
-    display inline-block
-    font-weight 700
-    font-size 1rem
-    color #1F1F28
-    background #F4FFF8
-    border 1px solid cgwire-green
-    padding 8px 16px
+    display inline-flex
+    align-items center
+    justify-content center
+    color darkgrey
+    background #FBFAF6
+    border 1px solid #D5D3CB
+    padding 18px 32px
     border-radius 999px
     text-decoration none
-    transition background .15s, color .15s, transform .12s ease
+    transition background .15s, border-color .15s, transform .12s ease
+
+    img
+      display block
+      width 140px
+      height 40px
+      object-fit contain
 
     &:hover
-      background cgwire-green
-      color #fff
       transform translateY(-1px)
+
+.partners-tier--platinum
+  .partners-tier-lbl
+    color #4B5563
+
+  .partners-founders-list li a
+    position relative
+    overflow hidden
+    color darkgrey
+    border 2px solid transparent
+    background linear-gradient(#FAFAFA, #FAFAFA) padding-box, linear-gradient(135deg, #C9CDD6, #F5F6F8 35%, #9AA1AD 60%, #E3E6EB) border-box
+    box-shadow 0 6px 16px rgba(31, 31, 40, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.9)
+
+    // Shine sweep on hover
+    &::after
+      content ''
+      position absolute
+      top 0
+      left -80%
+      width 60%
+      height 100%
+      background linear-gradient(110deg, transparent, rgba(255, 255, 255, 0.75), transparent)
+      transform skewX(-20deg)
+      transition left .5s ease
+
+    &:hover
+      color darkgrey
+      background linear-gradient(#FFFFFF, #FFFFFF) padding-box, linear-gradient(135deg, #9AA1AD, #FFFFFF 40%, #6B7280 70%, #D5D8DE) border-box
+      box-shadow 0 10px 24px rgba(31, 31, 40, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.9)
+      transform translateY(-2px)
+
+      &::after
+        left 120%
+
+.partners-tier--gold
+  .partners-tier-lbl
+    color #B7791F
+
+  .partners-founders-list li a
+    background #FFFBEB
+    border-color #D4A017
+
+    &:hover
+      background #FEF3C7
+      border-color #B7791F
+
+.partners-tier--silver
+  .partners-tier-lbl
+    color var(--pg-text-light, #6B7280)
+
+  .partners-founders-list li a
+    background #F9FAFB
+    border-color #B0B4BC
+
+    &:hover
+      background #E5E7EB
+      border-color #6B7280
 
 .partners-signoff
   margin-top 36px
   padding-top 32px
-  border-top 1px solid #EEE
+  border-top 1px solid var(--pg-border, #EEE)
 
   > p
     font-size 1.06rem
     margin 0 0 22px
-    color #2b2b34
+    color var(--pg-text, #2b2b34)
 
 .partners-cta
   display flex
@@ -513,30 +653,30 @@ paper-bg = #EFEEEA
   font-size 1.08rem
   padding 1em 2em
   border-radius 2em
-  background cgwire-green
-  color #fff !important
+  background cgwiregreen
+  color #fff
   text-decoration none
   transition transform .12s ease, background .15s, box-shadow .15s
   box-shadow 0 6px 18px rgba(0, 135, 50, 0.25)
 
   &:hover
-    background cgwire-green-alt
+    background cgwiregreen-alt
     transform translateY(-1px)
 
   &:active
     transform translateY(0)
 
 .partners-cta-alt
-  color #888
+  color var(--pg-text-light, #888)
   font-size 0.9rem
   text-decoration underline
 
   &:hover
-    color cgwire-green
+    color cgwiregreen
 
 .partners-sig
   padding-top 20px
-  border-top 1px dashed #E0DED6
+  border-top 1px dashed var(--pg-border, #E0DED6)
 
 .partners-sig-names
   font-family 'Caveat', 'Lato', cursive
@@ -548,14 +688,8 @@ paper-bg = #EFEEEA
   align-items baseline
   font-style italic
 
-.partners-sig-sep
-  color #ccc
-  font-size 1rem
-  font-style normal
-  font-weight 400
-
 .partners-sig-line
-  color #999
+  color var(--pg-text-light, #999)
   font-size 0.88rem
   margin-top 4px
 

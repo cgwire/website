@@ -39,15 +39,30 @@ export const routes = {
     fr: '/conditions-generales',
     ja: '/利用規約'
   },
+  'kitsu-summit-2027': {
+    en: '/kitsu-summit-2027',
+    fr: '/kitsu-summit-2027',
+    ja: '/kitsu-summit-2027'
+  },
   'carbon-report': {
     en: '/carbon-report',
     fr: '/rapport-carbone',
     ja: '/炭素排出報告'
   },
+  'carbon-report-year': {
+    en: '/carbon-report/[year]',
+    fr: '/rapport-carbone/[year]',
+    ja: '/炭素排出報告/[year]'
+  },
   community: {
     en: '/community',
     fr: '/communaute',
     ja: '/利用者コミュニティ'
+  },
+  tutorials: {
+    en: '/tutorials',
+    fr: '/tutoriels',
+    ja: '/動画チュートリアル'
   },
   'self-hosted': {
     en: '/self-hosted',
@@ -84,6 +99,11 @@ export const routes = {
     fr: '/questions-frequentes/[slug]',
     ja: '/よくある質問/[slug]'
   }
+}
+
+// These locales keep the English URLs, under their /<code> prefix.
+for (const patterns of Object.values(routes)) {
+  for (const lang of ['es', 'de', 'zh', 'ko']) patterns[lang] = patterns.en
 }
 
 export default routes

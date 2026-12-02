@@ -1,0 +1,4668 @@
+{
+  "pages": {
+    "metrics": {
+      "title": "公开数据",
+      "slug": "metrics",
+      "seo": {
+        "title": "CGWire | 公开数据",
+        "description": "CGWire 公开的公司数据：营收、客户、融资等。"
+      },
+      "hero": {
+        "eyebrow": "数据与指标",
+        "title": "我们的数据，完全公开",
+        "lead": "我们是 Open Company 运动的一员。透明有助于与客户、团队和社区建立信任，因此本页公开公司的主要数据，以财务方面为主。",
+        "cta": "进一步了解我们",
+        "lastUpdate": "最近更新：{date}"
+      },
+      "updates": {
+        "title": "最新动态",
+        "badge": "季度报告",
+        "link": "阅读文章 →",
+        "item1": {
+          "title": "公开构建：2026 年 9 月",
+          "url": "https://blog.cg-wire.com/build-in-public-september-2026"
+        },
+        "item2": {
+          "title": "公开构建：2026 年 6 月",
+          "url": "https://blog.cg-wire.com/build-in-public-june-2026-update/"
+        }
+      },
+      "revenue": {
+        "title": "我们的营收：开票金额",
+        "text": "通过已开具发票收取的金额，不含税。"
+      },
+      "period": {
+        "monthly": "按月",
+        "quarterly": "按季度",
+        "yearly": "按年"
+      },
+      "mrr": {
+        "title": "月度经常性收入",
+        "text": "我们主要销售年度订阅。此图表将订阅额分摊到 12 个月，显示每月可确定的经常性收入，与订阅开始时间无关。"
+      },
+      "customers": {
+        "title": "有多少人在使用 Kitsu",
+        "activeTitle": "活跃客户",
+        "activeText": "订阅有效中的工作室。开源用户不计入此处。",
+        "selfhostedTitle": "活跃的自托管部署",
+        "selfhostedText": "在自有服务器上运行 Kitsu 的团队，独立于我们的云服务。",
+        "sizeTitle": "按团队规模划分的实例",
+        "sizeAllTime": "自托管，历史总计",
+        "sizeRecent": "自托管，近 6 个月内有更新",
+        "sizeBuckets": [
+          "1 至 10 名用户",
+          "10 至 50 名用户",
+          "50 至 100 名用户",
+          "100 名以上用户"
+        ],
+        "sizeBiggest": "最大实例",
+        "sizeActiveUsers": "活跃用户",
+        "sizeCloud": "云端客户（不含院校）",
+        "sizeSchools": "院校",
+        "sizeCombined": "近 6 个月内有更新的自托管部署加云端客户",
+        "regionTitle": "按地区划分的营收",
+        "regionCard": "客户营收占比",
+        "regions": [
+          "欧洲",
+          "北美",
+          "亚洲",
+          "非洲",
+          "南美",
+          "大洋洲"
+        ]
+      },
+      "team": {
+        "eyebrow": "团队",
+        "title": "我们的薪资",
+        "text": "我们按市场水平支付薪资，以法国税前“净额”计。欢迎兼职：职位旁的分数表示其占全职周工时的比例。",
+        "count": "名团队成员",
+        "salaryHead": "月净薪资",
+        "partTime": "{fraction} 工时"
+      },
+      "captable": {
+        "title": "股东持股结构"
+      },
+      "cashflow": {
+        "title": "我们的现金余额",
+        "toggleFlow": "现金流",
+        "toggleBank": "银行存款",
+        "incoming": "流入",
+        "outgoing": "流出"
+      },
+      "tools": {
+        "title": "我们使用的工具",
+        "text": "支撑我们运营的产品与服务。",
+        "cta": "查看相关费用",
+        "columns": {
+          "name": "工具",
+          "type": "用途",
+          "company": "公司类型",
+          "monthly": "每月",
+          "yearly": "每年",
+          "total": "合计"
+        }
+      },
+      "servers": {
+        "eyebrow": "基础设施",
+        "title": "我们的服务器",
+        "text": "所有服务都运行在 OVH 公有云上，按月计费，随用量伸缩。自托管的团队在自己的服务器上运行，不计入这份账单。",
+        "cta": "了解我们的基础设施",
+        "billLabel": "上月 - 基础设施",
+        "perMonth": "/month",
+        "provider": "服务商",
+        "scale": "规模"
+      },
+      "funding": {
+        "title": "我们的资金结构",
+        "seeAll": "查看全部",
+        "showLess": "收起"
+      },
+      "why": {
+        "title": "我们为什么公开数据",
+        "item1": {
+          "title": "与使命保持一致",
+          "text": "公开数据让我们对自己的决策以及想要打造的公司保持坦诚。"
+        },
+        "item2": {
+          "title": "挑战自我",
+          "text": "公开的数据是持续改进、对自己负责的有力动力。"
+        },
+        "item3": {
+          "title": "证明这是可行的",
+          "text": "一家自筹资金的小型软件公司，也可以可持续发展，并公开其运作方式。"
+        }
+      },
+      "carbon": {
+        "title": "阅读我们的 2025 年碳排放报告",
+        "text": "透明不只关乎资金。我们也会衡量并公开业务活动的环境足迹。2025 年报告详细列出了我们的主要排放来源、仍可改进之处，以及为减少碳足迹采取的具体行动。",
+        "cta": "阅读报告"
+      },
+      "chart": {
+        "revenueAria": "开票营收随时间变化",
+        "mrrAria": "月度经常性收入",
+        "cashflowAria": "现金流入与流出",
+        "bankAria": "银行存款"
+      }
+    },
+    "about": {
+      "title": "我们的使命",
+      "slug": "about",
+      "subtitle": "我们的动力",
+      "tagline": "我们的使命",
+      "explanation": {
+        "one": "随着制作日益复杂、工期日益紧张，高效的团队协作变得愈发关键。需要管理的数据不断增加，交付高质量影片越来越难，人们常常要工作到深夜。因此我们决定改变这一切。我们每天醒来只有一个目标：帮助您交付高品质画面，同时让制作过程保持愉快。",
+        "two": "为此，我们重新思考了工作室内外的沟通方式。在内部，我们把制作跟踪工具变成了协作平台，让所有相关人员实时共享信息，更加自主。在外部，我们让不同工作室的人才彼此连接，共同提升技能。",
+        "three": "借助我们的解决方案，艺术家可以与团队轻松协作，专注于自己的创作，不断精进技艺、达到新的高度。同时，工作室可以顺畅地扩大规模，释放潜力，实现抱负。",
+        "four": "携手共进，人人共赢。"
+      },
+      "values": {
+        "title": "我们的价值观",
+        "one": {
+          "title": "简洁",
+          "text": "工具越轻，我们就越灵活。思路更清晰，一切都更快。"
+        },
+        "two": {
+          "title": "协作",
+          "text": "想法和成果共享时，每个人都会受益。我们学得更快，成就更多。"
+        },
+        "three": {
+          "title": "匠心",
+          "text": "用心做出的东西更持久。当开发本身是一种乐趣时，软件也会更好。"
+        }
+      },
+      "work": {
+        "title": "我们的工作方式",
+        "one": {
+          "title": "Open Company",
+          "text": "我们公开大部分所做所学，也公开了我们的 KPI。"
+        },
+        "two": {
+          "title": "远程办公",
+          "text": "我们可以在想要的时间、想要的地点工作。只有产出才重要。"
+        },
+        "three": {
+          "title": "刻意练习",
+          "text": "我们始终需要学习，因此每周拿出一天用于自主学习。"
+        }
+      },
+      "team": {
+        "title": "我们是谁",
+        "intro": "我们是一支位于法国、充满热情的团队，在软件开发、制作管理和产品开发方面经验丰富。",
+        "team": {
+          "frank": {
+            "name": "Frank Rousseau",
+            "key": "frank",
+            "role": "创始人，战略与后端负责人",
+            "description": "Frank 拥有 20 年创办软件公司、打造软件产品的经验。创立 CGWire 之前，他曾为动画工作室开发制作工具，并作为 CTO 联合创办了 Cozy Cloud。如今他负责制定 CGWire 的战略，并主导 Kitsu API 的开发。"
+          },
+          "gwen": {
+            "name": "Gwenaëlle Dupré",
+            "key": "gwen",
+            "role": "联合创始人，产品与销售负责人",
+            "description": "Gwenaëlle 拥有 10 余年带领分布式团队的制作经理经验。在 CGWire，她负责全部产品管理和销售工作，确保每一次 Kitsu 部署都取得成功。"
+          },
+          "nicolas": {
+            "name": "Nicolas Ledez",
+            "key": "nicolas",
+            "role": "托管基础设施负责人",
+            "description": "Nicolas 是法国知名的系统管理员，曾在众多技术活动上演讲。他管理我们的云端与本地基础设施，确保您的 Kitsu 实例始终稳定运行。"
+          },
+          "nicolaspennec": {
+            "name": "Nicolas Pennec",
+            "key": "nicolaspennec",
+            "role": "前端软件负责人",
+            "description": "Nicolas 是一位资深 JavaScript 开发者，曾在 OVH 和 Orange 等公司积累了 15 年经验。他经常在会议上分享前端技术，负责 Kitsu 的全部用户界面。"
+          },
+          "basile": {
+            "name": "Basile Salmel",
+            "key": "basile",
+            "role": "营销工程师",
+            "description": "Basile 兼具软件工程和营销能力。他负责构建 CGWire 的网站和营销工具，并将产品知识转化为内容，帮助工作室了解 Kitsu。"
+          },
+          "elsa": {
+            "name": "Elsa Chevallier",
+            "key": "elsa",
+            "role": "财务负责人",
+            "description": "Elsa 在电影行业工作了 15 年，曾在多家工作室和电影推广机构担任首席财务官。她负责 CGWire 的财务事务。"
+          }
+        }
+      },
+      "design": {
+        "title": "网站插图",
+        "information": "所有插图均由 Naolito Studio 和 Ev Style 创作，采用 Creative Commons by-nc-sa 许可。"
+      },
+      "blender": {
+        "information": "截图中展示的所有制作图像均由 Blender Studio 在制作 Sprite Fright 期间创作，采用 Creative Commons 许可。"
+      },
+      "transparency": {
+        "title": "透明公开",
+        "metrics": {
+          "title": "我们的数据",
+          "text": "营收、薪资、融资：作为一家 Open Company，我们公开自己的数据。",
+          "link": "查看数据"
+        },
+        "carbon": {
+          "title": "我们的碳排放报告",
+          "text": "我们衡量业务活动的环境足迹，并公开结果。",
+          "link": "阅读报告"
+        }
+      }
+    },
+    "carbon-report": {
+      "title": "碳排放报告",
+      "slug": "carbon-report",
+      "subtitle": "我们的环境足迹",
+      "explanationOne": "在 CGWire，我们测量了业务活动对环境的真实影响。这份 2024 年报告列出了我们的主要排放项、改进空间，以及为减少碳足迹承诺采取的具体行动。",
+      "consumption": {
+        "title": "我们的碳排放",
+        "explanation": "乘飞机出差占我们总排放量的 50%。为更清楚地查看其他类别的分布，您可以将其从计算中移除。",
+        "withFlights": "含航班",
+        "withoutFlights": "不含航班",
+        "total": "总计",
+        "perEmployee": "人均",
+        "perEmployeeInfo": "全国平均：",
+        "per1000e": "每 1000€ 营业额",
+        "per1000eInfo": "行业平均："
+      },
+      "categories": {
+        "title": "按类别划分",
+        "explanation": "结果显示了我们的排放分布，其中交通（日本之行）占总排放量的 50% 以上。",
+        "japan": "日本之行",
+        "infrastructure": "云基础设施",
+        "food": "餐饮",
+        "co2": "吨二氧化碳当量"
+      },
+      "evolution": {
+        "title": "减少影响的改进方向",
+        "cloud": "优化托管",
+        "cloudOne": "优化视频处理流程",
+        "cloudTwo": "减小媒体文件（图片、视频等）的体积",
+        "cloudThree": "优先使用由低碳能源供电的法国服务器",
+        "food": "内部举措",
+        "foodOne": "将乘机出行减至最低",
+        "foodTwo": "负责任的餐饮：鼓励员工更多选择素食",
+        "foodThree": "优先选择高品质设备，延长使用寿命"
+      },
+      "anticipation": {
+        "title": "2026 年计划：提前规划，减少影响",
+        "meetup": "巴黎聚会",
+        "meetupDetails": "100 位来宾，5 位国际演讲嘉宾",
+        "travel": "日本之行",
+        "travelus": "美国之行",
+        "travelDetails": "2 人，7 天",
+        "warning": "如不采取行动，2026 年排放量可能增加 57%"
+      },
+      "report2025": {
+        "explanationOne": "在 CGWire，我们测量业务活动对环境的真实影响。2025 年报告显示，排放量较 2024 年下降 40%，主要得益于减少乘机出行。报告还介绍了我们的主要排放来源，以及为减少碳足迹正在采取的行动。",
+        "consumptionExplanation": "出差航班占我们 2025 年排放量的 18%，2024 年为 50%。您可以将其从计算中移除，以便比较其他类别。",
+        "categoriesExplanation": "云托管现已成为我们最主要的排放来源，占总量的 56%。由于我们在 2025 年将备份存储翻了一番，这部分排放增长了 13%。",
+        "legend": {
+          "cloud": "云基础设施",
+          "plane": "交通（飞机）",
+          "meal": "餐饮",
+          "immobilisation": "固定资产（电脑）",
+          "accommodation": "住宿",
+          "goods": "商品采购",
+          "other": "其他",
+          "commute": "通勤",
+          "train": "交通（火车）"
+        },
+        "anticipationTitle": "2026 与 2027 年计划：提前规划，减少影响",
+        "pooling": "服务器资源整合",
+        "poolingDetails": "客户服务器共享与备份生命周期管理",
+        "poolingValue": "-1 to -3",
+        "warning": "如不采取行动，2026 年排放量可能增加 47%"
+      },
+      "conclusion": {
+        "title": "我们是一家文化创意产业公司",
+        "explanation": "我们帮助工作室更好地协作，交付更好的成果。为了让这份贡献可持续，我们努力在各个方面践行良好的社会实践：开源软件、透明财务和环境影响分析。目标是让公司尽可能融入社会与环境。",
+        "button": "进一步了解我们"
+      }
+    },
+    "community": {
+      "title": "认识我们的社区",
+      "slug": "community",
+      "subtitle": "与同行交流",
+      "tagline": "认识我们的社区",
+      "explanationOne": "在打造 CGWire 的过程中，我们越来越感到需要加强工作室之间的协作。因此，我们发展了线上和线下的动画从业者社区。讨论话题不限于 Kitsu。TD 和制作经理在这里分享技巧和最佳实践，应对日常挑战。下面是我们与社区交流所使用的平台。",
+      "chat": {
+        "subtitle": "Discord",
+        "title": "与同行交流",
+        "explanation": "加入我们的 Discord 频道。行业专业人士在这里分享并交流关于 Kitsu 以及动画/视效流程管线的最佳实践！",
+        "cta": "与 1000 多位专家交流技巧"
+      },
+      "github": {
+        "subtitle": "Github",
+        "title": "为 Kitsu 做贡献",
+        "explanation": "在我们的 GitHub 仓库提交错误报告或功能需求。了解我们如何写代码，参与架构讨论，更欢迎您提交 pull request！",
+        "cta": "为仓库点 Star"
+      },
+      "feedback": {
+        "subtitle": "Canny",
+        "title": "提供反馈",
+        "explanation": "发表反馈和评论，为已有的功能需求投票。了解正在开发的内容，与社区一起塑造 Kitsu 的未来。",
+        "cta": "为新功能投票"
+      }
+    },
+    "tutorials": {
+      "title": "Kitsu 视频教程",
+      "slug": "tutorials",
+      "subtitle": "一步步学习 Kitsu",
+      "tagline": "Kitsu 视频教程",
+      "explanationOne": "2026 年，我们在 YouTube 频道上录制了一系列新的视频指南。每个视频讲解 Kitsu 的一个部分，从制作项目的第一批场次到团队权限。请从与您当前设置内容相符的播放列表开始。",
+      "cta": "观看完整播放列表",
+      "playlists": [
+        {
+          "title": "2026 指南",
+          "explanation": "在 Kitsu 中搭建制作项目的入门指南。第一个视频演示如何创建和管理项目中的场次。",
+          "videoId": "Y5Fx6jlgQok",
+          "playlistId": "PLEkjmylVJeIU"
+        },
+        {
+          "title": "工作流程设置教程",
+          "explanation": "根据您的流程管线配置 Kitsu。第一个视频讲解如何创建和管理资产类型。",
+          "videoId": "Mgnenq75Wv0",
+          "playlistId": "PLBFHfyTnaTlQ"
+        },
+        {
+          "title": "团队管理教程",
+          "explanation": "为每个人分配合适的权限。第一个视频讲解各权限角色：艺术家、外包供应商、总监、制作经理、管理员和客户。",
+          "videoId": "hPXF4dGz7AQ",
+          "playlistId": "PLP7CjDDFiBxI"
+        }
+      ]
+    },
+    "contact": {
+      "title": "联系方式",
+      "slug": "contact",
+      "tagline": "联系方式",
+      "emails": "联系邮箱",
+      "sales": "销售",
+      "support": "技术支持",
+      "address": "地址",
+      "companyIdentifier": "公司注册号"
+    },
+    "customer-stories": {
+      "title": "客户案例",
+      "slug": "customer-stories",
+      "header": {
+        "title": "客户案例"
+      },
+      "quotes": {
+        "tant-mieux": "与远程工作室的沟通变得更简单了。讨论某个资产或任务，不再需要来回发 10 封邮件。有任何疑问时，我们都可以以平台上的信息为准。",
+        "miyu": "只需几天，就能掌握运行一个制作项目所需的全部功能。工作室里每个人都上手很快，尤其是艺术家，他们非常喜欢 Kitsu。我们之前使用的工具从未带来这样的热情。",
+        "fost": "说到 Kitsu，人们首先想到的是节省时间，但对我来说更重要的是一切井井有条带来的从容。它让你腾出更多精力，专注于制作的其他方面。",
+        "adm": "我们需要一个能把任务和视觉交付物关联起来的工具，希望它对团队来说实用又好用，尤其是电影创作者，他们需要随时从头到尾查看镜头。当然，也要让制作经理能轻松跟踪进度。",
+        "makuta": "Kitsu 基本上把所有东西统一了起来，让沟通更加规范，不仅是艺术家之间，还包括制作、管理层和客户之间。",
+        "ryff": "Kitsu was straightforward. It was simple. You didn't need a degree in computer science like you do with alternatives.",
+        "remembers": "I knew that if I brought in a new tool, I needed to address a need that hadn't been identified by the core team already in place. The main challenge right away was not to constrain them."
+      }
+    },
+    "index": {
+      "title": "Kitsu，开源制作跟踪工具",
+      "slug": "index",
+      "main": {
+        "title": "连接创意人才",
+        "subtitle": "CGWire 开发 Kitsu，一款面向动画、视效和游戏工作室的开源制作跟踪工具，将团队与工具汇聚于一处。",
+        "tagline": "让您的制作更上一层楼",
+        "explanation": {
+          "one": "借助 Kitsu，分布在各地的团队无论在工作室还是在家，都能高效协作，从而做出更好的决策，更快地交付。",
+          "title": {
+            "one": "决策始终有据可依",
+            "two": "数据随处可用",
+            "three": "第一天就见成效",
+            "four": "让工作室全速运转"
+          },
+          "text": {
+            "one": "及时获取制作进度的最新信息，便于分配任务、高效反馈，让团队保持在正轨上。",
+            "two": "您的内容安全存储，团队和整条流程管线随时可以访问。无论在工作室还是在家，每个人都清楚该做什么。",
+            "three": "简洁直观的软件用起来更快，上手更容易。使用 Kitsu，无需顾问或高强度培训即可启动项目。",
+            "four": "Kitsu 节省时间、提高效率。接入流程管线后，它能大幅提升工作室的效能。管理制作从未如此轻松！"
+          }
+        },
+        "conclusion": {
+          "tagline": "以技术专长成就您的创意",
+          "text": "CGWire 的软件是开源的，并与工作室合作开发。所有功能都经过真实使用场景的验证。"
+        }
+      },
+      "kitsu": {
+        "watch": {
+          "cta": "观看视频"
+        },
+        "tracked": "全程使用 Kitsu 跟踪",
+        "scale": {
+          "forecast": "预测",
+          "todos": "分派",
+          "reviews": "审阅",
+          "reports": "报告",
+          "api": "连接",
+          "forecastText": "测试不同方案，查看制作的发展走向。",
+          "todosText": "用高效的待办清单为艺术家赋能。",
+          "reviewsText": "对每次交付进行审阅，并比较不同版本。",
+          "reportsText": "全方位掌握制作情况，保持掌控。",
+          "apiText": "将制作数据接入您的流程管线。",
+          "stories": "阅读客户案例",
+          "storiesText": "了解各工作室如何使用我们的产品加强协作，顺利完成制作。",
+          "storiesReadMore": "阅读更多客户案例"
+        },
+        "stats": {
+          "title": "400 多家工作室的信赖之选",
+          "text": "全球各地的创作者都在使用 Kitsu 管理制作。",
+          "activeUsers": "活跃用户",
+          "videoReviews": "视频审阅 / 天",
+          "countries": "国家和地区"
+        },
+        "testimonials": {
+          "title": "客户怎么说"
+        }
+      },
+      "about": {
+        "supporters": {
+          "title": "支持我们的机构"
+        }
+      }
+    },
+    "kitsu": {
+      "title": "为您的团队赋予超能力",
+      "slug": "kitsu",
+      "description": "Kitsu 是面向动画、视效和游戏工作室的协作平台，助力团队交付更高质量的内容。",
+      "modules": {
+        "subtitle": "围绕制作场景而设计"
+      },
+      "2d": {
+        "title": "Kitsu 用于二维动画",
+        "content": "二维动画制作需要在短时间内交付大量镜头，同时保持高质量。借助 Kitsu，您可以轻松排期、分派和审阅镜头，按时交付最好的作品。"
+      },
+      "3d": {
+        "title": "Kitsu 用于三维动画",
+        "content": "三维动画制作需要交付涉及大量资产和多轮迭代的复杂镜头。Kitsu 帮您理清混乱，让团队专注于交付最好的作品。"
+      },
+      "vfx": {
+        "title": "Kitsu 用于视效",
+        "content": "视效制作涉及大量需要多轮迭代修改的镜头，由分布在各地的团队完成。借助 Kitsu，您可以合理组织制作，避免混乱和时间浪费，让团队全力投入工作。"
+      },
+      "games": {
+        "title": "Kitsu 用于游戏",
+        "content": "游戏制作在创作过场动画的同时，还要处理大量游戏内资产。艺术家来自世界各地，需要能够轻松协作。借助 Kitsu，可以轻松跟踪所有资产和迭代，确保每个人信息一致。"
+      },
+      "schools": {
+        "title": "Kitsu 用于院校",
+        "content": "院校需要搭建学校与工作室之间的桥梁。借助 Kitsu，学生可以在接近行业实际的框架中完成项目，在表达艺术构想的同时学会团队合作。教师可以跟进学生进度，高效给出反馈。"
+      },
+      "services": {
+        "subtitle": "支持、托管与架构",
+        "title": "为您的制作提供可靠服务",
+        "description": "制作数据库需要合适的支持才能发挥作用。我们的支持团队拥有行业经验，随时为您服务，确保一切顺畅、安全地运行。"
+      },
+      "stories": {
+        "subtitle": "用户评价",
+        "title": "阅读客户案例",
+        "description": "了解客户如何在各类制作中将 Kitsu 部署到工作室。"
+      },
+      "features": {
+        "api": {
+          "content": "使用我们的 Python API 将 Kitsu 集成到您的工具中。从 Kitsu 拉取数据，并从您的工具更新数据。",
+          "title": "Python API"
+        },
+        "assets": {
+          "content": "整理资产并跟踪其版本。为团队分配相关任务，跟进进度。",
+          "title": "资产管理"
+        },
+        "breakdown": {
+          "content": "Kitsu 让您列出每个镜头包含哪些资产，并提供每个镜头就绪程度的统计数据。",
+          "title": "资产拆分清单"
+        },
+        "forecast": {
+          "content": "测试不同方案，比较当前成本与预算预测。提前发现问题，确保制作不偏离轨道。",
+          "title": "预算预测"
+        },
+        "timesheets": {
+          "content": "让艺术家记录工时，详细了解每位艺术家的工作时长，并按资产和镜头汇总数据。",
+          "title": "工时跟踪"
+        },
+        "news": {
+          "content": "实时关注制作动态。订阅关键任务，在状态变化时收到通知。",
+          "title": "动态"
+        },
+        "report": {
+          "content": "通过仪表盘生成制作进度报告，让合作伙伴清楚了解当前进展和下一步工作。",
+          "title": "制作报告"
+        },
+        "review": {
+          "content": "创建播放列表，连续审阅镜头和资产。高效给出反馈，并保留所有预览版本，便于与之前的交付对比。",
+          "title": "审阅引擎"
+        },
+        "review-assets": {
+          "content": "创建播放列表，连续审阅资产。高效给出反馈，并保留所有预览版本，便于与之前的交付对比。",
+          "title": "审阅引擎"
+        },
+        "schedule": {
+          "content": "Kitsu 帮助您管理工作负荷。您可以为任务排期、分配给艺术家，并高效平衡工作量。",
+          "title": "排期与计划"
+        },
+        "search": {
+          "content": "通过关键词快速查找资产。使用标签和元数据进行更高级的搜索。",
+          "title": "搜索引擎"
+        },
+        "track": {
+          "content": "为所有环节列出并分派任务。设置状态，直接与团队讨论。",
+          "title": "任务跟踪"
+        },
+        "library": {
+          "content": "建立自己的资产库，在镜头和资产中复用。避免重复制作资产，让团队信息一致。",
+          "title": "资产库"
+        }
+      },
+      "supporters": {
+        "content": "使用 Kitsu 跟踪的作品获得了各大重要奖项：奥斯卡、艾美奖、戛纳金棕榈、安纳西水晶奖、凯撒奖等。",
+        "games": "Studio MDHR、Metacore 和 Virtuos Sparx 等游戏工作室使用 Kitsu 跟踪制作。",
+        "schools": "Gobelins、Méliès 和 Rubika 等法国动画院校使用 Kitsu 培养学生。",
+        "subtitle": "实现您的抱负",
+        "title": "Kitsu 助您成功",
+        "vfx": "使用 Kitsu 跟踪的视效作品在院线大获成功。我们将助您取得同样的成绩。"
+      },
+      "cta": "Interested in using Kitsu?"
+    },
+    "kitsu-summit-2027": {
+      "title": "Kitsu Summit 2027",
+      "slug": "kitsu-summit-2027",
+      "hero": {
+        "title": "这一次，线上举办",
+        "date": "2027 年 2 月 17 日",
+        "time": "巴黎时间 14:00 至 18:30",
+        "talks": "6 场演讲",
+        "cta": "在 Discord 关注最新消息"
+      },
+      "about": {
+        "title": "Kitsu Summit 来到您身边",
+        "description": "继巴黎首届之后，Kitsu Summit 转为线上举办。无论您的工作室在哪里，都可以参加，无需出行。",
+        "videos": {
+          "intro": "想了解峰会是什么样子？2026 年的演讲视频可在 YouTube 上观看。",
+          "cta": "观看 2026 年演讲"
+        },
+        "illustrationAlt": "Kitsu Summit 插图：台上和台下的动物们"
+      },
+      "speakers": {
+        "title": "演讲嘉宾",
+        "description": "更多演讲嘉宾即将公布。"
+      },
+      "schedule": {
+        "title": "日程",
+        "description": "三场由 CGWire 团队主讲，三场由外部嘉宾主讲。更多详情即将公布。时间均为巴黎时间（UTC+1）。",
+        "schedule": [
+          {
+            "time": "14:00",
+            "company": "CGWire",
+            "speaker": "Frank Rousseau",
+            "title": "主题演讲",
+            "role": "CGWire CEO",
+            "file": "summit/frank.jpg",
+            "subtitle": "Kitsu 如何在快速变化的世界中发展"
+          },
+          {
+            "time": "14:45",
+            "company": "外部嘉宾",
+            "speaker": "嘉宾待公布",
+            "title": "主题待公布",
+            "role": "外部嘉宾",
+            "initials": "?"
+          },
+          {
+            "time": "15:30",
+            "company": "Xilam - 巴黎第八大学",
+            "speaker": "Swann Martinez",
+            "title": "主题待公布",
+            "role": "Xilam - 巴黎第八大学",
+            "file": "summit/swann.jpg"
+          },
+          {
+            "time": "16:15",
+            "company": "CGWire",
+            "speaker": "Nicolas Ledez",
+            "title": "扩展视频基础设施",
+            "subtitle": "流量高峰、边缘情况与整片构建",
+            "role": "CGWire 托管基础设施负责人",
+            "file": "team/nicolas.png"
+          },
+          {
+            "time": "17:00",
+            "company": "外部嘉宾",
+            "speaker": "嘉宾待公布",
+            "title": "主题待公布",
+            "role": "外部嘉宾",
+            "initials": "?"
+          },
+          {
+            "time": "17:45",
+            "company": "CGWire",
+            "speaker": "Gwénaëlle Dupré",
+            "title": "主题演讲",
+            "role": "CGWire CPO",
+            "file": "summit/gwen.png",
+            "subtitle": "Kitsu 的未来与路线图"
+          }
+        ]
+      },
+      "previous": {
+        "title": "回顾 2026",
+        "description": "首届 Kitsu Summit 于 2026 年 2 月 12 日在巴黎 Cap Digital 举办，共有 70 位参会者。",
+        "cta": "阅读回顾",
+        "photos": [
+          "参会者坐满 Cap Digital 主会场，后排还有人站着",
+          "CGWire 的 Gwénaëlle Dupré 在台上介绍 Kitsu 功能",
+          "一位演讲者在第二会场向观众播放动画影片"
+        ]
+      },
+      "next": {
+        "title": "2028 年巴黎再见",
+        "date": "2028 年 2 月 18 日",
+        "description": "Kitsu Summit 2028 年将重返巴黎。"
+      }
+    },
+    "kitsu-submit": {
+      "title": "共创制作协作的未来",
+      "slug": "kitsu-summit",
+      "hero": {
+        "title": "共创制作协作的未来",
+        "date": "2026 年 2 月 12 日",
+        "location": "法国巴黎",
+        "conferences": "12 场演讲",
+        "registerCta": "购票"
+      },
+      "about": {
+        "title": "关于 Kitsu Summit 2026",
+        "description": "首届 Kitsu Summit 汇聚制作人员、技术总监和工作室管理者，分享他们在动画和游戏制作中使用 Kitsu 的经验。",
+        "stats": {
+          "conferences": "专家演讲",
+          "attendees": "预计参会人数",
+          "rooms": "会场",
+          "duration": "全天活动"
+        },
+        "sponsorsTitle": "活动支持方"
+      },
+      "conferences": {
+        "title": "演讲议程",
+        "description": "12 场来自行业专业人士的精彩分享，展示 Kitsu 在不同类型制作中的实际应用。此外，Kitsu 的创始人还将带来两场主题演讲。",
+        "conferences": [
+          {
+            "time": "09:45",
+            "speaker": "Audrey Tondre",
+            "company": "Remembers",
+            "title": "制作首部长片并获得安纳西水晶奖",
+            "description": "了解 Remembers 如何使用 Kitsu 管理首部长片的制作，并在安纳西获得认可。",
+            "category": "animation2d",
+            "categoryLabel": "2D",
+            "file": "audrey.jpg"
+          },
+          {
+            "time": "12:00",
+            "speaker": "Pete Draper",
+            "company": "VFX Supervisor",
+            "title": "轻松管理数百个项目",
+            "description": "借助 Kitsu 的组织工具，将视效制作管理扩展到数百个项目。",
+            "category": "vfx",
+            "categoryLabel": "VFX",
+            "file": "pete.webp"
+          },
+          {
+            "time": "12:45",
+            "speaker": "Chris Unterberg",
+            "company": "Tetsuo",
+            "title": "快速手绘总能胜出",
+            "description": "让每个人都能给出视觉反馈，无论画功如何，无论担任什么角色。",
+            "category": "vfx",
+            "categoryLabel": "VFX",
+            "file": "chris.png"
+          },
+          {
+            "time": "14:00",
+            "speaker": "Flavio Perez",
+            "company": "Les Fées Spéciales",
+            "description": "探讨进阶的二维/三维制作技术与流程管线优化。",
+            "title": "应对二维/三维制作流程",
+            "category": "animation3d",
+            "categoryLabel": "3D",
+            "file": "flavio.jpg"
+          },
+          {
+            "time": "15:30",
+            "title": "重新构想三维资产管理",
+            "speaker": "Axel Tillement",
+            "company": "Cube Creative",
+            "description": "一种简化的三维资产管理方法。",
+            "category": "animation3d",
+            "categoryLabel": "3D",
+            "file": "axel.jpg"
+          },
+          {
+            "time": "17:00",
+            "title": "让制作管理服务于创意",
+            "speaker": "Cléa Gonnay",
+            "company": "Miyu",
+            "description": "Miyu 如何在创作自由与制作效率之间取得平衡。",
+            "category": "animation2d",
+            "categoryLabel": "2D",
+            "file": "clea.jpg"
+          },
+          {
+            "time": "17:45",
+            "title": "与 Kitsu 一同成长",
+            "speaker": "Céline Durieux",
+            "company": "Fost",
+            "description": "Fost 如何借助 Kitsu 发展工作室，以及他们如何推动 Kitsu 改进。",
+            "category": "animation2d",
+            "categoryLabel": "2D",
+            "file": "celine.png"
+          },
+          {
+            "time": "17:45",
+            "title": "电视剧集的全开源流程管线",
+            "speaker": "Félix David",
+            "company": "Normaal",
+            "description": "搭建全开源流程管线，最大化生产效率。",
+            "category": "animation2d",
+            "categoryLabel": "2D",
+            "file": "felix.jpg"
+          },
+          {
+            "time": "17:45",
+            "title": "Blender 与 Kitsu 结合使用",
+            "speaker": "Mario Hawat",
+            "company": "Autour De Minuit",
+            "description": "如何结合 Blender 与 Kitsu 处理多种动画风格。",
+            "category": "animation3d",
+            "categoryLabel": "3D",
+            "file": "mario.png"
+          },
+          {
+            "time": "17:45",
+            "title": "自动化并简化混合流程管线",
+            "speaker": "Guilhem Compain",
+            "company": "Wizz",
+            "description": "如何让二维与三维轻松融合。",
+            "category": "animation2d",
+            "categoryLabel": "2D",
+            "file": "guilhem.png"
+          },
+          {
+            "time": "17:45",
+            "title": "艺术家手中的 AI",
+            "speaker": "Arthur Aloyan",
+            "company": "Mastodon Production",
+            "description": "AI 可以在哪些环节辅助制作流程，而哪些环节必须以人的手艺为核心",
+            "category": "ai",
+            "categoryLabel": "AI",
+            "file": "artur.png"
+          },
+          {
+            "time": "17:45",
+            "title": "将三维的长处应用于二维",
+            "speaker": "Tristan Languebien",
+            "company": "Big Company",
+            "description": "运用三维技术从零搭建二维流程管线",
+            "category": "2d",
+            "categoryLabel": "2D",
+            "file": "tristan.png"
+          },
+          {
+            "time": "17:45",
+            "title": "Astérix，云端之上",
+            "speaker": "Anne-Laure Armand / Laurent Dijoux / Dominique Coco",
+            "company": "Ranch Computing & TAT Production",
+            "description": "TAT Production 为 Astérix 电视剧集搭建的云渲染农场",
+            "category": "vfx",
+            "categoryLabel": "VFX",
+            "file": "anne-laure.jpg"
+          },
+          {
+            "time": "18:00",
+            "title": "为什么是 Kitsu",
+            "speaker": "Frank Rousseau",
+            "company": "CGWire CEO",
+            "description": "Kitsu 的起源、成果与愿景。",
+            "category": "kitsu",
+            "categoryLabel": "Kitsu",
+            "file": "frank.jpg"
+          },
+          {
+            "time": "18:00",
+            "title": "Kitsu 的未来",
+            "speaker": "Gwénaëlle Dupré",
+            "company": "CGWire CPO",
+            "description": "未来一年的路线图。",
+            "category": "kitsu",
+            "categoryLabel": "Kitsu",
+            "file": "gwen.png"
+          }
+        ]
+      },
+      "schedule": {
+        "title": "演讲日程",
+        "description": "根据详细的演讲日程安排您的一天",
+        "time": "时间",
+        "room": "会场",
+        "schedule": [
+          {
+            "time": "09:00",
+            "type": "break",
+            "label": "早餐",
+            "room1": [],
+            "room2": []
+          },
+          {
+            "time": "09:30",
+            "room1": [
+              {
+                "company": "CGWire",
+                "speaker": "Frank Rousseau",
+                "title": "为什么是 Kitsu"
+              }
+            ],
+            "room2": []
+          },
+          {
+            "time": "10:00",
+            "room1": [
+              {
+                "company": "Autour De Minuit",
+                "speaker": "Mario Hawat",
+                "title": "Blender 与 Kitsu 结合使用"
+              }
+            ],
+            "room2": [
+              {
+                "company": "Wizz",
+                "speaker": "Guilhem Compain",
+                "title": "自动化并简化混合流程管线"
+              }
+            ]
+          },
+          {
+            "time": "10:45",
+            "room1": [
+              {
+                "company": "Les Fées Spéciales",
+                "speaker": "Flavio Perez",
+                "title": "应对二维/三维制作流程"
+              }
+            ],
+            "room2": [
+              {
+                "company": "Cube Creative",
+                "speaker": "Axel Tillement",
+                "title": "重新构想三维资产管理"
+              }
+            ]
+          },
+          {
+            "time": "11:30",
+            "room1": [
+              {
+                "company": "Magic Studio",
+                "speaker": "Arthur Aloyan",
+                "title": "艺术家手中的 AI"
+              }
+            ],
+            "room2": [
+              {
+                "company": "Remembers",
+                "speaker": "Audrey Tondre",
+                "title": "制作首部长片并获得安纳西水晶奖"
+              }
+            ]
+          },
+          {
+            "time": "12:15",
+            "room1": [
+              {
+                "company": "Ranch Computing & TAT Production",
+                "speaker": "Anne-Laure Armand / Laurent Dijoux / Dominique Coco",
+                "title": "Astérix，云端之上"
+              }
+            ],
+            "room2": []
+          },
+          {
+            "time": "12:40",
+            "room1": [
+              {
+                "company": "Lenovo",
+                "speaker": "Mesa Takaoka",
+                "title": "Lenovo 工作站与 AI"
+              }
+            ],
+            "room2": []
+          },
+          {
+            "time": "13:00",
+            "type": "break",
+            "label": "午餐休息",
+            "room1": [],
+            "room2": []
+          },
+          {
+            "time": "14:00",
+            "room1": [
+              {
+                "company": "CGWire",
+                "speaker": "Gwénaëlle Dupré",
+                "title": "Kitsu 的未来"
+              }
+            ],
+            "room2": []
+          },
+          {
+            "time": "14:30",
+            "room1": [
+              {
+                "company": "Ryff",
+                "speaker": "Pete Draper",
+                "title": "轻松管理数百个项目"
+              }
+            ],
+            "room2": [
+              {
+                "company": "Miyu",
+                "speaker": "Cléa Gonnay",
+                "title": "让制作管理服务于创意"
+              }
+            ]
+          },
+          {
+            "time": "15:15",
+            "room1": [
+              {
+                "company": "Tetsuo",
+                "speaker": "Chris Unterberg",
+                "title": "快速手绘总能胜出"
+              }
+            ],
+            "room2": [
+              {
+                "company": "Fost",
+                "speaker": "Céline Durieux",
+                "title": "与 Kitsu 一同成长"
+              }
+            ]
+          },
+          {
+            "time": "16:00",
+            "room1": [
+              {
+                "company": "Normaal",
+                "speaker": "Félix David",
+                "title": "电视剧集的全开源流程管线"
+              }
+            ],
+            "room2": [
+              {
+                "company": "Big Company",
+                "speaker": "Tristan Languebien",
+                "title": "将三维的长处应用于二维"
+              }
+            ]
+          },
+          {
+            "time": "16:45",
+            "room1": [
+              {
+                "company": "CGWire",
+                "speaker": "Frank Rousseau",
+                "title": "闭幕与致谢"
+              }
+            ],
+            "room2": []
+          },
+          {
+            "time": "17:00",
+            "type": "break",
+            "label": "闭幕酒会 🥳",
+            "room1": [],
+            "room2": []
+          }
+        ]
+      },
+      "registration": {
+        "title": "预留您的席位",
+        "description": "与我们共度难忘的一天：学习、交流，探索制作协作的未来。",
+        "benefits": {
+          "access": "可参加全部 12 场演讲",
+          "lunch": "早餐、午餐和闭幕酒会",
+          "swag": "Kitsu Summit 限定周边",
+          "networking": "与业内同行交流的机会"
+        },
+        "price": {
+          "label": "早鸟价"
+        },
+        "food": {
+          "title": "餐饮",
+          "note": "餐饮由 Marie Julien Cuisine 提供，包括精选美食，并提供素食选项。"
+        }
+      },
+      "access": {
+        "title": "如何前往会场",
+        "description": "会场位于巴黎市中心，靠近巴黎东站和巴黎北站，乘坐公共交通十分便利。",
+        "recommendedHotels": "推荐酒店",
+        "night": "晚"
+      },
+      "cta": {
+        "title": "准备好改变您的制作方式了吗？",
+        "description": "不要错过这次向业内专家学习、与同行交流的难得机会。"
+      }
+    },
+    "pricing": {
+      "title": "适合各种规模工作室的 Kitsu Cloud 方案",
+      "slug": "pricing",
+      "billed": {
+        "annualy": "按年计费",
+        "toggle": "按年计费，节省 20%"
+      },
+      "button": {
+        "contactcta": "联系我们",
+        "cta": "免费试用"
+      },
+      "calculator": {
+        "subtitle": "计算您的订阅费用",
+        "title": "价格计算器",
+        "discount": "折扣",
+        "peruser": "每用户价格",
+        "permonth": "每月价格",
+        "total": "总费用",
+        "users": "名用户 | 名用户",
+        "months": "个月 | 个月"
+      },
+      "cloud": {
+        "explanation": "我们提供云端部署，包含用户支持、培训、附加功能、插件部署以及外包方同步。"
+      },
+      "contact": {
+        "explanation": "我们可以根据您的具体需求调整方案，并提供专业服务",
+        "introduction": "需要报价吗？"
+      },
+      "discount": {
+        "details": "所有方案均提供两周试用"
+      },
+      "explanation": {
+        "one": "Kitsu 托管价格方案"
+      },
+      "faq": {
+        "answer1": "按月付款仅支持信用卡。按年订阅可使用信用卡、银行转账或 SEPA 付款。",
+        "answer10": "按月订阅可在账户页面取消。按年订阅请联系我们的团队，我们会在计费系统中为您办理取消。",
+        "answer11": "可以，我们可以提供适合您制作项目的定制方案。",
+        "answer2": "订阅包含全部 API 功能：REST 接口、事件流和全文搜索。",
+        "answer3": "免费试用包含所有功能，用户数不限。但 Kitsu 将运行在低配置硬件上。如需在更高配置的硬件上试用，请联系我们的团队。",
+        "answer4": "它对应您的 Kitsu 部署，运行在独立域名上（yourstudio.cg-wire.com）。您将在其中拥有单独的账户，团队也将使用这个部署。",
+        "answer5": "可以，这就是我们所说的本地部署托管。我们会像管理云端一样，在您的服务器上管理 Kitsu。",
+        "answer6": "我们设定的磁盘上限确保您不会感到受限。如果您的预览文件量非常大，请联系我们估算额外费用。粗略参考：一部 50 集、每集 11 分钟的电视剧集大约需要 200GB。",
+        "answer7": "您可以随时更改。剩余周期按比例计费。如果降级订阅，我们会开具一张贷记单，用于今后续费抵扣。",
+        "answer8": "按月订阅可直接在账户页面更改。按年订阅需联系我们的销售团队，我们会在计费系统中为您办理变更。",
+        "answer9": "按年订阅即预付 12 个月费用。作为对长期合作的回馈，您可享受比按月价格低 20% 的折扣。",
+        "question1": "支持哪些付款方式？",
+        "question10": "如何取消订阅？",
+        "question11": "我的制作周期为 X 个月，可以提供相应的订阅吗？",
+        "question2": "订阅是否包含 API 访问？",
+        "question3": "免费试用包含哪些内容？",
+        "question4": "什么是 Kitsu 实例？",
+        "question5": "可以在自己的服务器上运行 Kitsu 吗？",
+        "question6": "提供的磁盘空间够用吗？",
+        "question7": "订阅开始后还能更改吗？",
+        "question8": "如何更改订阅？",
+        "question9": "什么是按年订阅？",
+        "subtitle": "更多信息",
+        "title": "常见问题"
+      },
+      "features": {
+        "common": {
+          "searchengine": "搜索引擎",
+          "playlistbuilder": "播放列表构建",
+          "four": "高安全性",
+          "one": "上手引导",
+          "three": "高可用性",
+          "two": "高级支持"
+        },
+        "enterprise": {
+          "seven": "SOC 1 & 2 安全认证",
+          "six": "专属数据库"
+        },
+        "large": {
+          "five": "软件集成",
+          "four": "12 小时内响应",
+          "one": "1 - 200 名用户",
+          "six": "高强度使用支持",
+          "three": "10TB 存储",
+          "two": "钻石级支持"
+        },
+        "singlecore": "单核虚拟机",
+        "mutualize": "共享托管",
+        "community": "社区支持",
+        "users": "名用户",
+        "user": "名用户",
+        "gbstorage": "GB 存储",
+        "tbstorage": "TB 存储",
+        "medium": {
+          "five": "高频使用支持",
+          "four": "24 小时内响应",
+          "one": "1 - 80 名用户",
+          "three": "3TB 存储",
+          "two": "优先修复问题"
+        },
+        "partner": {
+          "onpremise": "本地部署安装",
+          "eight": "本地视频计算集群",
+          "five": "AD/LDAP 集成",
+          "four": "多实例",
+          "one": "包含工作室方案全部内容",
+          "unlimited": "用户数不限",
+          "seven": "本地对象存储",
+          "six": "预发布环境",
+          "three": "多地区",
+          "two": "本地部署",
+          "encryption": "媒体加密",
+          "gpu": "GPU 视频处理",
+          "contract": "定制合同"
+        },
+        "small": {
+          "five": "1 台双核虚拟机",
+          "four": "48 小时内响应",
+          "three": "1TB 存储",
+          "two": "项目数不限"
+        },
+        "agency": {
+          "one": "1 - 30 名用户"
+        },
+        "successpack": {
+          "five": "流程管线协助",
+          "four": "培训",
+          "one": "工作流程审查",
+          "six": "软件集成",
+          "three": "数据迁移",
+          "two": "配置"
+        },
+        "team": {
+          "storage": "500GB 存储",
+          "support": "基础支持",
+          "supporttime": "72 小时内响应",
+          "users": "1 - 10 名用户"
+        },
+        "tiny": {
+          "five": "1 台单核虚拟机",
+          "support": "基本支持"
+        },
+        "tinyplus": {
+          "one": "1 - 80 名用户",
+          "three": "1TB 存储",
+          "two": "项目数不限"
+        },
+        "training": "培训课程"
+      },
+      "firsteps": {
+        "cta1": "预约会议或演示",
+        "cta2": "加入我们的 Discord 社区",
+        "cta3": "注册试用",
+        "question1": "与我们的团队成员预约会议。我们将一起探讨 Kitsu 如何改进您的工作流程、助力您的业务。",
+        "question2": "然后加入我们的 Discord 社区，与其他用户交流流程管线和工作流程。",
+        "question3": "注册即可免费使用 Kitsu Cloud 两周。包含全部功能，让您充分测试它的能力。",
+        "subttile": "开始使用 Kitsu",
+        "ttile": "第一步"
+      },
+      "install": {
+        "cta": "安装"
+      },
+      "metadata": "了解我们如何帮助您迁移到 Kitsu，并查看我们的托管方案（云端或本地部署）。",
+      "monthly": "按月",
+      "opensource": {
+        "details": "Kitsu 免费且开源，您的团队可以在自己的基础设施上自由使用和修改。",
+        "install": "安装说明",
+        "title": "免费开源"
+      },
+      "price": {
+        "free": "免费"
+      },
+      "ranch": {
+        "title": "渲染农场优惠",
+        "explanation": "订阅附赠合作伙伴 Ranch Computing 的免费额度！详情请联系我们。"
+      },
+      "school": {
+        "details": "我们为艺术院校提供每年 3999€ 的统一价格（最多 100 名学生）。",
+        "title": "院校价格"
+      },
+      "tagline": "适合您工作室的方案",
+      "sucesspack": {
+        "explanation": "我们的团队将帮助您规划并实施适合工作室的 Kitsu 定制部署。",
+        "subtitle": "在我们的帮助下顺利落地",
+        "title": "成功套餐"
+      },
+      "support": {
+        "license": {
+          "ad": "兼容 Active Directory",
+          "details": "我们可以在您的服务器上安装 Kitsu，负责部署、升级、备份和监控。您将获得与云端版本相同水平的支持。",
+          "directory": "用户目录",
+          "domain": "要求：域名",
+          "ldap": "从 LDAP 目录同步用户和密码",
+          "migation": {
+            "onpremise": "从本地 Kitsu 实例迁移制作项目"
+          },
+          "migration": {
+            "cloud": "从云端 Kitsu 实例迁移制作项目"
+          },
+          "ports": "要求：开放标准端口（80/443）",
+          "setup": "部署费用",
+          "ssh": "要求：SSH 访问",
+          "subtitle": "在您服务器上的完整方案",
+          "title": "本地部署附加项",
+          "ubuntu": "要求：Ubuntu 20.04"
+        },
+        "onpremise": {
+          "title": "附加服务"
+        }
+      },
+      "kitsu": {
+        "subtitle": "连接您的团队与工具",
+        "title": "适合各种规模工作室的 Kitsu Cloud 方案"
+      },
+      "usecase": {
+        "agency": "适用于短片、广告和轻量级制作",
+        "production": "适用于电视剧集、长片和游戏",
+        "studio": "适用于同时运行多个制作项目的工作室",
+        "partner": "适用于大型企业或需符合 TPN 标准的公司"
+      },
+      "value": {
+        "month": " / 月",
+        "user": "/ user"
+      },
+      "yearly": "按年",
+      "title_plans": {
+        "agency": "代理机构",
+        "big": "大型",
+        "bronze": "青铜",
+        "enterprise": "企业",
+        "freelancer": "自由职业者",
+        "gold": "黄金",
+        "production": "制作",
+        "quote": "按需报价",
+        "silver": "白银",
+        "studio": "工作室",
+        "team": "团队",
+        "tinyplus": "Tiny+"
+      },
+      "heading": "价格"
+    },
+    "software-integrations": {
+      "title": "集成",
+      "slug": "software-integrations",
+      "header": {
+        "tagline": "软件集成",
+        "subtitle": "连接您的所有工具",
+        "explanation": "您的数据贯穿整条流程管线。因此我们提供各类集成，让工具之间顺畅沟通：艺术家可以直接从所用软件中发布，团队可以向聊天应用推送通知，我们还提供 API 客户端，供您扩展工作流程。"
+      },
+      "integrations": {
+        "groups": [
+          {
+            "subtitle": "快速发送预览",
+            "title": "从您常用的数字内容创作软件中发布",
+            "rows": [
+              [
+                {
+                  "alt": "OpenRV 标志",
+                  "href": "https://github.com/cgwire/openrv",
+                  "image": "/images/integrations/openrv.png"
+                },
+                {
+                  "alt": "Blender 标志",
+                  "image": "/images/integrations/logo-blender.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "TVPaint 标志",
+                  "image": "/images/integrations/logo-tvpaint.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "Krita 标志",
+                  "image": "/images/integrations/logo-krita.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "Photoshop 标志",
+                  "image": "/images/integrations/logo-photoshop.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "After Effects 标志",
+                  "image": "/images/integrations/logo-after-effects.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "Unreal Engine",
+                  "image": "/images/integrations/logo-unreal-engine.png",
+                  "comingSoon": true
+                },
+                {
+                  "alt": "Harmony 标志",
+                  "image": "/images/integrations/logo-harmony.png",
+                  "comingSoon": true
+                }
+              ],
+              [
+                {
+                  "alt": "Blender 标志",
+                  "href": "https://github.com/Chantology/kitsu-blender-plugin",
+                  "image": "/images/integrations/logo-blender.png",
+                  "community": true,
+                  "authors": [
+                    {
+                      "username": "Chantology"
+                    }
+                  ]
+                },
+                {
+                  "alt": "Maya 标志",
+                  "href": "https://github.com/Chantology/kitsu-maya-plugin",
+                  "image": "/images/integrations/maya.png",
+                  "community": true,
+                  "authors": [
+                    {
+                      "username": "Chantology"
+                    }
+                  ]
+                },
+                {
+                  "alt": "Houdini 标志",
+                  "href": "https://github.com/Chantology/kitsu-houdini-plugin",
+                  "image": "/images/integrations/houdini.png",
+                  "community": true,
+                  "authors": [
+                    {
+                      "username": "Chantology"
+                    }
+                  ]
+                },
+                {
+                  "alt": "Prism 标志",
+                  "href": "https://github.com/EmberLightVFX/Kitsu-for-Prism",
+                  "image": "/images/integrations/logo-prism.png",
+                  "community": true,
+                  "authors": [
+                    {
+                      "username": "EmberLightVFX"
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          {
+            "subtitle": "让团队随时掌握最新动态",
+            "title": "向聊天应用推送通知",
+            "rows": [
+              [
+                {
+                  "alt": "Slack 标志",
+                  "href": "https://kitsu.cg-wire.com/slack/",
+                  "image": "/images/integrations/logo-slack.png"
+                },
+                {
+                  "alt": "Mattermost 标志",
+                  "href": "https://kitsu.cg-wire.com/mattermost/",
+                  "image": "/images/integrations/logo-mattermost.png"
+                },
+                {
+                  "alt": "Discord 标志",
+                  "href": "https://kitsu.cg-wire.com/discord/",
+                  "image": "/images/integrations/logo-discord.png"
+                }
+              ]
+            ]
+          },
+          {
+            "subtitle": "在您的工具中访问 Kitsu 数据",
+            "title": "将 Kitsu 直接集成到您的代码中",
+            "rows": [
+              [
+                {
+                  "alt": "Python 标志",
+                  "href": "https://gazu.cg-wire.com",
+                  "image": "/images/integrations/logo-python.png"
+                },
+                {
+                  "alt": "Javascript 标志",
+                  "href": "https://github.com/cgwire/kitsu-client-js",
+                  "image": "/images/integrations/logo-javascript.png"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      "communityContribution": "社区贡献",
+      "comingSoon": "即将推出"
+    },
+    "spreadsheets": {
+      "title": "用我们的电子表格搭建工作流程",
+      "slug": "spreadsheets",
+      "tagline": "用我们的电子表格搭建工作流程",
+      "explanationOne": "我们理解您习惯使用电子表格，换用新工具并不容易。即使您还没准备好使用 Kitsu，我们也希望能帮上忙。因此我们为您准备了可直接用于制作的电子表格。您可以把它们作为搭建工作流程的起点，也可以在整个制作过程中一直使用。全部免费，采用 Creative Commons BY-NC-SA 2.0 许可。祝您使用愉快！",
+      "shortPlanningTitle": "制定排期（短片）",
+      "tvshowPlanningTitle": "制定排期（电视剧集）",
+      "breakdownTitle": "管理资产拆分",
+      "retakeTitle": "返修跟踪"
+    },
+    "studios": {
+      "title": "创意工作室与院校",
+      "slug": "studios",
+      "subtitle": "Kitsu 在全球各地使用",
+      "productions": {
+        "title": "使用 Kitsu 制作并发行的作品",
+        "subtitle": "长片、剧集与短片"
+      }
+    }
+  },
+  "features": {
+    "casting-management": {
+      "name": "资产拆分管理",
+      "slug": "casting-management",
+      "image": "casting-management.png",
+      "header": {
+        "subtitle": "清楚掌握哪些镜头可以开始搭建",
+        "tagline": "资产拆分管理",
+        "explanation": "在电子表格和邮件之间四处追查资产拆分信息，会拖慢整个流程管线。Kitsu 为每个镜头提供结构化的资产拆分，让场景搭建人员随时清楚哪些已经就绪、哪些还缺，以及下一步该做什么。",
+        "quote": "normaal-3"
+      },
+      "features": [
+        {
+          "subtitle": "资产拆分列表",
+          "title": "清楚每个镜头包含哪些内容",
+          "content": "创建资产拆分表，按类型列出每个镜头用到的资产。可直接为每个条目添加元数据，让场景搭建人员在打开文件之前就拿到所需的一切。",
+          "image": "kitsu-tables-animated.svg",
+          "imageDark": "kitsu-tables-animated-dark.svg",
+          "colored": true,
+          "gradient": 1
+        },
+        {
+          "title": "资产关联",
+          "subtitle": "自动追踪资产之间的关系",
+          "content": "通过关联资产来定义它们之间的关系：填充场景、把道具挂到角色上，或建立任何符合您工作流程的依赖关系。",
+          "image": "kitsu-asset-links-animated.svg",
+          "imageDark": "kitsu-asset-links-animated-dark.svg",
+          "reverted": true
+        },
+        {
+          "title": "资产拆分导出",
+          "subtitle": "让数据随处可用",
+          "content": "几秒钟内即可将资产拆分数据导出为扁平的 .csv 文件或分栏视图。也可以完全省去手动步骤，直接通过 API 连接您的场景搭建工具。",
+          "image": "kitsu-export-animated.svg",
+          "imageDark": "kitsu-export-animated-dark.svg",
+          "colored": true,
+          "gradient": 2
+        },
+        {
+          "title": "镜头就绪指标",
+          "subtitle": "清楚资产何时可用",
+          "content": "根据资产拆分的完成度，获取每个镜头的就绪统计。在缺口变成瓶颈之前发现它们，放心地把工作交给场景搭建人员。",
+          "image": "kitsu-readiness-animated.svg",
+          "imageDark": "kitsu-readiness-animated-dark.svg",
+          "reverted": true
+        },
+        {
+          "title": "资产库",
+          "subtitle": "优化资产制作",
+          "content": "从共享资产库中调用资产，避免团队重复制作已经存在并通过审核的资产。所有人引用同一个可信数据源。",
+          "image": "kitsu-library-animated.svg",
+          "imageDark": "kitsu-library-animated-dark.svg",
+          "colored": true,
+          "gradient": 3
+        }
+      ],
+      "customerStory": {
+        "studioName": "Autour De Minuit",
+        "storyKey": "adm",
+        "interviewee": "Fiona Cohen, Production Manager",
+        "quote": "我们需要一个能把任务和视觉交付物关联起来的工具，希望给团队一款实用又好用的软件。尤其是导演们，他们需要随时从头到尾查看所有镜头。当然，同时还要让制片经理能轻松跟踪进度。",
+        "imagePath": "adm.jpg",
+        "storyUrl": "https://blog.cg-wire.com/customer-story-autour-de-minuit/"
+      }
+    },
+    "elite-hosting": {
+      "name": "Elite Hosting",
+      "slug": "elite-hosting",
+      "image": "elite-hosting.png",
+      "header": {
+        "tagline": "专业托管",
+        "subtitle": "系统始终在线",
+        "stats": [
+          {
+            "value": "99.99%",
+            "label": "可用性目标"
+          },
+          {
+            "value": "每日",
+            "label": "backups"
+          },
+          {
+            "value": "30 分钟",
+            "label": "平均支持响应时间"
+          }
+        ],
+        "explanation": "我们的托管云为每个工作室提供独立的 Kitsu 实例，托管在欧盟境内的 OVH（或您所在的地区），并由 CGWire 全程运维。安全、可用性、性能和更新都由我们负责，让您的团队专注于制作。需要本地部署或隔离云？请了解我们的定制架构方案。"
+      },
+      "features": [
+        {
+          "key": "security",
+          "subtitle": "企业级安全",
+          "title": "不再为数据泄露和合规问题担忧",
+          "content": "对实例的所有访问都通过加密连接进行，密钥存放在专用的保管库中，系统安装始终保持最新。您清楚地知道是谁在运维您的基础设施：一支有名有姓的小团队，而不是一个匿名部门。可应要求提供安全说明文档。",
+          "image": "kitsu-security-animated.svg",
+          "imageDark": "kitsu-security-animated-dark.svg",
+          "colored": true,
+          "gradient": 1
+        },
+        {
+          "key": "availability",
+          "subtitle": "主动监控",
+          "title": "避免影响交付期限的意外宕机",
+          "content": "自动化监控持续检查每个实例，一旦某项指标出现偏差就会通知团队。大多数问题在影响您的制作流程管线之前就已解决。实例每日备份，完整恢复通常只需几个小时，具体取决于事故的严重程度。",
+          "image": "kitsu-availability-animated.svg",
+          "imageDark": "kitsu-availability-animated-dark.svg",
+          "reverted": true
+        },
+        {
+          "key": "performance",
+          "subtitle": "优化的访问",
+          "title": "享受快速的服务",
+          "content": "您的实例运行在专用资源上，与其他工作室隔离，位于欧盟境内（或您所在地区）的 OVH 数据中心。视频处理在单独的机器上运行，即使播放列表再大也不会拖慢您的工作流程。",
+          "image": "kitsu-performance-animated.svg",
+          "imageDark": "kitsu-performance-animated-dark.svg",
+          "colored": true,
+          "gradient": 2,
+          "shadow": false
+        },
+        {
+          "subtitle": "隔离部署",
+          "title": "获得专属基础设施",
+          "content": "您的 Kitsu 运行在独立的基础设施上。没有共享资源，没有互相干扰的邻居，也不会因为其他工作室的负载而影响到您。从第一天起就拥有稳定的性能和严格的数据隔离。",
+          "image": "kitsu-multiinstance.png",
+          "reverted": true
+        },
+        {
+          "subtitle": "更新不中断",
+          "title": "始终保持最新",
+          "content": "CGWire 团队代您完成每一次更新和安全补丁，涵盖 Kitsu 及整个运行环境。您始终使用最新版本，无需安排维护窗口，也无需把工程师从制作工作中抽调出来。",
+          "image": "kitsu-updates-animated.svg",
+          "colored": true,
+          "gradient": 3
+        }
+      ]
+    },
+    "production-tracker": {
+      "name": "Production Tracker",
+      "slug": "production-tracker",
+      "image": "production-tracker.png",
+      "shadow": true,
+      "header": {
+        "tagline": "制作跟踪",
+        "subtitle": "按时按预算交付",
+        "explanation": "大多数制作问题在变得严重之前就已有迹可循。Kitsu 提供排期、工时记录、产量监控和预算预测工具，帮助您及早发现问题。在每个层面清晰掌握制作情况，带着准确的数据参加每一次与相关方的会议。",
+        "quote": "woodblock"
+      },
+      "features": [
+        {
+          "title": "掌握制作的整体进展",
+          "subtitle": "360° 数据视图",
+          "content": "获取所有项目的准确进度统计，从高层汇总到任务级细节。借助内置导出工具，直接在 Kitsu 中与客户或制片分享报告。",
+          "image": "kitsu-report-animated.svg",
+          "imageDark": "kitsu-report-animated-dark.svg",
+          "colored": true,
+          "gradient": 1
+        },
+        {
+          "title": "规划工作排期",
+          "subtitle": "冲突检测",
+          "content": "设定项目周期和里程碑，查看工作在团队中的分配情况。及早发现超负荷和空档，在它们拖慢制作之前做出调整。",
+          "image": "kitsu-schedule-animated.svg",
+          "imageDark": "kitsu-schedule-animated-dark.svg",
+          "reverted": true
+        },
+        {
+          "title": "在错过截止日期之前发现谁需要帮助",
+          "subtitle": "产量目标",
+          "content": "设定每日或每周的产量目标，让所有人遵循同一个计划。一旦有人开始落后，您能及早发现并提供支持或重新分配工作量，而不是等到为时已晚才发现差距。",
+          "image": "kitsu-quotas-animated.svg",
+          "imageDark": "kitsu-quotas-animated-dark.svg",
+          "colored": true,
+          "gradient": 2
+        },
+        {
+          "title": "了解谁在做什么",
+          "subtitle": "团队排期",
+          "content": "查看部门中分配到您项目的每位艺术家的完整排期。了解谁有空、谁超负荷，以及工作在团队中如何分配。放心地做出人员安排，让制作顺利推进，不出意外。",
+          "image": "kitsu-team-schedule-animated.svg",
+          "imageDark": "kitsu-team-schedule-animated-dark.svg",
+          "reverted": true
+        },
+        {
+          "title": "跟踪工时与成本",
+          "subtitle": "工时表",
+          "content": "艺术家直接在 Kitsu 中记录工时。您可以按艺术家、资产或镜头查看清晰的工时明细，随时了解制作工时的实际去向，并提前预判超支。",
+          "image": "kitsu-timesheets-animated.svg",
+          "imageDark": "kitsu-timesheets-animated-dark.svg",
+          "colored": true,
+          "gradient": 3
+        },
+        {
+          "title": "预判预算超支",
+          "subtitle": "预测",
+          "content": "在制作的任何阶段，将当前支出与预算进行对比。在做决定之前先模拟成本情景，趁还有选择余地时及时调整方向。",
+          "image": "kitsu-budget-animated.svg",
+          "imageDark": "kitsu-budget-animated-dark.svg",
+          "reverted": true
+        }
+      ],
+      "customerStory": {
+        "studioName": "Fost studio",
+        "storyKey": "fost",
+        "interviewee": "Céline Durieux, Head Of Studio",
+        "imagePath": "fost.png",
+        "storyUrl": "https://blog.cg-wire.com/customer-story-fost-studio/",
+        "quote": "说起 Kitsu，大家首先想到的是节省时间，但对我来说更重要的是一切井井有条带来的从容。它让你的大脑腾出更多空间，专注于制作的其他方面。"
+      }
+    },
+    "review-engine": {
+      "name": "Review Engine",
+      "slug": "review-engine",
+      "image": "review-engine.png",
+      "shadow": true,
+      "header": {
+        "subtitle": "更快交付通过审阅的作品",
+        "tagline": "审阅引擎",
+        "explanation": "反馈环节往往是项目停滞的地方。Kitsu 将审阅流程集中在一处，让团队和客户针对每次提交给出精确、有上下文的反馈，不会弄丢版本、决定或历史记录。减少来回沟通，减少遗漏的意见，更快获得批准。",
+        "quote": "tetsuo-1"
+      },
+      "features": [
+        {
+          "title": "连续审阅多个镜头",
+          "subtitle": "播放列表系统",
+          "content": "创建审阅播放列表，在一次连续的会话中浏览所有镜头。无需离开播放器即可添加评论和标注。可直接与客户分享播放列表，或与团队实时一起审阅。",
+          "image": "kitsu-playlists-animated.svg",
+          "colored": true,
+          "gradient": 1
+        },
+        {
+          "subtitle": "预览对比",
+          "title": "发现版本之间的变化",
+          "content": "将任意两个版本并排放置或叠加对比。发现倒退、确认修改、验证修订，无需在不同文件之间来回查找。",
+          "image": "kitsu-compare-animated.svg",
+          "reverted": true
+        },
+        {
+          "title": "进行团队审阅",
+          "subtitle": "在线实时审阅室",
+          "content": "进行同步审阅，让每位参与者在同一时间看到同一帧画面。不再因为大家看的剪辑版本不同而产生相互矛盾的意见。",
+          "image": "kitsu-room-animated.svg",
+          "colored": true,
+          "gradient": 2
+        },
+        {
+          "title": "让客户直接访问，省去来回沟通",
+          "subtitle": "分享链接",
+          "content": "为任意审阅播放列表生成分享链接，发送给客户、总监或外部相关方。所有人审阅同一个场次，反馈、版本和批准记录集中在一处。",
+          "image": "kitsu-playlists-share-animated.svg",
+          "reverted": true
+        },
+        {
+          "title": "给出精确的指示",
+          "subtitle": "逐帧标注",
+          "content": "直接在任意一帧上绘制、高亮和书写。标注固定在对应版本上，整个团队都能看到，信息在传达过程中不会走样。",
+          "image": "kitsu-annotations-animated.svg",
+          "colored": true,
+          "gradient": 3
+        },
+        {
+          "title": "记录所有已交付的内容",
+          "subtitle": "完整版本历史",
+          "content": "每次提交的预览都会被保存并可随时访问。回看任何早期版本，追踪镜头的演变过程，解决分歧，并确认之前的反馈已经落实。",
+          "image": "kitsu-versions-animated.svg",
+          "imageDark": "kitsu-versions-animated-dark.svg",
+          "reverted": true
+        }
+      ],
+      "customerStory": {
+        "studioName": "Makuta VFX (RRR Movie)",
+        "storyKey": "makuta",
+        "interviewee": "Pete Draper, Head of VFX",
+        "imagePath": "makuta.png",
+        "storyUrl": "https://blog.cg-wire.com/customer-story-makuta-vfx-studio/",
+        "quote": "Kitsu 几乎把一切都统一了起来，不仅让艺术家之间的沟通更加清晰，也让制作、管理层和客户之间的沟通更加清晰。"
+      }
+    },
+    "studio-database": {
+      "name": "Studio Database",
+      "slug": "studio-database",
+      "image": "studio-database.png",
+      "header": {
+        "tagline": "工作室数据库",
+        "subtitle": "唯一可信数据源",
+        "stats": [
+          {
+            "value": "80k",
+            "label": "downloads"
+          },
+          {
+            "value": "400",
+            "label": "运行中的实例"
+          },
+          {
+            "value": "10 年",
+            "label": "投入制作使用"
+          }
+        ],
+        "explanation": "制作数据分散在各种工具和共享盘中，会严重影响流程管线的效率。Kitsu 提供集中的 HTTP API，让工作室中的任何工具都能查询每个资产、镜头、任务和分配信息。您的流程管线只需对接一个地方，艺术家则可以专注于创作。",
+        "docsCta": {
+          "label": "阅读 API 文档",
+          "url": "https://dev.kitsu.cloud"
+        }
+      },
+      "features": [
+        {
+          "title": "自动化工作流程",
+          "subtitle": "基于真实数据的流程管线",
+          "content": "当制作数据集中在一处时，下游的一切都可以自动化。在不同工具之间同步数据，直接从 DCC 软件发布预览，并在任何事件发生时触发自定义脚本。过去需要人工协调的工作，现在可以自动运行。",
+          "image": "kitsu-boost-animated.svg",
+          "colored": true,
+          "gradient": 1,
+          "shadow": false
+        },
+        {
+          "subtitle": "HTTP API",
+          "title": "保持各部门同步",
+          "content": "资产、镜头、资产拆分、任务分配、文件位置：每个部门都需要这些数据，而且必须是同一份数据。Kitsu API 为整个工作室提供一个可查询的制作信息来源，可从任何工具、任何机器、任何地点访问。AI 助手也可以通过我们的 MCP 服务器访问同样的数据。",
+          "image": "kitsu-api.png",
+          "reverted": true,
+          "shadow": false
+        },
+        {
+          "subtitle": "Python 客户端 SDK",
+          "title": "借助简洁的 API 节省开发时间",
+          "content": "Kitsu 的 Python 客户端 gazu 提供直观的函数来获取制作数据，无需每次重写请求逻辑。需要时可使用底层客户端处理复杂查询，内置缓存则保证响应速度。直接从 PyPI 安装即可开始使用。",
+          "image": "kitsu-python-animated.svg",
+          "colored": true,
+          "gradient": 2
+        },
+        {
+          "subtitle": "事件驱动脚本",
+          "title": "让流程管线自动响应",
+          "content": "定义状态变更、预览发布或任务分配时要执行的操作。您的脚本会自动运行。过去需要有人发现并处理的重复性流程步骤，如今在事件触发的那一刻就已完成。",
+          "image": "kitsu-events-animated.svg",
+          "imageDark": "kitsu-events-animated-dark.svg",
+          "reverted": true
+        },
+        {
+          "subtitle": "聊天工具集成",
+          "title": "分享制作动态",
+          "content": "将 Kitsu 连接到 Slack 或 Discord，把任务更新和制作提醒推送到团队日常沟通的地方。关键信息第一时间送达相关人员，无需任何人主动去查找。",
+          "image": "kitsu-slack-animated.svg",
+          "colored": true,
+          "gradient": 3
+        }
+      ]
+    },
+    "tailor-made-architecture": {
+      "name": "Tailor-Made Architecture",
+      "slug": "tailor-made-architecture",
+      "image": "tailor-made-architecture.png",
+      "header": {
+        "tagline": "定制架构",
+        "subtitle": "企业级基础设施，无需妥协",
+        "stats": [
+          {
+            "value": "200 VMs - 70 TB",
+            "label": "operated"
+          },
+          {
+            "value": "500 位用户",
+            "label": "最大规模实例"
+          },
+          {
+            "value": "99.99%",
+            "label": "可用性目标"
+          }
+        ],
+        "explanation": "大型工作室有严格的要求：数据主权、网络性能、严格的访问控制以及制作隔离。CGWire 直接在您的硬件或隔离云上部署和管理 Kitsu，为您提供安全、可用性、监控和频繁更新，同时由您保留控制权。"
+      },
+      "features": [
+        {
+          "key": "onpremise",
+          "subtitle": "本地部署",
+          "title": "数据留在您的服务器上，而不是我们的",
+          "content": "对数据驻留有严格要求或流程管线对延迟敏感的工作室，无法依赖外部云基础设施。我们直接在您的硬件上部署 Kitsu，并按照与我们云服务相同的标准进行管理。包含 Active Directory 和 SSO 集成。",
+          "image": "kitsu-onpremise.png",
+          "colored": true,
+          "gradient": 1,
+          "shadow": false
+        },
+        {
+          "key": "multiinstance",
+          "subtitle": "多实例部署",
+          "title": "让各个制作项目独立运行",
+          "content": "在单个实例上运行多个制作项目存在实际风险：为一个项目修改流程管线可能会影响另一个项目，数据隔离也难以保证。为每个制作项目部署独立的 Kitsu 实例，每个项目都运行在自己的环境中。",
+          "image": "kitsu-multiinstance.png",
+          "reverted": true,
+          "shadow": false
+        },
+        {
+          "key": "extra",
+          "subtitle": "完整基础设施栈",
+          "title": "由一个合作伙伴管理您的全部部署",
+          "content": "对象存储、视频计算、监控、目录服务……企业级部署涉及众多组件。CGWire 在您的私有基础设施上配置完整的技术栈，您的团队无需操心。所有组件都配置为协同工作，并由我们负责持续运维。",
+          "image": "kitsu-extra.png",
+          "colored": true,
+          "gradient": 2,
+          "shadow": false
+        },
+        {
+          "subtitle": "本地视频集群",
+          "title": "让预览生成规模化",
+          "content": "当团队审阅大型场次或处理大型播放列表时，等待共享云资源会拖慢所有人。部署在您自有硬件上的专用集群可按需全速处理视频计算，无需与外部争抢算力。",
+          "image": "kitsu-video.png",
+          "reverted": true
+        },
+        {
+          "subtitle": "本地对象存储",
+          "title": "享受弹性存储",
+          "content": "将制作资产和预览存放在第三方云中，意味着要接受对方的访问策略、保留规则和故障模式。在您的基础设施上配置本地对象存储，数据归您的工作室所有，访问权限由您定义。完全掌控，不受外部依赖。",
+          "image": "kitsu-onpremise.png",
+          "colored": true,
+          "gradient": 3
+        }
+      ]
+    },
+    "team-collaboration": {
+      "name": "团队协作",
+      "slug": "team-collaboration",
+      "image": "team-collaboration.png",
+      "shadow": true,
+      "header": {
+        "tagline": "团队协作",
+        "subtitle": "让所有人保持同步",
+        "explanation": "艺术家、总监和导演之间的沟通不畅，是返工和延误交付的常见原因。Kitsu 将任务、预览和反馈集中在同一个工作流程中，让每位相关人员都了解进展。无论是单一地点的工作室还是分布式团队，所有人都基于同一个可信数据源工作。",
+        "quote": "remembers-6"
+      },
+      "features": [
+        {
+          "key": "tasks",
+          "subtitle": "任务、评论和预览",
+          "title": "让信息顺畅流转",
+          "content": "为艺术家分配任务，让他们在准备好审阅时直接在 Kitsu 中发布作品。制片、总监和导演在同一平台上迭代，每条评论和每个版本都在上下文中留有记录。实时通知让任何人都不必再等待本该早已拿到的信息。",
+          "image": "kitsu-tasks-animated.svg",
+          "imageDark": "kitsu-tasks-animated-dark.svg",
+          "colored": true,
+          "gradient": 1
+        },
+        {
+          "key": "todos",
+          "subtitle": "待办列表",
+          "title": "设定艺术家的优先级",
+          "content": "每位艺术家都能清楚看到分配给自己的任务、处理顺序以及所处阶段。他们可以自行更新进度，无需追着总监要指示。减少来回沟通，就能把更多时间花在真正重要的工作上。",
+          "image": "kitsu-todos-animated.svg",
+          "imageDark": "kitsu-todos-animated-dark.svg",
+          "reverted": true
+        },
+        {
+          "key": "supervision",
+          "subtitle": "每日督导任务",
+          "title": "让总监一目了然",
+          "content": "总监可以通过“每日督导任务”页面即时查看整个部门的制作情况。这样就能轻松监控进度、推动工作，无需手动向艺术家收集进展。",
+          "image": "kitsu-supervision-animated.svg",
+          "imageDark": "kitsu-supervision-animated-dark.svg",
+          "colored": true,
+          "gradient": 2
+        },
+        {
+          "key": "news",
+          "subtitle": "动态",
+          "title": "及早发现问题",
+          "content": "动态页面实时呈现整个制作中的每条评论、每次状态变更和每个新预览。总监和制片能在问题扩大之前及早发现。不会因为有人漏看了一条消息而让事情被遗漏。",
+          "image": "kitsu-news-animated.svg",
+          "imageDark": "kitsu-news-animated-dark.svg",
+          "reverted": true
+        },
+        {
+          "subtitle": "Slack 和 Discord 通知",
+          "title": "让重要动态脱颖而出",
+          "content": "将 Kitsu 的动态推送到团队已经在关注的频道。评论、状态变更和新预览会直接出现在 Slack 或 Discord 中，相关人员无需另外查看其他平台就能及时响应。",
+          "image": "kitsu-slack-animated.svg",
+          "colored": true,
+          "gradient": 3
+        }
+      ],
+      "customerStory": {
+        "studioName": "Miyu studio",
+        "storyKey": "miyu",
+        "interviewee": "Carole Faure, Production Manager",
+        "imagePath": "miyu.png",
+        "storyUrl": "https://blog.cg-wire.com/customer-story-miyu-studio/",
+        "quote": "只需几天就能掌握运行一个制作项目所需的全部功能。工作室里的每个人都能很快上手，尤其是非常喜欢 Kitsu 的艺术家们。我们之前用过的工具从未带来过这样的热情。"
+      }
+    },
+    "top-notch-support": {
+      "name": "Top Notch Support",
+      "slug": "top-notch-support",
+      "image": "top-notch-support.png",
+      "shadow": true,
+      "header": {
+        "tagline": "一流支持",
+        "subtitle": "让制作持续推进的支持服务",
+        "stats": [
+          {
+            "value": "30 分钟",
+            "label": "平均响应时间"
+          },
+          {
+            "value": "800",
+            "label": "每年对话数"
+          },
+          {
+            "value": "2,100",
+            "label": "Discord 成员"
+          }
+        ],
+        "docsCta": {
+          "label": "阅读文档",
+          "url": "https://kitsu.cg-wire.com"
+        },
+        "explanation": "当制作受阻时，每一个小时都很关键。通过应用内聊天，平均 30 分钟即可获得答复，回答您的是一支由前制片经理组成的团队，他们亲身了解您的工作流程。每次对话都会被保存和跟踪，任何问题都不会被遗漏。"
+      },
+      "isVideo": true,
+      "features": [
+        {
+          "key": "fast",
+          "title": "不再苦等数天才得到回复",
+          "subtitle": "快速响应",
+          "content": "我们的平均响应时间为 30 分钟。无论您是想找到某个菜单，还是想重新梳理一个工作流程，都能快速得到清晰的答复，让团队继续前进。",
+          "image": "kitsu-fast-animated.svg",
+          "imageDark": "kitsu-fast-animated-dark.svg",
+          "colored": true,
+          "gradient": 1
+        },
+        {
+          "key": "chat",
+          "title": "通过适合您的渠道联系我们",
+          "subtitle": "随时获得支持",
+          "content": "您可以直接在 Kitsu 中、在 Discord 上或通过 Zoom 获得支持。无论遇到什么问题，我们都能通过最适合您情况的渠道提供帮助。",
+          "image": "kitsu-chat-animated.svg",
+          "imageDark": "kitsu-chat-animated-dark.svg",
+          "reverted": true
+        },
+        {
+          "key": "experts",
+          "subtitle": "专家协助",
+          "title": "与做过您这份工作的人交流",
+          "content": "我们的支持团队由管理过真实流程管线的资深制作人员组成。他们理解您承受的压力，懂您的行业语言，并帮助您充分发挥 Kitsu 的价值。",
+          "image": "kitsu-experts-animated.svg",
+          "imageDark": "kitsu-experts-animated-dark.svg",
+          "colored": true,
+          "gradient": 2
+        },
+        {
+          "title": "跟踪您的请求",
+          "subtitle": "问题不会被遗忘",
+          "content": "每次支持对话都会被保存，并可通过集成的工单系统升级处理。从首次联系到问题解决，您始终清楚处理进展。",
+          "image": "kitsu-issues-animated.svg",
+          "reverted": true
+        },
+        {
+          "title": "与我们一起塑造产品",
+          "subtitle": "参与路线图",
+          "content": "当 Kitsu 无法满足某项特定需求时，我们不只是登记一张工单，而是与您一起明确需求并开发该功能。您的制作需求直接决定我们接下来开发什么。",
+          "image": "kitsu-roadmap-animated.svg",
+          "imageDark": "kitsu-roadmap-animated-dark.svg",
+          "colored": true,
+          "gradient": 3
+        }
+      ]
+    }
+  },
+  "alternatives": {
+    "ftrack": {
+      "tool": "Ftrack",
+      "slug": "ftrack",
+      "image": "vsftrack.png",
+      "shadow": true,
+      "title": "Ftrack 的开源替代方案",
+      "subtitle": "面向动画和视效工作室、开箱即用的制作跟踪工具",
+      "description": "Ftrack 的开源替代方案：面向动画和视效工作室的制作跟踪工具，开箱即用。",
+      "sections": [
+        {
+          "title": "Kitsu 适合谁",
+          "content": [
+            "Kitsu 被 10 到 500 位用户规模的动画和视效工作室使用，涵盖电视剧集、长片、短片和游戏项目。这些制作项目常由分布式团队完成，或由多家工作室合作完成同一部作品。",
+            "Ftrack 同样面向动画和视效工作室，在运行定制化流程管线的中大型工作室中占有更大份额。两款工具在制作跟踪这一核心任务上有所重叠，但实现路径各有侧重。"
+          ]
+        },
+        {
+          "title": "Kitsu 涵盖哪些功能",
+          "content": [
+            "制作跟踪工具需要满足一系列众所周知的需求：场次、镜头、资产、任务、状态、排期、工时记录、审阅、资产拆分、权限、有文档的 API 以及 DCC 软件集成。Kitsu 覆盖了这些范围，与 Ftrack 一样。区别在于这些功能如何呈现，以及工作室如何与它们交互。",
+            "Ftrack 在 DCC 软件集成方面走得更远，这体现在 Ftrack Connect 上。Kitsu 的集成方案更精简，依托开源生态：像 Prism 这样的专用工具与 Kitsu 集成，负责深度的 DCC 流程管线工作，而 Kitsu 则专注于跟踪和审阅流程。"
+          ]
+        },
+        {
+          "title": "配置理念",
+          "content": [
+            "Ftrack 的可配置性很高：实体、工作流程、字段和界面都可以根据每个工作室的流程管线进行定制。这种深度适合拥有专职流程管线工程师、能够设计并维护定制配置的团队。",
+            "Kitsu 选择了相反的方向。当整个工作室对工作有统一的理解，而不是每个团队按自己的偏好改造工具时，制作跟踪工具才最有价值。标准化本身就是功能：工作流程模型（场次、镜头、资产、任务、状态）是固定的，每个角色看到的界面相同，标准配置开箱即用。艺术家、总监、制作人员和 IT 人员从第一天起就使用同一个界面。",
+            "不同制作项目之间的差异在项目层面处理：任务类型、状态、资产类别、自定义元数据、排期。无需重建界面，工作室和工作之间也不需要顾问介入。",
+            "上手过程也体现了这种差异。使用 Kitsu，新艺术家一天之内就能投入工作。使用 Ftrack，通常要先经历定制阶段，然后才能进入高效工作阶段。"
+          ]
+        },
+        {
+          "title": "由用户共同塑造的支持服务和路线图",
+          "content": [
+            "支持服务由常驻巴黎的行业专业人士（曾从事流程管线和制作工作）负责。问题和 Bug 在数小时内得到答复，而不是数天。",
+            "路线图公开在 Canny 看板上，工作室可以投票决定我们接下来开发什么。当前的优先事项（权限系统、软件集成）就来自那里。决策过程公开透明，在发布前可以公开讨论。",
+            "此外还有一个活跃的 Discord 社区，CGWire 团队每天都会参与。团队也通过这个渠道发布故障通知、版本说明，并讨论即将开展的工作。",
+            "Ftrack 的支持通过厂商的渠道提供。路线图和产品决策在公司内部制定。"
+          ]
+        },
+        {
+          "title": "开源与透明",
+          "content": [
+            "Kitsu 是开源软件（AGPL 许可，代码仓库位于 github.com/cgwire/kitsu）。任何人都可以阅读、审计、派生和部署代码。更新日志和路线图都是公开的，工作室可以看到即将推出的功能、正在开发的内容以及正在讨论的决策。",
+            "对于希望长期了解所依赖工具走向的团队来说，这一点很重要：没有突然的转型，没有突然的涨价，也没有闭门做出的产品决策。",
+            "CGWire 是一家独立公司，团队五人，位于巴黎，没有外部投资者。我们在 Kitsu 上做出的选择（开源、公开路线图、定价）完全由我们自己决定。",
+            "Ftrack 是专有软件，自 2022 年起归 Backlight 所有。路线图和代码库都保留在厂商内部。"
+          ]
+        },
+        {
+          "title": "自托管：真正可用，而且免费",
+          "content": [
+            "目前约有 400 家工作室运行着自己的 Kitsu 实例。部署方式是基于标准 PostgreSQL 数据库的 Docker compose，流程管线 TD 和 IT 团队可以用他们惯用的工具进行查询和备份。",
+            "Ftrack 提供本地部署选项，作为标准订阅之外的付费附加服务。而 Kitsu 的自托管方式免费、有完整文档，功能与云版本完全相同。",
+            "对于受 GDPR、知识产权保护条款或数据驻留要求约束的工作室（这在欧洲或日本的制作项目中很常见），将整套系统保留在自己的基础设施中是常规的部署方式，而不是特殊档位。"
+          ]
+        },
+        {
+          "title": "两款工具的不同之处",
+          "content": [
+            "两款工具在以下几个方面有所不同，逐项说明如下：",
+            {
+              "type": "list",
+              "items": [
+                "资产拆分：Kitsu 原生集成，并提供专门的视图。Ftrack 通过资产关系来处理资产拆分，灵活性更高，但需要更多配置。",
+                "产量与工时表：Kitsu 将它们直接与排期和任务类型关联，便于工作室按艺术家规划工作量。Ftrack 提供工时记录；产量规划通常需要额外配置。",
+                "API 与集成：Kitsu 提供 REST API 及有完整文档的 Python 客户端（gazu）。Ftrack 使用事件驱动的 API 和自己的 SDK。两者都可行，学习曲线不同。",
+                "审阅引擎：Kitsu 提供完整的播放列表，可快速访问所有版本，也可以分享播放列表链接（只需发送一个 URL，审阅者无需账号即可评论）。Ftrack Review 是一款强大的工具，拥有自己的生态（cineSync），面向更高端的远程审阅。"
+              ]
+            },
+            "Ftrack 更广泛的 DCC 软件集成（Maya、Nuke、Houdini 等）是公认的优势。Kitsu 的集成方案更精简，专注于日常跟踪流程，而不是深度的 DCC 底层对接。"
+          ]
+        },
+        {
+          "title": "成本",
+          "content": [
+            "授权价格处于同一区间。差异主要体现在托管方式、源代码以及路线图的决策方式上。",
+            {
+              "type": "table",
+              "caption": "Kitsu 与 Ftrack 对比一览",
+              "headers": [
+                "项目",
+                "Kitsu",
+                "Ftrack"
+              ],
+              "rows": [
+                [
+                  "用户授权",
+                  "每位用户每月 30 欧元",
+                  "每位用户每月约 25 至 35 欧元，视套餐而定"
+                ],
+                [
+                  "自托管",
+                  "免费、开源，约 400 个活跃部署",
+                  "提供，需付费附加"
+                ],
+                [
+                  "源代码",
+                  "开放（AGPL，github.com/cgwire/kitsu）",
+                  "专有"
+                ],
+                [
+                  "公开路线图",
+                  "有（Canny 看板和 GitHub issues）",
+                  "内部制定"
+                ],
+                [
+                  "支持渠道",
+                  "Discord、电子邮件，由行业专业人士提供",
+                  "厂商支持"
+                ]
+              ]
+            },
+            "Ftrack 的价格因套餐和地区而异，以上数字仅供参考量级。需要认真比较的工作室，应向厂商索取最新报价。"
+          ]
+        },
+        {
+          "title": "常见问题",
+          "content": [
+            {
+              "type": "qa",
+              "items": [
+                {
+                  "q": "Ftrack 的可配置性很强。固定的工作流程不会受限吗？",
+                  "a": "可配置性是有代价的：它会推迟团队开始高效工作的时间。标准化在日常协作中同样带来回报：固定的结构意味着不会再出现“返工该发在哪里？”这样的问题，同样的结构处处适用，新来的艺术家或协调员也能无缝接手前任的工作。Kitsu 的标准工作流程是多年来与工作室反复迭代的成果，足够灵活，可覆盖 2D、3D、短片、长片、剧集、游戏、VR、AR 和定格动画。大多数制作项目无需修改即可适用。需要深度定制流程管线的工作室，通常更适合使用 Ftrack，或将 Kitsu 与 Prism 这样的流程管线专用工具结合使用。"
+                },
+                {
+                  "q": "Ftrack Review 是一款强大的工具。Kitsu 能做到同样的事吗？",
+                  "a": "Kitsu 内置审阅引擎，支持版本对比、绘图工具，以及可分享的播放列表链接，外部审阅者无需账号即可评论。Ftrack Review 仍是一款公认的工具，拥有自己的生态（cineSync），面向更高端的远程审阅。"
+                },
+                {
+                  "q": "DCC 软件集成怎么办？Ftrack Connect 非常全面。",
+                  "a": "Kitsu 提供 REST API 及有完整文档的 Python 客户端（gazu）。对于深度的 DCC 流程管线工作，Prism 可与 Kitsu 集成，覆盖 Ftrack Connect 所涉及的领域。如今许多工作室都在使用这种组合。"
+                },
+                {
+                  "q": "对于制作中的关键工具来说，开源听起来有风险。",
+                  "a": "Kitsu 自 2016 年起持续活跃开发，已有数百家工作室在制作中使用。云服务客户可直接获得 CGWire 团队的支持。使用自托管的工作室可以订阅 Partners 计划，直接联系团队。代码开放意味着您可以审计、派生它，不会被单一厂商绑定。"
+                },
+                {
+                  "q": "在制作进行中迁移风险太大。",
+                  "a": "我们支持工作室在过渡期间同时运行两款工具。数据导出和结构映射的流程都很成熟，我们也可以根据您的制作日程调整迁移节奏。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "从 Ftrack 迁移",
+          "content": [
+            "从 Ftrack 迁移到 Kitsu 是我们非常熟悉的路径。我们可以在数据导出、结构映射、历史记录保留以及过渡期间两款工具并行运行等方面为您提供支持。欢迎联系我们，一起梳理您的迁移方案。",
+            {
+              "type": "cta",
+              "label": "联系我们咨询迁移",
+              "href": "mailto:support@cg-wire.com?subject=Migrating to Kitsu"
+            }
+          ]
+        }
+      ]
+    },
+    "shotgrid": {
+      "tool": "Shotgrid",
+      "slug": "shotgrid",
+      "image": "vsshotgrid.png",
+      "title": "Autodesk Flow Production Tracking 的开源替代方案",
+      "subtitle": "面向动画和视效工作室的开源制作跟踪工具。从第一天起，整个团队即可上手使用。",
+      "sections": [
+        {
+          "title": "Kitsu 适合谁",
+          "content": [
+            "Kitsu 被 10 到 500 位用户规模的动画和视效工作室使用，涵盖电视剧集、长片、短片和游戏项目。这些制作项目常由分布式团队完成，或由多家工作室合作完成同一部作品。",
+            "Autodesk Flow（原 ShotGrid）主要面向 ILM、Weta 或 Disney 这样的超大型视效工作室。两款工具有所重叠，但侧重点不同。选择哪一款，通常要从这个问题开始。"
+          ]
+        },
+        {
+          "title": "Kitsu 涵盖哪些功能",
+          "content": [
+            "制作跟踪工具需要满足一系列众所周知的需求：场次、镜头、资产、任务、状态、排期、工时记录、审阅、资产拆分、权限、有文档的 API 以及 DCC 软件集成。Kitsu 覆盖了这些范围，与 ShotGrid 一样。区别在于这些功能如何呈现，以及工作室如何与它们交互。",
+            "有一个例外值得一提：ShotGrid Toolkit，即随 ShotGrid 提供的深度 DCC 流程管线层。Kitsu 采用了不同的方式：流程管线集成交给与 Kitsu 集成的专用开源工具，例如 Prism。它专注于 DCC 流程管线工作，通常比跟踪工具自带的模块做得更深入。"
+          ]
+        },
+        {
+          "title": "配置理念",
+          "content": [
+            "ShotGrid 提供实体级的深度配置：实体、工作流程、字段和界面都可以根据每个工作室的流程管线进行定制。这种深度适合拥有专职流程管线工程师、能够多年设计并维护定制配置的超大型工作室。",
+            "Kitsu 选择了相反的方向。当整个工作室对工作有统一的理解，而不是每个团队按自己的偏好改造工具时，制作跟踪工具才最有价值。标准化本身就是功能：工作流程模型（场次、镜头、资产、任务、状态）是固定的，每个角色看到的界面相同，标准配置开箱即用。艺术家、总监、制作人员和 IT 人员从第一天起就使用同一个界面。",
+            "不同制作项目之间的差异在项目层面处理：任务类型、状态、资产类别、自定义元数据、排期。无需重建界面，工作室和工作之间也不需要顾问介入。",
+            "上手过程也体现了这种差异。使用 Kitsu，新艺术家一天之内就能投入工作。使用 ShotGrid，通常要先经历定制阶段，然后才能进入高效工作阶段。"
+          ]
+        },
+        {
+          "title": "实际成本",
+          "content": [
+            "Kitsu Cloud 与 ShotGrid 的授权价格大体相当：基础套餐约为每位用户每月 30 欧元，含支持服务约为 50 欧元。真正影响总拥有成本的，是让工具适配您的工作室所需投入的工作量。",
+            {
+              "type": "table",
+              "caption": "Kitsu Cloud 与 ShotGrid 逐项对比",
+              "headers": [
+                "项目",
+                "Kitsu Cloud",
+                "ShotGrid"
+              ],
+              "rows": [
+                [
+                  "用户授权",
+                  "每位用户每月 30 欧元",
+                  "每位用户每月 30 欧元（含支持服务 50 欧元）"
+                ],
+                [
+                  "初始部署与定制",
+                  "已包含，并提供上手支持",
+                  "需要数天顾问服务，按市场价计费"
+                ],
+                [
+                  "定制开发的维护",
+                  "不适用（标准配置）",
+                  "持续发生，需每年列入预算"
+                ],
+                [
+                  "针对定制版本的内部培训",
+                  "很少（所有人使用标准界面）",
+                  "较多"
+                ],
+                [
+                  "托管",
+                  "包含云托管，或免费自托管",
+                  "标准本地部署停止后仅提供云服务"
+                ]
+              ]
+            },
+            "授权费用处于同一水平。随着工作室规模扩大，与 ShotGrid 的差距会逐渐拉大，原因在于部署、定制开发和持续维护，而非授权本身。"
+          ]
+        },
+        {
+          "title": "两款工具的不同之处",
+          "content": [
+            "两款工具在以下几个方面有所不同，逐项说明如下：",
+            {
+              "type": "list",
+              "items": [
+                "资产拆分：Kitsu 原生集成，并提供专门的视图。ShotGrid 通常通过实体关系和自定义字段来处理资产拆分，需要更多配置。",
+                "产量与工时表：Kitsu 将它们直接与排期和任务类型关联，便于工作室按艺术家规划工作量。ShotGrid 提供工时记录和报表；产量规划通常需要定制配置或第三方插件。",
+                "API 与集成：Kitsu 提供 REST API 及有完整文档的 Python 客户端（gazu）。ShotGrid 使用专有的 Python API，在视效行业广为人知，但与 Autodesk 生态绑定。两者都可行，集成路径不同。",
+                "审阅引擎：Kitsu 提供可分享的播放列表链接（只需发送一个 URL，审阅者无需 Kitsu 账号即可评论）。ShotGrid Review 在应用内处理版本和批注；外部审阅通常需要借助相关工具。"
+              ]
+            },
+            "ShotGrid 在超大型工作室中的影响力，包括其事件驱动架构和深度定制层，是公认的优势。Kitsu 的产品则专注于日常跟踪流程，而不是全面的流程管线定制。"
+          ]
+        },
+        {
+          "title": "托管与数据所有权",
+          "content": [
+            "Autodesk 已停止为 ShotGrid 提供标准本地部署选项。自托管部署仍然存在，但需要经过漫长的审批流程，并产生可观的额外费用。代码库仍是专有的，功能的未来由 Autodesk 内部决定。",
+            "Kitsu 是开源软件。代码可以逐行审计、部署在您自己的服务器上并自主运维。目前约有 400 家工作室运行着自己的 Kitsu 实例，与我们的托管服务并行存在。",
+            "对于受 GDPR、知识产权保护条款或数据驻留要求约束的工作室（这在欧洲或日本的制作项目中很常见），将整套系统保留在自己的基础设施中是常规的部署方式，而不是特殊档位。",
+            "对于偏好托管服务的工作室，云版本依然可用，功能与开源版本相同。"
+          ]
+        },
+        {
+          "title": "社区与透明",
+          "content": [
+            "代码库、路线图和更新日志都是公开的。Bug 报告和功能需求在 GitHub issues 以及公开的 Canny 看板上跟踪，工作室可以在看板上投票决定接下来开发什么。我们的 Discord 很活跃，大多数话题 CGWire 团队都会在当天回复。",
+            "团队由常驻巴黎的行业专业人士（曾从事流程管线和制作工作）组成。支持服务由参与过制作的人提供，而不是一般的一线客服队列。",
+            "CGWire 是一家独立公司，团队五人，位于巴黎，没有外部投资者。我们在 Kitsu 上做出的选择（开源、公开路线图、定价）完全由我们自己决定。"
+          ]
+        },
+        {
+          "title": "常见问题",
+          "content": [
+            {
+              "type": "qa",
+              "items": [
+                {
+                  "q": "Kitsu 不像 ShotGrid 那样提供实体级定制。这不是一种限制吗？",
+                  "a": "这是一个刻意的选择。ShotGrid 的定制层适合拥有专职流程管线工程师的超大型工作室。对其他工作室来说，它是一项部署成本，会推迟团队开始高效工作的时间。标准化在日常协作中同样带来回报：固定的结构意味着不会再出现“返工该发在哪里？”这样的问题，同样的结构处处适用，新来的艺术家或协调员也能无缝接手前任的工作。Kitsu 的标准工作流程是多年来与工作室反复迭代的成果，足够灵活，可覆盖 2D、3D、短片、长片、剧集、游戏、VR、AR 和定格动画。大多数制作项目无需修改即可适用。"
+                },
+                {
+                  "q": "我们依赖的 DCC 软件集成怎么办？",
+                  "a": "Kitsu 提供 REST API，并附带有完整文档的 Python 客户端（gazu），可以轻松构建与 Maya、Nuke、Houdini、Blender 等软件的集成。对于更深入的流程管线工作，Prism 是一款与 Kitsu 集成的专用开源工具，覆盖 ShotGrid Toolkit 所涉及的领域，而且更加专注。"
+                },
+                {
+                  "q": "Kitsu 只适合小型工作室吗？",
+                  "a": "Kitsu 的单个实例支持 10 到 500 位用户，涵盖电视剧集、长片、短片和游戏。如今已有多家客户在 Kitsu 上运行数百名艺术家参与的制作项目，大型工作室则常为每个项目部署一个实例，从而轻松扩展到更大的全公司规模。"
+                },
+                {
+                  "q": "我们有多年的 ShotGrid 数据。迁移现实吗？",
+                  "a": "现实。迁移包含数千个镜头、资产、版本和批注的制作数据库，完全在可行范围之内。我们可以在数据导出、结构映射和历史记录保留方面为您提供支持。"
+                },
+                {
+                  "q": "开源就意味着没有商业支持，对吗？",
+                  "a": "不对。Kitsu Cloud 客户可直接获得 CGWire 团队的支持，也就是开发产品的同一批人。使用自托管的工作室可以订阅 Partners 计划，直接联系团队。"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "title": "从 ShotGrid 迁移",
+          "content": [
+            "从 ShotGrid 迁移到 Kitsu 是我们非常熟悉的路径。我们可以在数据导出、结构映射、历史记录保留以及过渡期间两款工具并行运行等方面为您提供支持。欢迎联系我们，一起梳理您的迁移方案。",
+            {
+              "type": "cta",
+              "label": "联系我们咨询迁移",
+              "href": "mailto:support@cg-wire.com?subject=Migrating to Kitsu"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "audiences": {
+    "feature-films": {
+      "slug": "feature-films",
+      "i18n": {
+        "title": "2D、3D 与视效",
+        "metaTitle": "用于长片制作的 Kitsu",
+        "metaDescription": "从预演到交付，全程跟踪 2D、3D 或视效长片。Kitsu 为您提供场次级进度、完整播放列表审阅，以及与所有外包供应商沟通的统一渠道。"
+      },
+      "hero": {
+        "subtitle": "2D、3D 与视效",
+        "title": "用于长片制作的 Kitsu"
+      },
+      "quote": {
+        "text": "Kitsu 几乎把一切都统一了起来，让沟通更加清晰。",
+        "author": "Pete Draper，Makuta VFX 视效负责人（电影《RRR》）",
+        "avatar": "petedraper.png"
+      },
+      "video": {
+        "youtubeId": "e4RrOe8IbI8",
+        "partnerName": "Remembers (Arco)",
+        "partnerUrl": "https://blog.cg-wire.com/remembers-kitsu-arco-production"
+      },
+      "panels": [
+        {
+          "id": "producer",
+          "avatar": "avatar-5.svg",
+          "title": "面向制片",
+          "descriptions": [
+            "制片可以全面掌握制作情况，并核实来自客户或承包方的任何信息。",
+            "Kitsu 提供制作的财务洞察，显示资金花在了哪里以及原因。制片可以找出成本最高的镜头或资产，并借助图表随时提供最新的制作进度概览。",
+            "制片可以独立监控作品的进度。无需任何人停下手头工作来提供截图或预览，即可实时查看一集的进展。"
+          ]
+        },
+        {
+          "id": "productionmanager",
+          "avatar": "avatar-1.svg",
+          "title": "面向制片经理",
+          "descriptions": [
+            "作为制片经理，跟踪制作成本、了解审阅和返工的状态至关重要。",
+            "Kitsu 提供高效的工时表，您可以查看每位艺术家在所有制作项目中按日、按周或按月投入的工时。",
+            "对于每个镜头或资产，您都能看到其总耗时，从而找出成本过高的条目。您可以为每个任务设定预估工时，并与实际耗时进行对比。",
+            "借助统计页面，您可以高效地制作制作报告。无需四处追查信息，页面会实时显示制作进度。",
+            "无需再花时间为每日或每周审阅收集文件。借助播放列表页面，您可以快速创建审阅，不遗漏任何内容。"
+          ]
+        },
+        {
+          "id": "director",
+          "avatar": "avatar-6.svg",
+          "title": "面向导演",
+          "descriptions": [
+            "导演需要一种高效的方式来审阅待处理的任务，并随时了解制作进度。这样他们就能快速做出反应，避免团队因错过反馈而浪费时间。",
+            "借助 Kitsu 的播放列表系统，导演可以随时随地审阅多个镜头，无论是几条待审阅内容还是整部影片。Kitsu 还提供剪辑功能，例如调整镜头顺序或即时切换版本，让导演能更精确地查看想看的内容。"
+          ]
+        },
+        {
+          "id": "supervisor",
+          "avatar": "avatar-2.svg",
+          "title": "面向总监",
+          "descriptions": [
+            "总监需要随时即时获取信息。他们不想花时间寻找该批注的电子表格或文件。",
+            "有了 Kitsu，一切都集中在一处。总监无需等待别人告诉自己该做什么，他们始终清楚要审阅什么、哪些返工需要处理。",
+            "任务分配、提及和评论确保信息高效地传达给正确的人。总监手头拥有做出正确决定所需的一切。"
+          ]
+        },
+        {
+          "id": "artist",
+          "avatar": "avatar-3.svg",
+          "title": "面向艺术家",
+          "descriptions": [
+            "艺术家需要快速便捷地访问自己的任务，并通过发布评论和预览，以简单的方式就自己的工作进行沟通。",
+            "艺术家登录后即可访问自己的待办列表，一眼就能看到需要完成的工作的所有相关信息。",
+            "所有任务都包含详细的元数据，例如截止日期、预估工时、优先级、当前状态和评论历史。",
+            "只需点击一下，艺术家就能打开评论面板，无需离开待办列表。回复或发送新预览都非常快捷。通过通知系统（应用内、电子邮件或 Slack），他们能及时了解任何动态。"
+          ]
+        }
+      ],
+      "reasons": {
+        "title": "为什么您的长片制作应该使用 Kitsu",
+        "items": [
+          "掌握所有场次的进度概览",
+          "通过一个播放列表与外部合作方进行完整的场次审阅",
+          "与所有外包供应商统一沟通"
+        ],
+        "cta": "免费试用",
+        "ctaUrl": "https://account.cg-wire.com/signup"
+      },
+      "studios": [
+        "ankama",
+        "autour-de-minuit",
+        "les-fees-speciales",
+        "onyx",
+        "miyu",
+        "uniko",
+        "30studio",
+        "lesvalseurs",
+        "parmi-les-lucioles",
+        "traumhaus",
+        "makuta",
+        "alba-sotorra",
+        "dusk"
+      ]
+    },
+    "schools": {
+      "slug": "schools",
+      "i18n": {
+        "title": "学生项目",
+        "metaTitle": "用于学校的 Kitsu",
+        "metaDescription": "使用行业标准的制作跟踪工具开展学生项目。Kitsu 为教师提供播放列表审阅、内置评论功能，以及对每个任务的清晰视图。"
+      },
+      "hero": {
+        "subtitle": "学生项目",
+        "title": "用于学校的 Kitsu"
+      },
+      "quote": {
+        "text": "Kitsu 正是我们一直在寻找的学生项目管理方案。",
+        "author": "Carlos de Carvalho，Pôle 3D 教学主任",
+        "avatar": "carlosdecarvalho.png"
+      },
+      "video": {
+        "vimeoId": "465411602",
+        "partnerName": "Gobelins",
+        "partnerUrl": "https://www.gobelins.fr/"
+      },
+      "panels": [
+        {
+          "id": "students",
+          "avatar": "avatar-4.svg",
+          "title": "面向学生",
+          "descriptions": [
+            "学生需要一个与同学和老师协作的中心平台。Kitsu 提供专属的信息共享工作空间。",
+            "Kitsu 为学生提供了一个组织工作并接收老师反馈的框架。借助通知系统（应用内、电子邮件或 Slack），他们始终能及时了解需要做出的修改。",
+            "您的学生将学会使用真实工作室中使用的制作跟踪工具，及早理解如何安排优先级，掌握专业沟通的基础。"
+          ]
+        },
+        {
+          "id": "directors",
+          "avatar": "avatar-7.svg",
+          "title": "面向教师",
+          "descriptions": [
+            "教师可以专注于自己的专业领域。他们不会错过任何反馈请求或新的预览，也能发现哪些学生小组需要帮助。",
+            "借助播放列表模块，影片审阅变得流畅顺畅，可以比较制作不同阶段的不同版本。",
+            "Kitsu 是存放整个项目历史的专属空间，记录每项决定是如何做出的。"
+          ]
+        },
+        {
+          "id": "teachers",
+          "avatar": "avatar-9.svg",
+          "title": "面向教学主任",
+          "descriptions": [
+            "教学主任可以监控学生的毕业项目，轻松了解作业进展，并快速发现问题。",
+            "教学主任可以快速了解项目状态，并评估任务分配是否合理。通过排期，他们能全面掌握项目的主要里程碑。"
+          ]
+        }
+      ],
+      "reasons": {
+        "title": "为什么您的教学项目应该使用 Kitsu",
+        "items": [
+          "让学生为行业标准的制作管理做好准备",
+          "播放列表让教师轻松进行审阅",
+          "内置评论系统让学生之间高效互动"
+        ],
+        "cta": "免费试用",
+        "ctaUrl": "https://account.cg-wire.com/signup"
+      },
+      "studios": [
+        "gobelins",
+        "rubika",
+        "esra",
+        "georges-melies",
+        "ecv",
+        "iim",
+        "lanimea",
+        "lidem",
+        "hslu",
+        "atelier-de-sevres",
+        "creative-seeds",
+        "ynov",
+        "ina-campus",
+        "make-animation-school",
+        "nextgen-academy",
+        "parallel14"
+      ]
+    },
+    "shorts": {
+      "slug": "shorts",
+      "i18n": {
+        "title": "预告片、广告、纪录片、音乐短片、YouTube",
+        "metaTitle": "用于短片制作的 Kitsu",
+        "metaDescription": "预告片、广告、纪录片、音乐短片或 YouTube 短视频：Kitsu 可同时管理多个项目的排期、艺术家反馈和客户交付。"
+      },
+      "hero": {
+        "subtitle": "预告片、广告、纪录片、音乐短片、YouTube",
+        "title": "用于短片制作的 Kitsu"
+      },
+      "quote": {
+        "text": "Kitsu 是一款对艺术家非常友好的项目规划和跟踪工具。界面简洁，易于理解。我们收到了团队的很多正面反馈。",
+        "author": "Christian Zehetmeier，Woodblock 制作负责人",
+        "avatar": "christian.png"
+      },
+      "video": {
+        "vimeoId": "896197533",
+        "partnerName": "Miyu Productions",
+        "partnerUrl": "https://miyu-prod.cg-wire.com/"
+      },
+      "panels": [
+        {
+          "id": "productionmanager",
+          "avatar": "avatar-10.svg",
+          "title": "面向制片经理",
+          "descriptions": [
+            "作为制片经理，您需要跟踪制作成本，了解哪些内容已经审阅，以及各自经历了多少次返工。",
+            "Kitsu 提供高效的工时表，您可以查看每位艺术家按日、按周或按月投入的工时，还可以按制作项目查看明细。",
+            "对于每个镜头或资产，您都能看到其总耗时，从而找出成本过高的条目。您可以为每个任务设定预估工时，并与实际耗时进行对比。",
+            "统计页面让您更快地撰写给制片的报告。无需四处追查信息，只需汇报数据，即可在项目整个周期内跟踪进度。",
+            "无需再花时间为每日或每周审阅收集文件。借助播放列表页面，一键即可安排审阅，确保不遗漏任何内容。"
+          ]
+        },
+        {
+          "id": "director",
+          "avatar": "avatar-6.svg",
+          "title": "面向导演",
+          "descriptions": [
+            "导演需要一种高效的方式来审阅待处理的任务，并随时了解制作进度。这样他们就能快速做出反应，避免团队因错误的指示而浪费时间。",
+            "为此，Kitsu 提供了播放列表系统，让导演可以连续审阅多个镜头，既可以是待审阅内容，也可以是整部影片。Kitsu 还提供剪辑功能，例如调整镜头顺序或即时切换版本，让导演能更精确地查看想看的内容。",
+            "导演可以通过动态页面关注各项活动，出现问题时能迅速做出反应，无需等到周末再处理。"
+          ]
+        },
+        {
+          "id": "supervisor",
+          "avatar": "avatar-2.svg",
+          "title": "面向总监",
+          "descriptions": [
+            "总监同时参与多个制作项目，他们需要快速行动并随时掌握最新情况。",
+            "得益于实时功能，Kitsu 始终显示最新数据。此外，仪表板和任务列表会突出显示最重要的信息。",
+            "总监可以保存最常用的筛选条件，轻松找到需要处理的返工或待审阅内容。",
+            "任务分配、提及和评论确保信息始终传达给正确的人，让总监拥有做出明智决定所需的一切。"
+          ]
+        },
+        {
+          "id": "artist",
+          "avatar": "avatar-12.svg",
+          "title": "面向艺术家",
+          "descriptions": [
+            "艺术家需要快速访问自己的任务，并通过发布评论和预览，以简单的方式就自己的工作进行沟通。",
+            "艺术家登录后会直接进入自己的待办列表，一眼就能看到要处理哪些任务。相关数据一并显示：条目、任务类型、预估工时、截止日期和最新评论。"
+          ]
+        }
+      ],
+      "reasons": {
+        "title": "为什么您的短片制作应该使用 Kitsu",
+        "items": [
+          "与艺术家轻松沟通并保留历史记录",
+          "同时排期和管理多个项目",
+          "通过客户门户发送审阅内容和最终成片"
+        ],
+        "cta": "免费试用",
+        "ctaUrl": "https://account.cg-wire.com/signup"
+      },
+      "studios": [
+        "blender",
+        "lofi-studio",
+        "miyu",
+        "polycat",
+        "mikrofilm",
+        "bart",
+        "enclume",
+        "nki",
+        "woodblock",
+        "stim",
+        "viridian",
+        "dirty-looks",
+        "animaskin",
+        "animaltank",
+        "novanima",
+        "squarefilms",
+        "wizz",
+        "warriorsvfx",
+        "imagovfx",
+        "outlookvfx",
+        "tetsuo",
+        "holybird",
+        "atelier-vfx",
+        "emberlight",
+        "nfb",
+        "pikkukala",
+        "pyjama",
+        "circle",
+        "busgroup",
+        "les-films-du-poisson-rouge",
+        "karendash",
+        "aparat",
+        "odee",
+        "monkeys",
+        "rockinvfx",
+        "cousin-bizarre",
+        "signos",
+        "naive",
+        "werlen-meyer",
+        "niko-picto",
+        "abduct",
+        "welab",
+        "pole-nord",
+        "impossible-objects",
+        "amopix",
+        "nocroma",
+        "silverspoon",
+        "manic-monday"
+      ]
+    },
+    "tvshows": {
+      "slug": "tvshows",
+      "i18n": {
+        "title": "2D 与 3D 电视剧集",
+        "metaTitle": "用于电视剧集的 Kitsu",
+        "metaDescription": "逐集跟踪 2D 和 3D 剧集。Kitsu 为您提供进度概览、在一个播放列表中完成整集审阅，以及可用于汇报的返工次数统计。"
+      },
+      "hero": {
+        "subtitle": "2D 与 3D 电视剧集",
+        "title": "用于电视剧集的 Kitsu"
+      },
+      "quote": {
+        "text": "当你在做一部 52 集、每集 11 分钟的剧集时，要处理的交付量多得惊人。好在有了 Kitsu，一切都运转顺畅。",
+        "author": "Cécile Hergaux，Cube Creative 工作室负责人",
+        "avatar": "cecilehergaux.png"
+      },
+      "video": {
+        "vimeoId": "179292184",
+        "partnerName": "La Cabane / Cube Creative",
+        "partnerUrl": "http://lacabaneproductions.com/"
+      },
+      "panels": [
+        {
+          "id": "producer",
+          "avatar": "avatar-5.svg",
+          "title": "面向制片",
+          "descriptions": [
+            "制片可以全面掌握制作情况，并核实来自客户或承包方的任何信息。",
+            "Kitsu 让制片能够查看制作的财务状况，包括资金花在了哪里以及原因。他们可以找出成本最高的镜头或资产。借助图表，他们始终清楚制作的进展情况。",
+            "制片无需依赖他人即可查看作品进度。没有人需要停下工作来汇报进展。制片可以独立实时查看一个场次的进度。"
+          ]
+        },
+        {
+          "id": "productionmanager",
+          "avatar": "avatar-1.svg",
+          "title": "面向制片经理",
+          "descriptions": [
+            "作为制片经理，您需要跟踪制作成本，了解哪些内容已经审阅，以及发生了多少次返工。",
+            "Kitsu 提供高效的工时表，您可以查看每位艺术家在所有制作项目中按日、按周或按月投入的工时。",
+            "对于每个镜头或资产，您都能看到其总耗时，从而找出成本过高的条目。您可以为每个任务设定预估工时，并与实际耗时进行对比。",
+            "统计页面让您更快地撰写给制片的报告。无需四处追查信息，页面会实时显示制作进度。",
+            "无需再花时间为每日或每周审阅收集文件。借助播放列表页面，您可以快速安排审阅，确保不遗漏任何内容。"
+          ]
+        },
+        {
+          "id": "director",
+          "avatar": "avatar-6.svg",
+          "title": "面向导演",
+          "descriptions": [
+            "导演可以高效地审阅待处理的任务，并随时了解制作中的进展。这样他们就能快速做出反应，避免团队因错误的指示而浪费时间。",
+            "Kitsu 提供播放列表系统：导演可以连续审阅多个镜头，既可以是待审阅内容，也可以是整部影片。Kitsu 还提供剪辑功能，例如调整镜头顺序或即时切换版本，让导演能更精确地查看想看的内容。"
+          ]
+        },
+        {
+          "id": "supervisor",
+          "avatar": "avatar-2.svg",
+          "title": "面向总监",
+          "descriptions": [
+            "总监需要随时即时获取信息。他们不想四处寻找该批注的电子表格或文件。",
+            "有了 Kitsu，一切都集中在一处。总监无需等待别人告诉自己该做什么，他们始终清楚要审阅什么、哪些返工需要处理。",
+            "任务分配、提及和评论确保信息始终高效地传达给正确的人。总监手头拥有做出并传达正确决定所需的一切。"
+          ]
+        },
+        {
+          "id": "artist",
+          "avatar": "avatar-3.svg",
+          "title": "面向艺术家",
+          "descriptions": [
+            "艺术家需要快速访问自己的任务，并通过发布评论和预览，以简单的方式就自己的工作进行沟通。",
+            "艺术家登录后会直接进入自己的待办列表，一眼就能看到需要完成哪些任务。",
+            "所有任务都有详细信息：截止日期、预估工时、优先级、当前状态和最新评论。",
+            "只需点击一下，艺术家就能打开评论面板，无需离开待办列表。回复或发送新预览都非常快捷。通过通知系统（应用内、电子邮件或 Slack），他们能及时了解任何动态。"
+          ]
+        }
+      ],
+      "reasons": {
+        "title": "为什么您的电视剧集制作应该使用 Kitsu",
+        "items": [
+          "掌握所有剧集的进度概览",
+          "通过一个播放列表与外部合作方进行整集审阅",
+          "跟踪返工次数，轻松生成报告"
+        ],
+        "cta": "免费试用",
+        "ctaUrl": "https://account.cg-wire.com/signup"
+      },
+      "studios": [
+        "fost",
+        "tnzpv",
+        "madlab",
+        "malilart",
+        "ankama",
+        "folivari",
+        "cottonwood",
+        "mindseye-creative",
+        "cabong-studios",
+        "mamoncillo",
+        "monello",
+        "millimages",
+        "ellipse",
+        "tant-mieux-prod",
+        "cartuna",
+        "normaal",
+        "bobbypills",
+        "embuscade",
+        "zodiak",
+        "philmcgi",
+        "el-reino-infantil",
+        "eone"
+      ]
+    },
+    "vfx": {
+      "slug": "vfx",
+      "i18n": {
+        "title": "VFX",
+        "metaTitle": "用于视效制作的 Kitsu",
+        "metaDescription": "Kitsu 帮助视效工作室在电影、剧集和广告项目中跟踪报价、耗时、镜头和审阅。"
+      },
+      "hero": {
+        "subtitle": "电影、剧集与广告",
+        "title": "用于视效制作的 Kitsu"
+      },
+      "quote": {
+        "text": "制作跟踪工具只有在所有人都使用时才有效，这意味着它必须对艺术家友好，而不只是对总监友好。Kitsu 从第一天起就通过了这项考验。",
+        "author": "Pete Draper，Ryff 视效总监",
+        "avatar": "petedraper.png"
+      },
+      "video": {
+        "youtubeId": "TnHby2cxJzs",
+        "partnerName": "Dusk",
+        "partnerUrl": "https://www.duskvfx.fr"
+      },
+      "panels": [
+        {
+          "id": "producer",
+          "avatar": "avatar-5.svg",
+          "title": "面向视效制片",
+          "descriptions": [
+            "视效制片要同时处理报价、客户交付和多个项目。Kitsu 让他们在一个地方实时掌握每个制作项目的概况。",
+            "Kitsu 跟踪每个任务的耗时，并与您的报价进行对比。您随时都能看到哪些镜头或资产的成本超出计划，在利润被吞噬之前做出反应。",
+            "借助统计页面，制片无需打扰团队就能回答客户关于进度的问题。数据始终是最新的。"
+          ]
+        },
+        {
+          "id": "productionmanager",
+          "avatar": "avatar-1.svg",
+          "title": "面向制片经理",
+          "descriptions": [
+            "制片经理需要随时了解每个镜头、每次审阅和每次返工的状态。",
+            "Kitsu 提供高效的工时表，您可以查看每位艺术家在所有制作项目中按日、按周或按月投入的工时。",
+            "对于每个镜头或资产，您都可以将耗时与报价进行对比，找出超出预算的条目。",
+            "借助播放列表页面，几次点击即可准备好每日审片和客户审阅。每次审阅前无需再手动收集文件。"
+          ]
+        },
+        {
+          "id": "supervisor",
+          "avatar": "avatar-2.svg",
+          "title": "面向视效总监",
+          "descriptions": [
+            "总监需要即时获取每个镜头的最新版本及其完整历史。",
+            "在 Kitsu 中，每个版本、评论和标注都与任务关联。总监始终清楚要审阅什么、哪些返工尚待处理。",
+            "审阅工具包括逐帧播放、标注和版本对比。反馈精确，并通过任务分配和提及送达正确的人。"
+          ]
+        },
+        {
+          "id": "pipeline",
+          "avatar": "avatar-4.svg",
+          "title": "面向流程管线 TD",
+          "descriptions": [
+            "视效流程管线依赖自动化运行。Kitsu 提供完整的 API（Zou）和 Python 客户端（Gazu），可将其连接到您的各种工具。",
+            "流程管线 TD 可以直接在 Maya、Houdini、Nuke 或 Blender 中创建任务、发布版本和更新状态。艺术家无需离开自己的软件即可汇报进度。",
+            "界面中可见的所有内容都可以通过 API 获取，这让 Kitsu 成为工作室自动化的可靠基础。"
+          ]
+        },
+        {
+          "id": "artist",
+          "avatar": "avatar-3.svg",
+          "title": "面向艺术家",
+          "descriptions": [
+            "艺术家需要快速便捷地访问自己的任务，并以简单的方式发布作品的新版本。",
+            "艺术家登录后即可访问自己的待办列表，一眼就能看到截止日期、优先级、状态和完整的评论历史。",
+            "在待办列表中点击一下，即可发布新版本或回复反馈。通过通知系统（应用内、电子邮件或 Slack），他们能及时了解任何动态。"
+          ]
+        }
+      ],
+      "reasons": {
+        "title": "为什么您的视效制作应该使用 Kitsu",
+        "items": [
+          "将每个镜头的耗时与报价进行对比",
+          "通过一个播放列表逐帧进行每日审片和客户审阅",
+          "借助 Zou API 和 Gazu Python 客户端实现流程管线自动化"
+        ],
+        "cta": "免费试用",
+        "ctaUrl": "https://account.cg-wire.com/signup"
+      },
+      "studios": [
+        "dusk",
+        "makuta",
+        "ltt",
+        "digikore",
+        "stim",
+        "prpvfx",
+        "cousin-bizarre",
+        "the-marmalade",
+        "chocolate-tribe",
+        "monkeys",
+        "trend-vfx",
+        "riodepost",
+        "boson-post",
+        "miracle-vfx",
+        "imfx",
+        "atelier-vfx",
+        "imagovfx",
+        "outlookvfx",
+        "rockinvfx",
+        "viridian",
+        "warriorsvfx",
+        "vfxtechnologies"
+      ]
+    },
+    "video-games": {
+      "slug": "video-games",
+      "i18n": {
+        "title": "创意资产、预告片和过场动画",
+        "metaTitle": "用于游戏制作的 Kitsu",
+        "metaDescription": "Kitsu 为游戏工作室跟踪创意资产、预告片和过场动画：带版本管理的资产库、给艺术家的清晰指示，以及集中一处的审阅。"
+      },
+      "hero": {
+        "subtitle": "创意资产、预告片和过场动画",
+        "title": "用于游戏制作的 Kitsu"
+      },
+      "quote": {
+        "text": "每次了解到 Kitsu 的一项新功能，它就变得更加强大。Kitsu 就像充满了惊喜。它是一个可靠的工具，我知道自己会不断学习、调整和拓展它的用法，所以它总能带来更多价值！",
+        "author": "Ariel McKay，MDHR 制作助理",
+        "avatar": "arielmckay.png"
+      },
+      "video": {
+        "youtubeId": "A6fCGT7b4WM",
+        "partnerName": "MDHR",
+        "partnerUrl": "https://studiomdhr.com"
+      },
+      "panels": [
+        {
+          "id": "supervisor",
+          "avatar": "avatar-2.svg",
+          "title": "面向总监",
+          "descriptions": [
+            "总监需要随时即时获取信息。他们不想四处寻找该批注的电子表格或文件。",
+            "有了 Kitsu，一切都集中在一处。总监无需等待别人告诉自己该做什么，他们始终清楚要审阅什么，并能轻松发送反馈。",
+            "借助播放列表系统，他们可以连续审阅所有内容，既可以独自审阅，也可以邀请整个团队一起参与。",
+            "任务分配、提及和评论确保信息始终高效地传达给正确的人。总监手头拥有做出并传达正确决定所需的一切。"
+          ]
+        },
+        {
+          "id": "artist",
+          "avatar": "avatar-3.svg",
+          "title": "面向艺术家",
+          "descriptions": [
+            "艺术家需要快速访问自己的任务，并通过发布评论和预览，以简单的方式就自己的工作进行沟通。",
+            "通过 Kitsu 的待办列表，他们可以高效汇报进度并提交交付物。他们还可以使用工时表申报为您的工作室工作的小时数。",
+            "所有任务都有详细信息。艺术家能得到清晰的反馈，并知道自己的工作何时通过审核。",
+            "他们有多种视图来管理工作量：列表、看板和日历，还可以查看整个制作项目以了解上下文。",
+            "通过通知系统（应用内、电子邮件或 Slack），他们始终能及时了解任何动态。"
+          ]
+        },
+        {
+          "id": "productionmanager",
+          "avatar": "avatar-1.svg",
+          "title": "面向项目经理",
+          "descriptions": [
+            "Kitsu 提供高效的任务管理和排期功能，让您为每位艺术家合理安排工作量，并全局掌握项目情况。",
+            "对于每个资产，您都能看到其总投入，从而找出成本过高的元素。然后，您可以查看完整的历史记录并找出瓶颈。",
+            "您还可以通过简单的工时表系统跟踪自由职业者计费的工时。所有数据都可以按周和按月汇总。"
+          ]
+        }
+      ],
+      "reasons": {
+        "title": "为什么您的游戏制作应该使用 Kitsu",
+        "items": [
+          "为所有游戏内资产建立资产库并进行版本管理",
+          "专为艺术家优化的设计，让他们获得清晰的指示并提交交付物",
+          "专为创意团队打造的协作功能，Kitsu 就像是艺术家的 Jira"
+        ],
+        "cta": "免费试用",
+        "ctaUrl": "https://account.cg-wire.com/signup"
+      },
+      "studios": [
+        "mdhr",
+        "trailer-farm",
+        "sparx",
+        "tato"
+      ]
+    }
+  },
+  "studios": {
+    "komposit": {
+      "link": "https://www.komposit.be/",
+      "elementKey": "komposit",
+      "name": "Komposit",
+      "type": [
+        "shorts"
+      ]
+    },
+    "30studio": {
+      "link": "https://www.3point0studio.com/",
+      "elementKey": "30studio",
+      "name": "3.0 Studio",
+      "type": [
+        "feature-films",
+        "shorts"
+      ]
+    },
+    "abduct": {
+      "link": "https://www.abduct.studio/",
+      "elementKey": "abduct",
+      "name": "Abduct Studio",
+      "type": "shorts"
+    },
+    "alba-sotorra": {
+      "link": "https://www.albasotorra.com/",
+      "elementKey": "alba-sotorra",
+      "name": "Alba Sotorra",
+      "type": "feature-films"
+    },
+    "amopix": {
+      "link": "http://amopix.com/",
+      "elementKey": "amopix",
+      "name": "Amopix",
+      "type": "shorts"
+    },
+    "animaltank": {
+      "link": "https://animaltank.com/",
+      "elementKey": "animaltank",
+      "name": "Animaltank",
+      "type": "shorts"
+    },
+    "animaskin": {
+      "link": "https://animaskin.no/",
+      "elementKey": "animaskin",
+      "name": "Animaskin",
+      "type": "shorts"
+    },
+    "ankama": {
+      "link": "https://www.ankama.com/fr/animations",
+      "elementKey": "ankama",
+      "name": "Ankama Animations",
+      "type": [
+        "tvshows",
+        "feature-films"
+      ]
+    },
+    "aparat": {
+      "link": "https://www.aparat-studio.com/",
+      "elementKey": "aparat",
+      "name": "Aparat",
+      "type": "shorts"
+    },
+    "atelier-de-sevres": {
+      "link": "https://www.atelierdesevres.com/",
+      "elementKey": "atelier-de-sevres",
+      "name": "Atelier de Sèvres",
+      "type": "schools"
+    },
+    "atelier-vfx": {
+      "link": "http://www.ateliervfx.com/",
+      "elementKey": "atelier-vfx",
+      "name": "Atelier VFX",
+      "type": [
+        "shorts",
+        "vfx"
+      ]
+    },
+    "autour-de-minuit": {
+      "link": "https://www.autourdeminuit.com/",
+      "elementKey": "autour-de-minuit",
+      "name": "Autour De Minuit",
+      "type": "feature-films",
+      "case_study": "https://blog.cg-wire.com/customer-story-autour-de-minuit/"
+    },
+    "bart": {
+      "link": "https://bartmaalderink.nl/",
+      "elementKey": "bart",
+      "name": "Bart Maalderink",
+      "type": "shorts"
+    },
+    "blender": {
+      "link": "https://studio.blender.org/",
+      "elementKey": "blender",
+      "name": "Blender",
+      "type": "shorts"
+    },
+    "bobbypills": {
+      "link": "https://www.bobbypills.com/",
+      "elementKey": "bobbypills",
+      "name": "Bobby Pills",
+      "type": "tvshows"
+    },
+    "busgroup": {
+      "link": "https://bus.group/",
+      "elementKey": "busgroup",
+      "name": "Bus Group",
+      "type": "shorts"
+    },
+    "cabong-studios": {
+      "link": "https://www.cabongstudios.com.br/",
+      "elementKey": "cabong-studios",
+      "name": "Cabong Studios",
+      "type": "tvshows"
+    },
+    "cartuna": {
+      "link": "http://www.cartuna.com/",
+      "elementKey": "cartuna",
+      "name": "Cartuna",
+      "type": "tvshows"
+    },
+    "circle": {
+      "link": "https://circlestudio.com.my/",
+      "elementKey": "circle",
+      "name": "Circle Studios",
+      "type": "shorts"
+    },
+    "cottonwood": {
+      "link": "https://www.cottonwood.tv",
+      "elementKey": "cottonwood",
+      "name": "Cottonwood Media",
+      "type": "tvshows"
+    },
+    "cousin-bizarre": {
+      "link": "https://cousinbizarre.com/",
+      "elementKey": "cousin-bizarre",
+      "name": "Cousin Bizarre",
+      "type": [
+        "shorts",
+        "vfx"
+      ]
+    },
+    "creative-seeds": {
+      "link": "https://creativeseeds.fr/",
+      "elementKey": "creative-seeds",
+      "name": "Creative Seeds",
+      "type": "schools"
+    },
+    "dirty-looks": {
+      "link": "https://www.dirtylooks.co.uk/",
+      "elementKey": "dirty-looks",
+      "name": "Dirty Looks",
+      "type": "shorts"
+    },
+    "ecv": {
+      "link": "https://www.ecv.fr/en/",
+      "elementKey": "ecv",
+      "name": "ICA ECV",
+      "type": [
+        "schools"
+      ]
+    },
+    "ellipse": {
+      "link": "https://www.ellipseanimation.com/",
+      "elementKey": "ellipse",
+      "name": "Ellipse",
+      "type": "tvshows"
+    },
+    "el-reino-infantil": {
+      "link": "https://www.youtube.com/c/elreinoinfantil",
+      "elementKey": "el-reino-infantil",
+      "name": "El Reino Infantil",
+      "type": "tvshows"
+    },
+    "emberlight": {
+      "link": "https://www.emberlight.se/",
+      "elementKey": "emberlight",
+      "name": "Emberlight",
+      "type": "shorts"
+    },
+    "embuscade": {
+      "link": "https://www.embuscadefilms.com/",
+      "elementKey": "embuscade",
+      "name": "Embuscade Films",
+      "type": "tvshows"
+    },
+    "enclume": {
+      "link": "http://www.enclume-animation.com/",
+      "elementKey": "enclume",
+      "name": "Enclume",
+      "type": "shorts"
+    },
+    "eone": {
+      "link": "https://www.entertainmentone.com/",
+      "elementKey": "eone",
+      "name": "EOne",
+      "type": "tvshows"
+    },
+    "esra": {
+      "link": "https://www.esra.edu",
+      "elementKey": "esra",
+      "name": "ESRA",
+      "type": "schools"
+    },
+    "folivari": {
+      "link": "https://www.folivari.com",
+      "elementKey": "folivari",
+      "name": "Folivari",
+      "type": "tvshows"
+    },
+    "fost": {
+      "link": "https://fost.studio",
+      "elementKey": "fost",
+      "name": "Fost",
+      "type": [
+        "tvshows",
+        "feature-films"
+      ],
+      "case_study": "https://blog.cg-wire.com/customer-story-fost-studio/"
+    },
+    "georges-melies": {
+      "link": "https://www.ecolegeorgesmelies.fr",
+      "elementKey": "georges-melies",
+      "name": "Ecole Georges Méliès",
+      "type": "schools"
+    },
+    "gobelins": {
+      "link": "https://www.gobelins.fr",
+      "elementKey": "gobelins",
+      "name": "Les Gobelins",
+      "type": "schools"
+    },
+    "holybird": {
+      "link": "https://www.holybird.fr/",
+      "elementKey": "holybird",
+      "name": "Holy Bird",
+      "type": "shorts"
+    },
+    "hslu": {
+      "link": "https://www.hslu.ch/",
+      "elementKey": "hslu",
+      "name": "Hochschule Luzern",
+      "type": "schools"
+    },
+    "iim": {
+      "link": "https://www.iim.fr/",
+      "elementKey": "iim",
+      "name": "IIM",
+      "type": "schools"
+    },
+    "trend-vfx": {
+      "link": "https://www.trendvfx.com/",
+      "elementKey": "trend-vfx",
+      "name": "Trend VFX",
+      "type": "vfx"
+    },
+    "prpvfx": {
+      "link": "https://www.prpvfx.com/",
+      "elementKey": "prpvfx",
+      "name": "PRPVFX",
+      "type": "vfx"
+    },
+    "imfx": {
+      "link": "https://www.im-fx.com/",
+      "elementKey": "imfx",
+      "name": "IMFX",
+      "type": "vfx"
+    },
+    "miracle-vfx": {
+      "link": "https://miraclevfx.com/",
+      "elementKey": "miracle-vfx",
+      "name": "Miracle Visual Effects",
+      "type": "vfx"
+    },
+    "ltt": {
+      "link": "https://www.ltt-vfx.com/",
+      "elementKey": "ltt",
+      "name": "Les Tontons Truqueurs",
+      "type": "vfx"
+    },
+    "digikore": {
+      "link": "https://digikore.com/",
+      "elementKey": "digikore",
+      "name": "Digikore Studios",
+      "type": "vfx"
+    },
+    "chocolate-tribe": {
+      "link": "https://www.chocolatetribe.co.za/",
+      "elementKey": "chocolate-tribe",
+      "name": "ChocolateTribe",
+      "type": "vfx"
+    },
+    "the-marmalade": {
+      "link": "https://www.themarmalade.com/",
+      "elementKey": "the-marmalade",
+      "name": "The Marmalade",
+      "type": "vfx"
+    },
+    "boson-post": {
+      "link": "https://www.bosonpost.com.br/",
+      "elementKey": "boson-post",
+      "name": "Bóson Post",
+      "type": "vfx"
+    },
+    "riodepost": {
+      "link": "https://www.riodepost.com/",
+      "elementKey": "riodepost",
+      "name": "RIOdePost",
+      "type": "vfx"
+    },
+    "jam-media": {
+      "link": "https://www.jammedia.com/",
+      "elementKey": "jam-media",
+      "name": "JAM Media",
+      "type": "tvshows"
+    },
+    "xilam": {
+      "link": "https://xilam.com/",
+      "elementKey": "xilam",
+      "name": "Xilam Animation",
+      "type": "tvshows"
+    },
+    "monsta": {
+      "link": "https://monsta.com/",
+      "elementKey": "monsta",
+      "name": "Monsta",
+      "type": "tvshows"
+    },
+    "studio-gale": {
+      "link": "https://www.studiogale.com/",
+      "elementKey": "studio-gale",
+      "name": "Studio Gale",
+      "type": "tvshows"
+    },
+    "flux-animation": {
+      "link": "https://fluxmedia.co.nz/",
+      "elementKey": "flux-animation",
+      "name": "Flux Animation Studio",
+      "type": "tvshows"
+    },
+    "studio-liddell": {
+      "link": "https://www.studioliddell.com/",
+      "elementKey": "studio-liddell",
+      "name": "Studio Liddell",
+      "type": "tvshows"
+    },
+    "redknuckles": {
+      "link": "https://www.redknuckles.co.uk/",
+      "elementKey": "redknuckles",
+      "name": "Red Knuckles",
+      "type": [
+        "shorts",
+        "vfx"
+      ]
+    },
+    "caribara": {
+      "link": "https://www.caribara-animation.com/",
+      "elementKey": "caribara",
+      "name": "Caribara Animation",
+      "type": "tvshows"
+    },
+    "b-water": {
+      "link": "https://b-waterstudios.com/",
+      "elementKey": "b-water",
+      "name": "B-Water Animation Studios",
+      "type": "tvshows"
+    },
+    "dream-farm": {
+      "link": "https://dreamfarmstudios.com/",
+      "elementKey": "dream-farm",
+      "name": "Dream Farm Studios",
+      "type": "tvshows"
+    },
+    "xanthus": {
+      "link": "https://www.xanthus.com.tw/",
+      "elementKey": "xanthus",
+      "name": "Xanthus Animation Studio",
+      "type": "tvshows"
+    },
+    "visinema": {
+      "link": "https://visinema.co/",
+      "elementKey": "visinema",
+      "name": "Visinema Studios",
+      "type": "feature-films"
+    },
+    "golden-wolf": {
+      "link": "https://www.goldenwolf.tv/",
+      "elementKey": "golden-wolf",
+      "name": "Golden Wolf",
+      "type": "shorts"
+    },
+    "zographic": {
+      "link": "https://zographic.com/",
+      "elementKey": "zographic",
+      "name": "Zographic Films",
+      "type": "shorts"
+    },
+    "coala-filmes": {
+      "link": "https://coalafilmes.com.br/",
+      "elementKey": "coala-filmes",
+      "name": "Coala Filmes",
+      "type": "shorts"
+    },
+    "punkrobot": {
+      "link": "https://punkrobot.cl/",
+      "elementKey": "punkrobot",
+      "name": "Punkrobot",
+      "type": "shorts"
+    },
+    "bloober": {
+      "link": "https://blooberteam.com/",
+      "elementKey": "bloober",
+      "name": "Bloober Team",
+      "type": "video-games"
+    },
+    "new3dge": {
+      "link": "https://www.new3dge.com/",
+      "elementKey": "new3dge",
+      "name": "New3dge",
+      "type": "schools"
+    },
+    "lisaa": {
+      "link": "https://www.lisaa.com/",
+      "elementKey": "lisaa",
+      "name": "LISAA",
+      "type": "schools"
+    },
+    "dusk": {
+      "link": "https://www.duskvfx.fr/",
+      "elementKey": "dusk",
+      "name": "Dusk",
+      "type": [
+        "feature-films",
+        "vfx"
+      ]
+    },
+    "imagovfx": {
+      "link": "https://www.imagovfx.com/",
+      "elementKey": "imagovfx",
+      "name": "Imago VFX",
+      "type": [
+        "shorts",
+        "vfx"
+      ]
+    },
+    "impossible-objects": {
+      "link": "https://www.impossible-objects.co/",
+      "elementKey": "impossible-objects",
+      "name": "Impossible Objects",
+      "type": "shorts"
+    },
+    "ina-campus": {
+      "link": "https://campus.ina.fr/",
+      "elementKey": "ina-campus",
+      "name": "INA Campus",
+      "type": "schools"
+    },
+    "karendash": {
+      "link": "https://krndsh.com/",
+      "elementKey": "karendash",
+      "name": "Karendash",
+      "type": "shorts"
+    },
+    "lanimea": {
+      "link": "https://lanimea.com/",
+      "elementKey": "lanimea",
+      "name": "Lanimea",
+      "type": "schools"
+    },
+    "les-fees-speciales": {
+      "link": "https://les-fees-speciales.coop/",
+      "elementKey": "les-fees-speciales",
+      "name": "Les Fées Spéciales",
+      "type": "feature-films"
+    },
+    "les-films-du-poisson-rouge": {
+      "link": "https://lesfilmsdupoissonrouge.com/",
+      "elementKey": "les-films-du-poisson-rouge",
+      "name": "Les films du poisson rouge",
+      "type": "shorts"
+    },
+    "lesvalseurs": {
+      "link": "https://lesvalseurs.com/",
+      "elementKey": "lesvalseurs",
+      "name": "Les Valseurs",
+      "type": "feature-films"
+    },
+    "lidem": {
+      "link": "https://www.lidembarcelona.com/fr/",
+      "elementKey": "lidem",
+      "name": "L'idem",
+      "type": "schools"
+    },
+    "lofi-studio": {
+      "link": "https://lofistudio.com/",
+      "elementKey": "lofi-studio",
+      "name": "Lofi Studio",
+      "type": "shorts"
+    },
+    "madlab": {
+      "link": "https://madlab-animations.com",
+      "elementKey": "madlab",
+      "name": "Madlab",
+      "type": "tvshows"
+    },
+    "make-animation-school": {
+      "link": "https://www.a.com/",
+      "elementKey": "make-animation-school",
+      "name": "Make Animation School",
+      "type": "schools"
+    },
+    "makuta": {
+      "link": "https://makutavfx.com/",
+      "elementKey": "makuta",
+      "name": "Makuta",
+      "type": [
+        "feature-films",
+        "vfx"
+      ],
+      "case_study": "https://blog.cg-wire.com/customer-story-makuta-vfx-studio/"
+    },
+    "malilart": {
+      "link": "https://malilart.com",
+      "elementKey": "malilart",
+      "name": "Malilart",
+      "type": "tvshows"
+    },
+    "mamoncillo": {
+      "link": "https://mamoncillo.co/",
+      "elementKey": "mamoncillo",
+      "name": "Mamoncillo",
+      "type": "tvshows"
+    },
+    "manic-monday": {
+      "link": "https://www.manicmonday.tv/",
+      "elementKey": "manic-monday",
+      "name": "Manic Monday",
+      "type": "shorts"
+    },
+    "mdhr": {
+      "link": "https://studiomdhr.com/",
+      "elementKey": "mdhr",
+      "name": "Studio MDHR",
+      "type": "video-games"
+    },
+    "mikrofilm": {
+      "link": "https://www.mikrofilm.no/",
+      "elementKey": "mikrofilm",
+      "name": "Mikrofilm",
+      "type": "shorts"
+    },
+    "millimages": {
+      "link": "https://www.millimages.com/",
+      "elementKey": "millimages",
+      "name": "Millimages",
+      "type": "tvshows"
+    },
+    "mindseye-creative": {
+      "link": "https://www.mindseyecreative.ca/",
+      "elementKey": "mindseye-creative",
+      "name": "MindsEye Creative",
+      "type": "tvshows"
+    },
+    "miyu": {
+      "link": "https://www.miyu.fr/",
+      "elementKey": "miyu",
+      "name": "Miyu",
+      "type": [
+        "feature-films",
+        "shorts"
+      ],
+      "case_study": "https://blog.cg-wire.com/customer-story-miyu-studio/"
+    },
+    "monello": {
+      "link": "https://www.monello.fr/",
+      "elementKey": "monello",
+      "name": "Monello",
+      "type": "tvshows"
+    },
+    "monkeys": {
+      "link": "https://www.monkeys.tv/",
+      "elementKey": "monkeys",
+      "name": "Monkeys",
+      "type": [
+        "shorts",
+        "vfx"
+      ]
+    },
+    "naive": {
+      "link": "https://naive.se/",
+      "elementKey": "naive",
+      "name": "Naive",
+      "type": "shorts"
+    },
+    "nextgen-academy": {
+      "link": "https://www.nextgenskillsacademy.com/",
+      "elementKey": "nextgen-academy",
+      "name": "Nextgen School Academy",
+      "type": "schools"
+    },
+    "nfb": {
+      "link": "https://www.nfb.ca/",
+      "elementKey": "nfb",
+      "name": "NFB",
+      "type": "shorts"
+    },
+    "niko-picto": {
+      "link": "https://nikopicto.com/",
+      "elementKey": "niko-picto",
+      "name": "Niko Picto",
+      "type": "shorts"
+    },
+    "nki": {
+      "link": "https://nki.tv/",
+      "elementKey": "nki",
+      "name": "NKI",
+      "type": "shorts"
+    },
+    "nocroma": {
+      "link": "https://www.nocroma.com/",
+      "elementKey": "nocroma",
+      "name": "Nocroma",
+      "type": "shorts"
+    },
+    "normaal": {
+      "link": "https://normaal.fr/",
+      "elementKey": "normaal",
+      "name": "Normaal",
+      "type": "tvshows"
+    },
+    "novanima": {
+      "link": "https://novanima.eu/",
+      "elementKey": "novanima",
+      "name": "Novanima",
+      "type": "shorts"
+    },
+    "odee": {
+      "link": "https://www.odcreate.me",
+      "elementKey": "odee",
+      "name": "Odee",
+      "type": "shorts"
+    },
+    "onyx": {
+      "link": "http://www.onyx-productions.com/onyx/index.php",
+      "elementKey": "onyx",
+      "name": "Onyx Films",
+      "type": "feature-films"
+    },
+    "outlookvfx": {
+      "link": "https://www.ovfx.com/",
+      "elementKey": "outlookvfx",
+      "name": "Outlook VFX",
+      "type": [
+        "shorts",
+        "vfx"
+      ]
+    },
+    "parallel14": {
+      "link": "https://parallel14.com/",
+      "elementKey": "parallel14",
+      "name": "Parallel 14",
+      "type": "schools"
+    },
+    "parmi-les-lucioles": {
+      "link": "https://www.parmilesluciolesfilms.fr/",
+      "elementKey": "parmi-les-lucioles",
+      "name": "Parmi les lucioles",
+      "type": "feature-films"
+    },
+    "philmcgi": {
+      "link": "https://philmcgi.com/",
+      "elementKey": "philmcgi",
+      "name": "Philm CGI",
+      "type": "tvshows"
+    },
+    "pikkukala": {
+      "link": "https://pikkukala.com/",
+      "elementKey": "pikkukala",
+      "name": "Pikkukala",
+      "type": "shorts"
+    },
+    "pole-nord": {
+      "link": "https://www.polenord.studio/",
+      "elementKey": "pole-nord",
+      "name": "Pôle Nord Studio",
+      "type": "shorts"
+    },
+    "polycat": {
+      "link": "https://www.polycat.com/",
+      "elementKey": "polycat",
+      "name": "Polycat",
+      "type": "shorts"
+    },
+    "pyjama": {
+      "link": "https://pyjama.fi/",
+      "elementKey": "pyjama",
+      "name": "Pyjama Studios",
+      "type": "shorts"
+    },
+    "rockinvfx": {
+      "link": "https://rockinvfx.com/",
+      "elementKey": "rockinvfx",
+      "name": "Rockin VFX",
+      "type": [
+        "shorts",
+        "vfx"
+      ]
+    },
+    "rubika": {
+      "link": "https://www.rubika-edu.com/",
+      "elementKey": "rubika",
+      "name": "Rubika",
+      "type": "schools"
+    },
+    "signos": {
+      "link": "http://www.signos.com.co/",
+      "elementKey": "signos",
+      "name": "Signos",
+      "type": "shorts"
+    },
+    "silverspoon": {
+      "link": "https://www.silverspoonanimation.com/",
+      "elementKey": "silverspoon",
+      "name": "Silver Spoon Animation",
+      "type": "shorts"
+    },
+    "sparx": {
+      "link": "https://www.sparx.com/",
+      "elementKey": "sparx",
+      "name": "SPARX",
+      "type": "video-games"
+    },
+    "squarefilms": {
+      "link": "https://www.squarefilms.fr/",
+      "elementKey": "squarefilms",
+      "name": "Square Films",
+      "type": "shorts"
+    },
+    "stim": {
+      "link": "https://www.stimstudio.com/en/",
+      "elementKey": "stim",
+      "name": "Stim Studio",
+      "type": [
+        "shorts",
+        "feature-films",
+        "vfx"
+      ]
+    },
+    "sun-and-moon": {
+      "link": "https://sunandmoonstudios.co.uk/",
+      "elementKey": "sun-and-moon",
+      "name": "Sun & Moon Animation Studio",
+      "type": "tvshows"
+    },
+    "tant-mieux-prod": {
+      "link": "https://www.tantmieuxprod.net/",
+      "elementKey": "tant-mieux-prod",
+      "name": "Tant Mieux Prod",
+      "type": "tvshows"
+    },
+    "tato": {
+      "link": "https://tato.studio/",
+      "elementKey": "tato",
+      "name": "TATO",
+      "type": "video-games"
+    },
+    "tetsuo": {
+      "link": "https://tetsuoanimation.com/",
+      "elementKey": "tetsuo",
+      "name": "Tetsuo Animation",
+      "type": "shorts"
+    },
+    "tnzpv": {
+      "link": "https://nousvoir.com",
+      "elementKey": "tnzpv",
+      "name": "TNZPV",
+      "type": "tvshows"
+    },
+    "trailer-farm": {
+      "link": "https://thetrailerfarm.com/",
+      "elementKey": "trailer-farm",
+      "name": "The Trailer Farm",
+      "type": "video-games"
+    },
+    "traumhaus": {
+      "link": "https://traumhaus-studios.de/",
+      "elementKey": "traumhaus",
+      "name": "Traumhaus",
+      "type": "feature-films"
+    },
+    "uniko": {
+      "link": "https://www.uniko.com.es/",
+      "elementKey": "uniko",
+      "name": "Uniko",
+      "type": "feature-films"
+    },
+    "viridian": {
+      "link": "https://www.viridianfx.co.uk/",
+      "elementKey": "viridian",
+      "name": "ViridianVFX",
+      "type": [
+        "shorts",
+        "vfx"
+      ]
+    },
+    "warriorsvfx": {
+      "link": "https://www.warriorsvfx.com.br/",
+      "elementKey": "warriorsvfx",
+      "name": "Warriors VFX",
+      "type": [
+        "shorts",
+        "vfx"
+      ]
+    },
+    "welab": {
+      "link": "https://weloveabattle.com/",
+      "elementKey": "welab",
+      "name": "We Love a Battle",
+      "type": "shorts"
+    },
+    "werlen-meyer": {
+      "link": "https://www.werlenmeyer.com/",
+      "elementKey": "werlen-meyer",
+      "name": "Werlen Meyer",
+      "type": "shorts"
+    },
+    "wizz": {
+      "link": "https://wizz.fr/en",
+      "elementKey": "wizz",
+      "name": "Wizz",
+      "type": "shorts"
+    },
+    "woodblock": {
+      "link": "https://woodblock.tv/",
+      "elementKey": "woodblock",
+      "name": "Wooblock",
+      "type": "shorts"
+    },
+    "ynov": {
+      "link": "https://www.ynov.com/",
+      "elementKey": "ynov",
+      "name": "Ynov",
+      "type": "schools"
+    },
+    "zodiak": {
+      "link": "https://www.banijay.com/company/zodiak-kids-family-studio-france/",
+      "elementKey": "zodiak",
+      "name": "Zodiak Kids",
+      "type": "tvshows"
+    },
+    "20-stm": {
+      "link": "https://20stm.com/",
+      "elementKey": "20-stm",
+      "name": "20 STM",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "adrenalin-group": {
+      "link": "https://adrenalin.com.sg/",
+      "elementKey": "adrenalin-group",
+      "name": "Adrenalin Group",
+      "type": [
+        "shorts"
+      ]
+    },
+    "aixcreative": {
+      "link": "https://dayda.studio/",
+      "elementKey": "aixcreative",
+      "name": "AIxCreative",
+      "type": [
+        "shorts"
+      ]
+    },
+    "big-company": {
+      "link": "https://www.bigcompany.fr/",
+      "elementKey": "big-company",
+      "name": "Big Company",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "brainypixel": {
+      "link": "https://www.brainypixel.com/",
+      "elementKey": "brainypixel",
+      "name": "Brainy Pixel Productions",
+      "type": [
+        "shorts"
+      ]
+    },
+    "camello": {
+      "link": "https://www.camelloaudiovisual.com/",
+      "elementKey": "camello",
+      "name": "Camello AV",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "chromatik": {
+      "link": "https://www.chromatik-studio.fr/",
+      "elementKey": "chromatik",
+      "name": "Chromatik",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "darjeeling": {
+      "link": "https://www.darjeelingprod.com/",
+      "elementKey": "darjeeling",
+      "name": "Darjeeling",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows",
+        "video-games"
+      ]
+    },
+    "doghouse": {
+      "link": "https://doghousefilms.eu/en/",
+      "elementKey": "doghouse",
+      "name": "Doghouse Films",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "enanimation": {
+      "link": "https://www.enanimation.it/",
+      "elementKey": "enanimation",
+      "name": "Enanimation Srl",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "filmakersmonkeys": {
+      "link": "https://filmakersmonkeys.com/",
+      "elementKey": "filmakersmonkeys",
+      "name": "Filmakers Monkeys",
+      "type": [
+        "feature-films",
+        "shorts"
+      ]
+    },
+    "folimage": {
+      "link": "https://www.folimage.fr/en/",
+      "elementKey": "folimage",
+      "name": "Folimage Studio",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "gaoshan": {
+      "link": "https://www.gaoshanpictures.com/",
+      "elementKey": "gaoshan",
+      "name": "Gao Shan Pictures",
+      "type": [
+        "feature-films"
+      ]
+    },
+    "isart": {
+      "link": "https://www.isart.com/",
+      "elementKey": "isart",
+      "name": "ISART digital",
+      "type": [
+        "schools"
+      ]
+    },
+    "jaibo": {
+      "link": "https://jaibofilms.com/",
+      "elementKey": "jaibo",
+      "name": "Jaibo Films",
+      "type": [
+        "feature-films",
+        "shorts"
+      ]
+    },
+    "kiddigraph": {
+      "link": "https://www.k3dvfx.com/",
+      "elementKey": "kiddigraph",
+      "name": "KIDDIGRAPH STUDIO",
+      "type": [
+        "feature-films",
+        "shorts"
+      ]
+    },
+    "lacabane": {
+      "link": "https://lacabaneproductions.com/",
+      "elementKey": "lacabane",
+      "name": "LA CABANE PRODUCTIONS",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "lachouette": {
+      "link": "https://www.chouetteco.com/",
+      "elementKey": "lachouette",
+      "name": "La Chouette Compagnie",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "lamola": {
+      "link": "https://lamola.studio/en/",
+      "elementKey": "lamola",
+      "name": "LaMola",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "lesmonstres": {
+      "link": "https://www.les-monstres.com/",
+      "elementKey": "lesmonstres",
+      "name": "les monstres",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "magicalworld": {
+      "link": "https://www.youtube.com/@Magicalworldproductions",
+      "elementKey": "magicalworld",
+      "name": "Magical World Productions",
+      "type": [
+        "shorts"
+      ]
+    },
+    "mago": {
+      "link": "https://magoproduction.com/",
+      "elementKey": "mago",
+      "name": "Mago Productions",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "maur": {
+      "link": "https://www.maurfilm.com/en/",
+      "elementKey": "maur",
+      "name": "MAUR film",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "msf": {
+      "link": "https://megaspacefighter.com/en/",
+      "elementKey": "msf",
+      "name": "MegaSpaceFighter",
+      "type": [
+        "shorts"
+      ]
+    },
+    "mrmiyagi": {
+      "link": "https://www.instagram.com/miyagifilms/",
+      "elementKey": "mrmiyagi",
+      "name": "Mr Miyagi Films",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "nalu": {
+      "link": "https://www.naluanimation.com",
+      "elementKey": "nalu",
+      "name": "Nalu Animation",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "ocidental": {
+      "link": "https://www.instagram.com/ocidental_filmes/",
+      "elementKey": "ocidental",
+      "name": "Ocidental Filmes",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "offensive": {
+      "link": "https://offensivegroup.com/",
+      "elementKey": "offensive",
+      "name": "Offensive Marketing Group",
+      "type": [
+        "shorts"
+      ]
+    },
+    "phanta": {
+      "link": "https://phanta-animation.com/",
+      "elementKey": "phanta",
+      "name": "Phanta Animation",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "polvo": {
+      "link": "https://www.polvoprod.com/",
+      "elementKey": "polvo",
+      "name": "Polvo Prod",
+      "type": [
+        "shorts"
+      ]
+    },
+    "ejt": {
+      "link": "https://www.ejt-labo.com/",
+      "elementKey": "ejt",
+      "name": "Promenons-nous dans les bois / Studio EJT-labo",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "rouge": {
+      "link": "https://withrouge.com/",
+      "elementKey": "rouge",
+      "name": "ROUGE Collective",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "scrawl": {
+      "link": "https://scrawlanimation.com/",
+      "elementKey": "scrawl",
+      "name": "Scrawl Animation",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "skjaldborn": {
+      "link": "https://www.skjaldborn.com/",
+      "elementKey": "skjaldborn",
+      "name": "Skjaldborn",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "snowcloud": {
+      "link": "https://www.snowcloud.se/",
+      "elementKey": "snowcloud",
+      "name": "Snowcloud Films AB",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "spindlehorse": {
+      "link": "https://spindlehorse.com/",
+      "elementKey": "spindlehorse",
+      "name": "Spindlehorse",
+      "type": [
+        "tvshows"
+      ]
+    },
+    "squarefish": {
+      "link": "https://squarefish.eu/",
+      "elementKey": "squarefish",
+      "name": "Squarefish",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "stay": {
+      "link": "https://stay-studio.net/",
+      "elementKey": "stay",
+      "name": "Stay株式会社",
+      "type": [
+        ""
+      ]
+    },
+    "unagi": {
+      "link": "https://studio-unagi.com/",
+      "elementKey": "unagi",
+      "name": "Studio Unagi",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "terminus": {
+      "link": "https://terminus-studio.com/",
+      "elementKey": "terminus",
+      "name": "Terminus",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows"
+      ]
+    },
+    "thinkots": {
+      "link": "https://www.thinkots.com/",
+      "elementKey": "thinkots",
+      "name": "ThinkOTS",
+      "type": [
+        "video-games"
+      ]
+    },
+    "vfxtechnologies": {
+      "link": "https://www.vfxtechnologies.com/",
+      "elementKey": "vfxtechnologies",
+      "name": "VFX Technologies",
+      "type": [
+        "feature-films",
+        "shorts",
+        "tvshows",
+        "vfx"
+      ]
+    },
+    "eraseuneavez": {
+      "link": "https://www.instagram.com/eraseunavezfilms2019/",
+      "elementKey": "eraseuneavez",
+      "name": "Érase una vez films",
+      "type": [
+        "feature-films",
+        "shorts"
+      ]
+    }
+  },
+  "testimonials": {
+    "wizz-1": {
+      "studio": "Wizz",
+      "interviewee": "Guilhem Compain",
+      "role": "首席开发者",
+      "image": "/images/testimonials/guilhem.png",
+      "quote": "Kitsu 让我们掌握数据主权。我们的整条流程管线都依赖它。"
+    },
+    "wizz-2": {
+      "studio": "Wizz",
+      "interviewee": "Guilhem Compain",
+      "role": "首席开发者",
+      "image": "/images/testimonials/guilhem.png",
+      "quote": "不必用上 Kitsu 的每个功能，也能从中获益。"
+    },
+    "wizz-3": {
+      "studio": "Wizz",
+      "interviewee": "Guilhem Compain",
+      "role": "首席开发者",
+      "image": "/images/testimonials/guilhem.png",
+      "quote": "Wizz 主要把 Kitsu 用作可视化和跟踪层，仅此一项就为协调人员和导演带来了显著好处。"
+    },
+    "wizz-4": {
+      "studio": "Wizz",
+      "interviewee": "Guilhem Compain",
+      "role": "首席开发者",
+      "image": "/images/testimonials/guilhem.png",
+      "quote": "当 Kitsu 成为下游工具的权威数据源时，它的价值会不断叠加。"
+    },
+    "wizz-5": {
+      "studio": "Wizz",
+      "interviewee": "Guilhem Compain",
+      "role": "首席开发者",
+      "image": "/images/testimonials/guilhem.png",
+      "quote": "您在 Kitsu 中记录的任何内容，都可以用来配置、校验和自动化流程管线中其他环节的工作。"
+    },
+    "normaal-1": {
+      "studio": "Normaal",
+      "interviewee": "Félix David",
+      "role": "流程管线负责人",
+      "image": "/images/testimonials/david.png",
+      "quote": "在制作跟踪方面，团队选择了 Kitsu。"
+    },
+    "normaal-2": {
+      "studio": "Normaal",
+      "interviewee": "Félix David",
+      "role": "流程管线负责人",
+      "image": "/images/testimonials/david.png",
+      "quote": "你不可能预见到会遇到的所有需求。使用 Kitsu 这样经过检验、持续开发的工具会帮到你，因为你要面对的大多数使用场景都已经有了解决方案。"
+    },
+    "normaal-3": {
+      "studio": "Normaal",
+      "interviewee": "Félix David",
+      "role": "流程管线负责人",
+      "image": "/images/testimonials/david.png",
+      "quote": "当一个镜头分配给艺术家时，流程管线可以读取资产拆分，确定该镜头中出现了哪些角色和场景，然后在艺术家打开任务之前，就把所有相关文件预先同步到他的工作站。"
+    },
+    "normaal-4": {
+      "studio": "Normaal",
+      "interviewee": "Félix David",
+      "role": "流程管线负责人",
+      "image": "/images/testimonials/david.png",
+      "quote": "自动化我们的流程管线，意味着选择像 Kitsu 这样已经积累了多年社区经验的工具，这样团队就能专注于这部作品真正独有的问题。"
+    },
+    "woodblock": {
+      "studio": "Woodblock",
+      "interviewee": "Christian Zehetmeier",
+      "role": "制作负责人",
+      "image": "/images/testimonials/christian.png",
+      "quote": "Kitsu 是一款对艺术家非常友好的项目规划和跟踪工具。界面简洁易懂。我们收到了团队的大量正面反馈。"
+    },
+    "mdhr": {
+      "studio": "MDHR",
+      "interviewee": "Ariel McKay",
+      "role": "制作助理",
+      "image": "/images/testimonials/arielmckay.png",
+      "quote": "每次了解到 Kitsu 的一个新功能，它就变得更强大。Kitsu 好像总有惊喜。它一直是一个可靠的工具，我知道自己会继续学习、调整和拓展它的用法，所以它总能带来更多价值！"
+    },
+    "cube": {
+      "studio": "Cube Creative",
+      "interviewee": "Cécile Hergaux",
+      "role": "工作室负责人",
+      "image": "/images/testimonials/cecilehergaux.png",
+      "quote": "制作一部 52 集、每集 11 分钟的剧集时，交付量大得惊人。幸好有 Kitsu，一切都进展顺利。"
+    },
+    "pole3d": {
+      "studio": "Pôle 3D",
+      "interviewee": "Carlos de Carvalho",
+      "role": "教学主任",
+      "image": "/images/testimonials/carlosdecarvalho.png",
+      "quote": "Kitsu 正是我们管理学生项目所需要的解决方案。"
+    },
+    "tant-mieux": {
+      "studio": "Tant Mieux Prod",
+      "interviewee": "Tristan Mercier",
+      "role": "制作总监",
+      "image": "/images/customer-stories/tant-mieux.png",
+      "quote": "与远程工作室的沟通变得更简单了。讨论某个资产或任务，不再需要来回发 10 封邮件。有任何疑问时，我们都可以以平台上的信息为准。"
+    },
+    "miyu": {
+      "studio": "MIYU Studio",
+      "interviewee": "Carole Faure",
+      "role": "制作经理",
+      "image": "/images/customer-stories/miyu.png",
+      "quote": "只需几天，就能掌握运行一个制作项目所需的全部功能。工作室里每个人都上手很快，尤其是艺术家，他们非常喜欢 Kitsu。我们之前使用的工具从未带来这样的热情。"
+    },
+    "miyu-2": {
+      "studio": "MIYU Studio",
+      "interviewee": "Cléa Gonay",
+      "role": "技术总监",
+      "image": "/images/testimonials/clea.png",
+      "quote": "Kitsu 首要也是最重要的优势是简洁。"
+    },
+    "miyu-3": {
+      "studio": "MIYU Studio",
+      "interviewee": "Cléa Gonay",
+      "role": "技术总监",
+      "image": "/images/testimonials/clea.png",
+      "quote": "Kitsu 选择了从易用起步，只在用户提出需要时才增加复杂度。"
+    },
+    "miyu-4": {
+      "studio": "MIYU Studio",
+      "interviewee": "Cléa Gonay",
+      "role": "技术总监",
+      "image": "/images/testimonials/clea.png",
+      "quote": "如果团队拒绝使用，世界上功能最强的工具也毫无价值。Kitsu 是为艺术家能真正用起来而打造的。"
+    },
+    "miyu-5": {
+      "studio": "MIYU Studio",
+      "interviewee": "Cléa Gonay",
+      "role": "技术总监",
+      "image": "/images/testimonials/clea.png",
+      "quote": "一个需要专人操作、其他人都避而不用的工具，实际上算不上一个可用的工具。"
+    },
+    "miyu-6": {
+      "studio": "MIYU Studio",
+      "interviewee": "Cléa Gonay",
+      "role": "技术总监",
+      "image": "/images/testimonials/clea.png",
+      "quote": "Kitsu 围绕镜头和资产概念构建的架构足够灵活，能够适应真正非常规的工作流程。"
+    },
+    "miyu-7": {
+      "studio": "MIYU Studio",
+      "interviewee": "Cléa Gonay",
+      "role": "技术总监",
+      "image": "/images/testimonials/clea.png",
+      "quote": "Kitsu 让所有团队实时看到彼此的进度。"
+    },
+    "miyu-8": {
+      "studio": "MIYU Studio",
+      "interviewee": "Cléa Gonay",
+      "role": "技术总监",
+      "image": "/images/testimonials/clea.png",
+      "quote": "30 分钟内，项目就完全恢复了，因为 Kitsu 的事件日志会实时记录所有修改。"
+    },
+    "fost": {
+      "studio": "FOST Studio",
+      "interviewee": "Céline Durieux",
+      "role": "工作室负责人",
+      "image": "/images/testimonials/celine.png",
+      "quote": "说到 Kitsu，人们首先想到的是节省时间，但对我来说更重要的是一切井井有条带来的从容。它让你腾出更多精力，专注于制作的其他方面。"
+    },
+    "fost-2": {
+      "studio": "FOST Studio",
+      "interviewee": "Céline Durieux",
+      "role": "工作室负责人",
+      "image": "/images/testimonials/celine.png",
+      "quote": "我们在 2020 年换用了 Kitsu。剧透一下：我们再也没有换回去。"
+    },
+    "fost-3": {
+      "studio": "FOST Studio",
+      "interviewee": "Céline Durieux",
+      "role": "工作室负责人",
+      "image": "/images/testimonials/celine.png",
+      "quote": "Kitsu 不只是制作跟踪工具，也是整个工作室流程管线的核心数据层。"
+    },
+    "fost-4": {
+      "studio": "FOST Studio",
+      "interviewee": "Céline Durieux",
+      "role": "工作室负责人",
+      "image": "/images/testimonials/celine.png",
+      "quote": "Kitsu 是唯一可信的数据源，每个部门、每个工具都可以从中读取和写入。"
+    },
+    "fost-5": {
+      "studio": "FOST Studio",
+      "interviewee": "Céline Durieux",
+      "role": "工作室负责人",
+      "image": "/images/testimonials/celine.png",
+      "quote": "Kitsu 的 API 和文档用起来并不让人头疼，这在行业工具中很少见。"
+    },
+    "fost-6": {
+      "studio": "FOST Studio",
+      "interviewee": "Céline Durieux",
+      "role": "工作室负责人",
+      "image": "/images/testimonials/celine.png",
+      "quote": "采用 Kitsu 的结果是，工作室在同一部作品上从 60 人扩展到 150 人，依然保持了正确的航向。"
+    },
+    "fost-7": {
+      "studio": "FOST Studio",
+      "interviewee": "Céline Durieux",
+      "role": "工作室负责人",
+      "image": "/images/testimonials/celine.png",
+      "quote": "工作室与软件供应商之间这种持续的合作，在动画制作软件领域并不常见。这既体现了 Kitsu 的开源属性，也说明 CGWire 的商业模式取决于工作室能否真正用好这个工具。"
+    },
+    "adm": {
+      "studio": "Autour de Minuit",
+      "interviewee": "Fiona Cohen",
+      "role": "制作经理",
+      "image": "/images/customer-stories/adm.jpg",
+      "quote": "我们需要一个能把任务和视觉交付物关联起来的工具，希望它对团队来说实用又好用，尤其是电影创作者，他们需要随时从头到尾查看镜头。当然，也要让制作经理能轻松跟踪进度。"
+    },
+    "makuta": {
+      "studio": "Makuta VFX",
+      "interviewee": "Pete Draper",
+      "role": "视效负责人",
+      "image": "/images/testimonials/pete.png",
+      "quote": "Kitsu 基本上把所有东西统一了起来，让沟通更加规范，不仅是艺术家之间，还包括制作、管理层和客户之间。"
+    },
+    "ryff": {
+      "studio": "Ryff",
+      "interviewee": "Pete Draper",
+      "role": "视效总监",
+      "image": "/images/testimonials/pete.png",
+      "quote": "Kitsu 很直接，也很简单。不像其他方案那样，需要计算机专业学位才能用。"
+    },
+    "ryff-2": {
+      "studio": "Ryff",
+      "interviewee": "Pete Draper",
+      "role": "视效总监",
+      "image": "/images/testimonials/pete.png",
+      "quote": "Kitsu 很直接，也很简单。不仅对制作人员如此，对艺术家也是一样。使用它不需要计算机专业学位。"
+    },
+    "ryff-3": {
+      "studio": "Ryff",
+      "interviewee": "Pete Draper",
+      "role": "视效总监",
+      "image": "/images/testimonials/pete.png",
+      "quote": "制作跟踪工具只有在每个人都使用时才能发挥作用，这意味着它必须对艺术家友好，而不只是对总监友好。Kitsu 从第一天起就通过了这个考验。"
+    },
+    "remembers": {
+      "studio": "Remembers (Arco)",
+      "interviewee": "Audrey Tondre",
+      "role": "制作总监",
+      "image": "/images/testimonials/audrey.png",
+      "quote": "我知道，如果要引入新工具，就必须解决现有核心团队尚未意识到的需求。一开始最大的挑战就是不能束缚他们。"
+    },
+    "remembers-2": {
+      "studio": "Remembers (Arco)",
+      "interviewee": "Audrey Tondre",
+      "role": "制作总监",
+      "image": "/images/testimonials/audrey.png",
+      "quote": "Kitsu 非常非常容易上手。随便点哪里，都能看到影片的画面，看到可能与你相关的所有部门和场次。"
+    },
+    "remembers-3": {
+      "studio": "Remembers (Arco)",
+      "interviewee": "Audrey Tondre",
+      "role": "制作总监",
+      "image": "/images/testimonials/audrey.png",
+      "quote": "在 Kitsu 里浏览也很愉快，让人有动力。不会让人觉得“唉，又得上传最新版本了”。"
+    },
+    "remembers-4": {
+      "studio": "Remembers (Arco)",
+      "interviewee": "Audrey Tondre",
+      "role": "制作总监",
+      "image": "/images/testimonials/audrey.png",
+      "quote": "可以说，从电子表格换到 Kitsu，我们工作室已经迈出了巨大的一步。这不只是效率问题，工作也变得更愉快了。"
+    },
+    "remembers-5": {
+      "studio": "Remembers (Arco)",
+      "interviewee": "Audrey Tondre",
+      "role": "制作总监",
+      "image": "/images/testimonials/audrey.png",
+      "quote": "试用演示让我非常放心。我们显然需要非常直观的工具，因为我面对的是并没有要求新工具的人，他们需要能很自然地上手并接受它。"
+    },
+    "remembers-6": {
+      "studio": "Remembers (Arco)",
+      "interviewee": "Audrey Tondre",
+      "role": "制作总监",
+      "image": "/images/testimonials/audrey.png",
+      "quote": "Kitsu 让跨部门沟通变得快速简单，即使是镜头已经通过后才发现的小修改也是如此。"
+    },
+    "remembers-7": {
+      "studio": "Remembers (Arco)",
+      "interviewee": "Audrey Tondre",
+      "role": "制作总监",
+      "image": "/images/testimonials/audrey.png",
+      "quote": "制作跟踪所需的所有有价值数据都已经在 Kitsu 中了。"
+    },
+    "cube-1": {
+      "studio": "Cube Creative",
+      "interviewee": "Axel Tillement",
+      "role": "CG 总监",
+      "image": "/images/testimonials/axel.png",
+      "quote": "Kitsu 是项目的集体记忆。"
+    },
+    "cube-2": {
+      "studio": "Cube Creative",
+      "interviewee": "Axel Tillement",
+      "role": "CG 总监",
+      "image": "/images/testimonials/axel.png",
+      "quote": "Kitsu 掌握每个资产、每个镜头的状态，以及制作的整体情况。"
+    },
+    "cube-3": {
+      "studio": "Cube Creative",
+      "interviewee": "Axel Tillement",
+      "role": "CG 总监",
+      "image": "/images/testimonials/axel.png",
+      "quote": "对 Cube 来说，Kitsu 是唯一可信的数据源。"
+    },
+    "cube-4": {
+      "studio": "Cube Creative",
+      "interviewee": "Axel Tillement",
+      "role": "CG 总监",
+      "image": "/images/testimonials/axel.png",
+      "quote": "有了 Kitsu，艺术家不需要去猜东西在哪里。"
+    },
+    "cube-5": {
+      "studio": "Cube Creative",
+      "interviewee": "Axel Tillement",
+      "role": "CG 总监",
+      "image": "/images/testimonials/axel.png",
+      "quote": "得益于灵活的架构和开源属性，Kitsu 在基础设施和可扩展性方面帮了大忙。"
+    },
+    "tetsuo-1": {
+      "studio": "Tetsuo Animation",
+      "interviewee": "Chris Unterberg",
+      "role": "创始人兼动画总监",
+      "image": "/images/testimonials/chris.png",
+      "quote": "多位 Kitsu 用户可以在同一个播放列表上开会，大家都能在同一画面上绘制。这意味着你可以在非常具体的时间点讨论非常具体的问题。"
+    },
+    "tetsuo-2": {
+      "studio": "Tetsuo Animation",
+      "interviewee": "Chris Unterberg",
+      "role": "创始人兼动画总监",
+      "image": "/images/testimonials/chris.png",
+      "quote": "一旦让所有相关人员都参与视觉反馈，团队就会对镜头产生主人翁意识，我们也由此建立起一种沟通工具，一种整个团队共享的语言。"
+    },
+    "tetsuo-3": {
+      "studio": "Tetsuo Animation",
+      "interviewee": "Chris Unterberg",
+      "role": "创始人兼动画总监",
+      "image": "/images/testimonials/chris.png",
+      "quote": "邀请每个人在画面上绘制。邀请您的客户，邀请所有相关方。"
+    }
+  },
+  "customer_stories": {
+    "tant-mieux": {
+      "studio": "Tant Mieux Prod",
+      "interviewee": "Tristan Mercier",
+      "role": "制作总监",
+      "link": "https://blog.cg-wire.com/customer-story-tant-mieux-prod/",
+      "image": "/images/customer-stories/tant-mieux.png",
+      "quote": "与远程工作室的沟通变得更简单了。讨论某个资产或任务，不再需要来回发 10 封邮件。有任何疑问时，我们都可以以平台上的信息为准。",
+      "category": "电视剧集（二维）"
+    },
+    "miyu": {
+      "studio": "MIYU Studio",
+      "interviewee": "Carole Faure",
+      "role": "制作经理",
+      "link": "https://blog.cg-wire.com/customer-story-miyu-studio/",
+      "image": "/images/customer-stories/miyu.png",
+      "quote": "只需几天，就能掌握运行一个制作项目所需的全部功能。工作室里每个人都上手很快，尤其是艺术家，他们非常喜欢 Kitsu。我们之前使用的工具从未带来这样的热情。",
+      "category": "长片、短片（二维）"
+    },
+    "fost": {
+      "studio": "FOST Studio",
+      "interviewee": "Céline Durieux",
+      "role": "工作室负责人",
+      "link": "https://blog.cg-wire.com/customer-story-fost-studio/",
+      "image": "/images/customer-stories/fost.png",
+      "quote": "说到 Kitsu，人们首先想到的是节省时间，但对我来说更重要的是一切井井有条带来的从容。它让你腾出更多精力，专注于制作的其他方面。",
+      "category": "电视剧集（二维）"
+    },
+    "adm": {
+      "studio": "Autour de Minuit",
+      "interviewee": "Fiona Cohen",
+      "role": "制作经理",
+      "link": "https://blog.cg-wire.com/customer-story-autour-de-minuit/",
+      "image": "/images/customer-stories/adm.jpg",
+      "quote": "我们需要一个能把任务和视觉交付物关联起来的工具，希望它对团队来说实用又好用，尤其是电影创作者，他们需要随时从头到尾查看镜头。当然，也要让制作经理能轻松跟踪进度。",
+      "category": "电视剧集、长片（二维、三维）"
+    },
+    "makuta": {
+      "studio": "Makuta VFX",
+      "interviewee": "Pete Draper",
+      "role": "视效负责人",
+      "link": "https://blog.cg-wire.com/customer-story-makuta-vfx-studio/",
+      "image": "/images/customer-stories/makuta.png",
+      "quote": "Kitsu 基本上把所有东西统一了起来，让沟通更加规范，不仅是艺术家之间，还包括制作、管理层和客户之间。",
+      "category": "长片（视效）"
+    },
+    "ryff": {
+      "studio": "Ryff",
+      "interviewee": "Pete Draper",
+      "role": "视效总监",
+      "link": "https://blog.cg-wire.com/how-vfx-supervisor-manages-hundreds-of-projects-with-kitsu/",
+      "image": "/images/customer-stories/pete-draper.jpg",
+      "quote": "Kitsu 很直接，也很简单。不像其他方案那样，需要计算机专业学位才能用。",
+      "category": "广告"
+    },
+    "remembers": {
+      "studio": "Remembers",
+      "interviewee": "Audrey Tondre",
+      "role": "制作总监",
+      "link": "https://blog.cg-wire.com/remembers-kitsu-arco-production",
+      "image": "/images/customer-stories/audrey-tondre.jpg",
+      "quote": "我知道，如果要引入新工具，就必须解决现有核心团队尚未意识到的需求。一开始最大的挑战就是不能束缚他们。",
+      "category": "长片（二维）"
+    },
+    "cube": {
+      "studio": "Cube Creative",
+      "interviewee": "Axel Tillement",
+      "role": "CG 总监",
+      "link": "https://blog.cg-wire.com/cube-creative-kitsu",
+      "image": "/images/customer-stories/cube.jpg",
+      "quote": "制作一部 52 集、每集 11 分钟的剧集时，交付量大得惊人。幸好有 Kitsu，一切都进展顺利。",
+      "category": "电视剧集（三维）"
+    },
+    "normaal": {
+      "studio": "Normaal",
+      "interviewee": "Félix David",
+      "role": "流程管线负责人",
+      "link": "https://blog.cg-wire.com/normaal-oss-pipeline",
+      "image": "/images/customer-stories/normaal.jpg",
+      "quote": "在制作跟踪方面，团队选择了 Kitsu。",
+      "category": "电视剧集（三维）"
+    },
+    "sparx": {
+      "studio": "Virtuos Sparx",
+      "interviewee": "",
+      "role": "",
+      "link": "https://blog.cg-wire.com/how-sparx-built-a-production-infrastructure-that-could-keep-up-with-its-ambitions",
+      "image": "/images/customer-stories/sparx.jpg",
+      "quote": "",
+      "category": "游戏"
+    }
+  },
+  "video_testimonials": {
+    "wizz": {
+      "url": "https://www.youtube.com/embed/_cotJ52cfD8"
+    },
+    "miyu-1": {
+      "url": "https://www.youtube.com/embed/8yJVP2aI2gE"
+    },
+    "miyu-2": {
+      "url": "https://www.youtube.com/embed/6_2sJYksR9U"
+    },
+    "fees": {
+      "url": "https://www.youtube.com/embed/4mDWlwm6oU0"
+    },
+    "normaal": {
+      "url": "https://www.youtube.com/embed/3wWdfLDWBPM"
+    },
+    "remembers": {
+      "url": "https://www.youtube.com/embed/eBl-z8kdfSs"
+    }
+  },
+  "video_customer_stories": {
+    "wizz": {
+      "url": "https://www.youtube.com/embed/DLstftZIZ_s"
+    },
+    "miyu-1": {
+      "url": "https://www.youtube.com/embed/s784-XMgeLA"
+    },
+    "miyu-2": {
+      "url": "https://www.youtube.com/embed/qX8s9Wy_hnU"
+    },
+    "fees": {
+      "url": "https://www.youtube.com/embed/m4YqTqWusSs?si=GPvxX1pXrQHqtJM4&amp;controls=0"
+    },
+    "normaal": {
+      "url": "https://www.youtube.com/embed/S3FDuitepJc"
+    },
+    "remembers": {
+      "url": "https://www.youtube.com/embed/W1q7AobU1lw"
+    }
+  }
+}

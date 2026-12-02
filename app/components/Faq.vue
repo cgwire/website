@@ -1,6 +1,5 @@
 <script setup>
-import { ref } from 'vue'
-const props = defineProps({
+defineProps({
   question: String,
   answer: String
 })
@@ -9,11 +8,16 @@ const isExpanded = ref(false)
 
 <template>
   <div class="faq-item">
-    <p class="question" @click="isExpanded = !isExpanded">
+    <button
+      type="button"
+      class="question"
+      :aria-expanded="isExpanded"
+      @click="isExpanded = !isExpanded"
+    >
       {{ question }}
       <span class="expand" v-if="!isExpanded">+</span>
       <span class="contract" v-else>−</span>
-    </p>
+    </button>
     <p class="answer" v-show="isExpanded">{{ answer }}</p>
   </div>
 </template>
@@ -24,9 +28,16 @@ const isExpanded = ref(false)
   margin: auto;
 }
 
+/* A real button for keyboard users: undo the native button look. */
+button.question {
+  display: block;
+  font: inherit;
+  text-align: left;
+  width: 100%;
+}
+
 .question {
-  background: rgba(0, 178, 66, 0.1); /* lightblue */
-  border: 1px solid #ccdee f;
+  background: rgba(0, 178, 66, 0.1);
   border-radius: 8px;
   color: #333;
   font-size: 1em;

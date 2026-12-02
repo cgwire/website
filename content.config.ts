@@ -10,7 +10,7 @@ import { z } from 'zod'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 
-const LANGUAGES = ['en', 'fr', 'ja']
+const LANGUAGES = ['en', 'fr', 'ja', 'es', 'de', 'zh', 'ko']
 
 const COLLECTIONS = [
   { key: 'pages' },
@@ -19,7 +19,9 @@ const COLLECTIONS = [
   { key: 'audiences' },
   { key: 'studios' },
   { key: 'testimonials' },
-  { key: 'customer_stories' }
+  { key: 'customer_stories' },
+  { key: 'video_testimonials' },
+  { key: 'video_customer_stories' }
 ]
 
 // Structural validation per pageType, enforced in getItem so a shape drift
@@ -79,6 +81,7 @@ const PAGE_SCHEMAS = {
         subtitle: z.string(),
         content: z.string(),
         image: z.string(),
+        imageDark: z.string().optional(),
         colored: z.boolean().optional(),
         shadow: z.boolean().optional(),
         gradient: z.union([z.number(), z.boolean()]).optional(),

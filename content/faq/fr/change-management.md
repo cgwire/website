@@ -1,6 +1,12 @@
 ---
+<<<<<<< HEAD
 title: "\"Notre équipe n'adoptera pas un autre outil\""
 slug: "gestion-du-changement"
+=======
+title: "Notre équipe n'adoptera pas un autre outil"
+slug: "change-management"
+description: "Comment Kitsu est adopté en production : une vue par rôle, une prise en main par rôle et un déploiement progressif qui n'interrompt pas le travail en cours."
+>>>>>>> main
 subtitle: "Comment Kitsu vous aide avec la formation et l'adoption"
 summary: "Kitsu est un outil de suivi de production conçu spécifiquement pour les studios d'animation, de VFX et de jeux vidéo, qui résout le problème courant d'adoption par les équipes en s'articulant autour des flux de production réels plutôt qu'en forçant les équipes à s'adapter. Il réduit les frictions pour chaque rôle — les artistes disposent de listes de tâches claires, les superviseurs effectuent leurs révisions directement dans les playlists, et les producteurs suivent l'avancement en un seul endroit — tout en servant de source de vérité unique qui remplace les outils disparates. Grâce à une intégration adaptée à chaque rôle, une API flexible pour l'intégration dans le pipeline, et une approche de déploiement pragmatique, Kitsu est conçu de sorte que l'adoption ne soit pas une réflexion après coup, mais un principe de conception fondamental."
 image: "change-management-kitsu.png"
@@ -136,9 +142,6 @@ La plupart des équipes remarquent rapidement la différence : moins de bruit, m
 Kitsu a été créé par des personnes qui comprennent à la fois le logiciel et la production.
 
 En tant que petite équipe focalisée, CGWire travaille en étroite collaboration avec les studios et améliore continuellement le produit sur la base d'une utilisation réelle. La plateforme est open source, largement utilisée dans des dizaines de pays et approuvée par des centaines de studios.
-
-::minimalist-user-logos
-::
 
 Cette expérience se manifeste dans un domaine clé : l'adoption est traitée comme un principe de conception fondamental.
 

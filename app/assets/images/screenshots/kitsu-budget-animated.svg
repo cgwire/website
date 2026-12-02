@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 6 792 464" width="1440" height="844" font-family="Lato, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#363636" role="img" aria-label="Kitsu budget page: monthly salaries per department, with the totals and the expense analytics updated when a new hire is added">
+  <!-- 8s loop: a new hire is added to the Animation department, the monthly totals, the grand total and the expense chart follow -->
+  <style>
+    .new-row { opacity: 0; animation: new-row 8s ease-in-out infinite }
+    .push { animation: push 8s ease-in-out infinite }
+    .leaving { animation: leaving 8s ease-in-out infinite }
+    .old { animation: old 8s ease-in-out infinite }
+    .new { opacity: 0; animation: new 8s ease-in-out infinite }
+    .grow { transform-box: fill-box; transform-origin: bottom; transform: scaleY(0); animation: grow 8s ease-in-out infinite }
+    .sel { opacity: 0; animation: sel 8s ease-in-out infinite }
+    @keyframes new-row { 0%, 14% { opacity: 0; transform: translateX(-14px) } 22%, 90% { opacity: 1; transform: translateX(0) } 97%, 100% { opacity: 0 } }
+    @keyframes push { 0%, 10% { transform: translateY(0) } 18%, 90% { transform: translateY(30px) } 98%, 100% { transform: translateY(0) } }
+    @keyframes leaving { 0%, 10% { opacity: 1 } 16%, 92% { opacity: 0 } 100% { opacity: 1 } }
+    @keyframes old { 0%, 30% { opacity: 1 } 35%, 92% { opacity: 0 } 98%, 100% { opacity: 1 } }
+    @keyframes new { 0%, 30% { opacity: 0 } 35%, 92% { opacity: 1 } 98%, 100% { opacity: 0 } }
+    @keyframes grow { 0%, 32% { transform: scaleY(0) } 40%, 92% { transform: scaleY(1) } 98%, 100% { transform: scaleY(0) } }
+    @keyframes sel { 0%, 16% { opacity: 0 } 22%, 84% { opacity: 1 } 90%, 100% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .new-row, .push, .leaving, .old, .new, .grow, .sel { animation: none } }
+  </style>
+  <defs>
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#363636" flood-opacity=".14"/>
+    </filter>
+    <filter id="sel-shadow" x="-5%" y="-60%" width="110%" height="240%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#00b242" flood-opacity=".22"/>
+    </filter>
+    <clipPath id="clip-avatar"><circle cx="23" cy="23" r="23"/></clipPath>
+    <clipPath id="clip-table"><rect x="44" y="108" width="516" height="318" rx="6"/></clipPath>
+    <symbol id="person-alicia" viewBox="0 0 46 46"><g clip-path="url(#clip-avatar)"><image href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAeAB4DAREAAhEBAxEB/8QAGAABAQEBAQAAAAAAAAAAAAAACAcEBgX/xAAwEAABAwMDAQUIAgMAAAAAAAABAgMEBQYRAAchExIiMUFhCBQVUXGBkaEjJLHw8f/EABoBAAMBAAMAAAAAAAAAAAAAAAIEBQMAAQb/xAAlEQABAwUAAQMFAAAAAAAAAAABAAIDBBESITFBBSJREyOBkdH/2gAMAwEAAhEDEQA/AFtWKg62v3eIQHRgrUfL0Hr/AL9MpJMdDq2iiz2eI27mb/0ehXvMt5dLdqyYaujKfQ73kuJPeSnIwceHJHPGdcDC5ty7aYEkUZ0OL1bI3RhVzrv2vUJkRxnvOMPAFPhnlOSn/B4OPDQPbJEMuhMNbDUCwG/0rVtxeEW76MqShHRlx1dOUz4hKvIj0OD9OR5ZOrH5tyU2aIxPLCuH3jvFy0Nta9cLKsVBthQi4Gf53CEoOPRSgftoBE5/v8JgODG4o92RaD1AtxDFXoDtVlVmCqTMmqWlXQSe8UEEZzznOeSdS56h0jiWm3wq9NTNjaA4Xv3+KfbOzFWzviimdiSiFPUuJ2H0FKwhYJbJSfMKA/J1SJMkAJ6psX2akgcKS9k1qTbFRkSYSUlLiC2eMg8g5xj08dd0xGNig9QaS/XVh9tqb8L2q+DFIK6hUmmGyfHsoBcKvwB+dbNIHtWOV47/AIUztC6abNtc1lNd9yqEmOn3qPIlJQhoISR3QoZU2o8kA+I8jqGYvpvLCL7K9BDO2SPO9teVL5t6xqlvLQq8qV1GID8ZpcxTfZ6oSvvOEfLnz5wNVYISyLE+VGqKgSThzTzymhYFrGtVCYZhKY7I5WkDvLJBH6B/WiptNuh9R28NBXVb17W0PdG32afVHHIsuIsuwpbY7RZWRg5RkBaSPI/YjW4SJHwineOzLlsW3VqBW5MSRNpv9yDIiqV2HG3XAnprCkgpwpQPGcZOk5InCcPYdHqdhnaYXMcNhYtmvZql3003UJddiQaa0Upk9NCnHlHGcJSQE4I4yTx8jp61tlIB+XE5LWoVPtqgRKLTEuiNFbCEqdcLji8DHaUo8kn/AJgYGgR78r//2Q==" width="46" height="46" preserveAspectRatio="xMidYMid slice"/></g></symbol>
+    <symbol id="person-ann" viewBox="0 0 46 46"><g clip-path="url(#clip-avatar)"><image href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAeAB4DAREAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAABgcIAwX/xAAyEAABAwIEBAIIBwAAAAAAAAABAgMEBREABgcSEyExQQgUIjJRcYGRofAjMzRCUmGC/8QAGQEBAQEBAQEAAAAAAAAAAAAABAMCAQUA/8QAJBEAAgIBBAIBBQAAAAAAAAAAAQIAEQMEEiExE0EFFCJRYYH/2gAMAwEAAhEDEQA/AKaz3nSjZTodRq1TklqNT0pL20ArWtXqNIB6qVcfP3239qrvacALttWIOJrTWsyzCuLIRSkqNm2mQFqA7AqIupVvsDEDqD7PEemlTqrMYWV895hplbjUbN0BKGZLPEYnNja6SOu9I9FXIg9L9cb+o555kW0h5KxtxHw+2CFJV6IUFJ9VYPRQ9+KMoHI6hgfRkQ+Jeu1WuZhpGWovEdXLWqY4ygEhTiiQCQOthuxDO1n9CX0woX7MYmg2mUODFcqz0Se9Mjo4qFTI/DJUD6qUXIINr374J4yzWY/zbRQ9wn1EqEyRlNitSYcxh+NOCnfMROAoJPoXFiQRbvfHMzFaM3pwCSsNNJKxIqOVFMoUPMQXy0Crn+Esbx9bj4Y9HSMGG1up5utTZkse5NepaFZR8UtJVIJDbfCbbKrflrC0JPxv9cH1HZMppqAFyhMq17jZlmNiROEYIbBbbhbmrhJvdfXuOns9+JYySbjGw2u4VON4paymkaSSW0uIQ7PkMxWh3JKtxt/lJx9lG4VJ4mCtYmfhuTOnR6oHFLbaSGgtVv3jdYfLn8vbhGiY4+f5J/IU1Qw1q0moGp1LZRNcXT6vE/RVJlN3Ged9qhcb0352uLHmCOd6EAijBqxUxaUvMWa9PqkvLOZINDqVQYaStE6I4scVB6FQUkFJ9oBI/vBcuM4RuXkGNxMMwozKo5EzDrTW4M+rVmJT6PSnyryzKFKVuI6gHkSRy3E8uwONYsTEbnPf4mcuRcZAA5lBZdotOoFKbptLjhlhFyf5LUeqlHuT98gMI64EI7lzZn//2Q==" x="-3.54" y="-3.54" width="53.08" height="53.08" preserveAspectRatio="none"/></g></symbol>
+    <symbol id="person-brennan" viewBox="0 0 46 46"><g clip-path="url(#clip-avatar)"><image href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAeAB4DAREAAhEBAxEB/8QAGgAAAgIDAAAAAAAAAAAAAAAABggEBwIDCf/EACwQAAEDAwMDAwQCAwAAAAAAAAECAwQFBhEAByESMUEIUWETFCIyFSMzQpH/xAAZAQADAAMAAAAAAAAAAAAAAAACBQYBAwT/xAAiEQACAQQCAwADAAAAAAAAAAABAgADBBExBRITIUFhcYH/2gAMAwEAAhEDEQA/ADX1b+ol3b6QqzLMWhVzFCVy5a0BaIKVAKSAlQIU4oEHngAjvnggIJyTgReNvYlX3AnmtXlNqtyzXTlsSnluoQOcJAP45+Ow8DSm+vWQ9AcRtZWQZe5GYX3GncbaNZrNoVCrUiGnDq48haFxHM90qZyU58ZABHvoLTkCzBGmbjjx0Lpj+RofTvu7St3LQXUGGfsqvBKWqnCzn6SyD0qSfKFdJx5GCD2yXBEUgnRnNS+q7Lui861cU5ZXIqM12SvPjqUSEj4AwAPAA1k7mF1G+2AhIibd0F+l3JDjlTn1HgptKysHGcH/AFxnoJPt76mbkE1mJ3Ke3UGiMexMN/HajOsasTJVRpkiA51CKGgC6npJ4OPAAJJzoLdc1l/c2VlC0mH4i5bC7nVfbG659ZphSszIRjuNuDKTlaFBWPcdJGfk6qlxoyTqZ2JK3L2fu6jbtV616XQZ0tliWpcV5LeG1R1nqaUVn8f1IzzwQR40LEfYSaxL32YgGxLARS7wYDrSXnVJdjILwjrUeUHpwSkg/Izn41O3jK1wZQ2XZaKwK3rjV27KXGpVn0t77BC1rUlauh6QkduFH9cnhPwNb+NRfIzHcDk6r+MD4ZC9Kexs69brrguunz6XTqdESgl1koWp9aklAAV3HQlZOO2U++nqsB7k+69vUfG6bchV6OkPf1SG/wDG8E5I+CPI0BGRgwiPolPXPbE+lVRUEuxVNODqUUqVkEnjAx7ZzpVyNmChqjcYWF4y1BSOpv28sT+ZefqCZKGYqXPpAHKlgJ4PHbkg+eOO+um0tRRpjOzNF1dm4c40JdVJp8SlwW4cNsNtI/6o+ST5OuycwGJ//9k=" width="46" height="46" preserveAspectRatio="xMidYMid slice"/></g></symbol>
+    <symbol id="person-david" viewBox="0 0 46 46"><g clip-path="url(#clip-avatar)"><image href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAeAB4DAREAAhEBAxEB/8QAGQAAAgMBAAAAAAAAAAAAAAAABQcDBggE/8QALhAAAQMCBAUCBQUAAAAAAAAAAQIDBAURAAYSIQcTIjFBUWEUFXGBsWKCkaHh/8QAGQEAAwEBAQAAAAAAAAAAAAAAAgMEBQYB/8QAIhEAAgICAQUAAwAAAAAAAAAAAQIAEQMEIRIiMUFREyNx/9oADAMBAAIRAxEAPwDQHE/PxoDhplMCVTQAXnFEWaB7AAjqUe/t+I9jYKnoTzAJ54iNzFxSjrqpjh+ROcbVokvOJW4EK8gWHYdtj/GEjVVgDlJJ/tSlMJ9CWrJGfPioyX6NKdhqRs62VFTZNyBsoAkH3AI7X84RlXJrEHETXyCcQ98R4ZSrzVcglekNyWrB5ANxv2UD6Gx+mNDV2RnS/cXRBozJNbzJLr9alyXEtuSJTylo0k9JUdh9tsD+MDuMlxFmYD7OrL0SbTqFFhCFFCUReYXVO21uncgge5O+FKbM6xFKJVeIKqVMkMVH504+3FQ/FcMxqO4VIJSQULB8Hcg/bDfIqpnbWIkMxNcQ7kDiLPyxPcfbeD6XWCgFXUk9SSD/AF+cCEKG1mLkdgBUrOfsq1bLWf6pS9SUtsPqcjEq6lsqOpChbzYj6EHFLMoFQAvTx8hNbkwUmPLl09dScUmytIBt1X3RcWNje+I6CvOj19h3wguLMiepkqpUtcVKUw1yAeWwtVyUIOtQvfuq4P7becPxLbdsj3SxSzLLwS4Yt5jr9SE4vN06GwEFwJKTzlKFkgH9IUT9R64YAW4PEyejr4mhuIuRqXnOnFqSfhZyG1IjzUJutoK7i21x7ePGGigwapQ6dXI8xX1TJaaJKeiyFtlTrnMu0okW0pSO4G9kj/cLyY0ytfuMwbb4f1yJjhfUcy1KnyYFXi06DGKxMK2ec68lWkctKTYAEBXVe4NiAd8FhrHyvmeZdhtjj5Hfl2i02gUpqmUmKiNGbuQlI3Uom5UfUk+cGzFjZgIgQUJ//9k=" width="46" height="46" preserveAspectRatio="xMidYMid slice"/></g></symbol>
+  </defs>
+
+  <!-- Page card -->
+  <rect x="16" y="16" width="768" height="430" rx="12" fill="#fff" filter="url(#card-shadow)"/>
+
+  <!-- Budget version and actions -->
+  <g fill="#fff" stroke="#dbdbdb">
+    <rect x="44.5" y="34.5" width="168" height="34" rx="8"/>
+    <rect x="222.5" y="36.5" width="106" height="30" rx="6"/>
+    <rect x="450.5" y="36.5" width="110" height="30" rx="6"/>
+  </g>
+  <text x="56" y="56.5" font-size="14">v1 - Main budget</text>
+  <path d="M192 49.5l4.5 4.5 4.5-4.5" fill="none" stroke="#00b242" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="275.5" y="55.5" text-anchor="middle">Show real costs</text>
+  <path d="M464 51.5h10M469 46.5v10" stroke="#363636" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="482" y="55.5">New version</text>
+
+  <!-- Table header -->
+  <g font-size="9" font-weight="700" letter-spacing="1.2" fill-opacity=".5">
+    <text x="52" y="99">DEPARTMENT</text>
+    <text x="356" y="99" text-anchor="end">SALARY</text>
+    <text x="405" y="99" text-anchor="end">MAR</text><text x="454" y="99" text-anchor="end">APR</text><text x="503" y="99" text-anchor="end">MAY</text><text x="552" y="99" text-anchor="end">JUN</text>
+  </g>
+
+  <!-- Table body -->
+  <g clip-path="url(#clip-table)" font-size="10.5">
+  <rect x="44" y="108" width="516" height="318" fill="#fff"/>
+  <text x="56" y="127.5" font-size="11.5">Total</text>
+  <text x="405" y="127.5" text-anchor="end">55 780</text><text x="454" y="127.5" text-anchor="end" class="old">50 880</text><text x="503" y="127.5" text-anchor="end" class="old">34 400</text><text x="552" y="127.5" text-anchor="end" class="old">17 400</text><text x="454" y="127.5" text-anchor="end" class="new">55 080</text><text x="503" y="127.5" text-anchor="end" class="new">38 600</text><text x="552" y="127.5" text-anchor="end" class="new">21 600</text>
+
+  <rect x="312" y="138" width="248" height="28" fill="#75bcb4" fill-opacity=".38"/>
+  <rect x="44" y="138" width="268" height="28" fill="#75bcb4"/>
+  <path d="M55 149.5l4.5 4.5 4.5-4.5" fill="none" stroke="#fefefe" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="74" y="156.5" font-weight="700" fill="#fff">Animation</text>
+  <text x="405" y="156.5" text-anchor="end">14 400</text><text x="454" y="156.5" text-anchor="end" class="old">19 200</text><text x="503" y="156.5" text-anchor="end" class="old">14 000</text><text x="552" y="156.5" text-anchor="end" class="old">9 800</text><text x="454" y="156.5" text-anchor="end" class="new">23 400</text><text x="503" y="156.5" text-anchor="end" class="new">18 200</text><text x="552" y="156.5" text-anchor="end" class="new">14 000</text>
+
+  <g>
+    <text x="52" y="185.5">Artist</text><text x="122" y="185.5">Senior</text>
+    <use href="#person-alicia" x="172" y="171" width="20" height="20"/><text x="198" y="185.5">Alicia Cooper</text>
+    <text x="356" y="185.5" text-anchor="end">5 000</text>
+    <text x="405" y="185.5" text-anchor="end">5000</text><text x="454" y="185.5" text-anchor="end">5000</text><text x="503" y="185.5" text-anchor="end">5000</text><text x="552" y="185.5" text-anchor="end">5000</text>
+  </g>
+  <g><rect x="44" y="196" width="516" height="30" fill="#f8f8f8"/>
+    <text x="52" y="215.5">Supervisor</text><text x="122" y="215.5">Mid</text>
+    <use href="#person-ann" x="172" y="201" width="20" height="20"/><text x="198" y="215.5">Ann Kennedy</text>
+    <text x="356" y="215.5" text-anchor="end">5 200</text>
+    <text x="405" y="215.5" text-anchor="end">5200</text><text x="454" y="215.5" text-anchor="end">5200</text>
+  </g>
+  <g>
+    <text x="52" y="245.5">Supervisor</text><text x="122" y="245.5">Junior</text>
+    <use href="#person-brennan" x="172" y="231" width="20" height="20"/><text x="198" y="245.5">Brennan Mason</text>
+    <text x="356" y="245.5" text-anchor="end">4 200</text>
+    <text x="405" y="245.5" text-anchor="end">4200</text><text x="454" y="245.5" text-anchor="end">4200</text><text x="503" y="245.5" text-anchor="end">4200</text>
+  </g>
+  <g><rect x="44" y="256" width="516" height="30" fill="#f8f8f8"/>
+    <text x="52" y="275.5">Lead</text><text x="122" y="275.5">Junior</text>
+    <use href="#person-david" x="172" y="261" width="20" height="20"/><text x="198" y="275.5">David Penna</text>
+    <text x="356" y="275.5" text-anchor="end">4 800</text>
+    <text x="454" y="275.5" text-anchor="end">4800</text><text x="503" y="275.5" text-anchor="end">4800</text><text x="552" y="275.5" text-anchor="end">4800</text>
+  </g>
+  <path d="M44 196.5h516 M44 226.5h516 M44 256.5h516" stroke="#e9e9e9"/>
+
+  <!-- New hire, slides in -->
+  <g class="new-row" font-size="10.5">
+    <text x="52" y="305.5">Artist</text><text x="122" y="305.5">Junior</text>
+    <rect x="172" y="291" width="68" height="20" rx="4" fill="#ececec"/>
+    <text x="206" y="305.0" font-size="9.5" text-anchor="middle">New hiring</text>
+    <text x="356" y="305.5" text-anchor="end">4 200</text>
+    <text x="454" y="305.5" text-anchor="end">4200</text><text x="503" y="305.5" text-anchor="end">4200</text><text x="552" y="305.5" text-anchor="end">4200</text>
+    <path d="M44 286.5h516" stroke="#e9e9e9"/>
+  </g>
+
+  <path d="M114.5 166V316 M166.5 166V316 M312.5 166V316" stroke="#e9e9e9"/>
+
+  <!-- Collapsed departments, pushed down by the new row: they cover the column lines below the entries -->
+  <g class="push">
+  <g>
+    <rect x="312" y="286" width="248" height="28" fill="#75a8dd" fill-opacity=".38"/>
+    <rect x="44" y="286" width="268" height="28" fill="#75a8dd"/>
+    <path d="M57 295.5l4.5 4.5-4.5 4.5" fill="none" stroke="#fefefe" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="74" y="304.5" font-weight="700" fill="#fff">Compositing</text>
+    <text x="405" y="304.5" text-anchor="end">7 600</text><text x="454" y="304.5" text-anchor="end">7 600</text><text x="503" y="304.5" text-anchor="end">7 600</text><text x="552" y="304.5" text-anchor="end">7 600</text>
+  </g>
+  <g>
+    <rect x="312" y="314" width="248" height="28" fill="#fac967" fill-opacity=".38"/>
+    <rect x="44" y="314" width="268" height="28" fill="#fac967"/>
+    <path d="M57 323.5l4.5 4.5-4.5 4.5" fill="none" stroke="#fefefe" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="74" y="332.5" font-weight="700" fill="#fff">FX</text>
+    <text x="503" y="332.5" text-anchor="end">12 800</text>
+  </g>
+  <g>
+    <rect x="312" y="342" width="248" height="28" fill="#c2dc9c" fill-opacity=".38"/>
+    <rect x="44" y="342" width="268" height="28" fill="#c2dc9c"/>
+    <path d="M57 351.5l4.5 4.5-4.5 4.5" fill="none" stroke="#fefefe" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="74" y="360.5" font-weight="700" fill="#fff">Layout</text>
+    <text x="405" y="360.5" text-anchor="end">22 000</text><text x="454" y="360.5" text-anchor="end">22 000</text>
+  </g>
+  <g>
+    <rect x="312" y="370" width="248" height="28" fill="#afbdc4" fill-opacity=".38"/>
+    <rect x="44" y="370" width="268" height="28" fill="#afbdc4"/>
+    <path d="M57 379.5l4.5 4.5-4.5 4.5" fill="none" stroke="#fefefe" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="74" y="388.5" font-weight="700" fill="#fff">Matte</text>
+    <text x="405" y="388.5" text-anchor="end">2 080</text><text x="454" y="388.5" text-anchor="end">2 080</text>
+  </g>
+  <g class="leaving">
+    <rect x="312" y="398" width="248" height="28" fill="#f89190" fill-opacity=".38"/>
+    <rect x="44" y="398" width="268" height="28" fill="#f89190"/>
+    <path d="M57 407.5l4.5 4.5-4.5 4.5" fill="none" stroke="#fefefe" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="74" y="416.5" font-weight="700" fill="#fff">Modeling</text>
+    <text x="405" y="416.5" text-anchor="end">9 700</text>
+  </g>
+  </g>
+  <path d="M312.5 108V456 M364.5 108V456 M413.5 108V456 M462.5 108V456 M511.5 108V456" stroke="#e9e9e9" stroke-opacity=".8"/>
+  <path d="M44 138.5h516" stroke="#e0e0e0"/>
+  </g>
+  <rect x="44.5" y="108.5" width="515" height="317" rx="6" fill="none" stroke="#e0e0e0"/>
+
+  <!-- Selection of the new entry, above the rows -->
+  <rect x="42" y="286" width="520" height="30" rx="6" fill="none" stroke="#00b242" stroke-width="1.5" filter="url(#sel-shadow)" class="sel"/>
+
+  <!-- Budget analytics -->
+  <rect x="576" y="34" width="180" height="392" rx="10" fill="#f4f4f4"/>
+  <g text-anchor="middle">
+    <text x="666.0" y="76" font-size="19" font-weight="700" class="old">474 010 EUR</text>
+    <text x="666.0" y="76" font-size="19" font-weight="700" class="new">486 610 EUR</text>
+    <text x="666.0" y="96" font-size="8.5" class="old">10 Departments - 49 Entries - 18 Months</text>
+    <text x="666.0" y="96" font-size="8.5" class="new">10 Departments - 50 Entries - 18 Months</text>
+    <g font-size="8.5" font-weight="700" letter-spacing=".8">
+      <text x="666.0" y="132">EXPENSE BREAKDOWN</text>
+      <text x="666.0" y="262">EXPENSE EVOLUTION</text>
+    </g>
+  </g>
+  <g>
+    <path d="M666.0 186L666.00 142.00A44 44 0 0 1 691.86 221.60Z" fill="#1f9688" stroke="#f4f4f4" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M666.0 186L691.86 221.60A44 44 0 0 1 647.27 225.81Z" fill="#1f7ad4" stroke="#f4f4f4" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M666.0 186L647.27 225.81A44 44 0 0 1 635.88 218.07Z" fill="#a743c7" stroke="#f4f4f4" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M666.0 186L635.88 218.07A44 44 0 0 1 630.40 211.86Z" fill="#f5a623" stroke="#f4f4f4" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M666.0 186L630.40 211.86A44 44 0 0 1 622.09 183.24Z" fill="#9cc95a" stroke="#f4f4f4" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M666.0 186L622.09 183.24A44 44 0 0 1 622.35 180.49Z" fill="#8fa0a8" stroke="#f4f4f4" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M666.0 186L622.35 180.49A44 44 0 0 1 633.93 155.88Z" fill="#f44f4f" stroke="#f4f4f4" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M666.0 186L633.93 155.88A44 44 0 0 1 652.40 144.15Z" fill="#f44f4f" stroke="#f4f4f4" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M666.0 186L652.40 144.15A44 44 0 0 1 663.24 142.09Z" fill="#ef5f8f" stroke="#f4f4f4" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M666.0 186L663.24 142.09A44 44 0 0 1 666.00 142.00Z" fill="#f5e050" stroke="#f4f4f4" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+  <g font-size="7.5" text-anchor="end" fill-opacity=".7">
+    <text x="600" y="284.5">60000</text>
+    <text x="600" y="342.5">30000</text>
+    <text x="600" y="400.5">0</text>
+  </g>
+  <path d="M604 282.5h140M604 340.5h140M604 398.5h140" stroke="#dbdbdb"/>
+  <g>
+    <rect x="606.0" y="290.2" width="7" height="107.8" fill="#94afe1" stroke="#336ace" stroke-width=".8"/>
+    <rect x="617.5" y="299.6" width="7" height="98.4" fill="#94afe1" stroke="#336ace" stroke-width=".8"/>
+    <rect x="617.5" y="291.5" width="7" height="8.1" fill="#94afe1" stroke="#336ace" stroke-width=".8" class="grow"/>
+    <rect x="629.0" y="331.5" width="7" height="66.5" fill="#94afe1" stroke="#336ace" stroke-width=".8"/>
+    <rect x="629.0" y="323.4" width="7" height="8.1" fill="#94afe1" stroke="#336ace" stroke-width=".8" class="grow"/>
+    <rect x="640.5" y="364.4" width="7" height="33.6" fill="#94afe1" stroke="#336ace" stroke-width=".8"/>
+    <rect x="640.5" y="356.2" width="7" height="8.1" fill="#94afe1" stroke="#336ace" stroke-width=".8" class="grow"/>
+    <rect x="652.0" y="379.1" width="7" height="18.9" fill="#94afe1" stroke="#336ace" stroke-width=".8"/>
+    <rect x="663.5" y="383.3" width="7" height="14.7" fill="#94afe1" stroke="#336ace" stroke-width=".8"/>
+    <rect x="675.0" y="388.3" width="7" height="9.7" fill="#94afe1" stroke="#336ace" stroke-width=".8"/>
+    <rect x="686.5" y="388.3" width="7" height="9.7" fill="#94afe1" stroke="#336ace" stroke-width=".8"/>
+    <rect x="698.0" y="388.3" width="7" height="9.7" fill="#94afe1" stroke="#336ace" stroke-width=".8"/>
+    <rect x="709.5" y="388.3" width="7" height="9.7" fill="#94afe1" stroke="#336ace" stroke-width=".8"/>
+    <rect x="721.0" y="388.3" width="7" height="9.7" fill="#94afe1" stroke="#336ace" stroke-width=".8"/>
+    <rect x="732.5" y="388.3" width="7" height="9.7" fill="#94afe1" stroke="#336ace" stroke-width=".8"/>
+    <text transform="translate(612.5 407) rotate(-45)" font-size="7.5" text-anchor="end" fill-opacity=".7">03/27</text>
+    <text transform="translate(635.5 407) rotate(-45)" font-size="7.5" text-anchor="end" fill-opacity=".7">05/27</text>
+    <text transform="translate(658.5 407) rotate(-45)" font-size="7.5" text-anchor="end" fill-opacity=".7">07/27</text>
+    <text transform="translate(681.5 407) rotate(-45)" font-size="7.5" text-anchor="end" fill-opacity=".7">09/27</text>
+    <text transform="translate(704.5 407) rotate(-45)" font-size="7.5" text-anchor="end" fill-opacity=".7">11/27</text>
+    <text transform="translate(727.5 407) rotate(-45)" font-size="7.5" text-anchor="end" fill-opacity=".7">01/28</text>
+  </g>
+</svg>

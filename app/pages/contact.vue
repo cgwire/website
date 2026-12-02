@@ -76,7 +76,7 @@ setI18nParams(
 
 useSEO({
   title: 'CGWire | ' + page.value.title,
-  description: page.value.title,
+  description: t('seo.contact'),
   imagePath: 'logo.png'
 })
 </script>

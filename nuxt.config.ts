@@ -5,7 +5,7 @@ import i18nRoutes from './i18n/routes.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 
-const PRERENDER_LANGS = ['en', 'fr', 'ja']
+const PRERENDER_LANGS = ['en', 'fr', 'ja', 'es', 'de', 'zh', 'ko']
 const PRERENDER_DEFAULT_LANG = 'en'
 
 function readJson(relPath) {
@@ -97,12 +97,20 @@ function buildPrerenderRoutes() {
   }
 
   // Localized standalone pages declared in i18n/routes.js (linked from the nav).
-  for (const key of ['productions', 'metrics']) {
+  for (const key of ['productions', 'metrics', 'kitsu-summit-2027', 'tutorials']) {
     const patterns = i18nRoutes[key]
     if (!patterns) continue
     for (const lang of PRERENDER_LANGS) {
       const pattern = patterns[lang]
       if (pattern) routes.add(withPrefix(lang, pattern))
+    }
+  }
+
+  // Yearly carbon reports, one page per published year.
+  for (const year of ['2024', '2025']) {
+    for (const lang of PRERENDER_LANGS) {
+      const pattern = i18nRoutes['carbon-report-year'][lang]
+      routes.add(withPrefix(lang, pattern.replace('[year]', year)))
     }
   }
 
@@ -118,20 +126,28 @@ export default defineNuxtConfig({
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        // The site has its own dark mode: stop Dark Reader based night modes
+        // (Firefox iOS) from recoloring it, they turn the SVG waves black.
+        { name: 'darkreader-lock' },
         {
           name: 'keywords',
           content:
             'production management pipeline cg cg blender nuke 3dsmax maya animation movie vfx tracking shotgun alternative ftrack alternative 2D 3D'
         },
         {
-          name: 'og:title',
+          property: 'og:title',
           content:
             'CGWire - Collaboration Platform for Animation and VFX studios'
         },
-        { name: 'og:locale', content: 'en_US' },
-        { name: 'og:locale:alternate', content: 'fr_FR' },
+        { property: 'og:locale', content: 'en_US' },
+        { property: 'og:locale:alternate', content: 'fr_FR' },
+        { property: 'og:locale:alternate', content: 'ja_JP' },
+        { property: 'og:locale:alternate', content: 'es_ES' },
+        { property: 'og:locale:alternate', content: 'de_DE' },
+        { property: 'og:locale:alternate', content: 'zh_CN' },
+        { property: 'og:locale:alternate', content: 'ko_KR' },
         {
-          name: 'og:image',
+          property: 'og:image',
           content: 'https://www.cg-wire.com/images/logo.svg'
         },
         { name: 'twitter:card', content: 'summary' },
@@ -146,7 +162,42 @@ export default defineNuxtConfig({
           content: 'https://www.cg-wire.com/images/logo.svg'
         }
       ],
-      script: [],
+      script: [
+        // Apply the theme before first paint to avoid a light flash: the
+        // visitor's saved choice, else the browser's color scheme.
+        // See app/components/ThemeToggle.vue.
+        {
+          innerHTML:
+            "try{var t=localStorage.getItem('theme');if(t==='dark'||(t!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('theme-dark')}catch(e){}"
+        },
+        {
+          type: 'application/ld+json',
+          innerHTML: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'Organization',
+                '@id': 'https://www.cg-wire.com/#organization',
+                name: 'CGWire',
+                url: 'https://www.cg-wire.com',
+                logo: 'https://www.cg-wire.com/images/logo.png',
+                sameAs: [
+                  'https://www.linkedin.com/company/cgwire/',
+                  'https://instagram.com/cgwire',
+                  'https://github.com/cgwire'
+                ]
+              },
+              {
+                '@type': 'WebSite',
+                '@id': 'https://www.cg-wire.com/#website',
+                name: 'CGWire',
+                url: 'https://www.cg-wire.com',
+                publisher: { '@id': 'https://www.cg-wire.com/#organization' }
+              }
+            ]
+          })
+        }
+      ],
       link: [{ rel: 'icon', href: '/favicon.png' }],
       style: [],
       noscript: [{ children: 'Javascript is required' }]
@@ -155,7 +206,8 @@ export default defineNuxtConfig({
   css: [
     // "bulma",
     '~/assets/styles/app.styl',
-    '~/assets/styles/bulma.css'
+    '~/assets/styles/bulma.css',
+    '~/assets/styles/dark.styl'
     // { src: "~/assets/styles/app.styl", lang: "stylus" },
     // '~/node_modules/lite-youtube-embed/src/lite-yt-embed.css'
   ],
@@ -190,14 +242,17 @@ export default defineNuxtConfig({
         code: 'ja',
         language: 'ja-JP',
         file: 'ja.json'
-      }
+      },
+      { code: 'es', language: 'es-ES', file: 'es.json' },
+      { code: 'de', language: 'de-DE', file: 'de.json' },
+      { code: 'zh', language: 'zh-CN', file: 'zh.json' },
+      { code: 'ko', language: 'ko-KR', file: 'ko.json' }
     ],
     lazy: true,
     langDir: 'locales/',
     detectBrowserLanguage: false
   },
   plugins: [
-    { src: '~/plugins/youtube', mode: 'client', ssr: false },
     { src: '~/plugins/crisp.js', mode: 'client' },
     { src: '~/plugins/matomo.js', mode: 'client', ssr: false }
   ],
@@ -207,6 +262,11 @@ export default defineNuxtConfig({
   sitemap: {
     hostname: 'https://www.cg-wire.com',
     zeroRuntime: true
+  },
+  vitalizer: {
+    // Vite lists every imported image and video as a prefetch link: several
+    // MB per page that the visitor may never look at.
+    disablePrefetchLinks: true
   },
   aos: {
     startEvent: 'DOMContentLoaded',
@@ -247,12 +307,24 @@ export default defineNuxtConfig({
     prerender: {
       failOnError: true,
       crawlLinks: true,
-      routes: [...prerenderRoutes, '/search-index.json'],
+      routes: [
+        ...prerenderRoutes,
+        '/search-index.json',
+        // Homepage feature tabs are v-if: only the default tab's screenshot is
+        // in the prerendered HTML, so the crawler never emits the /_ipx/
+        // variants of the other tabs and they 404 on the static deploy.
+        ...[
+          'kitsu-schedule-light',
+          'kitsu-reports-light',
+          'kitsu-compare-light',
+          'kitsu-python-light'
+        ].map(name => `/_ipx/f_webp/images/screenshots/${name}.png`)
+      ],
       // Since Nuxt 4.4 the crawler discovers locale-prefixed sitemap aliases
-      // (/fr/sitemap.xml, /ja/sitemap.xml) that @nuxtjs/sitemap does not serve
+      // (/fr/sitemap.xml, /ja/sitemap.xml, ...) that @nuxtjs/sitemap does not serve
       // (they 500). The real localized sitemaps are /__sitemap__/<locale>.xml,
       // referenced from /sitemap_index.xml, so these aliases are safe to skip.
-      ignore: [/^\/(fr|ja)\/sitemap\.xml$/]
+      ignore: [/^\/(fr|ja|es|de|zh|ko)\/sitemap\.xml$/]
     }
   },
   experimental: {

@@ -10,7 +10,12 @@
   <Teleport to="body">
     <Transition name="modal">
       <div v-if="isOpen" class="search-backdrop" @click.self="closeModal">
-        <div class="search-modal" role="dialog" aria-modal="true">
+        <div
+          class="search-modal"
+          role="dialog"
+          aria-modal="true"
+          :aria-label="t('search.placeholder')"
+        >
           <div class="search-modal__header">
             <search :size="20" class="search-modal__icon" />
             <input
@@ -37,27 +42,24 @@
                 {{ t('search.resultsCount', displayResults.length) }}
               </div>
               <ul class="search-results">
-                <NuxtLink
-                  v-for="r in displayResults"
-                  :key="r.item.id"
-                  class="search-result"
-                  :to="r.item.path"
-                >
-                  <span class="search-result__icon"
-                    ><file-text :size="16"
-                  /></span>
-                  <div class="search-result__content">
-                    <strong class="search-result__title">{{
-                      r.item.title
-                    }}</strong>
-                    <p
-                      v-if="r.firstSnippet"
-                      class="search-result__snippet"
-                      v-html="r.firstSnippet"
-                    />
-                  </div>
-                  <chevron-right :size="16" class="search-result__arrow" />
-                </NuxtLink>
+                <li v-for="r in displayResults" :key="r.item.id">
+                  <NuxtLink class="search-result" :to="r.item.path">
+                    <span class="search-result__icon"
+                      ><file-text :size="16"
+                    /></span>
+                    <div class="search-result__content">
+                      <strong class="search-result__title">{{
+                        r.item.title
+                      }}</strong>
+                      <p
+                        v-if="r.firstSnippet"
+                        class="search-result__snippet"
+                        v-html="r.firstSnippet"
+                      />
+                    </div>
+                    <chevron-right :size="16" class="search-result__arrow" />
+                  </NuxtLink>
+                </li>
               </ul>
             </template>
 
@@ -85,13 +87,13 @@ const isOpen = ref(false)
 const query = ref('')
 const inputRef = ref(null)
 
-// Prebuilt at build time (/search-index.json), fetched on the client on demand.
+// Prebuilt at build time (/search-index.json), fetched when the search opens.
 // Avoids running queryCollection in the browser (keeps the Content SQLite WASM
 // off the client bundle).
-const { data: searchIndex } = await useFetch('/search-index.json', {
-  server: false,
-  lazy: true
-})
+const { data: searchIndex, execute: loadIndex } = useFetch(
+  '/search-index.json',
+  { server: false, lazy: true, immediate: false }
+)
 const posts = computed(() => searchIndex.value?.[locale.value] ?? [])
 
 const fuse = computed(
@@ -180,6 +182,7 @@ const displayResults = computed(() =>
 
 const openModal = () => {
   isOpen.value = true
+  if (!searchIndex.value) loadIndex()
   nextTick(() => inputRef.value?.focus())
 }
 
@@ -216,31 +219,11 @@ onUnmounted(() => {
   width: 50px;
   font-size: 0.875rem;
   cursor: pointer;
-  transition:
-    border-color 0.15s,
-    background 0.15s;
+  transition: background 0.15s;
 }
 .search-trigger:hover {
   background: #f4f4f4;
-  border-color: var(--color-border-strong, #a1a1aa);
   color: var(--color-text, #18181b);
-}
-.search-trigger__label {
-  flex: 1;
-  text-align: left;
-  white-space: nowrap;
-}
-.search-trigger__kbd {
-  display: inline-flex;
-  align-items: center;
-  padding: 1px 6px;
-  background: var(--color-bg, #fff);
-  border: 1px solid var(--color-border, #e4e4e7);
-  border-radius: 4px;
-  font-size: 0.75rem;
-  font-family: inherit;
-  color: var(--color-muted, #71717a);
-  line-height: 1.6;
 }
 
 /* ── Backdrop ── */

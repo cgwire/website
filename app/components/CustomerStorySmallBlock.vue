@@ -7,7 +7,7 @@
       <div class="flexcolumn">
         <div class="flexrow-item story-picture">
           <NuxtImg
-            :src="'/images/' + imagePath"
+            :src="'/images/customer-stories/' + imagePath"
             format="webp"
             :alt="studioName"
             width="320"
@@ -26,7 +26,7 @@
 </template>
 
 <script setup>
-const props = defineProps({
+defineProps({
   interviewee: String,
   imagePath: String,
   storyKey: String,
@@ -55,7 +55,6 @@ div.body .customer-story.landing-block
 
   p.interviewee
     color text-medium
-    font-size 0.9em
     font-style italic
     margin-bottom 0
     margin-top .3em

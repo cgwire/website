@@ -1,0 +1,287 @@
+{
+  "footers": {
+    "link": {
+      "about": "关于我们",
+      "contact": "联系我们",
+      "carbon": "碳排放",
+      "manifesto": "AI 宣言",
+      "metrics": "运营数据",
+      "privacy": "隐私政策",
+      "terms": "服务条款",
+      "hosting": "自托管、合作伙伴或云端"
+    },
+    "title": {
+      "company": "公司"
+    },
+    "rights": "保留所有权利。"
+  },
+  "header": {
+    "signIn": "登录",
+    "toggleTheme": "切换浅色 / 深色主题",
+    "signUp": "免费试用",
+    "text": {
+      "blog": "了解制作最佳实践",
+      "casting-management": "建立资产拆分，掌握镜头何时就绪",
+      "changelog": "最新功能动态",
+      "community": "参与贡献，结识其他用户",
+      "conferences": "关于最佳实践的会议演讲",
+      "customer-stories": "了解用户的成功案例",
+      "dev": "将您的工具接入 Kitsu 的指南与 API 参考",
+      "documentation": "Kitsu 完整使用指南",
+      "elite-hosting": "安全可靠、高可用、自动更新",
+      "feature-films": "让各外包供应商保持同步，确保高质量交付",
+      "production-tracker": "排期项目、跟踪进度、生成制作报告",
+      "review-engine": "收集预览，开展协作审阅",
+      "schools": "提升学生的培训质量",
+      "shorts": "同时管理多个高品质短片项目",
+      "software-integrations": "将制作数据与您的主要工具相连。",
+      "spreadsheets": "电子表格模板",
+      "studio-database": "将制作数据直接接入您的流程管线",
+      "studios": "正在使用 Kitsu 的工作室与作品",
+      "tailor-made-architecture": "多实例、身份认证集成与对象存储",
+      "team-collaboration": "分配任务、共享状态、与艺术家沟通",
+      "top-notch-support": "来自行业专业人士的用户支持",
+      "tutorials": "帮助您上手 Kitsu 的短视频",
+      "tvshows": "应对电视剧集制作的需求",
+      "video-games": "与全球各地的艺术家高效制作资产",
+      "vfx": "跟踪报价与工时，逐帧审阅镜头",
+      "productions": "使用 Kitsu 跟踪的电影与剧集"
+    },
+    "title": {
+      "dev": "开发者文档",
+      "blog": "博客",
+      "casting-management": "资产拆分管理",
+      "changelog": "更新日志",
+      "community": "社区",
+      "conferences": "会议演讲",
+      "customer-stories": "客户案例",
+      "docker": "Docker",
+      "documentation": "使用文档",
+      "elite-hosting": "高级托管",
+      "feature-films": "长片",
+      "pricing": "价格",
+      "product": "产品",
+      "production-tracker": "制作跟踪",
+      "resources": "资源",
+      "review-engine": "审阅引擎",
+      "schools": "动画院校",
+      "shorts": "短片与广告",
+      "software-integrations": "软件集成",
+      "solutions": "解决方案",
+      "spreadsheets": "电子表格",
+      "studio-database": "工作室数据库",
+      "studios": "谁在使用 Kitsu",
+      "productions": "作品",
+      "tailor-made-architecture": "定制化架构",
+      "team-collaboration": "团队协作",
+      "top-notch-support": "专业支持",
+      "translations": "翻译",
+      "tutorials": "教程",
+      "tvshows": "电视剧集",
+      "usecase": "应用场景",
+      "video-games": "游戏",
+      "vfx": "VFX"
+    },
+    "navigation": "主导航",
+    "skipToContent": "跳至内容",
+    "menu": "菜单"
+  },
+  "productions": {
+    "title": "使用 Kitsu 跟踪的作品",
+    "subtitle": "长片、剧集与短片"
+  },
+  "main": {
+    "cookies": {
+      "consent": "我们为支持聊天（Crisp）和匿名统计（Matomo）使用 Cookie。您是否同意？",
+      "accept": "接受",
+      "decline": "拒绝"
+    },
+    "plans": {
+      "cta": "立即试用 Kitsu"
+    },
+    "explanation": {
+      "trusted": "深受全球工作室与院校信赖"
+    },
+    "customerStory": "客户案例：",
+    "roleAt": "{studio} {role}",
+    "video": {
+      "loading": "正在加载客户案例…",
+      "empty": "暂无客户案例。",
+      "play": "播放视频",
+      "pause": "暂停视频",
+      "player": "YouTube 视频播放器"
+    }
+  },
+  "pricing": {
+    "faq": {
+      "title": "常见问题"
+    }
+  },
+  "kitsu": {
+    "cta": "想使用 Kitsu？"
+  },
+  "usecase": {
+    "demo": "使用 Kitsu 跟踪制作的团队："
+  },
+  "tabs": {
+    "2D": "2D",
+    "3D": "3D",
+    "VFX": "视效",
+    "Games": "游戏",
+    "Schools": "院校"
+  },
+  "tailor-made-architecture": {
+    "header": {
+      "tagline": "定制化架构"
+    },
+    "onpremise": {
+      "title": "在您的服务器上部署 Kitsu"
+    },
+    "multiinstance": {
+      "title": "隔离您的每一个制作项目"
+    },
+    "extra": {
+      "title": "定制您的安装"
+    }
+  },
+  "elite-hosting": {
+    "header": {
+      "tagline": "高级托管"
+    },
+    "security": {
+      "title": "保障数据安全"
+    },
+    "performance": {
+      "title": "快速访问您的数据"
+    },
+    "availability": {
+      "title": "您的 Kitsu 始终在线"
+    }
+  },
+  "top-notch-support": {
+    "header": {
+      "tagline": "专业支持"
+    },
+    "chat": {
+      "title": "随时提供支持"
+    },
+    "experts": {
+      "title": "专家协助"
+    },
+    "fast": {
+      "title": "快速响应"
+    }
+  },
+  "faq-section": {
+    "title": "常见问题",
+    "more": "更多问题",
+    "subtitle": ""
+  },
+  "search": {
+    "open": "Open Search Modal",
+    "placeholder": "Search",
+    "hint": "0 results",
+    "resultsCount": "result | results",
+    "close": "Close Search Modal"
+  },
+  "studio": {
+    "visitWebsite": "访问网站",
+    "viewCaseStudy": "查看案例",
+    "metaDescription": "{name} 使用 CGWire 的 Kitsu。阅读客户访谈。"
+  },
+  "error": {
+    "notFound": "找不到您要访问的页面……",
+    "generic": "发生错误（{code}）",
+    "home": "返回首页"
+  },
+  "tools": {
+    "description": "可加入您流程管线工具箱的免费在线工具。",
+    "eyebrow": "CGWire 流程管线工具箱",
+    "title": "免费在线工具",
+    "cta": "打开工具 →",
+    "converter": {
+      "badge": "浏览器本地处理 - 无需上传",
+      "subtitle": "基于 mediabunny 与 WebCodecs 的客户端转换",
+      "dropTitle": "将 {format} 文件拖放到此处",
+      "dropBrowse": "或点击选择文件",
+      "changeFile": "点击更换文件",
+      "converting": "正在转换…",
+      "done": "转换完成！",
+      "failed": "转换失败",
+      "convertTo": "转换为 {format}",
+      "download": "下载 {format}",
+      "convertAnother": "转换其他文件",
+      "tryAgain": "重试",
+      "privacyNote": "所有处理均在您的浏览器本地完成，文件不会离开您的设备。",
+      "removeFile": "移除文件"
+    }
+  },
+  "trial": {
+    "talk": "联系我们"
+  },
+  "seo": {
+    "customerStories": "动画、视效和游戏工作室如何使用 Kitsu 开展制作，由他们的制片、总监和流程管线团队亲述。",
+    "contact": "联系 CGWire 团队：销售与支持邮箱、公司地址及注册信息。",
+    "studios": "全球使用 Kitsu 开展制作的动画、视效、游戏工作室与院校。",
+    "productions": "使用 CGWire 开发的制作跟踪工具 Kitsu 完成的长片、剧集与短片。",
+    "terms": "使用 CGWire 提供的 Kitsu 托管服务时适用的服务条款。",
+    "privacy": "CGWire 在其网站和服务中收集哪些个人数据、如何使用、基于何种法律依据，以及您如何行使自己的权利。",
+    "selfHosted": "按工作室的需要运行 Kitsu：免费自托管、Kitsu Studio Partners，或托管云服务。",
+    "home": "CGWire 开发 Kitsu，一款面向动画、视效和游戏工作室的开源制作跟踪工具，将团队与工具汇聚于一处。",
+    "kitsu": "Kitsu 是面向动画、视效和游戏工作室的协作平台，助力团队交付更高质量的内容。",
+    "about": "CGWire 打造 Kitsu，帮助动画、视效和游戏工作室交付高品质画面，同时让制作工作保持愉快。认识背后的团队。",
+    "community": "加入 Kitsu 社区：来自全球工作室的 TD 和制作经理在线上线下分享技巧与最佳实践。",
+    "spreadsheets": "面向动画工作室的免费、可直接投入制作的电子表格模板，采用知识共享许可。可用于起步搭建工作流程，也可用于整部作品。",
+    "integrations": "将 Kitsu 接入您的流程管线：从艺术家的 DCC 软件中发布，向聊天应用推送通知，并通过 API 客户端扩展工作流程。",
+    "summit": "首届 Kitsu Summit：制作人员、技术总监和工作室管理者分享他们如何在动画与游戏制作中使用 Kitsu。",
+    "carbon2024": "CGWire 2024 年碳排放报告：主要排放来源、仍可改进之处，以及我们为减少碳足迹采取的具体行动。",
+    "carbon2025": "CGWire 2025 年碳排放报告：排放量较 2024 年下降 40%，主要得益于减少乘机出行，另附主要排放来源及正在推进的行动。",
+    "features": {
+      "casting-management": "Kitsu 为每个镜头提供结构化的资产拆分，场景搭建人员能清楚知道哪些已就绪、哪些缺失、下一步做什么，无需翻找邮件。",
+      "elite-hosting": "专属 Kitsu 实例，托管于 OVH 欧盟或您所在地区的数据中心，由 CGWire 全程运维：安全、可用性、性能和更新均由我们负责。",
+      "production-tracker": "Kitsu 提供排期、工时跟踪、配额监控和预算预测，及早发现制作问题，让每次会议都有准确数据可依。",
+      "review-engine": "在 Kitsu 中集中审阅：团队和客户对每次提交给出精准、有上下文的反馈，版本、决策和历史记录集中保存。",
+      "studio-database": "通过 Kitsu 的 HTTP API，工作室中的任何工具都能查询每个资产、镜头、任务和分配，让流程管线只对接一个数据源。",
+      "tailor-made-architecture": "CGWire 在您的硬件或隔离云环境中部署并运行 Kitsu，满足对数据主权、严格访问控制和项目隔离有要求的工作室。",
+      "team-collaboration": "Kitsu 将任务、预览和反馈整合进同一工作流程，艺术家、总监和导演无论在现场还是远程，都基于同一可信数据源工作。",
+      "top-notch-support": "通过应用内聊天平均 30 分钟内答复，支持团队由前制作经理组成。每次对话均会保存并跟踪。"
+    }
+  },
+  "slugs": {
+    "tailor-made-architecture": "tailor-made-architecture",
+    "casting-management": "casting-management",
+    "elite-hosting": "elite-hosting",
+    "production-tracker": "production-tracker",
+    "review-engine": "review-engine",
+    "studio-database": "studio-database",
+    "team-collaboration": "team-collaboration",
+    "top-notch-support": "top-notch-support",
+    "schools": "schools",
+    "shorts": "shorts",
+    "tvshows": "tvshows",
+    "video-games": "video-games",
+    "vfx": "vfx",
+    "feature-films": "feature-films",
+    "shotgrid": "shotgrid",
+    "ftrack": "ftrack",
+    "ip-protection": "ip-protection",
+    "migration": "migration",
+    "change-management": "change-management",
+    "custom-integration": "custom-integration",
+    "mp4-to-webm-file-converter": "mp4-to-webm-file-converter",
+    "can-kitsu-scale-with-us": "can-kitsu-scale-with-us",
+    "do-we-lose-control-over-our-production-pipeline": "do-we-lose-control-over-our-production-pipeline",
+    "how-long-until-we-see-value": "how-long-until-we-see-value",
+    "is-kitsu-too-complicated-for-our-team": "is-kitsu-too-complicated-for-our-team",
+    "is-kitsu-worth-the-cost": "is-kitsu-worth-the-cost",
+    "what-happens-if-something-breaks": "what-happens-if-something-breaks",
+    "who-else-is-using-kitsu": "who-else-is-using-kitsu",
+    "why-not-just-use-spreadsheets-or-notion": "why-not-just-use-spreadsheets-or-notion",
+    "will-kitsu-slow-us-down": "will-kitsu-slow-us-down",
+    "should-you-self-host": "should-you-self-host",
+    "fost": "fost",
+    "miyu": "miyu",
+    "makuta": "makuta",
+    "autour-de-minuit": "autour-de-minuit"
+  }
+}

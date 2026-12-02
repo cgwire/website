@@ -1,6 +1,7 @@
 ---
 title: "Is Kitsu Worth the Cost?"
 slug: "is-kitsu-worth-the-cost"
+description: "The hidden costs of tracking a production in spreadsheets, email and Slack, and how Kitsu's dashboards, review tools and notifications remove them."
 subtitle: ""
 summary: "Studios relying on spreadsheets, email threads, and Slack for production tracking face hidden costs that compound fast — from coordinators spending 4–8 hours weekly chasing status updates, to rework from version confusion, slow freelancer onboarding, and departmental miscommunication that wastes up to 20% of team capacity. Kitsu replaces this fragmented workflow with a single source of truth: real-time dashboards, playlist review tools, automated notifications, and DCC integrations that eliminate entire categories of overhead. Conservative estimates put monthly hidden costs at €1,700–€2,500+, making Kitsu's subscription cost easy to justify — studios can calculate their own ROI by tallying coordination hours, rework time, and the cost of a single missed deadline."
 image: "change-management-kitsu.png"
@@ -25,13 +26,13 @@ These aren't assumptions. They're patterns we see consistently across studios th
 
 You don't need a finance degree. Start here:
 
-| Waste Category | Estimate | Your Studio |
-|---|---|---|
-| Coordinator hours on status updates (hrs/week × hourly rate) | ~6 hrs × €40 = €240/week | |
-| Rework from version errors (hrs/week × artist rate) | ~4 hrs × €35 = €140/week | |
-| Freelancer onboarding overhead (hires/month × senior time) | 2 hires × 3 hrs × €50 = €300/month | |
-| Delayed delivery penalties or reshoots | Varies | |
-| Monthly hidden cost (conservative) | ~€1,700–€2,500+ | |
+| Waste Category | Estimate |
+|---|---|
+| Coordinator hours on status updates (hrs/week × hourly rate) | ~6 hrs × €40 = €240/week |
+| Rework from version errors (hrs/week × artist rate) | ~4 hrs × €35 = €140/week |
+| Freelancer onboarding overhead (hires/month × senior time) | 2 hires × 3 hrs × €50 = €300/month |
+| Delayed delivery penalties or reshoots | Varies |
+| Monthly hidden cost (conservative) | ~€1,700–€2,500+ |
 
 A Kitsu subscription starts well below that figure, and the efficiency gains tend to grow as your team builds habits around the platform.
 

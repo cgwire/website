@@ -10,21 +10,32 @@
             target="_blank"
             class="button button--with-icon is-large watch-button"
           >
-            <NuxtImg src="/images/play.svg" alt="" format="webp" />
+            <NuxtImg src="/images/icons/play.svg" alt="" format="webp" />
             <span>{{ page.meta.kitsu.watch.cta }}</span>
           </a>
         </div>
-        <div class="flexrow-item introduction-picture">
+        <div class="flexrow-item introduction-picture" ref="teasers">
           <video
-            src="~/assets/teaser.webm"
+            class="only-light"
+            src="~/assets/images/screenshots/teaser.webm"
             :poster="videoPoster"
             loop
             muted
             playsinline
-            preload="metadata"
+            preload="none"
             width="800"
             height="800"
-            autoplay
+          />
+          <video
+            class="only-dark"
+            src="~/assets/images/screenshots/teaser-dark.webm"
+            :poster="videoPosterDark"
+            loop
+            muted
+            playsinline
+            preload="none"
+            width="800"
+            height="800"
           />
         </div>
       </div>
@@ -32,7 +43,13 @@
 
     <UserLogos />
 
-    <div class="production-success" id="flow" :style="flowBackground">
+    <div class="production-success" id="flow">
+      <NuxtImg
+        class="production-cover"
+        src="/images/backgrounds/flow.png"
+        format="webp"
+        alt=""
+      />
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
         <path
           fill="#fff"
@@ -85,9 +102,18 @@
         </div>
         <div class="flexrow-item landing-picture">
           <NuxtImg
-            src="/images/illustrations/kitsu-decisions.png"
+            class="only-light"
+            src="/images/illustrations/kitsu-decisions-animated.svg"
+            style="aspect-ratio: auto 1440 / 891; width: 1440px"
             alt=""
-            format="webp"
+            loading="lazy"
+          />
+          <NuxtImg
+            class="only-dark"
+            src="/images/illustrations/kitsu-decisions-animated-dark.svg"
+            style="aspect-ratio: auto 1440 / 891; width: 1440px"
+            alt=""
+            loading="lazy"
           />
         </div>
       </div>
@@ -97,9 +123,18 @@
       <div class="flexrow reverse">
         <div class="flexrow-item landing-picture">
           <NuxtImg
-            src="/images/illustrations/kitsu-everywhere.png"
+            class="only-light"
+            src="/images/illustrations/kitsu-everywhere-animated.svg"
+            style="aspect-ratio: auto 1440 / 803; width: 1440px"
             alt=""
-            format="webp"
+            loading="lazy"
+          />
+          <NuxtImg
+            class="only-dark"
+            src="/images/illustrations/kitsu-everywhere-animated-dark.svg"
+            style="aspect-ratio: auto 1440 / 803; width: 1440px"
+            alt=""
+            loading="lazy"
           />
         </div>
         <div class="flexrow-item landing-text">
@@ -125,19 +160,31 @@
         </div>
         <div class="flexrow-item landing-picture">
           <NuxtImg
-            src="/images/illustrations/kitsu-start.png"
+            class="only-light"
+            src="/images/illustrations/kitsu-start-animated.svg"
+            style="aspect-ratio: auto 1440 / 885; width: 1440px"
             alt=""
-            format="webp"
+            loading="lazy"
+          />
+          <NuxtImg
+            class="only-dark"
+            src="/images/illustrations/kitsu-start-animated-dark.svg"
+            style="aspect-ratio: auto 1440 / 885; width: 1440px"
+            alt=""
+            loading="lazy"
           />
         </div>
       </div>
     </section>
 
-    <div
-      class="production-success"
-      id="sevenbears"
-      :style="sevenbearsBackground"
-    >
+    <div class="production-success" id="sevenbears">
+      <NuxtImg
+        class="production-cover"
+        src="/images/backgrounds/sevenbears.png"
+        format="webp"
+        alt=""
+        loading="lazy"
+      />
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
         <path
           fill="#fff"
@@ -177,57 +224,17 @@
     <section class="mt4 features">
       <div class="tabs flexcolumn">
         <div class="flexrow tab-list">
-          <div
-            :class="{
-              tab: true,
-              'flexrow-item': true,
-              selected: featureTab === 'forecast'
-            }"
-            @click="featureTab = 'forecast'"
+          <button
+            v-for="tab in featureTabs"
+            :key="tab"
+            type="button"
+            class="tab flexrow-item"
+            :class="{ selected: featureTab === tab }"
+            :aria-pressed="featureTab === tab"
+            @click="featureTab = tab"
           >
-            {{ page.meta.kitsu.scale.forecast }}
-          </div>
-
-          <div
-            :class="{
-              tab: true,
-              'flexrow-item': true,
-              selected: featureTab === 'todos'
-            }"
-            @click="featureTab = 'todos'"
-          >
-            {{ page.meta.kitsu.scale.todos }}
-          </div>
-          <div
-            :class="{
-              tab: true,
-              'flexrow-item': true,
-              selected: featureTab === 'reviews'
-            }"
-            @click="featureTab = 'reviews'"
-          >
-            {{ page.meta.kitsu.scale.reviews }}
-          </div>
-          <div
-            :class="{
-              tab: true,
-              'flexrow-item': true,
-              selected: featureTab === 'reports'
-            }"
-            @click="featureTab = 'reports'"
-          >
-            {{ page.meta.kitsu.scale.reports }}
-          </div>
-          <div
-            :class="{
-              tab: true,
-              'flexrow-item': true,
-              selected: featureTab === 'api'
-            }"
-            @click="featureTab = 'api'"
-          >
-            {{ page.meta.kitsu.scale.api }}
-          </div>
+            {{ page.meta.kitsu.scale[tab] }}
+          </button>
         </div>
         <div class="tab-info">
           <Transition name="fade" mode="out-in">
@@ -237,9 +244,18 @@
               </p>
               <div class="feature-img-wrapper">
                 <NuxtImg
-                  src="/images/screenshots/kitsu-todos-light.png"
+                  class="only-light"
+                  src="/images/screenshots/kitsu-todos-animated.svg"
+                  style="aspect-ratio: auto 792 / 552"
                   alt=""
-                  format="webp"
+                  loading="lazy"
+                />
+                <NuxtImg
+                  class="only-dark"
+                  src="/images/screenshots/kitsu-todos-animated-dark.svg"
+                  style="aspect-ratio: auto 792 / 552"
+                  alt=""
+                  loading="lazy"
                 />
               </div>
             </div>
@@ -250,9 +266,17 @@
               </p>
               <div class="feature-img-wrapper">
                 <NuxtImg
-                  src="/images/screenshots/kitsu-schedule-light.png"
+                  class="only-light"
+                  src="/images/screenshots/kitsu-schedule-animated.svg"
+                  style="aspect-ratio: auto 792 / 452"
                   alt=""
-                  format="webp"
+                />
+                <NuxtImg
+                  class="only-dark"
+                  src="/images/screenshots/kitsu-schedule-animated-dark.svg"
+                  style="aspect-ratio: auto 792 / 452"
+                  alt=""
+                  loading="lazy"
                 />
               </div>
             </div>
@@ -263,9 +287,17 @@
               </p>
               <div class="feature-img-wrapper">
                 <NuxtImg
-                  src="/images/screenshots/kitsu-reports-light.png"
+                  class="only-light"
+                  src="/images/screenshots/kitsu-report-animated.svg"
+                  style="aspect-ratio: auto 792 / 594"
                   alt=""
-                  format="webp"
+                />
+                <NuxtImg
+                  class="only-dark"
+                  src="/images/screenshots/kitsu-report-animated-dark.svg"
+                  style="aspect-ratio: auto 792 / 594"
+                  alt=""
+                  loading="lazy"
                 />
               </div>
             </div>
@@ -276,9 +308,9 @@
               </p>
               <div class="feature-img-wrapper">
                 <NuxtImg
-                  src="/images/screenshots/kitsu-compare-light.png"
+                  src="/images/screenshots/kitsu-compare-animated.svg"
+                  style="aspect-ratio: auto 792 / 492"
                   alt=""
-                  format="webp"
                 />
               </div>
             </div>
@@ -288,9 +320,9 @@
               </p>
               <div class="feature-img-wrapper">
                 <NuxtImg
-                  src="/images/screenshots/kitsu-python-light.png"
+                  src="/images/screenshots/kitsu-python-animated.svg"
+                  style="aspect-ratio: auto 792 / 316"
                   alt=""
-                  format="webp"
                 />
               </div>
             </div>
@@ -307,26 +339,7 @@
         {{ page.meta.kitsu.stats.text }}
       </p>
 
-      <div class="flexrow number-blocks">
-        <div class="flexcolumn flexrow-item number-block">
-          <p class="number-block-number">25,000+</p>
-          <p class="number-block-title">
-            {{ page.meta.kitsu.stats.activeUsers }}
-          </p>
-        </div>
-        <div class="flexcolumn flexrow-item number-block">
-          <p class="number-block-number">10,000+</p>
-          <p class="number-block-title">
-            {{ page.meta.kitsu.stats.videoReviews }}
-          </p>
-        </div>
-        <div class="flexcolumn flexrow-item number-block">
-          <p class="number-block-number">30+</p>
-          <p class="number-block-title">
-            {{ page.meta.kitsu.stats.countries }}
-          </p>
-        </div>
-      </div>
+      <StatsBlock :stats="page.meta.kitsu.stats" />
     </section>
 
     <section
@@ -350,9 +363,15 @@
                 :src="testimonial.meta.image"
                 :alt="testimonial.meta.interviewee"
                 format="webp"
+                loading="lazy"
               />
-              {{ testimonial.meta.interviewee }}, {{ testimonial.meta.role }} at
-              {{ testimonial.meta.studio }}
+              {{ testimonial.meta.interviewee }},
+              {{
+                $t('main.roleAt', {
+                  role: testimonial.meta.role,
+                  studio: testimonial.meta.studio
+                })
+              }}
             </footer>
           </blockquote>
         </div>
@@ -379,13 +398,13 @@
             :key="study.stem.split('/')[2]"
             :studio-name="study.meta.studio"
             :story-key="study.stem.split('/')[2]"
-            :image-path="study.meta.image.split('/')[2]"
+            :image-path="study.meta.image.split('/').pop()"
             :interviewee="study.meta.interviewee"
             :story-url="study.meta.link"
           />
         </div>
       </div>
-      <p class="has-text-centered mt2" data-aos="fade-up">
+      <p class="has-text-centered mt2 mb4" data-aos="fade-up">
         <nuxt-link
           class="read-more-stories"
           :to="$localePath('customer-stories')"
@@ -395,7 +414,14 @@
       </p>
     </section>
 
-    <div class="production-success" id="mushmush" :style="mushmushBackground">
+    <div class="production-success" id="mushmush">
+      <NuxtImg
+        class="production-cover"
+        src="/images/backgrounds/mushmush.jpg"
+        format="webp"
+        alt=""
+        loading="lazy"
+      />
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
         <path
           fill="#fff"
@@ -437,20 +463,24 @@
           <li class="flexrow-item mr0">
             <a href="https://www.cnc.fr">
               <NuxtImg
-                src="/images/logo-cnc.png"
+                src="/images/studios/logo-cnc.png"
                 alt="CNC"
                 format="webp"
                 width="180"
+                style="aspect-ratio: auto 1 / 1"
+                loading="lazy"
               />
             </a>
           </li>
           <li class="flexrow-item mr0">
             <a href="https://www.unrealengine.com/en-US/megagrants">
               <NuxtImg
-                src="/images/logo-epic-games.png"
+                src="/images/studios/logo-epic-games.png"
                 alt="Epic Games"
                 format="webp"
                 width="200"
+                style="aspect-ratio: auto 1 / 1"
+                loading="lazy"
               />
             </a>
           </li>
@@ -461,6 +491,8 @@
                 alt="Blender Studio"
                 format="webp"
                 width="250"
+                style="aspect-ratio: auto 1 / 1"
+                loading="lazy"
               />
             </a>
           </li>
@@ -468,20 +500,13 @@
       </div>
     </section>
 
-    <section class="section content conclusion conclusion-text mt8">
+    <section class="section content conclusion conclusion-text">
       <h2 class="subtitle tagline" data-aos="fade-up">
         {{ page.meta.main.conclusion.tagline }}
       </h2>
       <p class="has-text-centered tagline-explanation" data-aos="fade-up">
         {{ page.meta.main.conclusion.text }}
       </p>
-    </section>
-
-    <section
-      class="section content has-text-centered conclusion conclusion-picture mb4"
-      data-aos="fade-up"
-    >
-      <NuxtImg src="/images/screenshots/kitsu-tasks.png" alt="" format="webp" />
     </section>
   </div>
   <Trial class="mt4" :is-big="true" />
@@ -532,39 +557,15 @@ setI18nParams(
 
 useSEO({
   title: 'CGWire | ' + page.value.title,
-  description: page.value.meta.main.subtitle,
+  description: t('seo.home'),
   imagePath: 'teaser.png'
 })
 
 const img = useImage()
 
-const flowBackground = computed(() => {
-  return {
-    background: `url('${img('/images/flow.png', { format: 'webp' })}')`,
-    backgroundSize: 'cover',
-    backgroundPosition: 'center center'
-  }
-})
-
-const mushmushBackground = computed(() => {
-  return {
-    background: `url('${img('/images/mushmush.jpg', { format: 'webp' })}')`,
-    backgroundSize: 'cover',
-    backgroundPosition: 'center center'
-  }
-})
-
-const sevenbearsBackground = computed(() => {
-  return {
-    background: `url('${img('/images/sevenbears.png', { format: 'webp' })}')`,
-    backgroundSize: 'cover',
-    backgroundPosition: 'center center'
-  }
-})
-
-const videoPoster = computed(() => {
-  return img('/teaser.png', { format: 'webp', width: 376, height: 376 })
-})
+const poster = path => img(path, { format: 'webp', width: 376, height: 376 })
+const videoPoster = poster('/images/screenshots/teaser.png')
+const videoPosterDark = poster('/images/screenshots/teaser-dark.png')
 
 // Preload the hero poster (the LCP element) with high priority.
 useHead({
@@ -572,12 +573,35 @@ useHead({
     {
       rel: 'preload',
       as: 'image',
-      href: videoPoster.value,
+      href: videoPoster,
       fetchpriority: 'high'
     }
   ]
 })
 
+// Only the teaser of the active theme is fetched and played: with autoplay on
+// both, the hidden one was downloaded too. A hidden video never intersects,
+// so the observer also follows the theme toggle.
+const teasers = ref(null)
+let teaserObserver
+onMounted(() => {
+  const videos = teasers.value.querySelectorAll('video')
+  // The visitors who ask for less motion get the controls and no autoplay.
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    for (const video of videos) video.controls = true
+    return
+  }
+  teaserObserver = new IntersectionObserver(entries => {
+    for (const { target, isIntersecting } of entries) {
+      if (isIntersecting) target.play().catch(() => {})
+      else target.pause()
+    }
+  })
+  for (const video of videos) teaserObserver.observe(video)
+})
+onBeforeUnmount(() => teaserObserver?.disconnect())
+
+const featureTabs = ['forecast', 'todos', 'reviews', 'reports', 'api']
 const featureTab = ref('todos')
 
 const { queryCustomerStories } = useCustomerStories(locale)
@@ -625,8 +649,11 @@ const homeTestimonials = computed(() => {
 
 <style lang="stylus" scoped>
 div.body
+    // The weight is set here: the title of the stories block is not in a
+    // .content section and was thinner than the other ones.
     h2.subtitle.main-tagline
         font-size 4em
+        font-weight 600
         margin-bottom 0.5em
 
     h2.subtitle.tagline
@@ -639,6 +666,9 @@ div.body
     .tagline-explanation
         font-size 1.3em
 
+    .conclusion-text
+        margin-top 12rem
+
     .read-more-stories
         font-size 1.1em
         font-weight 600
@@ -646,38 +676,50 @@ div.body
     .tab-list
         margin auto
 
+    // The tabs are buttons, to be reached with the keyboard: they keep the
+    // look of the text they were.
+    .tabs .tab
+        background none
+        border-top 0
+        border-left 0
+        border-right 0
+        font-family inherit
+        line-height inherit
+        padding 0
+
     .tabs
         .tab-info
             width 100%
-            img
-                border-radius 1em
-                box-shadow 0 0 5px 0 #CCD6CC
+
+    // Feature tabs: classes of <Transition name="fade">.
+    .fade-enter-active
+    .fade-leave-active
+        transition opacity 0.15s
+
+    .fade-enter-from
+    .fade-leave-to
+        opacity 0
 
     .watch-button
         display none
 
-    .number-blocks
-        display grid
-        margin-top 4em
-        width 100%
-        grid-template-columns 1fr 1fr 1fr
-        gap 1em
+    // The stories block is not a .section: it gets the same gutter and
+    // the same width, else its title and its text (a long line in
+    // Japanese) touch both edges of the screen.
+    @media(min-width 801px)
+        .landing-block.flexcolumn
+            margin-left auto
+            margin-right auto
+            max-width 1200px
+            padding 0 1.5rem
 
-        .number-block
-            display flexcolumn
-            align-items center
-            justify-content center
+        // The margin of the last card moved the centered row to the left.
+        .stories section.customer-story:last-child
+            margin-right 0
 
-        .number-block-title
-            color #888
-            font-size 1.2em
-            text-transform uppercase
-            font-weight bold
-
-        .number-block-number
-            font-weight bold
-            font-size 3em
-            margin-bottom 0.2em
+    @media(min-width 1024px)
+        .landing-block.flexcolumn
+            padding 0 3rem
 
     @media(max-width 800px)
 
@@ -695,12 +737,10 @@ div.body
 
         .main-tagline-explanation
             margin-bottom 2em
+            font-size 1.1em
 
         h2.subtitle.tagline
             font-size 2em
-
-        .main-tagline-explanation
-            font-size 1.1em
 
         .tagline-explanation
             font-size 1.2em
@@ -710,10 +750,6 @@ div.body
 
             section.customer-story
                 margin 0 1em 1em 1em
-
-        .number-blocks
-            grid-template-columns 1fr
-            gap 2em
 
         .tabs
             padding .5em
@@ -731,27 +767,36 @@ div.body
                   min-width 98%
                   width 98%
 
-.modal-content
-    height 80vh
-
-.modal-close.close-video
-    top 80px
-
 .shadow
     filter drop-shadow(3px 3px 3px rgba(0, 0, 0, .3))
-    background-position: 0 -80px
+    background-position 0 -80px
 
 .shadow-up
-    filter drop-shadow(-0px -3px 3px rgba(0,0,0,0.3))
+    filter drop-shadow(0 -3px 3px rgba(0,0,0,0.3))
 
 @media(max-width 1120px)
     .production-type
         display none
 
+// The covers are images and not CSS backgrounds, to load the ones under
+// the fold lazily.
+.production-success
+    position relative
+
+    .production-cover
+        position absolute
+        inset 0
+        width 100%
+        height 100%
+        max-width none
+        object-fit cover
+
+    svg
+        position relative
+
 .second-wave
     position relative
     top 10px
-
 
 .production-type
     background lightblue
@@ -764,39 +809,37 @@ div.body
     right 1em
     top -80px
 
-
 .features
     min-height 300px
 
-
 .landing-text
-  flex: 1
-
+  flex 1
 
 .landing-picture
-  max-width: 600px
-
+  max-width 600px
 
 .section.supporters
   margin-top 6rem
 
+  @media(max-width 800px)
+    margin-left 1em
+    margin-right 1em
+
 .supporter-list
   .flexrow-item
-    flex: 1
+    flex 1
 
 .feature-img-wrapper
   display flex
   justify-content center
 
 .feature-img-wrapper img
-  border: 10px solid #EEEEEE11
   width 100%
 
-
 video
-   -webkit-filter: brightness(101.5%)
-   width: 100%
-   max-width: 550px
+  -webkit-filter brightness(101.5%)
+  width 100%
+  max-width 550px
 
 .introduction
   max-width 1200px
@@ -809,33 +852,6 @@ video
 
     .testimonial-item:first-child
         grid-column 1 / -1
-
-    .lean-quote-text
-        border-radius 20px
-        border 1px solid #dbe8ff
-        padding-left 1.5rem
-        line-height 1.3
-        font-size 1em
-        font-weight bold
-        color #54656F
-        p:before
-            content "\201C"
-        p:after
-            content "\201D"
-
-    .lean-quote-author
-        display flex
-        align-items center
-        margin-top .6rem
-        font-size 1rem
-        font-style italic
-
-    .lean-quote-avatar
-        border-radius 50%
-        margin-right .6rem
-        flex 0 0 auto
-        width 56px
-        height 56px
 
     @media(max-width 800px)
         grid-template-columns 1fr

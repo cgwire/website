@@ -7,14 +7,17 @@
       "manifesto": "Manifeste IA",
       "metrics": "Métriques ",
       "privacy": "Vie privée",
-      "terms": "CGU / CGV"
+      "terms": "CGU / CGV",
+      "hosting": "Auto-hébergé, Partners ou Cloud"
     },
     "title": {
       "company": "Société"
-    }
+    },
+    "rights": "Tous droits réservés."
   },
   "header": {
     "signIn": "Se connecter",
+    "toggleTheme": "Basculer entre thème clair et sombre",
     "signUp": "Essayez gratuitement",
     "text": {
       "blog": "Bonnes pratiques pour pipelines et productions",
@@ -23,6 +26,7 @@
       "community": "Un endroit pour contribuer et rencontrer d'autres utilisateurs",
       "conferences": "Conférences métier en vidéos",
       "customer-stories": "Ils partagent leur retour d'expérience",
+      "dev": "Guides et référence API pour connecter vos outils à Kitsu",
       "documentation": "Le guide pour utiliser Kitsu",
       "elite-hosting": "Forte sécurité, haute disponibilité et mises à jour automatiques",
       "feature-films": "Suivez efficacement tous vos fournisseurs",
@@ -77,7 +81,10 @@
       "usecase": "Études de cas",
       "video-games": "Jeux vidéos",
       "vfx": "VFX"
-    }
+    },
+    "navigation": "Navigation principale",
+    "skipToContent": "Aller au contenu",
+    "menu": "Menu"
   },
   "productions": {
     "title": "Productions suivies avec Kitsu",
@@ -94,6 +101,15 @@
     },
     "explanation": {
       "trusted": "Rejoignez plus de 80 studios et écoles"
+    },
+    "customerStory": "Témoignage client :",
+    "roleAt": "{role} chez {studio}",
+    "video": {
+      "loading": "Chargement des témoignages…",
+      "empty": "Aucun témoignage disponible pour le moment.",
+      "play": "Lire la vidéo",
+      "pause": "Mettre la vidéo en pause",
+      "player": "Lecteur vidéo YouTube"
     }
   },
   "pricing": {
@@ -139,7 +155,7 @@
       "title": "Accédez rapidement à vos productions"
     },
     "availability": {
-      "title": "Nous faisons en sorte que votre Kitsu est toujours en ligne."
+      "title": "Votre Kitsu est toujours en ligne"
     }
   },
   "top-notch-support": {
@@ -158,6 +174,7 @@
   },
   "faq-section": {
     "title": "Questions Fréquentes",
+    "more": "Autres questions",
     "subtitle": ""
   },
   "search": {
@@ -183,7 +200,7 @@
     "title": "Outils en ligne gratuits",
     "cta": "Ouvrir l’outil →",
     "converter": {
-      "badge": "100% navigateur · Sans envoi",
+      "badge": "100% navigateur - Sans envoi",
       "subtitle": "Conversion côté client via mediabunny et WebCodecs",
       "dropTitle": "Déposez votre fichier {format} ici",
       "dropBrowse": "ou cliquez pour parcourir",
@@ -195,7 +212,8 @@
       "download": "Télécharger le {format}",
       "convertAnother": "Convertir un autre fichier",
       "tryAgain": "Réessayer",
-      "privacyNote": "Tout le traitement se fait localement dans votre navigateur. Votre fichier ne quitte jamais votre appareil."
+      "privacyNote": "Tout le traitement se fait localement dans votre navigateur. Votre fichier ne quitte jamais votre appareil.",
+      "removeFile": "Retirer le fichier"
     }
   },
   "exit-popup": {
@@ -205,5 +223,33 @@
   },
   "trial": {
     "talk": "Contactez-nous"
+  },
+  "seo": {
+    "customerStories": "Comment des studios d'animation, de VFX et de jeu vidéo mènent leurs productions avec Kitsu, racontés par leurs producteurs, superviseurs et équipes pipeline.",
+    "contact": "Contactez l'équipe CGWire : adresses email des ventes et du support, adresse et identifiants de la société.",
+    "studios": "Studios d'animation, de VFX, de jeu vidéo et écoles qui mènent leurs productions avec Kitsu, partout dans le monde.",
+    "productions": "Longs métrages, séries et courts métrages réalisés avec Kitsu, le suivi de production développé par CGWire.",
+    "terms": "Les conditions d'utilisation qui s'appliquent au service d'hébergement Kitsu fourni par CGWire.",
+    "privacy": "Les données personnelles que CGWire collecte sur son site et ses services, leur usage, leur base légale et comment exercer vos droits.",
+    "selfHosted": "Faites tourner Kitsu comme il convient à votre studio : auto-hébergé gratuitement, Kitsu Studio Partners, ou le cloud géré.",
+    "home": "CGWire développe Kitsu, le suivi de production open source des studios d'animation, de VFX et de jeu vidéo, qui réunit équipes et outils en un seul endroit.",
+    "kitsu": "Kitsu est une plateforme de collaboration pour les studios d'animation, de VFX et de jeu vidéo, qui aide vos équipes à livrer un travail de meilleure qualité.",
+    "about": "CGWire développe Kitsu pour aider les studios d'animation, de VFX et de jeu vidéo à livrer des images de qualité dans le plaisir. Découvrez l'équipe.",
+    "community": "Rejoignez la communauté Kitsu : TD et directeurs de production du monde entier y partagent astuces et bonnes pratiques, en ligne et en personne.",
+    "spreadsheets": "Des modèles de tableurs gratuits et prêts pour la production, sous licence Creative Commons, pour démarrer votre workflow ou mener toute une production.",
+    "integrations": "Connectez Kitsu à votre pipeline : publiez depuis les logiciels des artistes, envoyez des notifications sur vos messageries et étendez votre workflow via l'API.",
+    "summit": "Le premier Kitsu Summit : producteurs, directeurs techniques et dirigeants de studio racontent leur usage de Kitsu en animation et en jeu vidéo.",
+    "carbon2024": "Le rapport carbone 2024 de CGWire : nos principaux postes d'émission, nos marges de progrès et les actions concrètes engagées pour réduire notre empreinte.",
+    "carbon2025": "Le rapport carbone 2025 de CGWire : des émissions en baisse de 40 % par rapport à 2024, surtout grâce à moins de vols, nos principaux postes et nos actions.",
+    "features": {
+      "casting-management": "Kitsu donne à chaque plan un casting structuré : les scene builders savent ce qui est prêt, ce qui manque et quoi faire ensuite, sans fouiller leurs e-mails.",
+      "elite-hosting": "Une instance Kitsu dédiée, hébergée chez OVH dans l'UE ou votre région et opérée par CGWire : sécurité, disponibilité, performances et mises à jour gérées.",
+      "production-tracker": "Planning, suivi des temps, quotas et prévisions budgétaires dans Kitsu, pour repérer tôt les problèmes et arriver en réunion avec des données justes.",
+      "review-engine": "Centralisez vos reviews dans Kitsu : des retours précis sur chaque version, par l'équipe et les clients, avec décisions et historique au même endroit.",
+      "studio-database": "L'API HTTP de Kitsu rend chaque asset, plan, tâche et assignation accessible depuis n'importe quel outil du studio : votre pipeline parle à un seul endroit.",
+      "tailor-made-architecture": "CGWire déploie et opère Kitsu sur votre matériel ou un cloud isolé, pour les studios qui exigent souveraineté des données, contrôle d'accès et isolation.",
+      "team-collaboration": "Kitsu réunit tâches, previews et retours en un workflow : artistes, superviseurs et réalisateurs partagent les mêmes informations, sur site ou à distance.",
+      "top-notch-support": "Des réponses en 30 minutes en moyenne via le chat intégré, par une équipe d'anciens directeurs de production. Chaque échange est conservé et suivi."
+    }
   }
 }

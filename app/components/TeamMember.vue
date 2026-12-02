@@ -1,5 +1,5 @@
 <template>
-  <div class="tile is-6 is-vertical ppl">
+  <div class="tile is-vertical ppl">
     <div class="ppl-image">
       <NuxtImg :src="'/images/team/' + member.key + '.png'" alt="" />
     </div>
@@ -16,7 +16,7 @@
 </template>
 
 <script setup>
-const props = defineProps({
+defineProps({
   member: Object
 })
 </script>
@@ -28,5 +28,5 @@ const props = defineProps({
   margin 1em
 
 img
-    box-shadow 0 0 4px #B4B8BF
+  box-shadow 0 0 4px #B4B8BF
 </style>

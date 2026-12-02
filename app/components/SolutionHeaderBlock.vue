@@ -25,7 +25,12 @@
             />
             <span>
               <strong>{{ quote.meta.interviewee }}</strong>
-              {{ quote.meta.role }} at {{ quote.meta.studio }}
+              {{
+                $t('main.roleAt', {
+                  role: quote.meta.role,
+                  studio: quote.meta.studio
+                })
+              }}
             </span>
           </figcaption>
         </figure>
@@ -41,6 +46,7 @@
       </div>
       <div class="tile is-6 is-child">
         <video
+          ref="video"
           :src="useAsset(pageKey + '.webm')"
           autoplay
           muted
@@ -59,7 +65,7 @@
 </template>
 
 <script setup>
-const props = defineProps({
+defineProps({
   header: Object,
   imagePath: String,
   isVideo: Boolean,
@@ -67,8 +73,17 @@ const props = defineProps({
   quote: Object
 })
 
+// The visitors who ask for less motion get the controls and no looping video.
+const video = ref(null)
+onMounted(() => {
+  if (video.value && matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    video.value.pause()
+    video.value.controls = true
+  }
+})
+
 function useAsset(path) {
-  const assets = import.meta.glob('~/assets/images/illustrations/*', {
+  const assets = import.meta.glob('~/assets/images/illustrations/*.webm', {
     eager: true,
     import: 'default'
   })
@@ -86,6 +101,7 @@ video
 :deep(img)
   width 100%
   height auto
+  border-radius 2em
 
 section
   padding-bottom 0

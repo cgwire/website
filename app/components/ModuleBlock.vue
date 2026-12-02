@@ -1,33 +1,29 @@
 <template>
   <nuxt-link class="module-block" :to="$localePath(sectionKey)">
-    <section>
-      <div class="has-text-centered">
-        <NuxtImg
-          :src="'/images/illustrations/' + sectionKey + '.png'"
-          :alt="$t(`${sectionKey}.header.tagline`)"
-          format="webp"
-        />
-      </div>
-      <h2>
-        {{ $t(`${sectionKey}.header.tagline`) }}
-      </h2>
-      <ul>
-        <li class="module-description">
-          {{ $t(`${sectionKey}.${feature1Key}.title`) }}
-        </li>
-        <li class="module-description">
-          {{ $t(`${sectionKey}.${feature2Key}.title`) }}
-        </li>
-        <li class="module-description">
-          {{ $t(`${sectionKey}.${feature3Key}.title`) }}
-        </li>
-      </ul>
-    </section>
+    <div class="has-text-centered">
+      <NuxtImg
+        :src="'/images/illustrations/' + sectionKey + '.png'"
+        alt=""
+        format="webp"
+      />
+    </div>
+    <h3>
+      {{ $t(`${sectionKey}.header.tagline`) }}
+    </h3>
+    <ul>
+      <li
+        v-for="featureKey in [feature1Key, feature2Key, feature3Key]"
+        :key="featureKey"
+        class="module-description"
+      >
+        {{ $t(`${sectionKey}.${featureKey}.title`) }}
+      </li>
+    </ul>
   </nuxt-link>
 </template>
 
 <script setup>
-const props = defineProps({
+defineProps({
   sectionKey: String,
   feature1Key: String,
   feature2Key: String,
@@ -40,10 +36,18 @@ ul
   margin-left 0em
   list-style none
 
-ul li:before
-  content '✓ '
+li
+  padding-left 1.3em
+  position relative
 
-.module-block h2
-  margin-top 0.5em
+li:before
+  color cgwiregreen
+  content '✓'
+  font-weight bold
+  left 0
+  position absolute
+
+.module-block h3
   font-size 1.3rem
+  margin-top 0.5em
 </style>

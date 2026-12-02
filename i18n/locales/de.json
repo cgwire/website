@@ -1,0 +1,287 @@
+{
+  "footers": {
+    "link": {
+      "about": "Über uns",
+      "contact": "Kontakt",
+      "carbon": "CO2-Bilanz",
+      "manifesto": "KI-Manifest",
+      "metrics": "Kennzahlen",
+      "privacy": "Datenschutz",
+      "terms": "AGB",
+      "hosting": "Selbst gehostet, Partner oder Cloud"
+    },
+    "title": {
+      "company": "Unternehmen"
+    },
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "header": {
+    "signIn": "Anmelden",
+    "toggleTheme": "Helles / dunkles Design umschalten",
+    "signUp": "Kostenlos testen",
+    "text": {
+      "blog": "Artikel über bewährte Produktionspraktiken",
+      "casting-management": "Erstellen Sie Ihr Casting und sehen Sie, wann Shots bereit sind",
+      "changelog": "Unsere neuesten Funktionen im Überblick",
+      "community": "Orte zum Mitwirken und zum Austausch mit anderen Nutzern",
+      "conferences": "Vorträge über bewährte Praktiken",
+      "customer-stories": "Erfolgsgeschichten unserer Nutzer",
+      "dev": "Anleitungen und API-Referenz, um Ihre Tools mit Kitsu zu verbinden",
+      "documentation": "Ausführliche Anleitungen zur Nutzung von Kitsu",
+      "elite-hosting": "Hohe Sicherheit, hohe Verfügbarkeit und automatische Updates",
+      "feature-films": "Halten Sie Ihre Dienstleister auf Kurs für hochwertige Ergebnisse",
+      "production-tracker": "Projekte planen, Fortschritt verfolgen, Produktionsberichte erstellen",
+      "review-engine": "Previews sammeln und gemeinsame Feedback-Sessions durchführen",
+      "schools": "Die Ausbildung Ihrer Studierenden verbessern",
+      "shorts": "Mehrere anspruchsvolle Kurzprojekte gleichzeitig steuern",
+      "software-integrations": "Verbinden Sie Ihre Produktionsdaten mit Ihren wichtigsten Tools.",
+      "spreadsheets": "Vorlagen für Ihre Tabellen",
+      "studio-database": "Produktionsdaten direkt in Ihre Pipeline integrieren",
+      "studios": "Studios und Produktionen, die Kitsu nutzen",
+      "tailor-made-architecture": "Mehrere Instanzen, Authentifizierungs-Integrationen und Object Storage",
+      "team-collaboration": "Aufgaben zuweisen, Status teilen und mit Artists kommunizieren",
+      "top-notch-support": "Kompetenter Support von Branchenprofis",
+      "tutorials": "Kurze Videos zur Nutzung von Kitsu",
+      "tvshows": "Den Anforderungen einer Serienproduktion gerecht werden",
+      "video-games": "Optimieren Sie die Asset-Erstellung mit Artists weltweit",
+      "vfx": "Angebote und Zeitaufwand verfolgen, Shots Bild für Bild prüfen",
+      "productions": "Filme und Serien, die mit Kitsu verfolgt werden"
+    },
+    "title": {
+      "dev": "Entwickler-Doku",
+      "blog": "Blog",
+      "casting-management": "Casting-Verwaltung",
+      "changelog": "Changelog",
+      "community": "Community",
+      "conferences": "Vorträge",
+      "customer-stories": "Kundenberichte",
+      "docker": "Docker",
+      "documentation": "Dokumentation",
+      "elite-hosting": "Elite Hosting",
+      "feature-films": "Spielfilme",
+      "pricing": "Preise",
+      "product": "Produkt",
+      "production-tracker": "Produktionsverfolgung",
+      "resources": "Ressourcen",
+      "review-engine": "Review",
+      "schools": "Animationsschulen",
+      "shorts": "Kurzfilme & Werbung",
+      "software-integrations": "Integrationen",
+      "solutions": "Lösungen",
+      "spreadsheets": "Tabellen",
+      "studio-database": "Studio-Datenbank",
+      "studios": "Wer nutzt Kitsu",
+      "productions": "Produktionen",
+      "tailor-made-architecture": "Maßgeschneiderte Architektur",
+      "team-collaboration": "Teamarbeit",
+      "top-notch-support": "Erstklassiger Support",
+      "translations": "Übersetzungen",
+      "tutorials": "Tutorials",
+      "tvshows": "TV-Serien",
+      "usecase": "Anwendungsfälle",
+      "video-games": "Videospiele",
+      "vfx": "VFX"
+    },
+    "navigation": "Hauptnavigation",
+    "skipToContent": "Zum Inhalt springen",
+    "menu": "Menü"
+  },
+  "productions": {
+    "title": "Mit Kitsu verfolgte Produktionen",
+    "subtitle": "Spielfilme, Serien und Kurzfilme"
+  },
+  "main": {
+    "cookies": {
+      "consent": "Wir verwenden Cookies für unseren Support-Chat (Crisp) und für anonyme Statistiken (Matomo). Stimmen Sie zu?",
+      "accept": "Akzeptieren",
+      "decline": "Ablehnen"
+    },
+    "plans": {
+      "cta": "Kitsu jetzt testen"
+    },
+    "explanation": {
+      "trusted": "Studios und Schulen weltweit vertrauen auf Kitsu"
+    },
+    "customerStory": "Kundenbericht:",
+    "roleAt": "{role} bei {studio}",
+    "video": {
+      "loading": "Kundenberichte werden geladen…",
+      "empty": "Noch keine Kundenberichte verfügbar.",
+      "play": "Video abspielen",
+      "pause": "Video pausieren",
+      "player": "YouTube-Videoplayer"
+    }
+  },
+  "pricing": {
+    "faq": {
+      "title": "Häufige Fragen"
+    }
+  },
+  "kitsu": {
+    "cta": "Interesse an Kitsu?"
+  },
+  "usecase": {
+    "demo": "Mit Kitsu verfolgt von"
+  },
+  "tabs": {
+    "2D": "2D",
+    "3D": "3D",
+    "VFX": "VFX",
+    "Games": "Games",
+    "Schools": "Schulen"
+  },
+  "tailor-made-architecture": {
+    "header": {
+      "tagline": "Maßgeschneiderte Architektur"
+    },
+    "onpremise": {
+      "title": "Kitsu auf Ihren eigenen Servern"
+    },
+    "multiinstance": {
+      "title": "Isolieren Sie alle Ihre Produktionen"
+    },
+    "extra": {
+      "title": "Passen Sie Ihre Installation an"
+    }
+  },
+  "elite-hosting": {
+    "header": {
+      "tagline": "Elite Hosting"
+    },
+    "security": {
+      "title": "Ihre Daten bleiben sicher"
+    },
+    "performance": {
+      "title": "Schneller Zugriff auf Ihre Daten"
+    },
+    "availability": {
+      "title": "Ihr Kitsu ist immer erreichbar"
+    }
+  },
+  "top-notch-support": {
+    "header": {
+      "tagline": "Erstklassiger Support"
+    },
+    "chat": {
+      "title": "Support, wenn Sie ihn brauchen"
+    },
+    "experts": {
+      "title": "Unterstützt von Experten"
+    },
+    "fast": {
+      "title": "Schnelle Antwortzeiten"
+    }
+  },
+  "faq-section": {
+    "title": "Häufige Fragen",
+    "more": "Weitere Fragen",
+    "subtitle": ""
+  },
+  "search": {
+    "open": "Open Search Modal",
+    "placeholder": "Search",
+    "hint": "0 results",
+    "resultsCount": "result | results",
+    "close": "Close Search Modal"
+  },
+  "studio": {
+    "visitWebsite": "Website besuchen",
+    "viewCaseStudy": "Fallstudie ansehen",
+    "metaDescription": "{name} nutzt Kitsu von CGWire. Lesen Sie das Kundeninterview."
+  },
+  "error": {
+    "notFound": "Die gesuchte Seite wurde nicht gefunden...",
+    "generic": "Ein Fehler ist aufgetreten ({code})",
+    "home": "Zur Startseite"
+  },
+  "tools": {
+    "description": "Kostenlose Online-Tools für Ihren Pipeline-Werkzeugkasten.",
+    "eyebrow": "CGWire Pipeline Toolkit",
+    "title": "Kostenlose Online-Tools",
+    "cta": "Tool öffnen →",
+    "converter": {
+      "badge": "Läuft im Browser - Kein Upload",
+      "subtitle": "Konvertierung im Browser mit mediabunny & WebCodecs",
+      "dropTitle": "Legen Sie Ihre {format}-Datei hier ab",
+      "dropBrowse": "oder klicken Sie zum Auswählen",
+      "changeFile": "Klicken, um die Datei zu wechseln",
+      "converting": "Wird konvertiert…",
+      "done": "Konvertierung abgeschlossen!",
+      "failed": "Konvertierung fehlgeschlagen",
+      "convertTo": "In {format} konvertieren",
+      "download": "{format} herunterladen",
+      "convertAnother": "Weitere Datei konvertieren",
+      "tryAgain": "Erneut versuchen",
+      "privacyNote": "Die gesamte Verarbeitung erfolgt lokal in Ihrem Browser. Ihre Datei verlässt Ihr Gerät nie.",
+      "removeFile": "Datei entfernen"
+    }
+  },
+  "trial": {
+    "talk": "Sprechen Sie uns an"
+  },
+  "seo": {
+    "customerStories": "Wie Animations-, VFX- und Game-Studios ihre Produktionen mit Kitsu steuern, erzählt von ihren Producern, Supervisoren und Pipeline-Teams.",
+    "contact": "Kontakt zum CGWire-Team: E-Mail-Adressen für Vertrieb und Support, Firmenanschrift und Kennungen.",
+    "studios": "Animations-, VFX- und Game-Studios sowie Schulen weltweit, die ihre Produktionen mit Kitsu steuern.",
+    "productions": "Spielfilme, Serien und Kurzfilme, die mit Kitsu entstanden sind, der Produktionsverfolgung von CGWire.",
+    "terms": "Die Nutzungsbedingungen für den von CGWire bereitgestellten Kitsu-Hosting-Dienst.",
+    "privacy": "Welche personenbezogenen Daten CGWire auf seiner Website und in seinen Diensten erhebt, wie sie genutzt werden, auf welcher Rechtsgrundlage und wie Sie Ihre Rechte ausüben.",
+    "selfHosted": "Betreiben Sie Kitsu so, wie es zu Ihrem Studio passt: kostenlos selbst gehostet, über Kitsu Studio Partners oder in der verwalteten Cloud.",
+    "home": "CGWire entwickelt Kitsu, die Open-Source-Produktionsverfolgung für Animations-, VFX- und Game-Studios, die Teams und Tools an einem Ort zusammenbringt.",
+    "kitsu": "Kitsu ist eine Kollaborationsplattform für Animations-, VFX- und Game-Studios. Sie hilft Ihren Teams, Inhalte in höherer Qualität zu liefern.",
+    "about": "CGWire entwickelt Kitsu, damit Animations-, VFX- und Game-Studios hochwertige Bilder liefern und die Produktionsarbeit dabei Freude macht. Lernen Sie das Team dahinter kennen.",
+    "community": "Werden Sie Teil der Kitsu-Community: TDs und Produktionsleiter aus Studios weltweit teilen Tipps und bewährte Praktiken, online und vor Ort.",
+    "spreadsheets": "Kostenlose, produktionsreife Tabellenvorlagen für Animationsstudios unter Creative-Commons-Lizenz. Nutzen Sie sie für den Einstieg in Ihren Workflow oder für eine ganze Produktion.",
+    "integrations": "Verbinden Sie Kitsu mit Ihrer Pipeline: Publizieren aus den DCC-Tools Ihrer Artists, Benachrichtigungen in Ihre Chat-Apps und Workflow-Erweiterungen über die API-Clients.",
+    "summit": "Der erste Kitsu Summit: Produktionsprofis, Technical Directors und Studioleiter zeigen, wie sie Kitsu in Animations- und Game-Produktionen einsetzen.",
+    "carbon2024": "Die CO2-Bilanz 2024 von CGWire: unsere wichtigsten Emissionsquellen, wo wir uns noch verbessern können und welche konkreten Maßnahmen wir zur Reduzierung ergreifen.",
+    "carbon2025": "Die CO2-Bilanz 2025 von CGWire: 40 % weniger Emissionen als 2024, vor allem durch weniger Flüge, dazu unsere wichtigsten Emissionsquellen und laufende Maßnahmen.",
+    "features": {
+      "casting-management": "Kitsu gibt jedem Shot ein strukturiertes Casting, damit Scene Builder wissen, was bereit ist, was fehlt und was als Nächstes zu tun ist, ohne in E-Mails zu suchen.",
+      "elite-hosting": "Eine dedizierte Kitsu-Instanz bei OVH in der EU oder in Ihrer Region, vollständig von CGWire betrieben: Sicherheit, Verfügbarkeit, Performance und Updates übernehmen wir.",
+      "production-tracker": "Planung, Zeiterfassung, Quoten-Monitoring und Budgetprognosen in Kitsu, um Produktionsprobleme früh zu erkennen und in jedes Meeting genaue Daten mitzubringen.",
+      "review-engine": "Bündeln Sie Reviews in Kitsu: präzises Feedback im Kontext zu jeder Einreichung von Teams und Kunden, mit Versionen, Entscheidungen und Verlauf an einem Ort.",
+      "studio-database": "Über die HTTP-API von Kitsu lassen sich alle Assets, Shots, Aufgaben und Zuweisungen aus jedem Tool Ihres Studios abfragen, sodass Ihre Pipeline mit einer einzigen Quelle arbeitet.",
+      "tailor-made-architecture": "CGWire installiert und betreibt Kitsu auf Ihrer Hardware oder in einer isolierten Cloud, für Studios, die Datenhoheit, strenge Zugriffskontrolle und isolierte Produktionen brauchen.",
+      "team-collaboration": "Kitsu vereint Aufgaben, Previews und Feedback in einem Workflow, sodass Artists, Supervisoren und Regie mit derselben Datengrundlage arbeiten, im Studio oder remote.",
+      "top-notch-support": "Antworten in durchschnittlich 30 Minuten über den In-App-Chat, von einem Team ehemaliger Produktionsleiter. Jede Unterhaltung wird gespeichert und nachverfolgt."
+    }
+  },
+  "slugs": {
+    "tailor-made-architecture": "tailor-made-architecture",
+    "casting-management": "casting-management",
+    "elite-hosting": "elite-hosting",
+    "production-tracker": "production-tracker",
+    "review-engine": "review-engine",
+    "studio-database": "studio-database",
+    "team-collaboration": "team-collaboration",
+    "top-notch-support": "top-notch-support",
+    "schools": "schools",
+    "shorts": "shorts",
+    "tvshows": "tvshows",
+    "video-games": "video-games",
+    "vfx": "vfx",
+    "feature-films": "feature-films",
+    "shotgrid": "shotgrid",
+    "ftrack": "ftrack",
+    "ip-protection": "ip-protection",
+    "migration": "migration",
+    "change-management": "change-management",
+    "custom-integration": "custom-integration",
+    "mp4-to-webm-file-converter": "mp4-to-webm-file-converter",
+    "can-kitsu-scale-with-us": "can-kitsu-scale-with-us",
+    "do-we-lose-control-over-our-production-pipeline": "do-we-lose-control-over-our-production-pipeline",
+    "how-long-until-we-see-value": "how-long-until-we-see-value",
+    "is-kitsu-too-complicated-for-our-team": "is-kitsu-too-complicated-for-our-team",
+    "is-kitsu-worth-the-cost": "is-kitsu-worth-the-cost",
+    "what-happens-if-something-breaks": "what-happens-if-something-breaks",
+    "who-else-is-using-kitsu": "who-else-is-using-kitsu",
+    "why-not-just-use-spreadsheets-or-notion": "why-not-just-use-spreadsheets-or-notion",
+    "will-kitsu-slow-us-down": "will-kitsu-slow-us-down",
+    "should-you-self-host": "should-you-self-host",
+    "fost": "fost",
+    "miyu": "miyu",
+    "makuta": "makuta",
+    "autour-de-minuit": "autour-de-minuit"
+  }
+}

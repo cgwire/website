@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="822" fill="#dcddde" aria-label="Kitsu production schedule: one bar per task type on a day by day timeline" font-family="Lato, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" role="img" viewBox="4 6 792 452">
+  <style>
+    .grow { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 8s ease-in-out infinite }
+    .cap { animation: cap 8s ease-in-out infinite }
+    .push { animation: push 8s ease-in-out infinite }
+    .sel { animation: sel 8s ease-in-out infinite }
+    @keyframes grow { 0%, 12% { transform: scaleX(0) } 26%, 88% { transform: scaleX(1) } 96%, 100% { transform: scaleX(0) } }
+    @keyframes cap { 0%, 12% { transform: translateX(0) } 26%, 88% { transform: translateX(42px) } 96%, 100% { transform: translateX(0) } }
+    @keyframes push { 0%, 48% { transform: translateX(0) } 60%, 88% { transform: translateX(42px) } 96%, 100% { transform: translateX(0) } }
+    @keyframes sel { 0%, 34% { transform: translateY(0) } 42%, 88% { transform: translateY(36px) } 96%, 100% { transform: translateY(0) } }
+    @media (prefers-reduced-motion: reduce) { .grow, .cap, .push, .sel { animation: none } .grow { transform: scaleX(0) } }
+  </style>
+  <defs>
+    <clipPath id="clip-prod">
+      <circle cx="12" cy="12" r="12"/>
+    </clipPath>
+    <clipPath id="clip-timeline">
+      <path d="M204 100h546v452H204z"/>
+    </clipPath>
+    <filter id="card-shadow" width="120%" height="125%" x="-10%" y="-10%">
+      <feDropShadow dx="0" dy="6" flood-color="#000" flood-opacity=".45" stdDeviation="9"/>
+    </filter>
+    <filter id="sel-shadow" width="110%" height="240%" x="-5%" y="-60%">
+      <feDropShadow dx="0" dy="4" flood-color="#00b242" flood-opacity=".22" stdDeviation="6"/>
+    </filter>
+    <symbol id="prod" viewBox="0 0 24 24">
+      <g clip-path="url(#clip-prod)">
+        <image width="24" height="24" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCAAZABkDAREAAhEBAxEB/8QAGQAAAwADAAAAAAAAAAAAAAAAAwYHAgUI/8QAMhAAAQMCBQEFBQkAAAAAAAAAAQIDBAURAAYSITEUBzJBUWETFSI0kVRVcXJzgZKisf/EABkBAAIDAQAAAAAAAAAAAAAAAAIEAwUGAf/EACYRAAEDAwMEAgMAAAAAAAAAAAEAAgMEETEFEiETMkFRcbEzUvH/2gAMAwEAAhEDEQA/AOjM85olJmqplNkJjIQv2Tj2sJUtyxOhJPjseN9j4DBb4oxulNlXTOqJ3FkANhmynLbtakZsmMKityaQyyEmcyVEsShYqacJ2JKVpUNN7b3wNPVCV5De044Q1emNipg53Dweeb39FOmT80z6fORDqDrsmCtQTrWdSmfW/NvT6erMkYIuEpS1UkTtrzdv0qjhZXyik1l+UyWWYkOXIefbSBLJ0t3cSFuAjhaU6ik+fOBro99O4AeElpjxHMCT/Ulz6plKTXpvu2o1SPmaBCU3LRHkL6Z9oqACtAunXskEgBRtjPwTyRwDxZah9MJZNpAIKp1OiNPAAabEd4iwxrQ4Bqx3Tu4jC2PTOfeaP7YX3MUXSb+yzzRl6THnuSoTRcYeVqskboUeR+F+Ppgmv4sU3LAWuuMJBm9mEMOVOo06EinSJhS5ISydCH1hJ3twFHk22vii1WjaIg5pOcLQaXXyiTbIBhULs8hKm5QhdUhSnnGyiUtQsfhUU2Hkdr/viwpZnSwNcc2SFVAyOZ7GYv8AfKdOmjfZ2v4DE9go+mz0i46jSfUO65+Y4QrPxH5CWpsFNUH5Jj9NP+Ycj7B8JgYRsGur/9k=" preserveAspectRatio="xMidYMid slice"/>
+      </g>
+    </symbol>
+  </defs>
+  <rect width="768" height="426" x="16" y="16" fill="#36393f" filter="url(#card-shadow)" rx="12"/>
+  <use width="24" height="24" x="44" y="30" href="#prod"/>
+  <text x="76" y="47" font-size="15" font-weight="700">Caminandes</text>
+  <path fill="none" stroke="#eee" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m170 37.5 4.5 4.5-4.5 4.5"/>
+  <text x="186" y="47" font-size="15">Schedule</text>
+  <g fill-opacity=".5" font-size="9" font-weight="700" letter-spacing="1.2">
+    <text x="46" y="74">VIEW MODE</text>
+    <text x="158" y="74">VERSION</text>
+    <text x="380" y="74">ENTITIES</text>
+    <text x="478" y="74">TASK TYPES</text>
+  </g>
+  <g fill="#36393f" stroke="#4e5159">
+    <rect width="100" height="30" x="44.5" y="80.5" rx="8"/>
+    <rect width="170" height="30" x="156.5" y="80.5" rx="8"/>
+    <rect width="30" height="30" x="334.5" y="80.5" rx="8"/>
+    <rect width="86" height="30" x="378.5" y="80.5" rx="8"/>
+    <rect width="86" height="30" x="476.5" y="80.5" rx="8"/>
+    <circle cx="741" cy="95.5" r="15"/>
+  </g>
+  <g font-size="11.5">
+    <text x="56" y="99.5">Forecast</text>
+    <text x="168" y="99.5">v2 - Client review</text>
+    <text x="390" y="99.5">Shots</text>
+    <text x="488" y="99.5">All</text>
+  </g>
+  <g fill="none" stroke="#dcddde" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".6" stroke-width="1.6">
+    <path d="M741 88.5v9m-3.5-3.5 3.5 3.5 3.5-3.5m-9 7.5h11"/>
+    <rect width="12" height="12" x="343.5" y="89" rx="2"/>
+    <path d="M343.5 92.5h12m-9-5.5v3m6-3v3m-3 4.5V99m-2.25-2.25h4.5"/>
+  </g>
+  <g fill="none" stroke="#00b242" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6">
+    <path d="m124 93.5 4.5 4.5 4.5-4.5m173 0 4.5 4.5 4.5-4.5m129 0 4.5 4.5 4.5-4.5m89 0 4.5 4.5 4.5-4.5"/>
+  </g>
+  <g clip-path="url(#clip-timeline)">
+    <path fill="#40444b" d="M274 144h14v274h-14z"/>
+    <path fill="#40444b" d="M288 144h14v274h-14z"/>
+    <path fill="#40444b" d="M372 144h14v274h-14z"/>
+    <path fill="#40444b" d="M386 144h14v274h-14z"/>
+    <path fill="#40444b" d="M470 144h14v274h-14z"/>
+    <path fill="#40444b" d="M484 144h14v274h-14z"/>
+    <path fill="#40444b" d="M568 144h14v274h-14z"/>
+    <path fill="#40444b" d="M582 144h14v274h-14z"/>
+    <path fill="#40444b" d="M666 144h14v274h-14z"/>
+    <path fill="#40444b" d="M680 144h14v274h-14z"/>
+    <path fill="#ffc8ff" fill-opacity=".3" d="M274 144h14v274h-14z"/>
+    <path stroke="#4e5159" d="M204.5 144v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274m14-274v274"/>
+    <text x="208" y="138" fill-opacity=".6" font-size="8" font-weight="700" letter-spacing="1">NOVEMBER 2026</text>
+    <text x="418" y="138" fill-opacity=".6" font-size="8" font-weight="700" letter-spacing="1">DECEMBER 2026</text>
+    <path stroke="#dcddde" stroke-opacity=".7" d="M414.5 128v290"/>
+    <g fill-opacity=".8" font-size="7" text-anchor="middle">
+      <text x="211" y="155">16</text>
+      <text x="225" y="155">17</text>
+      <text x="239" y="155">18</text>
+      <text x="253" y="155">19</text>
+      <text x="267" y="155">20</text>
+      <text x="281" y="155" font-weight="700">21</text>
+      <text x="295" y="155">22</text>
+      <text x="309" y="155">23</text>
+      <text x="323" y="155">24</text>
+      <text x="337" y="155">25</text>
+      <text x="351" y="155">26</text>
+      <text x="365" y="155">27</text>
+      <text x="379" y="155">28</text>
+      <text x="393" y="155">29</text>
+      <text x="407" y="155">30</text>
+      <text x="421" y="155">01</text>
+      <text x="435" y="155">02</text>
+      <text x="449" y="155">03</text>
+      <text x="463" y="155">04</text>
+      <text x="477" y="155">05</text>
+      <text x="491" y="155">06</text>
+      <text x="505" y="155">07</text>
+      <text x="519" y="155">08</text>
+      <text x="533" y="155">09</text>
+      <text x="547" y="155">10</text>
+      <text x="561" y="155">11</text>
+      <text x="575" y="155">12</text>
+      <text x="589" y="155">13</text>
+      <text x="603" y="155">14</text>
+      <text x="617" y="155">15</text>
+      <text x="631" y="155">16</text>
+      <text x="645" y="155">17</text>
+      <text x="659" y="155">18</text>
+      <text x="673" y="155">19</text>
+      <text x="687" y="155">20</text>
+      <text x="701" y="155">21</text>
+      <text x="715" y="155">22</text>
+      <text x="729" y="155">23</text>
+      <text x="743" y="155">24</text>
+    </g>
+    <path stroke="#4e5159" d="M204 166.5h546m-546 36h546m-546 36h546m-546 36h546m-546 36h546m-546 36h546m-546 36h546m-546 36h546"/>
+    <rect width="236" height="18" x="121" y="175" fill="#8d6e63" rx="4"/>
+    <rect width="264" height="18" x="261" y="211" fill="#78909c" rx="4"/>
+    <rect width="236" height="18" x="331" y="247" fill="#9ccc65" rx="4"/>
+    <rect width="264" height="18" x="93" y="283" fill="#43a047" rx="4"/>
+    <rect width="292" height="18" x="359" y="319" fill="#ff5252" rx="4"/>
+    <path fill="#ff5252" d="M643 319h42v18h-42z" class="grow"/>
+    <rect width="12" height="18" x="639" y="319" fill="#ff5252" class="cap" rx="4"/>
+    <rect width="278" height="18" x="555" y="355" fill="#f06292" class="push" rx="4"/>
+    <rect width="278" height="18" x="667" y="391" fill="#ff5252" rx="4"/>
+  </g>
+  <path fill="#8d6e63" d="M54 172h140v24H54a10 10 0 0 1-10-10v-4a10 10 0 0 1 10-10"/>
+  <path fill="none" stroke="#fefefe" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8" stroke-width="1.5" d="m57 180.5 3.5 3.5-3.5 3.5"/>
+  <text x="72" y="188.5" fill="#fff" font-weight="700">Concept</text>
+  <path fill="#78909c" d="M54 208h140v24H54a10 10 0 0 1-10-10v-4a10 10 0 0 1 10-10"/>
+  <path fill="none" stroke="#fefefe" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8" stroke-width="1.5" d="m57 216.5 3.5 3.5-3.5 3.5"/>
+  <text x="72" y="224.5" fill="#fff" font-weight="700">Modeling</text>
+  <path fill="#9ccc65" d="M54 244h140v24H54a10 10 0 0 1-10-10v-4a10 10 0 0 1 10-10"/>
+  <path fill="none" stroke="#fefefe" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8" stroke-width="1.5" d="m57 252.5 3.5 3.5-3.5 3.5"/>
+  <text x="72" y="260.5" fill="#fff" font-weight="700">Rigging</text>
+  <path fill="#43a047" d="M54 280h140v24H54a10 10 0 0 1-10-10v-4a10 10 0 0 1 10-10"/>
+  <path fill="none" stroke="#fefefe" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8" stroke-width="1.5" d="m57 288.5 3.5 3.5-3.5 3.5"/>
+  <text x="72" y="296.5" fill="#fff" font-weight="700">Storyboard</text>
+  <path fill="#ff5252" d="M54 316h140v24H54a10 10 0 0 1-10-10v-4a10 10 0 0 1 10-10"/>
+  <path fill="none" stroke="#fefefe" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8" stroke-width="1.5" d="m57 324.5 3.5 3.5-3.5 3.5"/>
+  <text x="72" y="332.5" fill="#fff" font-weight="700">Animation</text>
+  <path fill="#f06292" d="M54 352h140v24H54a10 10 0 0 1-10-10v-4a10 10 0 0 1 10-10"/>
+  <path fill="none" stroke="#fefefe" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8" stroke-width="1.5" d="m57 360.5 3.5 3.5-3.5 3.5"/>
+  <text x="72" y="368.5" fill="#fff" font-weight="700">Rendering</text>
+  <path fill="#ff5252" d="M54 388h140v24H54a10 10 0 0 1-10-10v-4a10 10 0 0 1 10-10"/>
+  <path fill="none" stroke="#fefefe" stroke-linecap="round" stroke-linejoin="round" stroke-opacity=".8" stroke-width="1.5" d="m57 396.5 3.5 3.5-3.5 3.5"/>
+  <text x="72" y="404.5" fill="#fff" font-weight="700">Compositing</text>
+  <rect width="720" height="32" x="40" y="312" fill="none" stroke="#00b242" stroke-width="2" class="sel" filter="url(#sel-shadow)" rx="12"/>
+</svg>

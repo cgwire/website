@@ -1,8 +1,14 @@
 ---
+<<<<<<< HEAD
 title: "\"Kitsu est-il trop complexe pour notre équipe ?\""
 slug: "kitsu-est-il-trop-complique-pour-notre-equipe"
+=======
+title: "Kitsu est-il trop complexe pour notre équipe ?"
+slug: "is-kitsu-too-complicated-for-our-team"
+description: "Kitsu montre à chaque rôle ce dont il a besoin : les artistes voient leurs tâches et retours, les superviseurs leurs reviews. On le prend en main en minutes."
+>>>>>>> main
 subtitle: ""
-summary: "Kitsu est un outil de gestion de production basé sur les rôles, conçu pour éliminer la complexité d'intégration qui affecte la plupart des logiciels de studio — les artistes se connectent pour voir uniquement leur liste de tâches, leurs références et leurs retours, tandis que les superviseurs, producteurs et clients bénéficient chacun d'une vue personnalisée adaptée à leurs responsabilités, afin que personne n'ait à naviguer dans la complexité d'un autre rôle. Avec une intégration qui ne prend que quelques minutes (un lien d'invitation, une liste de tâches et un premier téléversement), sans sessions de formation ni manuels requis, et une interface épurée construite autour d'une seule question — « de quoi cette personne a-t-elle besoin maintenant ? » — Kitsu prouve que des outils de production puissants n'ont pas à être compliqués, et est approuvé par plus de 500 studios dans plus de 50 pays pour le démontrer."
+summary: "Kitsu est un outil de gestion de production basé sur les rôles, conçu pour éliminer la complexité d'intégration qui affecte la plupart des logiciels de studio — les artistes se connectent pour voir uniquement leur liste de tâches, leurs références et leurs retours, tandis que les superviseurs, producteurs et clients bénéficient chacun d'une vue personnalisée adaptée à leurs responsabilités, afin que personne n'ait à naviguer dans la complexité d'un autre rôle. Avec une intégration qui ne prend que quelques minutes (un lien d'invitation, une liste de tâches et un premier téléversement), sans sessions de formation ni manuels requis, et une interface épurée construite autour d'une seule question — « de quoi cette personne a-t-elle besoin maintenant ? » — Kitsu prouve que des outils de production puissants n'ont pas à être compliqués, et est approuvé par plus de 400 studios dans plus de 30 pays pour le démontrer."
 image: "change-management-kitsu.png"
 ---
 Une crainte revient souvent lors de l'introduction d'un nouveau logiciel de production : « Mon équipe va résister. Ça va ralentir tout le monde. La courbe d'apprentissage n'en vaut pas la peine. »
@@ -77,10 +83,7 @@ Pas de barres latérales encombrées qui se disputent l'attention. Pas de workfl
 ::quote-content-block{slug="woodblock"}
 ::
 
-## Approuvé par plus de 500 studios dans plus de 50 pays
-
-::minimalist-user-logos
-::
+## Approuvé par plus de 400 studios dans plus de 30 pays
 
 Des studios allant du freelance solo aux productions de longs métrages à grande échelle utilisent Kitsu au quotidien, y compris des équipes qui n'avaient jamais utilisé de logiciel de production dédié auparavant.
 

@@ -28,7 +28,11 @@
 </template>
 
 <script setup>
+<<<<<<< HEAD
 const PAGE_TYPE = 'features'
+=======
+const { locale, t } = useI18n()
+>>>>>>> main
 
 const { locale, locales } = useI18n()
 const route = useRoute()
@@ -85,8 +89,8 @@ const CONTACT_CTA_PAGES = [
 const hasContactCta = CONTACT_CTA_PAGES.includes(pageKey)
 
 useSEO({
-  title: 'CGWire | Kitsu / ' + page.value.meta.name,
-  description: page.value.meta.header.explanation,
+  title: 'CGWire | Kitsu / ' + page.value.meta.header.tagline,
+  description: t(`seo.features.${pageKey}`),
   imagePath: page.value.meta.image
 })
 </script>

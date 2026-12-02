@@ -1,12 +1,11 @@
 <template>
   <footer class="footer">
     <div class="footer-main">
-      <!-- Brand Column -->
       <div class="footer-brand">
         <nuxt-link :to="$localePath('index')" class="footer-logo-link">
           <img
             class="footer-logo"
-            src="~/assets/images/logo.png"
+            src="~/assets/images/brand/logo.png"
             alt="CGWire logo"
             width="100"
           />
@@ -19,13 +18,7 @@
             href="https://www.linkedin.com/company/cgwire/"
             aria-label="LinkedIn"
           >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-            >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
               <path
                 d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
               />
@@ -35,7 +28,6 @@
           </a>
           <a href="https://instagram.com/cgwire" aria-label="Instagram">
             <svg
-              xmlns="http://www.w3.org/2000/svg"
               width="18"
               height="18"
               viewBox="0 0 24 24"
@@ -51,13 +43,7 @@
             </svg>
           </a>
           <a href="https://github.com/cgwire" aria-label="GitHub">
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-            >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
               <path
                 d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"
               />
@@ -114,18 +100,17 @@
         </ul>
       </div>
 
-      <!-- Resources Column -->
       <div class="footer-col">
         <p class="footer-title">{{ $t('header.title.resources') }}</p>
         <ul class="footer-links">
           <li>
-            <a
-              href="https://www.youtube.com/playlist?list=PLEkjmylVJeIU"
-            >
+            <nuxt-link :to="$localePath('tutorials')">
               {{ $t('header.title.tutorials') }}
-            </a>
+            </nuxt-link>
           </li>
-          <li><a href="https://blog.cg-wire.com">Blog</a></li>
+          <li>
+            <a href="https://blog.cg-wire.com">{{ $t('header.title.blog') }}</a>
+          </li>
           <li>
             <a href="https://kitsu.cg-wire.com">{{
               $t('header.title.documentation')
@@ -135,7 +120,9 @@
             <a href="https://dev.kitsu.cloud">{{ $t('header.title.dev') }}</a>
           </li>
           <li>
-            <a href="https://cgwire.canny.io/changelog">Changelog</a>
+            <a href="https://cgwire.canny.io/changelog">{{
+              $t('header.title.changelog')
+            }}</a>
           </li>
           <li>
             <a href="https://github.com/cgwire/kitsu">{{
@@ -150,7 +137,6 @@
         </ul>
       </div>
 
-      <!-- Company Column -->
       <div class="footer-col">
         <p class="footer-title">{{ $t('footers.title.company') }}</p>
         <ul class="footer-links">
@@ -191,7 +177,7 @@
           </li>
         </ul>
       </div>
-      <!-- FAQ Column — second row, full width -->
+      <!-- FAQ column: second row, full width -->
       <div class="footer-col footer-col--faq">
         <p class="footer-title">{{ $t('pricing.faq.title') }}</p>
         <ul class="footer-links">
@@ -208,7 +194,7 @@
             </nuxt-link>
           </li>
           <li>
-            <NuxtLink
+            <nuxt-link
               :to="
                 $localePath({
                   name: 'slug-alternative',
@@ -217,16 +203,16 @@
               "
             >
               Kitsu vs Ftrack
-            </NuxtLink>
+            </nuxt-link>
           </li>
           <li>
             <nuxt-link :to="$localePath('self-hosted')">
-              Self-hosted, Partners or Cloud
+              {{ $t('footers.link.hosting') }}
             </nuxt-link>
           </li>
 
           <li v-for="faq in faqPages" :key="faq.meta.slug">
-            <NuxtLink
+            <nuxt-link
               :to="
                 $localePath({
                   name: 'faq-slug',
@@ -235,16 +221,15 @@
               "
             >
               {{ faq.title }}
-            </NuxtLink>
+            </nuxt-link>
           </li>
         </ul>
       </div>
     </div>
 
-    <!-- Copyright bar -->
     <div class="footer-bottom">
       <p class="footer-copyright">
-        © {{ new Date().getFullYear() }} CGWire. All rights reserved.
+        © {{ new Date().getFullYear() }} CGWire. {{ $t('footers.rights') }}
       </p>
     </div>
   </footer>
@@ -274,18 +259,29 @@ const { data: faqPages } = await useAsyncData(
   font-size 0.875rem
   color darkgrey
 
+  // Bulma already pads the footer by 1.5rem on each side: on a phone it is
+  // the only gutter, the same one as the page sections.
+  @media (max-width 560px)
+    padding-bottom 2rem
+
 // ── Main grid ─────────────────────────────────────────────────────────────────
 // Row 1: brand (220px) | company | resources
 // Row 2: FAQ spanning all 3 columns
 .footer-main
   display grid
   grid-template-columns 2fr 1fr 1fr 1fr
-  grid-template-rows auto auto        // ← explicit rows
+  grid-template-rows auto auto
   column-gap 2rem
-  row-gap 2rem                           // ← kill row gap; let padding handle spacing
+  row-gap 2rem
   max-width 1100px
   margin 0 auto
   padding 3rem 1.5rem 2rem
+
+  // Under 1024px the page sections have a 1.5rem gutter, the one Bulma
+  // already gives to the footer.
+  @media (max-width 1023px)
+    padding-left 0
+    padding-right 0
 
   @media (max-width 900px)
     grid-template-columns 1fr 1fr
@@ -293,7 +289,7 @@ const { data: faqPages } = await useAsyncData(
 
   @media (max-width 560px)
     grid-template-columns 1fr
-    padding 2rem 1.25rem 1.5rem
+    padding 0 0 1.5rem
 
 // ── Brand column ──────────────────────────────────────────────────────────────
 .footer-brand
@@ -332,18 +328,19 @@ const { data: faqPages } = await useAsyncData(
 .footer-col
   padding-top 0.25rem
 
-// FAQ column — second row, spans full grid width
+// FAQ column: second row, spans the full grid width
 .footer-col--faq
   grid-column 1 / -1
   grid-row auto
   order 999
-  border-top 1px solid bordercolor
+  border-top 1px solid #EEE
+  padding-top 1.5rem
 
-  // Single-column links — no grid layout
+  // Links wrap on one line instead of stacking
   .footer-links
-      display flex
-      flex-wrap wrap
-      gap 0.5rem 2rem
+    display flex
+    flex-wrap wrap
+    gap 0.5rem 2rem
 
 // ── Titles ────────────────────────────────────────────────────────────────────
 .footer-title
@@ -387,7 +384,7 @@ const { data: faqPages } = await useAsyncData(
   @media (max-width 560px)
     flex-direction column
     align-items flex-start
-    padding 0.85rem 1.25rem
+    padding 0.85rem 0
 
 .footer-copyright
   margin 0
