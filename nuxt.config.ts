@@ -204,7 +204,6 @@ export default defineNuxtConfig({
     }
   },
   css: [
-    // "bulma",
     '~/assets/styles/app.styl',
     '~/assets/styles/bulma.css',
     '~/assets/styles/dark.styl'
