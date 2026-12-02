@@ -10,7 +10,7 @@ For the broader workspace (Kitsu, Zou, gazu and how they relate to this site), s
 - **Vue 3** with `<script setup>`.
 - **Nuxt Content v3** for the content collections (markdown + JSON sources), backed by `better-sqlite3`.
 - **Nuxt i18n v10** for EN / FR / JA with custom localized routes.
-- **Bulma 1** plus **Stylus** for styling.
+- **Bulma 0.9.4** plus **Stylus** for styling. Bulma is not an npm dependency: `app/assets/styles/bulma.css` is a copy trimmed to the rules that can match a class the site uses (about 260 of 2,360). A Bulma class that the site does not use yet has no rule there: copy its rules from the full 0.9.4 file first.
 
 ## Layout
 
