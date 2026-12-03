@@ -30,15 +30,11 @@ const props = defineProps({
 
 const { locale } = useI18n()
 
-const { data: pages } = await usePages(locale, { pageType: 'testimonials' })
-
-const testimonial = computed(() => {
-  for (const page of pages.value ?? []) {
-      const id = page.id.split('/')[3].replace(/\.json$/i, "")
-      if (id == props.slug) return page
-    }
-  return null
-})
+const { data: testimonial } = await usePageByFilename(
+  locale,
+  () => props.slug,
+  { pageType: 'testimonials', select: ['meta'] }
+)
 </script>
 
 <style lang="stylus" scoped>

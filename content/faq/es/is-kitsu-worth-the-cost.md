@@ -1,6 +1,6 @@
 ---
 title: "¿Vale Kitsu lo que cuesta?"
-slug: "is-kitsu-worth-the-cost"
+slug: "vale-kitsu-lo-que-cuesta"
 description: "Los costes ocultos de seguir una producción con hojas de cálculo, correo y Slack, y cómo los paneles, las herramientas de revisión y las notificaciones de Kitsu los eliminan."
 subtitle: ""
 summary: "Los estudios que dependen de hojas de cálculo, hilos de correo y Slack para el seguimiento de producción asumen costes ocultos que se acumulan rápido: coordinadores que dedican de 4 a 8 horas por semana a perseguir actualizaciones de estado, trabajo rehecho por confusión de versiones, incorporación lenta de freelancers y malentendidos entre departamentos que desperdician hasta un 20 % de la capacidad del equipo. Kitsu sustituye este flujo fragmentado por una única fuente de verdad: paneles en tiempo real, herramientas de revisión con playlists, notificaciones automáticas e integraciones con las DCC que eliminan categorías enteras de trabajo administrativo. Las estimaciones prudentes sitúan los costes ocultos mensuales en 1.700 a 2.500 € o más, lo que hace fácil justificar la suscripción a Kitsu. Cada estudio puede calcular su propio retorno sumando las horas de coordinación, el tiempo de retrabajo y el coste de un solo plazo incumplido."

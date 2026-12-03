@@ -1,6 +1,6 @@
 ---
 title: "Kann unser Team noch ein Tool einführen?"
-slug: "change-management"
+slug: "noch-ein-tool-einfuehren"
 description: "Wie Kitsu in echten Produktionen eingeführt wird: eine Ansicht pro Rolle, Onboarding nach Rolle und eine schrittweise Einführung, die die laufende Arbeit nicht stoppt."
 subtitle: "Wie die Einführung von Kitsu in echten Produktionen gelingt"
 summary: "Kitsu ist ein Tool zur Produktionsverfolgung, das speziell für Animations-, VFX- und Game-Studios entwickelt wurde. Es löst das typische Problem der Akzeptanz im Team, indem es sich an echten Produktionsabläufen orientiert, statt Teams zur Anpassung zu zwingen. Es reduziert Reibung für jede Rolle: Artists bekommen klare Aufgabenlisten, Supervisoren machen Reviews direkt in Playlists, und Producer verfolgen den Fortschritt an einem Ort. Gleichzeitig dient es als zentrale Informationsquelle, die verstreute Tools ersetzt. Mit Onboarding nach Rolle, einer flexiblen API für die Pipeline-Integration und einer pragmatischen Einführung ist Kitsu so gebaut, dass die Akzeptanz kein nachträglicher Gedanke ist, sondern ein zentrales Gestaltungsprinzip."

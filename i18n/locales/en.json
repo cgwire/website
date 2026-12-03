@@ -84,7 +84,8 @@
     },
     "navigation": "Main navigation",
     "skipToContent": "Skip to content",
-    "menu": "Menu"
+    "menu": "Menu",
+    "language": "Language"
   },
   "productions": {
     "title": "Productions tracked with Kitsu",

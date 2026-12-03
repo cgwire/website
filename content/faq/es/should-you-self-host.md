@@ -1,6 +1,6 @@
 ---
 title: "¿Debería autoalojar Kitsu?"
-slug: "should-you-self-host"
+slug: "deberia-autoalojar-kitsu"
 description: "Lo que cuesta realmente autoalojar Kitsu para un estudio de 50 personas durante dos años, los riesgos que ocultan las medias y qué opción se adapta a su equipo."
 subtitle: ""
 summary: "Para un estudio de 50 personas, la pregunta no es si una persona de TI competente puede mantener Kitsu en funcionamiento en promedio. Es qué ocurre en las semanas malas. Un autoalojamiento serio a ese tamaño implica dos administradores formados, restauraciones probadas, actualizaciones planificadas y supervisión del almacenamiento: entre 300 y 600 horas estimadas de operación en dos años, más el hardware. Kitsu Cloud con el plan Production cuesta 36.000 € en el mismo periodo. Una vez valoradas esas horas al coste real de personal cualificado, un autoalojamiento serio suele costar más que la suscripción. El coste del autoalojamiento está menos en la media que en la varianza: una migración fallida, una copia de seguridad que nunca se restauró, un administrador que se va, un disco de previsualizaciones lleno o una caída dos semanas antes de una entrega. La página documenta estos escenarios y propone una decisión en tres ramas: sin TI, Cloud; con un administrador, Partners como mínimo y una dependencia asumida de esa persona; con dos administradores y procesos documentados, el autoalojamiento es viable, con Partners recomendado. Cloud es un seguro contra la varianza, no un ahorro en horas de TI."

@@ -7,10 +7,11 @@ import {
   defineCollectionSource
 } from '@nuxt/content'
 import { z } from 'zod'
+import { localeCodes } from './i18n/locales.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 
-const LANGUAGES = ['en', 'fr', 'ja', 'es', 'de', 'zh', 'ko']
+const LANGUAGES = localeCodes
 
 const COLLECTIONS = [
   { key: 'pages' },

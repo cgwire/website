@@ -13,7 +13,7 @@ defineProps({
       :to="
         $localePath({
           name: 'faq-slug',
-          params: { slug: $t(`slugs.${faq.meta.slug}`) }
+          params: { slug: faq.slug }
         })
       "
     >

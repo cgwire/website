@@ -110,14 +110,20 @@ const ILLUSTRATIONS = {
 const [height, light, dark] = ILLUSTRATIONS[props.featureKey]
 const ratio = { aspectRatio: `auto 1440 / ${height}` }
 
-const { t } = useI18n()
+const { locale } = useI18n()
 const localePath = useLocalePath()
-const featurePath = computed(() =>
-  localePath({
-    name: 'features-slug',
-    params: { slug: t(`slugs.${FEATURE_PAGES[props.featureKey]}`) }
-  })
-)
+
+// Localized slugs of the feature pages, by filename. Same cached query as
+// the header menu.
+const { data: slugs } = await usePageSlugs(locale, ['features'])
+
+const featurePath = computed(() => {
+  const filename = FEATURE_PAGES[props.featureKey]
+  // Every feature page exists in every locale; the filename is only a
+  // fallback while the slugs load.
+  const slug = slugs.value?.features?.[filename] ?? filename
+  return localePath({ name: 'features-slug', params: { slug } })
+})
 </script>
 
 <style scoped lang="stylus">

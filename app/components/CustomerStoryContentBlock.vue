@@ -1,5 +1,6 @@
 <template>
   <customer-story-block
+    v-if="customerStory"
     :story-url="customerStory.meta.link"
     :studio-name="customerStory.meta.studio"
     :quote="customerStory.meta.quote"
@@ -10,23 +11,17 @@
 
 <script setup>
 const props = defineProps({
+  // Key of the story in the `customer_stories` object (e.g. `miyu`)
   slug: String
 })
 
 const { locale } = useI18n()
 
-const { data: pages } = await usePages(locale, {
-    pageType: 'customer_stories'
-  })
-
-  
-  const customerStory = computed(() => {
-    for (const page of pages.value ?? []) {
-      const id = page.id.split('/')[3].replace(/\.json$/i, "")
-      if (id == props.slug) return page
-    }
-    return null
-  })
+const { data: customerStory } = await usePageByFilename(
+  locale,
+  () => props.slug,
+  { pageType: 'customer_stories', select: ['meta'] }
+)
 </script>
 
 <style lang="stylus" scoped></style>

@@ -1,6 +1,6 @@
 ---
 title: "Warum nicht einfach bei Tabellen oder Notion bleiben?"
-slug: "why-not-just-use-spreadsheets-or-notion"
+slug: "warum-nicht-tabellen-oder-notion"
 description: "Wo Tabellen und Notion bei Animations- und VFX-Produktionen an ihre Grenzen stoßen, vom Live-Status bis zum Medien-Review, und was ein spezialisierter Tracker wie Kitsu ergänzt."
 subtitle: ""
 summary: "Kitsu ist ein Tool für Produktionsmanagement, das den Flickenteppich aus generischen Tools ersetzen soll, auf den sich Animations- und VFX-Studios oft stützen: Tabellen, Notion und teure ShotGrid-Lizenzen. Tabellen fehlt es an Live-Statusverfolgung, Versionskontrolle und Abhängigkeiten, Notion stößt beim Medien-Review und bei der Echtzeit-Übersicht über die Pipeline an Grenzen, und ShotGrid bringt hohe Lizenzkosten und viel Komplexität mit. Diese „kostenlosen“ oder vertrauten Tools verursachen versteckte Kosten durch Überstunden der Koordination, Missverständnisse, übersehene Abhängigkeiten und chaotische Review-Abläufe. Kitsu schließt diese Lücken mit automatischer Versionierung, Abhängigkeiten zwischen Assets und Shots, strukturierten Freigabeprozessen und einer Sichtbarkeit passend zu jeder Rolle, als Open Source ohne Einstiegskosten und mit einer vollständigen API für die Pipeline-Integration."

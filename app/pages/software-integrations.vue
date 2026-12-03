@@ -1,6 +1,9 @@
 <template>
   <div class="kitsu-page software-integrations integrations">
-    <SolutionHeaderBlock :page-key="page.slug" :header="page.meta.header" />
+    <SolutionHeaderBlock
+      :page-key="getPageFilename(page)"
+      :header="page.meta.header"
+    />
 
     <section class="section mt8 pt0">
       <div
@@ -61,10 +64,9 @@
 </template>
 
 <script setup>
-const LOCALES = ['en', 'fr', 'ja']
 const PAGE_TYPE = 'pages'
 
-const { locale } = useI18n()
+const { locale, t, localeCodes } = useI18n()
 const route = useRoute()
 const setI18nParams = useSetI18nParams()
 
@@ -88,14 +90,14 @@ if (!page.value) {
 const filename = computed(() => getPageFilename(page.value))
 
 const translations = await Promise.all(
-  LOCALES.map((loc) =>
+  localeCodes.value.map((loc) =>
     usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
   )
 )
 
 setI18nParams(
   Object.fromEntries(
-    LOCALES.map((loc, i) => [
+    localeCodes.value.map((loc, i) => [
       loc,
       {
         slug:

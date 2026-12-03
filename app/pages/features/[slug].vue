@@ -68,20 +68,15 @@ const i18nParams = {
 
 setI18nParams(i18nParams)
 
-const pageKey = page.value.path.split('/')[3]
+const pageKey = getPageFilename(page.value)
 const customerStory = page.value.meta.customerStory
 
 // Optional testimonial featured in the header, referenced by slug (header.quote).
 const quoteSlug = computed(() => page.value?.meta?.header?.quote || null)
 
-const { data: pages } = await usePages(locale, { pageType: 'testimonials' })
-
-const headerQuote = computed(() => {
-  for (const page of pages.value ?? []) {
-      const id = page.id.split('/')[3].replace(/\.json$/i, "")
-      if (id == quoteSlug) return page
-    }
-  return null
+const { data: headerQuote } = await usePageByFilename(locale, quoteSlug, {
+  pageType: 'testimonials',
+  select: ['meta']
 })
 
 // Pages selling the managed service and the human relationship close on a

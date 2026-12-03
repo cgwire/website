@@ -1,6 +1,6 @@
 ---
 title: "Lohnt sich Kitsu finanziell?"
-slug: "is-kitsu-worth-the-cost"
+slug: "lohnt-sich-kitsu"
 description: "Die versteckten Kosten, wenn eine Produktion in Tabellen, E-Mails und Slack verfolgt wird, und wie die Dashboards, Review-Tools und Benachrichtigungen von Kitsu sie beseitigen."
 subtitle: ""
 summary: "Studios, die ihre Produktion mit Tabellen, E-Mail-Verläufen und Slack verfolgen, tragen versteckte Kosten, die sich schnell summieren: Koordinatoren verbringen 4 bis 8 Stunden pro Woche damit, Statusmeldungen einzusammeln, dazu kommen Nacharbeit durch Versionschaos, langsames Onboarding von Freelancern und Missverständnisse zwischen Abteilungen, die bis zu 20 % der Teamkapazität verschwenden. Kitsu ersetzt diese zersplitterte Arbeitsweise durch eine zentrale Informationsquelle: Echtzeit-Dashboards, Review-Tools mit Playlists, automatische Benachrichtigungen und DCC-Integrationen, die ganze Kategorien von Zusatzaufwand beseitigen. Vorsichtige Schätzungen beziffern die monatlichen versteckten Kosten auf 1.700 bis über 2.500 €, womit sich das Abonnement von Kitsu leicht rechtfertigen lässt. Studios können ihren eigenen ROI berechnen, indem sie Koordinationsstunden, Nacharbeit und die Kosten einer einzigen verpassten Deadline zusammenrechnen."

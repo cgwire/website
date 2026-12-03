@@ -1,6 +1,6 @@
 ---
 title: "¿Qué pasa si algo falla?"
-slug: "what-happens-if-something-breaks"
+slug: "que-pasa-si-algo-falla"
 description: "El soporte detrás de Kitsu: acceso directo al equipo que lo desarrolla, compromisos de tiempo de respuesta, instancias supervisadas y una comunidad de más de 400 estudios."
 subtitle: ""
 summary: "Kitsu y CGWire ofrecen una estructura de soporte sólida pensada para la realidad de la producción: soporte dedicado con compromisos claros de tiempo de respuesta, acceso directo al equipo que creó el producto y una comunidad global de código abierto de más de 400 estudios en más de 30 países. Los clientes de Cloud cuentan con un SLA de disponibilidad del 99 %, instancias aisladas, SSL y procesamiento de vídeo integrados, mientras que el equipo de operaciones de CGWire supervisa activamente los despliegues on-premise. Una documentación completa, el acompañamiento en la puesta en marcha, una API REST completa e integraciones con las DCC y herramientas de chat más usadas permiten que todo su equipo se ponga al día sin ayuda externa. Y como Kitsu es de código abierto, usted conserva pase lo que pase el acceso completo al código y a sus datos, una red de seguridad que la mayoría de las herramientas empresariales no pueden ofrecer."

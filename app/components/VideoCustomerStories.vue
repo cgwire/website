@@ -22,13 +22,11 @@
 <script setup>
 const { locale } = useI18n()
 
-const { queryVideoCustomerStories } = useVideoCustomerStories(locale)
-
-const { data: stories, pending } = await useAsyncData(
-  `video-customer-stories-${locale.value}`,
-  queryVideoCustomerStories,
-  { watch: [locale] }
-)
+// Same query as VideoCustomerStory, so the stories are loaded once.
+const { data: stories, pending } = await usePages(locale, {
+  pageType: 'video_testimonials',
+  select: ['stem', 'title', 'meta']
+})
 </script>
 
 <style scoped>

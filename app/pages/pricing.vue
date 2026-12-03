@@ -160,10 +160,9 @@
 const yearly = ref(true)
 const isExpanded = reactive({})
 
-const LOCALES = ['en', 'fr', 'ja']
 const PAGE_TYPE = 'pages'
 
-const { locale } = useI18n()
+const { locale, localeCodes } = useI18n()
 const route = useRoute()
 const setI18nParams = useSetI18nParams()
 
@@ -187,14 +186,14 @@ if (!page.value) {
 const filename = computed(() => getPageFilename(page.value))
 
 const translations = await Promise.all(
-  LOCALES.map((loc) =>
+  localeCodes.value.map((loc) =>
     usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
   )
 )
 
 setI18nParams(
   Object.fromEntries(
-    LOCALES.map((loc, i) => [
+    localeCodes.value.map((loc, i) => [
       loc,
       {
         slug:

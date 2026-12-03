@@ -88,7 +88,7 @@
         <CustomerLogoBlock
           v-for="studio in orderedStudios"
           :key="studio.meta.elementKey"
-          :name="studio.meta.name"
+          :name="studio.name"
           :element-key="studio.meta.elementKey"
           :link="studio.meta.link"
           :case-study="studio.meta.case_study"
@@ -190,21 +190,21 @@ const i18nParams = Object.fromEntries([
 
 setI18nParams(i18nParams)
 
-// Studios
-const { data: studios } = await usePages(locale, { pageType: 'studios' })
-
+// Studios of this audience only: the filter runs in the transform, so the
+// payload does not carry the whole list.
 // A studio's `type` is a string or an array of audience keys. It is matched
 // against the filename rather than the slug: the slug is now localized, the
 // filename is the same in every language.
-const audienceStudios = computed(() => {
-  const key = filename.value
-  const all = studios.value || []
-  if (!key) return all
-
-  return all.filter(studio => {
-    const studioType = studio.meta?.type
-    return studioType === key || studioType?.includes?.(key)
-  })
+const audienceKey = filename.value
+const { data: audienceStudios } = await usePages(locale, {
+  pageType: 'studios',
+  select: ['name', 'meta'],
+  key: `type-${audienceKey}`,
+  transform: studios =>
+    (studios ?? []).filter(studio => {
+      const studioType = studio.meta?.type
+      return studioType === audienceKey || studioType?.includes?.(audienceKey)
+    })
 })
 
 // The audience's optional `studios` array is a curated ranking: studios
@@ -215,7 +215,7 @@ const orderedStudios = computed(() => {
     const index = order.indexOf(studio.meta.elementKey)
     return index === -1 ? order.length : index
   }
-  return [...audienceStudios.value].sort((a, b) => rank(a) - rank(b))
+  return [...(audienceStudios.value ?? [])].sort((a, b) => rank(a) - rank(b))
 })
 
 // SEO

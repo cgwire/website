@@ -527,20 +527,18 @@
 </template>
 
 <script setup>
-const LOCALES = ['en', 'fr', 'ja']
 const PAGE_TYPE = 'pages'
 
-const { locale } = useI18n()
-const route = useRoute()
-const setI18nParams = useSetI18nParams()
+const { locale, t } = useI18n()
 import cloudIcon from '~/assets/images/carbon-report/cloud-small.png'
 import foodIcon from '~/assets/images/carbon-report/food-small.png'
 import japanIcon from '~/assets/images/carbon-report/japan-small.png'
 import usaIcon from '~/assets/images/carbon-report/usa.png'
 
-const slug = computed(() =>
-  decodeURIComponent(route.path.split('/').filter(Boolean).pop() ?? '')
-)
+// Rendered under /carbon-report and /carbon-report/[year], so the last segment
+// of the URL is not always the page slug: look the slug up by filename.
+const { data: slugs } = await usePageSlugs(locale, [PAGE_TYPE])
+const slug = computed(() => slugs.value?.[PAGE_TYPE]?.['carbon-report'])
 
 const { data: page } = await usePage(locale, slug, {
   pageType: PAGE_TYPE
@@ -553,27 +551,6 @@ if (!page.value) {
     fatal: true
   })
 }
-
-// Translations of a page share the same filename (e.g. `pages/fr/about.json`).
-const filename = computed(() => getPageFilename(page.value))
-
-const translations = await Promise.all(
-  LOCALES.map((loc) =>
-    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
-  )
-)
-
-setI18nParams(
-  Object.fromEntries(
-    LOCALES.map((loc, i) => [
-      loc,
-      {
-        slug:
-          loc === locale.value ? slug.value : translations[i].data.value?.slug
-      }
-    ])
-  )
-)
 
 const props = defineProps({
   year: { type: Number, required: true }

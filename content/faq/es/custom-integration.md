@@ -1,6 +1,6 @@
 ---
 title: "¿Encajará en nuestro pipeline?"
-slug: "custom-integration"
+slug: "encajara-en-nuestro-pipeline"
 description: "Kitsu encaja en su pipeline actual: una API REST, un SDK de Python, webhooks y publicación desde sus herramientas DCC, sin rehacer lo que ya funciona."
 subtitle: "Cómo se adapta Kitsu a los pipelines de producción reales"
 summary: "Kitsu es una herramienta flexible de seguimiento de producción diseñada para integrarse en los pipelines de animación existentes en lugar de sustituirlos. Centraliza los datos de producción (assets, planos, tareas, revisiones y métricas) a través de una API REST y un SDK de Python, lo que permite a los estudios automatizar flujos de trabajo, sincronizar herramientas y reducir el trabajo manual. Los artistas pueden publicar directamente desde sus herramientas DCC, mientras que los TD de pipeline crean integraciones a medida sin interrumpir el trabajo creativo. Con soporte para webhooks, flujos de trabajo configurables, colaboración en tiempo real y la transparencia del código abierto, Kitsu se adapta a estudios de cualquier tamaño y estructura, y actúa como fuente de verdad compartida en el centro de la producción."

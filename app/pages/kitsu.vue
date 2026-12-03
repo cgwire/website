@@ -187,10 +187,9 @@
 </template>
 
 <script setup>
-const LOCALES = ['en', 'fr', 'ja']
 const PAGE_TYPE = 'pages'
 
-const { locale, t } = useI18n()
+const { locale, t, localeCodes } = useI18n()
 const route = useRoute()
 const router = useRouter()
 
@@ -216,14 +215,14 @@ if (!page.value) {
 const filename = computed(() => getPageFilename(page.value))
 
 const translations = await Promise.all(
-  LOCALES.map((loc) =>
+  localeCodes.value.map((loc) =>
     usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
   )
 )
 
 setI18nParams(
   Object.fromEntries(
-    LOCALES.map((loc, i) => [
+    localeCodes.value.map((loc, i) => [
       loc,
       {
         slug:
@@ -234,10 +233,12 @@ setI18nParams(
 )
 
 // The figures are the ones of the home page, kept in a single place.
-const { data: indexPage } = usePage(locale, ref('index'), {
-  pageType: 'pages'
+const { data: stats } = await usePageByFilename(locale, 'index', {
+  pageType: 'pages',
+  select: ['meta'],
+  key: 'kitsu-stats',
+  transform: page => page?.meta?.kitsu?.stats
 })
-const stats = computed(() => indexPage.value.meta.kitsu.stats)
 
 // Questions a studio asks when it evaluates the product. The footer lists
 // every question.
@@ -284,8 +285,10 @@ const TAB_STORIES = {
   Games: ['sparx']
 }
 
-const { data: customerStories } = usePages(locale, {
-  pageType: 'customer_stories'
+const { data: customerStories } = await usePages(locale, {
+  pageType: 'customer_stories',
+  select: ['stem', 'meta'],
+  filenames: [...new Set(Object.values(TAB_STORIES).flat())]
 })
 
 const tabStories = computed(() =>

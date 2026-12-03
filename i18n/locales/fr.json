@@ -84,7 +84,8 @@
     },
     "navigation": "Navigation principale",
     "skipToContent": "Aller au contenu",
-    "menu": "Menu"
+    "menu": "Menu",
+    "language": "Langue"
   },
   "productions": {
     "title": "Productions suivies avec Kitsu",

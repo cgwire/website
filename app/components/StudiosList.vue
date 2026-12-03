@@ -5,7 +5,7 @@
       :key="studio.meta.elementKey"
       :link="studio.meta.link"
       :element-key="studio.meta.elementKey"
-      :name="studio.meta.name"
+      :name="studio.name"
     />
   </ul>
 </template>
@@ -19,7 +19,10 @@ const { locale } = useI18n()
 
 // Every studio for the locale, in one cached query shared by all lists:
 // switching `type` only re-filters, it never refetches.
-const { data: allStudios } = await usePages(locale, { pageType: 'studios' })
+const { data: allStudios } = await usePages(locale, {
+  pageType: 'studios',
+  select: ['name', 'meta']
+})
 
 const studios = computed(() =>
   (allStudios.value ?? []).filter(studio =>

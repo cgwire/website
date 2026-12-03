@@ -36,18 +36,22 @@
 
 <script setup>
 const props = defineProps({
+  // Key of the story in the `video_testimonials` object (e.g. `wizz`)
   slug: String
 })
 
 const { locale } = useI18n()
-const slug = computed(() => props.slug)
 
-const { queryVideoCustomerStory } = useVideoCustomerStory(slug, locale)
+// Same cached query as VideoCustomerStories, so no extra fetch.
+const { data: stories } = await usePages(locale, {
+  pageType: 'video_testimonials',
+  select: ['stem', 'title', 'meta']
+})
 
-const { data: customerStory } = await useAsyncData(
-  `video-customer-story-${locale.value}-${slug.value}`,
-  queryVideoCustomerStory,
-  { watch: [locale, slug] }
+const customerStory = computed(
+  () =>
+    (stories.value ?? []).find(story => getPageFilename(story) === props.slug) ??
+    null
 )
 
 const playerRef = ref(null)

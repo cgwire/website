@@ -1,6 +1,6 @@
 ---
 title: "Kann Kitsu mit uns wachsen?"
-slug: "can-kitsu-scale-with-us"
+slug: "kann-kitsu-mit-uns-wachsen"
 description: "Kitsu wächst mit Ihrem Studio, vom kleinen Team beim ersten Kurzfilm bis zu mehreren Serien gleichzeitig, mit projektübergreifenden Dashboards, Berechtigungen und eigenen Workflows."
 subtitle: ""
 summary: "Kitsu ist eine Plattform für Produktionsmanagement, die mit Animationsstudios in jeder Wachstumsphase mitwächst: von kleinen Teams beim ersten Kurzfilm bis zu großen Studios mit mehreren Serien gleichzeitig. Sie ersetzt zusammengestückelte Tabellen und Chat-Verläufe durch eine übersichtliche Aufgabenverfolgung für kleine Teams und bietet größeren Produktionen erweiterte Funktionen wie projektübergreifende Dashboards, feingranulare Berechtigungen, eigene Workflows sowie API- und DCC-Integrationen. Eine projektübergreifende Ansicht hilft Producern, den Fortschritt zu verfolgen, Engpässe zu erkennen und Ressourcen umzuverteilen, ohne das Tool zu wechseln. Studios wählen zwischen selbst gehostetem Betrieb, Cloud (SaaS) und On-Premise und können mit Unterstützung des Ops-Teams von CGWire wechseln, wenn sich ihre Anforderungen ändern. Als Open-Source-Plattform ohne Vendor-Lock-in wird Kitsu von Studios in über 30 Ländern eingesetzt: ein einziges Tool, das mit jeder Produktions-Pipeline mitwächst."

@@ -83,25 +83,23 @@ const i18nParams = Object.fromEntries([
 ])
 
 setI18nParams(i18nParams)
-// Same key and handler as the footer list, so the entries are loaded once.
-const { data: faqPages } = await useAsyncData(
-  `faq-footer-index-${locale.value}`,
-  () =>
-    queryCollection('faq')
-      .where('path', 'LIKE', `/faq/${locale.value}/%`)
-      .all(),
-  { watch: [locale] }
-)
+// Same query as the footer list, so the entries are loaded once.
+const { data: faqPages } = await useFaqLinks(locale)
+
+// Same query as the footer, so the alternatives are loaded once.
+const { data: alternativePages } = await usePages(locale, {
+  pageType: 'alternatives',
+  select: ['stem', 'slug', 'tool']
+})
 
 // Same entries and order as the FAQ column of the footer.
-const ALTERNATIVES = { shotgrid: 'Shotgrid', ftrack: 'Ftrack' }
 const moreLinks = computed(() => [
-  ...Object.entries(ALTERNATIVES).map(([key, name]) => ({
-    key,
-    title: `Kitsu vs ${name}`,
+  ...(alternativePages.value || []).map(alternative => ({
+    key: alternative.stem,
+    title: `Kitsu vs ${alternative.tool}`,
     to: localePath({
       name: 'slug-alternative',
-      params: { slug: key }
+      params: { slug: alternative.slug }
     })
   })),
   {
@@ -110,7 +108,7 @@ const moreLinks = computed(() => [
     to: localePath('self-hosted')
   },
   ...(faqPages.value || [])
-    .filter(faq => faq.slug !== page.value.meta.slug)
+    .filter(faq => faq.slug !== page.value.slug)
     .map(faq => ({
       key: faq.slug,
       title: faq.title,

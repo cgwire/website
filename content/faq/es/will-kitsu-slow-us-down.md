@@ -1,6 +1,6 @@
 ---
 title: "¿Cómo ayuda Kitsu a nuestro equipo a avanzar más rápido?"
-slug: "will-kitsu-slow-us-down"
+slug: "avanzar-mas-rapido-con-kitsu"
 description: "Cómo ahorra tiempo Kitsu: un flujo de actividad en directo en lugar de mensajes para pedir estados, anotaciones sobre el fotograma, revisión de versiones lado a lado y aprobaciones desde cualquier lugar."
 subtitle: ""
 summary: "Kitsu está diseñado para eliminar los costes de tiempo ocultos de los flujos de producción descoordinados: los mensajes redundantes para pedir estados, las actualizaciones manuales de hojas de cálculo y las notas de revisión dispersas que consumen horas cada semana sin que se note. Su flujo de actividad en tiempo real y su sistema de notificaciones mantienen a todo el equipo alineado en cuanto cambia el estado de una tarea, sin necesidad de reuniones de seguimiento ni mensajes de recordatorio. El motor de revisión integrado permite a los supervisores anotar directamente sobre los fotogramas, comparar versiones lado a lado y aprobar o pedir correcciones desde cualquier lugar, reduciendo a horas ciclos de aprobación de varios días. Kitsu se integra con las DCC, Slack, Discord y pipelines propios mediante las API de Python y REST, para que los artistas sigan en sus herramientas habituales mientras los datos de producción permanecen centralizados. Con la confianza de más de 400 estudios en más de 30 países, Kitsu lo crearon personas que conocen la presión de la producción, y cada funcionalidad solo se publica si ahorra tiempo."

@@ -1,8 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "build": "node scripts/check-content-parity.mjs && nuxt generate",
-    "check:content": "node scripts/check-content-parity.mjs",
+    "build": "nuxt generate",
     "dev": "nuxt dev",
     "generate": "nuxi generate",
     "preview": "nuxt build && nuxt preview",

@@ -1,6 +1,6 @@
 ---
 title: "Wie hilft uns Kitsu, die Kontrolle über unsere Produktions-Pipeline zu behalten?"
-slug: "do-we-lose-control-over-our-production-pipeline"
+slug: "kontrolle-ueber-die-produktions-pipeline"
 description: "Kitsu gibt Studios mehr Kontrolle, nicht weniger: Daten, die Ihnen gehören, rollenbasierte Berechtigungen, ein vollständiges Änderungsprotokoll und Open-Source-Code mit REST-API."
 subtitle: ""
 summary: "Kitsu soll Studios mehr Kontrolle über ihre Produktions-Pipeline geben, nicht weniger. Es ersetzt fragile, personengebundene Tabellen und isolierte Tools durch strukturierte, sichtbare und durchsuchbare Daten, die dem Studio gehören. Rollenbasierte Berechtigungen sorgen dafür, dass alle genau das sehen, was sie brauchen, auf Ebene von Projekt, Abteilung oder Aufgabe, während ein vollständiges Änderungsprotokoll jede Statusänderung, jeden Kommentar und jeden Upload mit Urheber festhält. Projektübergreifende Dashboards bieten einen Rundumblick auf alle laufenden Produktionen, ohne Dateien von Hand zusammenzuführen. Und weil Kitsu Open Source ist und eine vollständige REST-API sowie einen Python-Client bietet, behalten Studios die volle Hoheit über ihre Daten, ohne Lock-in: ob in der Cloud, On-Premise oder in einer eigenen, selbst gehosteten Umgebung."

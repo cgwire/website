@@ -11,7 +11,7 @@
           />
         </nuxt-link>
         <p class="footer-mission">
-          {{ page.meta.main.subtitle }}
+          {{ subtitle }}
         </p>
         <div class="footer-social">
           <a
@@ -187,7 +187,7 @@
             </nuxt-link>
           </li>
 
-          <li v-for="faq in faqPages" :key="faq.meta.slug">
+          <li v-for="faq in faqPages" :key="faq.stem">
             <nuxt-link
               :to="
                 $localePath({
@@ -214,7 +214,13 @@
 <script setup>
 const { locale } = useI18n()
 
-const { data: page } = await usePage(locale, 'index')
+// Only the tagline of the home page, not the whole page.
+const { data: subtitle } = await usePageByFilename(locale, 'index', {
+  pageType: 'pages',
+  select: ['meta'],
+  key: 'subtitle',
+  transform: page => page?.meta?.main?.subtitle ?? ''
+})
 
 // The `slug` of a jsonPages entry is already the localized one, so it can be
 // passed to the route as is. Only the fields needed for the links are
@@ -229,14 +235,7 @@ const { data: alternativePages } = await usePages(locale, {
   select: ['stem', 'slug', 'tool']
 })
 
-const { data: faqPages } = await useAsyncData(
-  `faq-footer-index-${locale.value}`,
-  () =>
-    queryCollection('faq')
-      .where('path', 'LIKE', `/faq/${locale.value}/%`)
-      .all(),
-  { watch: [locale] }
-)
+const { data: faqPages } = await useFaqLinks(locale)
 </script>
 
 <style lang="stylus" scoped>

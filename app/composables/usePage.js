@@ -1,15 +1,66 @@
+// Every value returned by these composables is serialized into the payload of
+// each prerendered page, so a query only fetches what the page renders.
+//
+// The columns a page can use. The others Nuxt Content adds to a record (`id`,
+// `path`, `body`, `extension`, `navigation`, `localizedSlug`, `__hash__`) are
+// never read, and on a list of 175 studios they weigh more than the data.
+const PAGE_FIELDS = [
+  'stem',
+  'slug',
+  'name',
+  'tool',
+  'title',
+  'description',
+  'seo',
+  'meta',
+  'pageType',
+  'lang'
+]
+
+// Builds a cache key from its parts. The selected fields and the `key` of a
+// transform are part of it, so a partial or transformed fetch never shares its
+// cache entry with a full fetch of the same pages.
+const cacheKey = (...parts) =>
+  parts
+    .flat()
+    .filter(part => part != null && part !== '')
+    .join('-')
+
+const asyncDataOptions = ({ transform, key }, options) => {
+  if (transform && !key) {
+    throw new Error('[usePage] a `transform` needs a `key`')
+  }
+  return transform ? { ...options, transform } : options
+}
+
 /**
- * Fetches a single page from the `jsonPages` collection.
+ * Fetches a single page from the `jsonPages` collection by its localized slug.
  *
  * `locale` and `slug` can be refs, getters or plain values. The data is
  * refetched whenever either of them changes.
  *
+ * `select` restricts the returned fields. `transform` keeps only what the
+ * caller needs from the page (it is what ends up in the payload); it needs a
+ * `key` naming it.
+ *
  * Usage:
  *   const { data: page } = await usePage(locale, slug, { pageType: 'features' })
  */
-export function usePage(locale, slug, { pageType } = {}) {
+export function usePage(
+  locale,
+  slug,
+  { pageType, select = PAGE_FIELDS, transform, key } = {}
+) {
   return useAsyncData(
-    () => `page-${pageType ?? 'any'}-${toValue(locale)}-${toValue(slug)}`,
+    () =>
+      cacheKey(
+        'page',
+        pageType ?? 'any',
+        toValue(locale),
+        toValue(slug),
+        select === PAGE_FIELDS ? null : select,
+        key
+      ),
     () => {
       let query = queryCollection('jsonPages')
         .where('lang', '=', toValue(locale))
@@ -19,9 +70,54 @@ export function usePage(locale, slug, { pageType } = {}) {
         query = query.where('pageType', '=', pageType)
       }
 
-      return query.first()
+      return query.select(...select).first()
     },
-    { watch: [() => toValue(locale), () => toValue(slug)] }
+    asyncDataOptions(
+      { transform, key },
+      { watch: [() => toValue(locale), () => toValue(slug)] }
+    )
+  )
+}
+
+/**
+ * Fetches a single page from the `jsonPages` collection by its filename, the
+ * key shared by every translation (e.g. `wizz-1` in `testimonials`). Use it
+ * when a component references one entry, rather than loading the whole type
+ * to find it. Returns `null` when `filename` is empty.
+ *
+ * Usage:
+ *   const { data: quote } = await usePageByFilename(locale, 'wizz-1', {
+ *     pageType: 'testimonials'
+ *   })
+ */
+export function usePageByFilename(
+  locale,
+  filename,
+  { pageType, select = PAGE_FIELDS, transform, key } = {}
+) {
+  return useAsyncData(
+    () =>
+      cacheKey(
+        'page-file',
+        pageType,
+        toValue(locale),
+        toValue(filename) || 'none',
+        select === PAGE_FIELDS ? null : select,
+        key
+      ),
+    () => {
+      const name = toValue(filename)
+      if (!name) return Promise.resolve(null)
+
+      return queryCollection('jsonPages')
+        .where('stem', '=', `${toValue(locale)}/${pageType}/${name}`)
+        .select(...select)
+        .first()
+    },
+    asyncDataOptions(
+      { transform, key },
+      { watch: [() => toValue(locale), () => toValue(filename)] }
+    )
   )
 }
 
@@ -31,23 +127,30 @@ export function usePage(locale, slug, { pageType } = {}) {
  * `locale` can be a ref, a getter or a plain value. The data is refetched
  * whenever it changes.
  *
- * `select` optionally restricts the returned fields, to keep the payload small
- * when the pages are only used to build links (e.g. in the footer).
+ * `select` restricts the returned fields, `filenames` the returned pages (in
+ * the collection order, not the order of the list). `transform` keeps only
+ * what the caller needs; it needs a `key` naming it.
  *
  * Usage:
- *   const { data: studios } = await usePages(locale, { pageType: 'studios' })
- *   const { data: features } = await usePages(locale, {
- *     pageType: 'features',
- *     select: ['stem', 'slug', 'name']
+ *   const { data: studios } = await usePages(locale, {
+ *     pageType: 'studios',
+ *     select: ['stem', 'name', 'meta']
  *   })
  */
-export function usePages(locale, { pageType, select } = {}) {
-  // The selected fields are part of the key, so a partial fetch never shares
-  // its cache entry with a full fetch of the same pages.
-  const fields = select?.length ? `-${select.join('-')}` : ''
-
+export function usePages(
+  locale,
+  { pageType, select = PAGE_FIELDS, filenames, transform, key } = {}
+) {
   return useAsyncData(
-    () => `pages-${pageType ?? 'any'}${fields}-${toValue(locale)}`,
+    () =>
+      cacheKey(
+        'pages',
+        pageType ?? 'any',
+        select === PAGE_FIELDS ? null : select,
+        filenames,
+        key,
+        toValue(locale)
+      ),
     () => {
       let query = queryCollection('jsonPages').where(
         'lang',
@@ -59,13 +162,17 @@ export function usePages(locale, { pageType, select } = {}) {
         query = query.where('pageType', '=', pageType)
       }
 
-      if (select?.length) {
-        query = query.select(...select)
+      if (filenames?.length) {
+        query = query.where(
+          'stem',
+          'IN',
+          filenames.map(name => `${toValue(locale)}/${pageType}/${name}`)
+        )
       }
 
-      return query.all()
+      return query.select(...select).all()
     },
-    { watch: [() => toValue(locale)] }
+    asyncDataOptions({ transform, key }, { watch: [() => toValue(locale)] })
   )
 }
 

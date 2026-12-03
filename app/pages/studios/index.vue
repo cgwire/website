@@ -48,12 +48,16 @@
 </template>
 
 <script setup>
-const slug = ref('studios')
-const LOCALES = ['en', 'fr', 'ja']
 const PAGE_TYPE = 'pages'
 
-const { locale, t } = useI18n()
+const { locale, t, localeCodes } = useI18n()
+const route = useRoute()
 const setI18nParams = useSetI18nParams()
+
+// The localized slug is the last segment of the URL (e.g. `制作会社` in JA).
+const slug = computed(() =>
+  decodeURIComponent(route.path.split('/').filter(Boolean).pop() ?? '')
+)
 
 const { data: page } = await usePage(locale, slug, {
   pageType: PAGE_TYPE
@@ -71,14 +75,14 @@ if (!page.value) {
 const filename = computed(() => getPageFilename(page.value))
 
 const translations = await Promise.all(
-  LOCALES.map((loc) =>
+  localeCodes.value.map((loc) =>
     usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
   )
 )
 
 setI18nParams(
   Object.fromEntries(
-    LOCALES.map((loc, i) => [
+    localeCodes.value.map((loc, i) => [
       loc,
       {
         slug:

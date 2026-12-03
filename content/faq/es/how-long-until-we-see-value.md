@@ -1,6 +1,6 @@
 ---
 title: "¿Cuánto se tarda en ver resultados?"
-slug: "how-long-until-we-see-value"
+slug: "cuanto-se-tarda-en-ver-resultados"
 description: "Con las plantillas de Kitsu, los equipos siguen tareas y revisan el trabajo desde el primer día. En una semana, los artistas tienen sus listas de tareas y los productores un dashboard en directo."
 subtitle: ""
 summary: "Los equipos pueden empezar a seguir tareas, revisar assets y registrar tiempos a las pocas horas de registrarse: el primer día ya tienen un proyecto activo, las listas de assets importadas y las tareas asignadas gracias a plantillas de pipeline listas para usar para producciones 2D, 3D, cortometrajes y videojuegos. Al final de la primera semana, los artistas tienen sus listas de tareas personales, el primer ciclo de revisión se ha cerrado con anotaciones con código de tiempo y comparaciones de versiones, y los productores cuentan con un dashboard en tiempo real que sustituye horas de informes manuales. Esta rapidez se debe a las plantillas de inicio, a una curva de aprendizaje mínima para los artistas, a un alojamiento en la nube que no requiere configuración informática y a herramientas de importación de hojas de cálculo para los datos existentes. Estudios de más de 30 países, desde pequeñas agencias hasta grandes estudios de VFX, han hecho el cambio en plena producción empezando con un proyecto y un equipo. Kitsu es de código abierto y gratuito en modo autoalojado, sin llamada comercial ni largas implantaciones."

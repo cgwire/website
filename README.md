@@ -54,7 +54,7 @@ Checkout the [deployment documentation](https://v3.nuxtjs.org/guide/deploy/prese
 
 ## Deployment
 
-- `npm run build` runs `nuxt generate` (output in `.output/public/`). It first runs `npm run check:content`, which fails the build if a prerendered EN slug/page has no FR/JA counterpart.
+- `npm run build` runs `nuxt generate` (output in `.output/public/`). A page may be missing in some languages while its content is being drafted: it is only prerendered in the languages where it has a `slug`, and the language switcher leaves the others out.
 - Cloudflare Workers: `npm run deploy` (`wrangler deploy`).
 - Netlify: zero-config, picks up `nuxt generate`.
 - Security response headers live in `public/_headers` (honored by both hosts).

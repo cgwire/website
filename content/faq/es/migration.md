@@ -1,6 +1,6 @@
 ---
 title: "¿Qué tan fluida es la transición a Kitsu?"
-slug: "migration"
+slug: "migracion"
 description: "Cómo trasladar su estudio a Kitsu con seguridad: un proyecto a la vez, datos importados por CSV o API, ambas herramientas en paralelo y con la ayuda de CGWire en todo el proceso."
 subtitle: "Un enfoque práctico para trasladar su estudio a Kitsu"
 summary: "Cambiar de herramienta de seguimiento de producción en plena producción parece arriesgado, pero Kitsu está diseñado para que la migración sea segura y gradual. Los estudios pueden hacer la transición un proyecto o un departamento a la vez, importar sus datos existentes por CSV o API e incluso usar ambos sistemas en paralelo hasta sentirse seguros. CGWire acompaña a los equipos durante todo el proceso, desde la revisión de su configuración actual hasta la formación por rol y la integración con el pipeline, y la migración suele completarse en unos días o unas pocas semanas. Como plataforma de código abierto con una API REST y un cliente Python, Kitsu se integra en los pipelines existentes sin obligar a reconstruirlos, y da a los estudios el control total sobre sus datos y su infraestructura."

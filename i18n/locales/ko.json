@@ -84,7 +84,8 @@
     },
     "navigation": "메인 내비게이션",
     "skipToContent": "본문으로 건너뛰기",
-    "menu": "메뉴"
+    "menu": "메뉴",
+    "language": "언어"
   },
   "productions": {
     "title": "Kitsu로 관리한 프로덕션",
@@ -246,42 +247,5 @@
       "team-collaboration": "Kitsu는 태스크, 프리뷰, 피드백을 하나의 워크플로로 묶어 아티스트, 슈퍼바이저, 디렉터가 사내에서든 원격으로든 같은 정보를 기준으로 작업하게 합니다.",
       "top-notch-support": "전직 프로덕션 매니저로 구성된 팀이 인앱 채팅으로 평균 30분 내에 답변합니다. 모든 대화는 저장되고 추적됩니다."
     }
-  },
-  "slugs": {
-    "tailor-made-architecture": "tailor-made-architecture",
-    "casting-management": "casting-management",
-    "elite-hosting": "elite-hosting",
-    "production-tracker": "production-tracker",
-    "review-engine": "review-engine",
-    "studio-database": "studio-database",
-    "team-collaboration": "team-collaboration",
-    "top-notch-support": "top-notch-support",
-    "schools": "schools",
-    "shorts": "shorts",
-    "tvshows": "tvshows",
-    "video-games": "video-games",
-    "vfx": "vfx",
-    "feature-films": "feature-films",
-    "shotgrid": "shotgrid",
-    "ftrack": "ftrack",
-    "ip-protection": "ip-protection",
-    "migration": "migration",
-    "change-management": "change-management",
-    "custom-integration": "custom-integration",
-    "mp4-to-webm-file-converter": "mp4-to-webm-file-converter",
-    "can-kitsu-scale-with-us": "can-kitsu-scale-with-us",
-    "do-we-lose-control-over-our-production-pipeline": "do-we-lose-control-over-our-production-pipeline",
-    "how-long-until-we-see-value": "how-long-until-we-see-value",
-    "is-kitsu-too-complicated-for-our-team": "is-kitsu-too-complicated-for-our-team",
-    "is-kitsu-worth-the-cost": "is-kitsu-worth-the-cost",
-    "what-happens-if-something-breaks": "what-happens-if-something-breaks",
-    "who-else-is-using-kitsu": "who-else-is-using-kitsu",
-    "why-not-just-use-spreadsheets-or-notion": "why-not-just-use-spreadsheets-or-notion",
-    "will-kitsu-slow-us-down": "will-kitsu-slow-us-down",
-    "should-you-self-host": "should-you-self-host",
-    "fost": "fost",
-    "miyu": "miyu",
-    "makuta": "makuta",
-    "autour-de-minuit": "autour-de-minuit"
   }
 }

@@ -1,6 +1,6 @@
 ---
 title: "¿Quién más usa Kitsu?"
-slug: "who-else-is-using-kitsu"
+slug: "quien-mas-usa-kitsu"
 description: "Kitsu lo usan más de 400 estudios en todo el mundo, desde estudios de animación independientes hasta grandes producciones de VFX, en largometrajes, series, videojuegos y cortometrajes."
 subtitle: ""
 summary: "Kitsu es una plataforma de gestión de producción en la que confían más de 400 estudios en todo el mundo, desde estudios de animación independientes hasta grandes producciones de VFX, en largometrajes, series de televisión, videojuegos y cortometrajes. Construida a partir de años de comentarios reales, sirve a cada rol del estudio: productores que siguen presupuestos y generan informes, directores y supervisores que revisan playlists y comparan versiones, artistas que gestionan sus tareas directamente desde sus herramientas DCC y coordinadores que organizan la planificación y la asignación de recursos en un solo lugar. Como software de código abierto, Kitsu es totalmente transparente: sin dependencia de proveedor, sin cajas negras, y sus datos siguen siendo suyos."

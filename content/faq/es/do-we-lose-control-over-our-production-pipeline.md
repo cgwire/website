@@ -1,6 +1,6 @@
 ---
 title: "¿Cómo nos ayuda Kitsu a mantener el control de nuestro pipeline de producción?"
-slug: "do-we-lose-control-over-our-production-pipeline"
+slug: "mantener-el-control-del-pipeline"
 description: "Kitsu da a los estudios más control, no menos: datos que les pertenecen, permisos por rol, un historial de auditoría completo y código abierto con una API REST."
 subtitle: ""
 summary: "Kitsu está diseñado para dar a los estudios más control sobre su pipeline de producción, no menos: sustituye hojas de cálculo frágiles que dependen de una sola persona y herramientas aisladas por datos estructurados, visibles y consultables que pertenecen al estudio. Sus permisos por rol garantizan que cada persona vea exactamente lo que necesita a nivel de proyecto, departamento o tarea, mientras que un historial de auditoría completo registra cada cambio de estado, comentario y subida con su autor. Los dashboards entre proyectos ofrecen una visión de 360° de todas las producciones activas sin consolidar archivos a mano y, como Kitsu es de código abierto con una API REST completa y un cliente de Python, los estudios conservan la plena propiedad de sus datos sin dependencia de proveedor, tanto si se alojan en la nube, on-premise o en una configuración autoalojada a medida."

@@ -1,6 +1,6 @@
 ---
 title: "¿Puede nuestro equipo adoptar otra herramienta?"
-slug: "change-management"
+slug: "adoptar-otra-herramienta"
 description: "Cómo se adopta Kitsu en producciones reales: una vista para cada rol, una incorporación por rol y un despliegue progresivo que no detiene el trabajo en curso."
 subtitle: "Cómo Kitsu logra su adopción en producciones reales"
 summary: "Kitsu es una herramienta de seguimiento de producción creada específicamente para estudios de animación, VFX y videojuegos, que resuelve el problema habitual de la adopción por parte del equipo partiendo de los flujos de trabajo reales de producción en lugar de obligar a los equipos a adaptarse. Reduce la fricción para cada rol: los artistas tienen listas de tareas claras, los supervisores revisan directamente en playlists y los productores siguen el avance en un solo lugar, todo ello con una única fuente de verdad que sustituye a herramientas desconectadas. Con una incorporación adaptada a cada rol, una API flexible para integrarse en el pipeline y un despliegue pragmático, Kitsu está diseñado para que la adopción no sea algo secundario, sino un principio central de diseño."

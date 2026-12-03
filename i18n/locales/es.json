@@ -84,7 +84,8 @@
     },
     "navigation": "Navegación principal",
     "skipToContent": "Saltar al contenido",
-    "menu": "Menú"
+    "menu": "Menú",
+    "language": "Idioma"
   },
   "productions": {
     "title": "Producciones gestionadas con Kitsu",
@@ -246,42 +247,5 @@
       "team-collaboration": "Kitsu reúne tareas, previews y comentarios en un solo flujo de trabajo, para que artistas, supervisores y directores trabajen con la misma fuente de verdad, en el estudio o a distancia.",
       "top-notch-support": "Respuestas en 30 minutos de media por el chat integrado, a cargo de un equipo de antiguos responsables de producción. Cada conversación queda guardada y registrada."
     }
-  },
-  "slugs": {
-    "tailor-made-architecture": "tailor-made-architecture",
-    "casting-management": "casting-management",
-    "elite-hosting": "elite-hosting",
-    "production-tracker": "production-tracker",
-    "review-engine": "review-engine",
-    "studio-database": "studio-database",
-    "team-collaboration": "team-collaboration",
-    "top-notch-support": "top-notch-support",
-    "schools": "schools",
-    "shorts": "shorts",
-    "tvshows": "tvshows",
-    "video-games": "video-games",
-    "vfx": "vfx",
-    "feature-films": "feature-films",
-    "shotgrid": "shotgrid",
-    "ftrack": "ftrack",
-    "ip-protection": "ip-protection",
-    "migration": "migration",
-    "change-management": "change-management",
-    "custom-integration": "custom-integration",
-    "mp4-to-webm-file-converter": "mp4-to-webm-file-converter",
-    "can-kitsu-scale-with-us": "can-kitsu-scale-with-us",
-    "do-we-lose-control-over-our-production-pipeline": "do-we-lose-control-over-our-production-pipeline",
-    "how-long-until-we-see-value": "how-long-until-we-see-value",
-    "is-kitsu-too-complicated-for-our-team": "is-kitsu-too-complicated-for-our-team",
-    "is-kitsu-worth-the-cost": "is-kitsu-worth-the-cost",
-    "what-happens-if-something-breaks": "what-happens-if-something-breaks",
-    "who-else-is-using-kitsu": "who-else-is-using-kitsu",
-    "why-not-just-use-spreadsheets-or-notion": "why-not-just-use-spreadsheets-or-notion",
-    "will-kitsu-slow-us-down": "will-kitsu-slow-us-down",
-    "should-you-self-host": "should-you-self-host",
-    "fost": "fost",
-    "miyu": "miyu",
-    "makuta": "makuta",
-    "autour-de-minuit": "autour-de-minuit"
   }
 }

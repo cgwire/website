@@ -3283,6 +3283,7 @@
     "redknuckles": {
       "link": "https://www.redknuckles.co.uk/",
       "elementKey": "redknuckles",
+      "slug": "redknuckles",
       "name": "Red Knuckles",
       "type": ["shorts", "vfx"]
     },

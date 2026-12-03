@@ -351,7 +351,7 @@
       </h2>
       <div class="testimonials-grid">
         <div
-          v-for="testimonial in homeTestimonials.slice(0, 5)"
+          v-for="testimonial in homeTestimonials"
           :key="testimonial.stem"
           class="testimonial-item"
         >
@@ -575,15 +575,13 @@ const featureTabs = ['forecast', 'todos', 'reviews', 'reports', 'api']
 const featureTab = ref('todos')
 
 const { data: customerStories } = await usePages(locale, {
-    pageType: 'customer_stories'
-  })
+  pageType: 'customer_stories',
+  select: ['stem', 'meta'],
+  filenames: ['fost', 'miyu', 'ryff', 'remembers']
+})
 
 const pairedStudies = computed(() =>
-  customerStories.value
-    .filter(story => {
-      return ['Fost', 'Miyu', 'Ryff', 'Remembers'].includes(story.title)
-    })
-    .reduce(
+  (customerStories.value ?? []).reduce(
       (rows, study, i) =>
         i % 2 === 0
           ? [...rows, [study]]
@@ -592,20 +590,24 @@ const pairedStudies = computed(() =>
     )
 )
 
-const { data: testimonials } = await usePages(locale, {
-    pageType: 'testimonials'
-  })
-
 // One quote per studio so the homepage stays varied: the collection is ordered
 // by stem, so without this a studio with many quotes (cube-1..5) would fill the
-// whole row.
-const homeTestimonials = computed(() => {
-  const seen = new Set()
-  return (testimonials.value || []).filter(t => {
-    if (seen.has(t.meta.studio)) return false
-    seen.add(t.meta.studio)
-    return true
-  })
+// whole row. Done in the transform, so the payload only carries the five
+// quotes shown.
+const { data: homeTestimonials } = await usePages(locale, {
+  pageType: 'testimonials',
+  select: ['stem', 'meta'],
+  key: 'home',
+  transform: testimonials => {
+    const seen = new Set()
+    return (testimonials ?? [])
+      .filter(t => {
+        if (seen.has(t.meta.studio)) return false
+        seen.add(t.meta.studio)
+        return true
+      })
+      .slice(0, 5)
+  }
 })
 
 useSEO({

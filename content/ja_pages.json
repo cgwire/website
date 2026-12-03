@@ -49,7 +49,12 @@
         "sizeTitle": "チーム規模別のインスタンス",
         "sizeAllTime": "セルフホスト（累計）",
         "sizeRecent": "セルフホスト（過去6か月に更新）",
-        "sizeBuckets": ["1〜10ユーザー", "10〜50ユーザー", "50〜100ユーザー", "100ユーザー以上"],
+        "sizeBuckets": [
+          "1〜10ユーザー",
+          "10〜50ユーザー",
+          "50〜100ユーザー",
+          "100ユーザー以上"
+        ],
         "sizeBiggest": "最大のインスタンス",
         "sizeActiveUsers": "アクティブユーザー",
         "sizeCloud": "クラウド顧客（学校は別枠）",
@@ -57,7 +62,14 @@
         "sizeCombined": "過去6か月に更新されたセルフホスト環境とクラウド顧客の合計",
         "regionTitle": "地域別の売上",
         "regionCard": "顧客売上の割合",
-        "regions": ["ヨーロッパ", "北米", "アジア", "アフリカ", "南米", "オセアニア"]
+        "regions": [
+          "ヨーロッパ",
+          "北米",
+          "アジア",
+          "アフリカ",
+          "南米",
+          "オセアニア"
+        ]
       },
       "team": {
         "eyebrow": "チーム",
@@ -81,7 +93,14 @@
         "title": "私たちのツール",
         "text": "私たちが利用している製品とサービス。",
         "cta": "各ツールの費用を見る",
-        "columns": { "name": "ツール", "type": "用途", "company": "企業形態", "monthly": "月額", "yearly": "年額", "total": "合計" }
+        "columns": {
+          "name": "ツール",
+          "type": "用途",
+          "company": "企業形態",
+          "monthly": "月額",
+          "yearly": "年額",
+          "total": "合計"
+        }
       },
       "servers": {
         "eyebrow": "インフラ",
@@ -127,7 +146,7 @@
     },
     "about": {
       "title": "CGWireについて",
-      "slug": "about",
+      "slug": "企業情報",
       "subtitle": "弊社を原動力",
       "tagline": "弊社の使命",
       "explanation": {
@@ -231,7 +250,7 @@
     },
     "carbon-report": {
       "title": "カーボン・レポート",
-      "slug": "carbon-report",
+      "slug": "炭素排出報告",
       "subtitle": "環境フットプリント",
       "explanationOne": "CGWireでは、私たちの活動が環境に与える実際の影響を測定しています。この2024年報告書では、当社の主な排出ポスト、進捗状況、そしてフットプリントを削減するための具体的な取り組みを紹介しています。",
       "consumption": {
@@ -302,7 +321,7 @@
     },
     "community": {
       "title": "コミュニティのタイトル",
-      "slug": "community",
+      "slug": "利用者コミュニティ",
       "subtitle": "仲間に加わろう",
       "tagline": "コミュニティの紹介",
       "explanationOne": "CGWireの構築が進むににつれ、スタジオ間のコラボレーションを強化する必要性をますます感じるようになりました。そのため、アニメーションの専門家によるオンラインとオフラインのコミュニティを育成してきました。トピックはKitsuを超えて広がります。TDやプロダクションマネージャーは、日々の課題に取り組むためのヒントやベストプラクティスを共有しています。以下は、弊社がコミュニティとつながるために使用しているプラットフォームです。",
@@ -327,7 +346,7 @@
     },
     "tutorials": {
       "title": "Kitsu 動画チュートリアル",
-      "slug": "tutorials",
+      "slug": "動画チュートリアル",
       "subtitle": "Kitsuを一歩ずつ学ぶ",
       "tagline": "Kitsu 動画チュートリアル",
       "explanationOne": "2026年、YouTubeチャンネルで新しい動画ガイドのシリーズを公開しました。各動画はKitsuの一つの機能を取り上げ、制作の最初のシーケンス作成からチームの権限設定までを解説します。今まさに設定している内容に合ったプレイリストから始めてください。",
@@ -355,7 +374,7 @@
     },
     "contact": {
       "title": "連絡先",
-      "slug": "contact",
+      "slug": "お問い合わせ",
       "tagline": "連絡先情報",
       "emails": "連絡先メールアドレス",
       "sales": "営業",
@@ -365,7 +384,7 @@
     },
     "customer-stories": {
       "title": "お客様のストーリー",
-      "slug": "customer-stories",
+      "slug": "導入事例",
       "header": {
         "title": "お客様のストーリー"
       },
@@ -1033,7 +1052,7 @@
     },
     "pricing": {
       "title": "あらゆる規模のスタジオ向けのKitsu Cloudプラン",
-      "slug": "pricing",
+      "slug": "料金体系",
       "billed": {
         "annualy": "年払い",
         "toggle": "年払いで20%割引"
@@ -1269,7 +1288,7 @@
     },
     "software-integrations": {
       "title": "連携",
-      "slug": "software-integrations",
+      "slug": "外部システム連携",
       "header": {
         "tagline": "ソフトウェア連携",
         "subtitle": "すべてのツールをつなぐ",
@@ -1419,7 +1438,7 @@
     },
     "spreadsheets": {
       "title": "スプレッドシート",
-      "slug": "spreadsheets",
+      "slug": "表計算機能",
       "tagline": "スプレッドシートを使用してワークフローを構築",
       "explanationOne": "あなたがスプレッドシートに慣れていて、新しいツールへの移行が難しいことは理解しています。Kitsuを使用する準備ができていない場合でも、お手伝いいたします。そのため、制作準備が整ったスプレッドシートを用意しました。ワークフローを構築するための開始点として使用することも、制作中も保持することもできます。すべて無料で、Creative Commons BY-NC-SA 2.0のライセンスで提供されています。お楽しみください！",
       "shortPlanningTitle": "スケジュールの設定（ショート）",
@@ -1429,7 +1448,7 @@
     },
     "studios": {
       "title": "クリエイティブスタジオと学校",
-      "slug": "studios",
+      "slug": "制作会社",
       "subtitle": "Kitsuは世界中で使用されています",
       "productions": {
         "title": "Kitsuで制作された作品",
@@ -1440,7 +1459,7 @@
   "features": {
     "casting-management": {
       "name": "Casting Management",
-      "slug": "casting-management",
+      "slug": "配役管理",
       "image": "casting-management.png",
       "header": {
         "tagline": "キャスティング管理",
@@ -1504,7 +1523,7 @@
     },
     "elite-hosting": {
       "name": "Elite Hosting",
-      "slug": "elite-hosting",
+      "slug": "高品質ホスティング",
       "image": "elite-hosting.png",
       "header": {
         "tagline": "エリートホスティング",
@@ -1575,7 +1594,7 @@
     },
     "production-tracker": {
       "name": "Production Tracker",
-      "slug": "production-tracker",
+      "slug": "プロダクショントラッカー",
       "image": "production-tracker.png",
       "shadow": true,
       "header": {
@@ -1648,7 +1667,7 @@
     },
     "review-engine": {
       "name": "Review Engine",
-      "slug": "review-engine",
+      "slug": "承認ワークフロー",
       "image": "review-engine.png",
       "shadow": true,
       "header": {
@@ -1716,7 +1735,7 @@
     },
     "studio-database": {
       "name": "Studio Database",
-      "slug": "studio-database",
+      "slug": "スタジオ情報管理",
       "image": "studio-database.png",
       "header": {
         "tagline": "スタジオデータベース",
@@ -1787,7 +1806,7 @@
     },
     "tailor-made-architecture": {
       "name": "Tailor-Made Architecture",
-      "slug": "tailor-made-architecture",
+      "slug": "専用構成",
       "image": "tailor-made-architecture.png",
       "header": {
         "tagline": "テーラーメードアーキテクチャ",
@@ -1857,7 +1876,7 @@
     },
     "team-collaboration": {
       "name": "Team Collaboration",
-      "slug": "team-collaboration",
+      "slug": "チーム協業",
       "image": "team-collaboration.png",
       "shadow": true,
       "header": {
@@ -1925,7 +1944,7 @@
     },
     "top-notch-support": {
       "name": "Top Notch Support",
-      "slug": "top-notch-support",
+      "slug": "専任サポート",
       "image": "top-notch-support.png",
       "shadow": true,
       "header": {
@@ -2240,7 +2259,7 @@
   },
   "audiences": {
     "feature-films": {
-      "slug": "feature-films",
+      "slug": "長編映像",
       "i18n": {
         "title": "2D、3D、およびVFX",
         "metaTitle": "長編映画向けのKitsu",
@@ -2341,7 +2360,7 @@
       ]
     },
     "schools": {
-      "slug": "schools",
+      "slug": "教育機関向け",
       "i18n": {
         "title": "学校向けのKitsu",
         "metaTitle": "学校向けのKitsu",
@@ -2422,7 +2441,7 @@
       ]
     },
     "shorts": {
-      "slug": "shorts",
+      "slug": "短編映像",
       "i18n": {
         "title": "予告編、広告、ドキュメント、ミュージッククリップ、YouTube",
         "metaTitle": "ショートムービー向けのKitsu",
@@ -2548,7 +2567,7 @@
       ]
     },
     "tvshows": {
-      "slug": "tvshows",
+      "slug": "テレビ番組",
       "i18n": {
         "title": "TVシリーズ用のKitsu",
         "metaTitle": "TVシリーズ用のKitsu",
@@ -2743,7 +2762,7 @@
       ]
     },
     "video-games": {
-      "slug": "video-games",
+      "slug": "ゲーム制作",
       "i18n": {
         "title": "ビデオゲーム用Kitsu",
         "metaTitle": "ビデオゲーム用Kitsu",
@@ -3213,8 +3232,12 @@
     "redknuckles": {
       "link": "https://www.redknuckles.co.uk/",
       "elementKey": "redknuckles",
+      "slug": "redknuckles",
       "name": "Red Knuckles",
-      "type": ["shorts", "vfx"]
+      "type": [
+        "shorts",
+        "vfx"
+      ]
     },
     "caribara": {
       "link": "https://www.caribara-animation.com/",

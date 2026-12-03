@@ -1,6 +1,6 @@
 ---
 title: "Wie reibungslos ist der Umstieg auf Kitsu?"
-slug: "migration"
+slug: "umstieg-auf-kitsu"
 description: "So stellen Sie Ihr Studio sicher auf Kitsu um: ein Projekt nach dem anderen, Datenimport per CSV oder API, beide Tools parallel, mit Unterstützung von CGWire auf dem ganzen Weg."
 subtitle: "Ein praktischer Ansatz für den Umstieg Ihres Studios auf Kitsu"
 summary: "Das Tool zur Produktionsverfolgung mitten in einer Produktion zu wechseln, fühlt sich riskant an, aber Kitsu ist so gestaltet, dass die Migration sicher und schrittweise abläuft. Studios können ein Projekt oder eine Abteilung nach der anderen umstellen, bestehende Daten per CSV oder API importieren und sogar beide Systeme parallel betreiben, bis sie sich sicher sind. CGWire begleitet Teams durch den gesamten Prozess, von der Analyse Ihres aktuellen Setups über rollenspezifische Schulungen bis zur Pipeline-Integration. Meist ist die Migration in wenigen Tagen bis einigen Wochen abgeschlossen. Als Open-Source-Plattform mit REST-API und Python-Client fügt sich Kitsu in bestehende Pipelines ein, ohne einen Neuaufbau zu erzwingen, und lässt Studios die volle Kontrolle über ihre Daten und ihre Infrastruktur."
