@@ -164,7 +164,9 @@ export default defineContentConfig({
       type: 'page',
       source: pagesSource,
       schema: z.object({
-        slug: z.string(),
+        slug: z.string().optional(),
+        name: z.string().optional(),
+        tool: z.string().optional(),
         localizedSlug: z.string(),
         pageType: z.string(),
         lang: z.string()
@@ -180,14 +182,6 @@ export default defineContentConfig({
         slug: z.string()
       }),
       indexes: [{ columns: ['slug'] }]
-    }),
-    tools: defineCollection({
-      type: 'page',
-      source: 'tools/**/*.md',
-      schema: z.object({
-        title: z.string(),
-        slug: z.string()
-      })
     })
   }
 })

@@ -15,8 +15,17 @@ const props = defineProps({
 
 const { locale } = useI18n()
 
-const { data: customerStory } = await usePage(locale, () => props.slug, {
+const { data: pages } = await usePages(locale, {
     pageType: 'customer_stories'
+  })
+
+  
+  const customerStory = computed(() => {
+    for (const page of pages.value ?? []) {
+      const id = page.id.split('/')[3].replace(/\.json$/i, "")
+      if (id == props.slug) return page
+    }
+    return null
   })
 </script>
 

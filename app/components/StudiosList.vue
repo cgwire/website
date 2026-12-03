@@ -16,13 +16,14 @@ const props = defineProps({
 })
 
 const { locale } = useI18n()
-const type = computed(() => props.type)
 
-const { buildStudiosQuery } = useStudios(locale, type)
+// Every studio for the locale, in one cached query shared by all lists:
+// switching `type` only re-filters, it never refetches.
+const { data: allStudios } = await usePages(locale, { pageType: 'studios' })
 
-const { data: studios } = await useAsyncData(
-  () => `studios-${type.value}-${locale.value}`,
-  buildStudiosQuery,
-  { watch: [locale, type] }
+const studios = computed(() =>
+  (allStudios.value ?? []).filter(studio =>
+    studio.meta?.type?.includes(props.type)
+  )
 )
 </script>

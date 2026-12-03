@@ -1,7 +1,6 @@
 <script setup>
 const head = useLocaleHead()
-// og:locale, canonical and hreflang for the pages that do not call
-// useSetI18nParams (same keys, so the dynamic pages override them).
+
 useHead(() => ({ meta: head.value.meta, link: head.value.link }))
 useDarkMode()
 </script>
@@ -25,8 +24,6 @@ useDarkMode()
 </template>
 
 <style lang="stylus" scoped>
-// First stop of the keyboard, shown only when it has the focus, over the
-// fixed header.
 div.body .skip-link
   position fixed
   top 0
@@ -40,7 +37,6 @@ div.body .skip-link
   &:focus
     transform none
 
-// The main block takes the focus from the skip link, it shows no ring.
 main:focus
   outline none
 </style>

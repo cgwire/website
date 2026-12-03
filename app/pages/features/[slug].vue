@@ -1,7 +1,7 @@
 <template>
   <div v-if="page" :class="`kitsu-page ${pageKey}`">
     <SolutionHeaderBlock
-      :page-key="page.slug"
+      :page-key="pageKey"
       :header="page.meta.header"
       :quote="headerQuote"
     />
@@ -28,13 +28,9 @@
 </template>
 
 <script setup>
-<<<<<<< HEAD
 const PAGE_TYPE = 'features'
-=======
-const { locale, t } = useI18n()
->>>>>>> main
 
-const { locale, locales } = useI18n()
+const { locale, locales, t } = useI18n()
 const route = useRoute()
 const setI18nParams = useSetI18nParams()
 
@@ -72,12 +68,21 @@ const i18nParams = {
 
 setI18nParams(i18nParams)
 
-const pageKey = page.value.slug
+const pageKey = page.value.path.split('/')[3]
 const customerStory = page.value.meta.customerStory
 
 // Optional testimonial featured in the header, referenced by slug (header.quote).
 const quoteSlug = computed(() => page.value?.meta?.header?.quote || null)
-const { data: headerQuote } = await useTestimonial(quoteSlug, locale)
+
+const { data: pages } = await usePages(locale, { pageType: 'testimonials' })
+
+const headerQuote = computed(() => {
+  for (const page of pages.value ?? []) {
+      const id = page.id.split('/')[3].replace(/\.json$/i, "")
+      if (id == quoteSlug) return page
+    }
+  return null
+})
 
 // Pages selling the managed service and the human relationship close on a
 // contact CTA rather than the signup form.

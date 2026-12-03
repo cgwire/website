@@ -48,15 +48,11 @@
 </template>
 
 <script setup>
-<<<<<<< HEAD
-=======
-const { locale, t } = useI18n()
->>>>>>> main
 const slug = ref('studios')
 const LOCALES = ['en', 'fr', 'ja']
 const PAGE_TYPE = 'pages'
 
-const { locale } = useI18n()
+const { locale, t } = useI18n()
 const setI18nParams = useSetI18nParams()
 
 const { data: page } = await usePage(locale, slug, {

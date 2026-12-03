@@ -8,9 +8,6 @@ image: "change-management-kitsu.png"
 
 For producers, heads of production and finance directors evaluating Kitsu, CGWire's production tracker for animation, VFX and game studios.
 
-::minimalist-user-logos
-::
-
 ## Is Kitsu suited for a studio of 100 people or more?
 
 Kitsu's [Production pricing plan](https://cg-wire.com/pricing) covers up to 100 users, the Studio plan up to 300, and the Enterprise plan has no user limit and adds single sign-on and on-premise installation. Sparx* has been running 600+ people on Kitsu for years, as described in [their case study](https://blog.cg-wire.com/how-sparx-built-a-production-infrastructure-that-could-keep-up-with-its-ambitions). Data volume is not a constraint either: at Ryff, VFX supervisor Pete Draper [tracked 18,300 shots, 2,317 assets and 543 active projects](https://blog.cg-wire.com/how-vfx-supervisor-manages-hundreds-of-projects-with-kitsu/) in a single Kitsu instance. In late 2025, CGWire counted [more than 10,000 professionals using Kitsu daily](https://blog.cg-wire.com/kitsu-v1-0-0-is-out). Large teams work with role-based permissions and studio-wide views filtered by production, department, person and status, so each artist sees their own tasks while producers have an overview of everything.

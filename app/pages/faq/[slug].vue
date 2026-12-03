@@ -29,16 +29,12 @@
 </template>
 
 <script setup>
-<<<<<<< HEAD
-const { locale, locales } = useI18n()
+const { locale, locales, t } = useI18n()
 const route = useRoute()
 const setI18nParams = useSetI18nParams()
-=======
 import { ChevronRight } from 'lucide-vue-next'
 
-const { locale, t } = useI18n()
 const localePath = useLocalePath()
->>>>>>> main
 
 // The slug in the URL is the localized one, stored in the entry's frontmatter.
 const slug = computed(() => route.params.slug)
@@ -53,51 +49,40 @@ const { data: page } = await useAsyncData(
       .first()
 )
 
-console.log(page.value)
+if (!page.value) {
+  throw createError({ statusCode: 404, statusMessage: 'FAQ entry not found' })
+}
 
-<<<<<<< HEAD
-// if (!page.value) {
-//   throw createError({ statusCode: 404, statusMessage: 'FAQ entry not found' })
-// }
+// Language-independent key shared by every translation of this entry
+// (e.g. `custom-integration` for `faq/fr/custom-integration.md`).
+const filename = computed(() => page.value?.stem?.split('/').pop())
 
-// // Language-independent key shared by every translation of this entry
-// // (e.g. `custom-integration` for `faq/fr/custom-integration.md`).
-// const filename = computed(() => page.value?.stem?.split('/').pop())
+// Localized slugs for the language switcher
+const localeCodes = locales.value.map(l => (typeof l === 'string' ? l : l.code))
+const pageLocale = locale.value
+const otherLocales = localeCodes.filter(loc => loc !== pageLocale)
 
-// // Localized slugs for the language switcher
-// const localeCodes = locales.value.map(l => (typeof l === 'string' ? l : l.code))
-// const pageLocale = locale.value
-// const otherLocales = localeCodes.filter(loc => loc !== pageLocale)
+const useFaqTranslation = loc =>
+  useAsyncData(
+    () => `faq-translation-${loc}-${filename.value}`,
+    () =>
+      queryCollection('faq')
+        .where('stem', '=', `faq/${loc}/${filename.value}`)
+        .select('slug')
+        .first()
+  )
 
-// const useFaqTranslation = loc =>
-//   useAsyncData(
-//     () => `faq-translation-${loc}-${filename.value}`,
-//     () =>
-//       queryCollection('faq')
-//         .where('stem', '=', `faq/${loc}/${filename.value}`)
-//         .select('slug')
-//         .first()
-//   )
+const translations = await Promise.all(otherLocales.map(useFaqTranslation))
 
-// const translations = await Promise.all(otherLocales.map(useFaqTranslation))
+const i18nParams = Object.fromEntries([
+  [pageLocale, { slug: slug.value }],
+  ...otherLocales.map((loc, i) => [
+    loc,
+    { slug: translations[i].data.value?.slug }
+  ])
+])
 
-// const i18nParams = Object.fromEntries([
-//   [pageLocale, { slug: slug.value }],
-//   ...otherLocales.map((loc, i) => [
-//     loc,
-//     { slug: translations[i].data.value?.slug }
-//   ])
-// ])
-
-// setI18nParams(i18nParams)
-
-// // SEO
-// useSEO({
-//   title: `CGWire | ${page.value.title}`,
-//   description: page.value.meta.subtitle
-// })
-</script>
-=======
+setI18nParams(i18nParams)
 // Same key and handler as the footer list, so the entries are loaded once.
 const { data: faqPages } = await useAsyncData(
   `faq-footer-index-${locale.value}`,
@@ -116,7 +101,7 @@ const moreLinks = computed(() => [
     title: `Kitsu vs ${name}`,
     to: localePath({
       name: 'slug-alternative',
-      params: { slug: t(`slugs.${key}`) }
+      params: { slug: key }
     })
   })),
   {
@@ -125,13 +110,13 @@ const moreLinks = computed(() => [
     to: localePath('self-hosted')
   },
   ...(faqPages.value || [])
-    .filter(faq => faq.meta.slug !== page.value.meta.slug)
+    .filter(faq => faq.slug !== page.value.meta.slug)
     .map(faq => ({
-      key: faq.meta.slug,
+      key: faq.slug,
       title: faq.title,
       to: localePath({
         name: 'faq-slug',
-        params: { slug: t(`slugs.${faq.meta.slug}`) }
+        params: { slug: faq.slug }
       })
     }))
 ])
@@ -160,8 +145,6 @@ useSEO({
     font-size 1.25rem
     color var(--pg-text-mid, text-slate)
 
-// Text column narrower than the page (about 70 characters per line) for
-// reading; tables and customer stories keep the full page width.
 .faq-body
     margin-top 3rem
 
@@ -225,4 +208,3 @@ useSEO({
         flex 0 0 auto
         color cgwiregreen
 </style>
->>>>>>> main

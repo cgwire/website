@@ -1,20 +1,20 @@
 <template>
-  <div v-if="quote" class="lean-quote">
+  <div v-if="testimonial" class="lean-quote">
     <blockquote class="lean-quote-text block-colored">
       <p>
-        {{ quote.meta.quote }}
+        {{ testimonial.meta.quote }}
       </p>
       <footer class="lean-quote-author">
         <NuxtImg
           class="lean-quote-avatar"
-          :src="quote.meta.image"
-          :alt="quote.meta.interviewee"
+          :src="testimonial.meta.image"
+          :alt="testimonial.meta.interviewee"
         />
-        {{ quote.meta.interviewee }},
+        {{ testimonial.meta.interviewee }},
         {{
           $t('main.roleAt', {
-            role: quote.meta.role,
-            studio: quote.meta.studio
+            role: testimonial.meta.role,
+            studio: testimonial.meta.studio
           })
         }}
       </footer>
@@ -24,14 +24,21 @@
 
 <script setup>
 const props = defineProps({
+  // Key of the testimonial in the `testimonials` object (e.g. `wizz-1`)
   slug: String
 })
 
 const { locale } = useI18n()
-const slug = computed(() => props.slug)
 
-const { data: quote } = await useTestimonial(() => props.slug, locale)
+const { data: pages } = await usePages(locale, { pageType: 'testimonials' })
 
+const testimonial = computed(() => {
+  for (const page of pages.value ?? []) {
+      const id = page.id.split('/')[3].replace(/\.json$/i, "")
+      if (id == props.slug) return page
+    }
+  return null
+})
 </script>
 
 <style lang="stylus" scoped>

@@ -301,6 +301,13 @@ export default defineNuxtConfig({
           additionalData: `@import "${resolve(__dirname, 'app/assets/styles/variables.styl')}"\n`
         }
       }
+    },
+    optimizeDeps: {
+      include: [
+        '@vue/devtools-core',
+        '@vue/devtools-kit',
+        'vue-matomo'
+      ]
     }
   },
   nitro: {

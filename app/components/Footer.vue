@@ -68,28 +68,16 @@
               $t('header.title.customer-stories')
             }}</nuxt-link>
           </li>
-          <li>
+          <li v-for="feature in featurePages" :key="feature.stem">
             <nuxt-link
               :to="
                 $localePath({
                   name: 'features-slug',
-                  params: { slug: $t('slugs.production-tracker') }
+                  params: { slug: feature.slug }
                 })
               "
             >
-              {{ $t('header.title.production-tracker') }}
-            </nuxt-link>
-          </li>
-          <li>
-            <nuxt-link
-              :to="
-                $localePath({
-                  name: 'features-slug',
-                  params: { slug: $t('slugs.review-engine') }
-                })
-              "
-            >
-              {{ $t('header.title.review-engine') }}
+              {{ feature.name }}
             </nuxt-link>
           </li>
           <li>
@@ -181,28 +169,16 @@
       <div class="footer-col footer-col--faq">
         <p class="footer-title">{{ $t('pricing.faq.title') }}</p>
         <ul class="footer-links">
-          <li>
+          <li v-for="alternative in alternativePages" :key="alternative.stem">
             <nuxt-link
               :to="
                 $localePath({
                   name: 'slug-alternative',
-                  params: { slug: $t('slugs.shotgrid') }
+                  params: { slug: alternative.slug }
                 })
               "
             >
-              Kitsu vs Shotgrid
-            </nuxt-link>
-          </li>
-          <li>
-            <nuxt-link
-              :to="
-                $localePath({
-                  name: 'slug-alternative',
-                  params: { slug: $t('slugs.ftrack') }
-                })
-              "
-            >
-              Kitsu vs Ftrack
+              Kitsu vs {{ alternative.tool }}
             </nuxt-link>
           </li>
           <li>
@@ -216,7 +192,7 @@
               :to="
                 $localePath({
                   name: 'faq-slug',
-                  params: { slug: $t(`slugs.${faq.meta.slug}`) }
+                  params: { slug: faq.slug }
                 })
               "
             >
@@ -239,6 +215,19 @@
 const { locale } = useI18n()
 
 const { data: page } = await usePage(locale, 'index')
+
+// The `slug` of a jsonPages entry is already the localized one, so it can be
+// passed to the route as is. Only the fields needed for the links are
+// selected, since the footer is rendered on every page.
+const { data: featurePages } = await usePages(locale, {
+  pageType: 'features',
+  select: ['stem', 'slug', 'name']
+})
+
+const { data: alternativePages } = await usePages(locale, {
+  pageType: 'alternatives',
+  select: ['stem', 'slug', 'tool']
+})
 
 const { data: faqPages } = await useAsyncData(
   `faq-footer-index-${locale.value}`,

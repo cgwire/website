@@ -1,6 +1,6 @@
 <template>
   <div class="home">
-    <section class="section content introduction">
+     <section class="section content introduction">
       <div class="flexrow">
         <div class="flexrow-item introduction-text">
           <h1 class="title">{{ page.meta.main.title }}</h1>
@@ -39,11 +39,11 @@
           />
         </div>
       </div>
-    </section>
+    </section> 
 
-    <UserLogos />
+     <UserLogos /> 
 
-    <div class="production-success" id="flow">
+     <div class="production-success" id="flow">
       <NuxtImg
         class="production-cover"
         src="/images/backgrounds/flow.png"
@@ -88,9 +88,9 @@
       <p class="has-text-centered main-tagline-explanation">
         {{ page.meta.main.explanation.one }}
       </p>
-    </section>
+    </section> 
 
-    <section class="section content landing-block mt4" data-aos="fade-up">
+     <section class="section content landing-block mt4" data-aos="fade-up">
       <div class="flexrow">
         <div class="flexrow-item landing-text">
           <h2 class="subtitle">
@@ -117,9 +117,9 @@
           />
         </div>
       </div>
-    </section>
+    </section> 
 
-    <section class="section content landing-block" data-aos="fade-up">
+     <section class="section content landing-block" data-aos="fade-up">
       <div class="flexrow reverse">
         <div class="flexrow-item landing-picture">
           <NuxtImg
@@ -146,9 +146,9 @@
           </p>
         </div>
       </div>
-    </section>
+    </section> 
 
-    <section class="section content landing-block" data-aos="fade-up">
+     <section class="section content landing-block" data-aos="fade-up">
       <div class="flexrow">
         <div class="flexrow-item landing-text">
           <h2 class="subtitle">
@@ -175,9 +175,9 @@
           />
         </div>
       </div>
-    </section>
+    </section> 
 
-    <div class="production-success" id="sevenbears">
+     <div class="production-success" id="sevenbears">
       <NuxtImg
         class="production-cover"
         src="/images/backgrounds/sevenbears.png"
@@ -210,18 +210,18 @@
       7 bears - 3D Netflix Series - 10x27'<br />
       <em>Folivari</em><br />
       {{ page.meta.kitsu.tracked }}
-    </div>
+    </div> 
 
-    <section class="section content landing-block" data-aos="fade-up">
+     <section class="section content landing-block" data-aos="fade-up">
       <h2 class="subtitle main-tagline">
         {{ page.meta.main.explanation.title.four }}
       </h2>
       <p class="has-text-centered main-tagline-explanation">
         {{ page.meta.main.explanation.text.four }}
       </p>
-    </section>
+    </section> 
 
-    <section class="mt4 features">
+     <section class="mt4 features">
       <div class="tabs flexcolumn">
         <div class="flexrow tab-list">
           <button
@@ -329,9 +329,9 @@
           </Transition>
         </div>
       </div>
-    </section>
+    </section> 
 
-    <section class="section content landing-block" data-aos="fade-up">
+     <section class="section content landing-block" data-aos="fade-up">
       <h2 class="subtitle main-tagline">
         {{ page.meta.kitsu.stats.title }}
       </h2>
@@ -340,9 +340,9 @@
       </p>
 
       <StatsBlock :stats="page.meta.kitsu.stats" />
-    </section>
+    </section> 
 
-    <section
+     <section
       class="section content testimonials-section mt8"
       data-aos="fade-up"
     >
@@ -376,9 +376,9 @@
           </blockquote>
         </div>
       </div>
-    </section>
+    </section> 
 
-    <section class="flexcolumn landing-block mt8">
+     <section class="flexcolumn landing-block mt8">
       <h2 class="subtitle main-tagline">
         {{ page.meta.kitsu.scale.stories }}
       </h2>
@@ -412,9 +412,9 @@
           {{ page.meta.kitsu.scale.storiesReadMore }}
         </nuxt-link>
       </p>
-    </section>
+    </section> 
 
-    <div class="production-success" id="mushmush">
+     <div class="production-success" id="mushmush">
       <NuxtImg
         class="production-cover"
         src="/images/backgrounds/mushmush.jpg"
@@ -445,14 +445,14 @@
           d="M0,153L34.3,138.8C68.6,125,137,96,206,82.2C274.3,68,343,68,411,79.3C480,91,549,113,617,124.7C685.7,136,754,136,823,121.8C891.4,108,960,79,1029,68C1097.1,57,1166,62,1234,68C1302.9,74,1371,79,1440,90.7C1508.6,102,1577,119,1646,127.5C1714.3,136,1783,136,1851,113.3C1920,91,1989,45,2057,45.3C2125.7,45,2194,91,2263,102C2331.4,113,2400,91,2469,85C2537.1,79,2606,91,2674,79.3C2742.9,68,2811,34,2880,22.7C2948.6,11,3017,23,3086,45.3C3154.3,68,3223,102,3291,119C3360,136,3429,136,3497,113.3C3565.7,91,3634,45,3703,34C3771.4,23,3840,45,3909,62.3C3977.1,79,4046,91,4114,79.3C4182.9,68,4251,34,4320,42.5C4388.6,51,4457,102,4526,102C4594.3,102,4663,51,4731,51C4800,51,4869,102,4903,127.5L4937.1,153L4937.1,170L4902.9,170C4868.6,170,4800,170,4731,170C4662.9,170,4594,170,4526,170C4457.1,170,4389,170,4320,170C4251.4,170,4183,170,4114,170C4045.7,170,3977,170,3909,170C3840,170,3771,170,3703,170C3634.3,170,3566,170,3497,170C3428.6,170,3360,170,3291,170C3222.9,170,3154,170,3086,170C3017.1,170,2949,170,2880,170C2811.4,170,2743,170,2674,170C2605.7,170,2537,170,2469,170C2400,170,2331,170,2263,170C2194.3,170,2126,170,2057,170C1988.6,170,1920,170,1851,170C1782.9,170,1714,170,1646,170C1577.1,170,1509,170,1440,170C1371.4,170,1303,170,1234,170C1165.7,170,1097,170,1029,170C960,170,891,170,823,170C754.3,170,686,170,617,170C548.6,170,480,170,411,170C342.9,170,274,170,206,170C137.1,170,69,170,34,170L0,170Z"
         ></path>
       </svg>
-    </div>
+    </div> 
 
-    <div class="production-type">
+     <div class="production-type">
       Mush Mush, 3D TV Series - 52x11 minutes <br />
       2 seasons<br />
       <em>La Cabane</em><br />
       {{ page.meta.kitsu.tracked }}
-    </div>
+    </div> 
 
     <section class="section supporters" data-aos="fade-up">
       <h2 class="subtitle tagline mb1">
@@ -513,12 +513,9 @@
 </template>
 
 <script setup>
-const LOCALES = ['en', 'fr', 'ja']
 const PAGE_TYPE = 'pages'
 
-const { locale } = useI18n()
-const route = useRoute()
-const setI18nParams = useSetI18nParams()
+const { locale, t } = useI18n()
 
 const slug = ref('index')
 
@@ -533,33 +530,6 @@ if (!page.value) {
     fatal: true
   })
 }
-
-// Translations of a page share the same filename (e.g. `pages/fr/about.json`).
-const filename = computed(() => getPageFilename(page.value))
-
-const translations = await Promise.all(
-  LOCALES.map((loc) =>
-    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
-  )
-)
-
-setI18nParams(
-  Object.fromEntries(
-    LOCALES.map((loc, i) => [
-      loc,
-      {
-        slug:
-          loc === locale.value ? slug.value : translations[i].data.value?.slug
-      }
-    ])
-  )
-)
-
-useSEO({
-  title: 'CGWire | ' + page.value.title,
-  description: t('seo.home'),
-  imagePath: 'teaser.png'
-})
 
 const img = useImage()
 
@@ -604,13 +574,9 @@ onBeforeUnmount(() => teaserObserver?.disconnect())
 const featureTabs = ['forecast', 'todos', 'reviews', 'reports', 'api']
 const featureTab = ref('todos')
 
-const { queryCustomerStories } = useCustomerStories(locale)
-
-const { data: customerStories } = await useAsyncData(
-  `index-customer-stories-${locale.value}`,
-  queryCustomerStories,
-  { watch: [locale] }
-)
+const { data: customerStories } = await usePages(locale, {
+    pageType: 'customer_stories'
+  })
 
 const pairedStudies = computed(() =>
   customerStories.value
@@ -626,13 +592,9 @@ const pairedStudies = computed(() =>
     )
 )
 
-const { queryTestimonials } = useTestimonials(locale)
-
-const { data: testimonials } = await useAsyncData(
-  `index-testimonials-${locale.value}`,
-  queryTestimonials,
-  { watch: [locale] }
-)
+const { data: testimonials } = await usePages(locale, {
+    pageType: 'testimonials'
+  })
 
 // One quote per studio so the homepage stays varied: the collection is ordered
 // by stem, so without this a studio with many quotes (cube-1..5) would fill the
@@ -645,217 +607,266 @@ const homeTestimonials = computed(() => {
     return true
   })
 })
+
+useSEO({
+  title: 'CGWire | ' + page.value.title,
+  description: t('seo.home'),
+  imagePath: 'teaser.png'
+})
 </script>
 
-<style lang="stylus" scoped>
-div.body
-    // The weight is set here: the title of the stories block is not in a
-    // .content section and was thinner than the other ones.
-    h2.subtitle.main-tagline
-        font-size 4em
-        font-weight 600
-        margin-bottom 0.5em
+<style scoped>
+div.body h2.subtitle.main-tagline {
+  font-size: 4em;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
 
-    h2.subtitle.tagline
-        font-size 3em
-        margin-bottom 0.5em
+div.body h2.subtitle.tagline {
+  font-size: 3em;
+  margin-bottom: 0.5em;
+}
 
-    .main-tagline-explanation
-        font-size 1.5em
+div.body .main-tagline-explanation {
+  font-size: 1.5em;
+}
 
-    .tagline-explanation
-        font-size 1.3em
+div.body .tagline-explanation {
+  font-size: 1.3em;
+}
 
-    .conclusion-text
-        margin-top 12rem
+div.body .conclusion-text {
+  margin-top: 12rem;
+}
 
-    .read-more-stories
-        font-size 1.1em
-        font-weight 600
+div.body .read-more-stories {
+  font-size: 1.1em;
+  font-weight: 600;
+}
 
-    .tab-list
-        margin auto
+div.body .tab-list {
+  margin: auto;
+}
 
-    // The tabs are buttons, to be reached with the keyboard: they keep the
-    // look of the text they were.
-    .tabs .tab
-        background none
-        border-top 0
-        border-left 0
-        border-right 0
-        font-family inherit
-        line-height inherit
-        padding 0
+div.body .tabs .tab {
+  background: none;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  font-family: inherit;
+  line-height: inherit;
+  padding: 0;
+}
 
-    .tabs
-        .tab-info
-            width 100%
+div.body .tabs .tab-info {
+  width: 100%;
+}
 
-    // Feature tabs: classes of <Transition name="fade">.
-    .fade-enter-active
-    .fade-leave-active
-        transition opacity 0.15s
+/* Feature tabs: classes of <Transition name="fade">. */
+div.body .fade-enter-active,
+div.body .fade-leave-active {
+  transition: opacity 0.15s;
+}
 
-    .fade-enter-from
-    .fade-leave-to
-        opacity 0
+div.body .fade-enter-from,
+div.body .fade-leave-to {
+  opacity: 0;
+}
 
-    .watch-button
-        display none
+div.body .watch-button {
+  display: none;
+}
 
-    // The stories block is not a .section: it gets the same gutter and
-    // the same width, else its title and its text (a long line in
-    // Japanese) touch both edges of the screen.
-    @media(min-width 801px)
-        .landing-block.flexcolumn
-            margin-left auto
-            margin-right auto
-            max-width 1200px
-            padding 0 1.5rem
+@media (min-width: 801px) {
+  div.body .landing-block.flexcolumn {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1200px;
+    padding: 0 1.5rem;
+  }
 
-        // The margin of the last card moved the centered row to the left.
-        .stories section.customer-story:last-child
-            margin-right 0
+  div.body .stories section.customer-story:last-child {
+    margin-right: 0;
+  }
+}
 
-    @media(min-width 1024px)
-        .landing-block.flexcolumn
-            padding 0 3rem
+@media (min-width: 1024px) {
+  div.body .landing-block.flexcolumn {
+    padding: 0 3rem;
+  }
+}
 
-    @media(max-width 800px)
+@media (max-width: 800px) {
+  div.body .features .tabs {
+    padding-left: 1rem;
+    padding-top: 1rem;
+  }
 
-        .features
-            .tabs
-              padding-left 1rem
-              padding-top 1rem
+  div.body .introduction h1.title {
+    font-size: 2.8em;
+  }
 
-        .introduction h1.title
-            font-size 2.8em
+  div.body h2.subtitle.main-tagline {
+    font-weight: bold;
+    font-size: 2.6em;
+  }
 
-        h2.subtitle.main-tagline
-            font-weight bold
-            font-size 2.6em
+  div.body .main-tagline-explanation {
+    margin-bottom: 2em;
+    font-size: 1.1em;
+  }
 
-        .main-tagline-explanation
-            margin-bottom 2em
-            font-size 1.1em
+  div.body h2.subtitle.tagline {
+    font-size: 2em;
+  }
 
-        h2.subtitle.tagline
-            font-size 2em
+  div.body .tagline-explanation {
+    font-size: 1.2em;
+  }
 
-        .tagline-explanation
-            font-size 1.2em
+  div.body .stories {
+    flex-direction: column;
+  }
 
-        .stories
-            flex-direction column
+  div.body .stories section.customer-story {
+    margin: 0 1em 1em 1em;
+  }
 
-            section.customer-story
-                margin 0 1em 1em 1em
+  div.body .tabs {
+    padding: 0.5em;
+    margin: 1em;
+  }
 
-        .tabs
-            padding .5em
-            margin 1em
+  div.body .tabs .tab {
+    font-size: 0.8em;
+  }
 
-            .tab
-                font-size 0.8em
+  div.body .tabs .tab-info p {
+    font-size: 0.75em;
+  }
 
-            .tab-info
-              p
-                  font-size 0.75em
+  div.body .tabs .tab-info img {
+    max-width: 98%;
+    min-width: 98%;
+    width: 98%;
+  }
+}
 
-              img
-                  max-width 98%
-                  min-width 98%
-                  width 98%
+.shadow {
+  filter: drop-shadow(3px 3px 3px rgba(0, 0, 0, 0.3));
+  background-position: 0 -80px;
+}
 
-.shadow
-    filter drop-shadow(3px 3px 3px rgba(0, 0, 0, .3))
-    background-position 0 -80px
+.shadow-up {
+  filter: drop-shadow(0 -3px 3px rgba(0, 0, 0, 0.3));
+}
 
-.shadow-up
-    filter drop-shadow(0 -3px 3px rgba(0,0,0,0.3))
+@media (max-width: 1120px) {
+  .production-type {
+    display: none;
+  }
+}
 
-@media(max-width 1120px)
-    .production-type
-        display none
+/* The covers are images and not CSS backgrounds, to load the ones under
+   the fold lazily. */
+.production-success {
+  position: relative;
+}
 
-// The covers are images and not CSS backgrounds, to load the ones under
-// the fold lazily.
-.production-success
-    position relative
+.production-success .production-cover {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+}
 
-    .production-cover
-        position absolute
-        inset 0
-        width 100%
-        height 100%
-        max-width none
-        object-fit cover
+.production-success svg {
+  position: relative;
+}
 
-    svg
-        position relative
+.second-wave {
+  position: relative;
+  top: 10px;
+}
 
-.second-wave
-    position relative
-    top 10px
+.production-type {
+  background: lightblue;
+  border-radius: 1em;
+  width: 350px;
+  float: right;
+  padding: 1em;
+  font-size: 0.9em;
+  position: relative;
+  right: 1em;
+  top: -80px;
+}
 
-.production-type
-    background lightblue
-    border-radius 1em
-    width 350px
-    float right
-    padding 1em
-    font-size 0.9em
-    position relative
-    right 1em
-    top -80px
+.features {
+  min-height: 300px;
+}
 
-.features
-    min-height 300px
+.landing-text {
+  flex: 1;
+}
 
-.landing-text
-  flex 1
+.landing-picture {
+  max-width: 600px;
+}
 
-.landing-picture
-  max-width 600px
+.section.supporters {
+  margin-top: 6rem;
+}
 
-.section.supporters
-  margin-top 6rem
+@media (max-width: 800px) {
+  .section.supporters {
+    margin-left: 1em;
+    margin-right: 1em;
+  }
+}
 
-  @media(max-width 800px)
-    margin-left 1em
-    margin-right 1em
+.supporter-list .flexrow-item {
+  flex: 1;
+}
 
-.supporter-list
-  .flexrow-item
-    flex 1
+.feature-img-wrapper {
+  display: flex;
+  justify-content: center;
+}
 
-.feature-img-wrapper
-  display flex
-  justify-content center
+.feature-img-wrapper img {
+  width: 100%;
+}
 
-.feature-img-wrapper img
-  width 100%
+video {
+  -webkit-filter: brightness(101.5%);
+  width: 100%;
+  max-width: 550px;
+}
 
-video
-  -webkit-filter brightness(101.5%)
-  width 100%
-  max-width 550px
+.introduction {
+  max-width: 1200px;
+}
 
-.introduction
-  max-width 1200px
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2em;
+  margin-top: 2em;
+}
 
-.testimonials-grid
-    display grid
-    grid-template-columns 1fr 1fr
-    gap 2em
-    margin-top 2em
+.testimonials-grid .testimonial-item:first-child {
+  grid-column: 1 / -1;
+}
 
-    .testimonial-item:first-child
-        grid-column 1 / -1
+@media (max-width: 800px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
 
-    @media(max-width 800px)
-        grid-template-columns 1fr
-
-        .testimonial-item:first-child
-            grid-column auto
+  .testimonials-grid .testimonial-item:first-child {
+    grid-column: auto;
+  }
+}
 </style>

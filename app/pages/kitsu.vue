@@ -190,8 +190,10 @@
 const LOCALES = ['en', 'fr', 'ja']
 const PAGE_TYPE = 'pages'
 
-const { locale } = useI18n()
+const { locale, t } = useI18n()
 const route = useRoute()
+const router = useRouter()
+
 const setI18nParams = useSetI18nParams()
 
 const slug = computed(() =>
@@ -232,12 +234,9 @@ setI18nParams(
 )
 
 // The figures are the ones of the home page, kept in a single place.
-const { pageQuery: indexPageQuery } = usePage(locale, ref('index'))
-const { data: indexPage } = await useAsyncData(
-  `index-${locale.value}`,
-  indexPageQuery,
-  { watch: [locale] }
-)
+const { data: indexPage } = usePage(locale, ref('index'), {
+  pageType: 'pages'
+})
 const stats = computed(() => indexPage.value.meta.kitsu.stats)
 
 // Questions a studio asks when it evaluates the product. The footer lists
@@ -285,13 +284,9 @@ const TAB_STORIES = {
   Games: ['sparx']
 }
 
-const { queryCustomerStories } = useCustomerStories(locale)
-
-const { data: customerStories } = await useAsyncData(
-  `kitsu-customer-stories-${locale.value}`,
-  queryCustomerStories,
-  { watch: [locale] }
-)
+const { data: customerStories } = usePages(locale, {
+  pageType: 'customer_stories'
+})
 
 const tabStories = computed(() =>
   (TAB_STORIES[currentTab.value] || [])
