@@ -582,19 +582,23 @@
           },
           {
             "time": "14:45",
-            "company": "外部コントリビューター",
-            "speaker": "登壇者は近日公開",
-            "title": "テーマは近日公開",
-            "role": "外部コントリビューター",
-            "initials": "?"
+            "company": "Magic Hammer Studio",
+            "speaker": "Eduardo Palucha",
+            "title": "あらゆるプロジェクトに一つのKitsu",
+            "subtitle": "Magic Hammer Studioは多数のCMと短編映画をどう並行して制作しているか",
+            "role": "Magic Hammer Studio",
+            "file": "summit/eduardo.jpg",
+            "url": "https://magichammer.com.mx/"
           },
           {
             "time": "15:30",
             "company": "Xilam - パリ第8大学",
             "speaker": "Swann Martinez",
-            "title": "テーマは近日公開",
+            "title": "プラグインでKitsuを拡張する",
+            "subtitle": "XilamはKitsuプラグインを制作現場でどう活用しているか",
             "role": "Xilam - パリ第8大学",
-            "file": "summit/swann.jpg"
+            "file": "summit/swann.jpg",
+            "url": "https://xilam.com/"
           },
           {
             "time": "16:15",
@@ -607,11 +611,12 @@
           },
           {
             "time": "17:00",
-            "company": "外部コントリビューター",
-            "speaker": "登壇者は近日公開",
+            "company": "Andarta Pictures",
+            "speaker": "Dee Courreau",
             "title": "テーマは近日公開",
-            "role": "外部コントリビューター",
-            "initials": "?"
+            "role": "Andarta Pictures",
+            "file": "summit/dee.jpg",
+            "url": "https://andarta-pictures.com/"
           },
           {
             "time": "17:45",

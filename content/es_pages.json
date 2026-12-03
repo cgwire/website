@@ -601,19 +601,23 @@
           },
           {
             "time": "14:45",
-            "company": "Colaborador externo",
-            "speaker": "Ponente por anunciar",
-            "title": "Tema por anunciar",
-            "role": "Colaborador externo",
-            "initials": "?"
+            "company": "Magic Hammer Studio",
+            "speaker": "Eduardo Palucha",
+            "title": "Un solo Kitsu para cada tipo de proyecto",
+            "subtitle": "Cómo Magic Hammer Studio lleva a la vez numerosos anuncios y cortometrajes",
+            "role": "Magic Hammer Studio",
+            "file": "summit/eduardo.jpg",
+            "url": "https://magichammer.com.mx/"
           },
           {
             "time": "15:30",
             "company": "Xilam - Universidad Paris 8",
             "speaker": "Swann Martinez",
-            "title": "Tema por anunciar",
+            "title": "Ampliar Kitsu con plugins",
+            "subtitle": "Cómo Xilam usa los plugins de Kitsu en producción",
             "role": "Xilam - Universidad Paris 8",
-            "file": "summit/swann.jpg"
+            "file": "summit/swann.jpg",
+            "url": "https://xilam.com/"
           },
           {
             "time": "16:15",
@@ -626,11 +630,12 @@
           },
           {
             "time": "17:00",
-            "company": "Colaborador externo",
-            "speaker": "Ponente por anunciar",
+            "company": "Andarta Pictures",
+            "speaker": "Dee Courreau",
             "title": "Tema por anunciar",
-            "role": "Colaborador externo",
-            "initials": "?"
+            "role": "Andarta Pictures",
+            "file": "summit/dee.jpg",
+            "url": "https://andarta-pictures.com/"
           },
           {
             "time": "17:45",

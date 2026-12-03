@@ -601,19 +601,23 @@
           },
           {
             "time": "14:45",
-            "company": "外部嘉宾",
-            "speaker": "嘉宾待公布",
-            "title": "主题待公布",
-            "role": "外部嘉宾",
-            "initials": "?"
+            "company": "Magic Hammer Studio",
+            "speaker": "Eduardo Palucha",
+            "title": "一个 Kitsu，应对各类项目",
+            "subtitle": "Magic Hammer Studio 如何同时推进众多广告与短片项目",
+            "role": "Magic Hammer Studio",
+            "file": "summit/eduardo.jpg",
+            "url": "https://magichammer.com.mx/"
           },
           {
             "time": "15:30",
             "company": "Xilam - 巴黎第八大学",
             "speaker": "Swann Martinez",
-            "title": "主题待公布",
+            "title": "用插件扩展 Kitsu",
+            "subtitle": "Xilam 如何在制作中使用 Kitsu 插件",
             "role": "Xilam - 巴黎第八大学",
-            "file": "summit/swann.jpg"
+            "file": "summit/swann.jpg",
+            "url": "https://xilam.com/"
           },
           {
             "time": "16:15",
@@ -626,11 +630,12 @@
           },
           {
             "time": "17:00",
-            "company": "外部嘉宾",
-            "speaker": "嘉宾待公布",
+            "company": "Andarta Pictures",
+            "speaker": "Dee Courreau",
             "title": "主题待公布",
-            "role": "外部嘉宾",
-            "initials": "?"
+            "role": "Andarta Pictures",
+            "file": "summit/dee.jpg",
+            "url": "https://andarta-pictures.com/"
           },
           {
             "time": "17:45",

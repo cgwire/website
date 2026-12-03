@@ -601,19 +601,23 @@
           },
           {
             "time": "14:45",
-            "company": "외부 기여자",
-            "speaker": "연사 추후 발표",
-            "title": "주제 추후 발표",
-            "role": "외부 기여자",
-            "initials": "?"
+            "company": "Magic Hammer Studio",
+            "speaker": "Eduardo Palucha",
+            "title": "모든 종류의 프로젝트를 위한 하나의 Kitsu",
+            "subtitle": "Magic Hammer Studio가 수많은 광고와 단편 영화를 함께 운영하는 방법",
+            "role": "Magic Hammer Studio",
+            "file": "summit/eduardo.jpg",
+            "url": "https://magichammer.com.mx/"
           },
           {
             "time": "15:30",
             "company": "Xilam - 파리 8대학",
             "speaker": "Swann Martinez",
-            "title": "주제 추후 발표",
+            "title": "플러그인으로 Kitsu 확장하기",
+            "subtitle": "Xilam이 제작 현장에서 Kitsu 플러그인을 활용하는 방법",
             "role": "Xilam - 파리 8대학",
-            "file": "summit/swann.jpg"
+            "file": "summit/swann.jpg",
+            "url": "https://xilam.com/"
           },
           {
             "time": "16:15",
@@ -626,11 +630,12 @@
           },
           {
             "time": "17:00",
-            "company": "외부 기여자",
-            "speaker": "연사 추후 발표",
+            "company": "Andarta Pictures",
+            "speaker": "Dee Courreau",
             "title": "주제 추후 발표",
-            "role": "외부 기여자",
-            "initials": "?"
+            "role": "Andarta Pictures",
+            "file": "summit/dee.jpg",
+            "url": "https://andarta-pictures.com/"
           },
           {
             "time": "17:45",
