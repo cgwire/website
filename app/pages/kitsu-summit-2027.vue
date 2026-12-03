@@ -66,7 +66,6 @@
     <section class="s-speakers">
       <div class="s-container">
         <h2>{{ page.meta.speakers.title }}</h2>
-        <p class="s-lead">{{ page.meta.speakers.description }}</p>
         <div class="s-speaker-grid">
           <article
             class="s-speaker"
