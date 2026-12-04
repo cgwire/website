@@ -564,8 +564,7 @@
         "illustrationAlt": "Illustration du Kitsu Summit : des animaux sur scène et dans le public"
       },
       "speakers": {
-        "title": "Intervenants",
-        "description": "D'autres intervenants seront annoncés prochainement."
+        "title": "Intervenants"
       },
       "schedule": {
         "title": "Programme",
@@ -582,19 +581,23 @@
           },
           {
             "time": "14:45",
-            "company": "Contributeur externe",
-            "speaker": "Intervenant à venir",
-            "title": "Sujet à venir",
-            "role": "Contributeur externe",
-            "initials": "?"
+            "company": "Magic Hammer Studio",
+            "speaker": "Eduardo Palucha",
+            "title": "Un seul Kitsu pour tous les projets",
+            "subtitle": "Comment Magic Hammer Studio mène de front de nombreuses publicités et courts métrages",
+            "role": "Magic Hammer Studio",
+            "file": "summit/eduardo.jpg",
+            "url": "https://magichammer.com.mx/"
           },
           {
             "time": "15:30",
             "company": "Xilam - Université Paris 8",
             "speaker": "Swann Martinez",
-            "title": "Sujet à venir",
+            "title": "Étendre Kitsu avec des plugins",
+            "subtitle": "Comment Xilam utilise les plugins Kitsu en production",
             "role": "Xilam - Université Paris 8",
-            "file": "summit/swann.jpg"
+            "file": "summit/swann.jpg",
+            "url": "https://xilam.com/"
           },
           {
             "time": "16:15",
@@ -607,11 +610,12 @@
           },
           {
             "time": "17:00",
-            "company": "Contributeur externe",
-            "speaker": "Intervenant à venir",
+            "company": "Andarta Pictures",
+            "speaker": "Dee Courreau",
             "title": "Sujet à venir",
-            "role": "Contributeur externe",
-            "initials": "?"
+            "role": "Andarta Pictures",
+            "file": "summit/dee.jpg",
+            "url": "https://andarta-pictures.com/"
           },
           {
             "time": "17:45",

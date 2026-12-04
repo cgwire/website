@@ -127,8 +127,11 @@ export default defineNuxtConfig({
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         // The site has its own dark mode: stop Dark Reader based night modes
-        // (Firefox iOS) from recoloring it, they turn the SVG waves black.
-        { name: 'darkreader-lock' },
+        // (Firefox iOS and Android) from recoloring it, they turn the SVG waves
+        // black. Nuxt drops a meta without content.
+        { name: 'darkreader-lock', content: 'true' },
+        // The theme class sets the color-scheme that applies (dark.styl).
+        { name: 'color-scheme', content: 'light dark' },
         {
           name: 'keywords',
           content:
@@ -204,7 +207,6 @@ export default defineNuxtConfig({
     }
   },
   css: [
-    // "bulma",
     '~/assets/styles/app.styl',
     '~/assets/styles/bulma.css',
     '~/assets/styles/dark.styl'

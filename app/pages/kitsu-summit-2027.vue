@@ -66,7 +66,6 @@
     <section class="s-speakers">
       <div class="s-container">
         <h2>{{ page.meta.speakers.title }}</h2>
-        <p class="s-lead">{{ page.meta.speakers.description }}</p>
         <div class="s-speaker-grid">
           <article
             class="s-speaker"
@@ -92,7 +91,17 @@
               {{ speaker.initials || initials(speaker.speaker) }}
             </div>
             <h3>{{ speaker.speaker }}</h3>
-            <p class="s-role">{{ speaker.role }}</p>
+            <p class="s-role">
+              <a
+                v-if="speaker.url"
+                :href="speaker.url"
+                target="_blank"
+                rel="noopener"
+              >
+                {{ speaker.role }}
+              </a>
+              <template v-else>{{ speaker.role }}</template>
+            </p>
             <template v-if="!speaker.initials">
               <p class="s-talk">{{ speaker.title }}</p>
               <p class="s-subtitle" v-if="speaker.subtitle">
@@ -132,7 +141,15 @@
               </p>
               <p class="s-slot-speaker">
                 {{ slot.speaker }}
-                <span>{{ slot.company }}</span>
+                <a
+                  v-if="slot.url"
+                  :href="slot.url"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  {{ slot.company }}
+                </a>
+                <span v-else>{{ slot.company }}</span>
               </p>
             </div>
           </li>
@@ -604,10 +621,17 @@ li:last-child .s-slot
   font-weight: 700
   margin-top: 0.5rem
 
-  span
+  span, a
     color: night-text
     font-weight: 400
     margin-left: 0.5rem
+
+.s-role a, .s-slot-speaker a
+  text-decoration: underline
+  text-underline-offset: 3px
+
+.s-role a
+  color: inherit
 
 .s-slot-open
   .s-slot-title, .s-slot-speaker
