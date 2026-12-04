@@ -51,6 +51,10 @@ invert-logo()
 html .only-dark
     display none
 
+// The meta tag says both themes exist: the light theme must claim its own.
+html
+    color-scheme light
+
 html.has-dark-mode.theme-dark
     color-scheme dark
     background-color dark-bg
