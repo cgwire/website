@@ -1522,7 +1522,7 @@
       }
     },
     "elite-hosting": {
-      "name": "Elite Hosting",
+      "name": "专业托管",
       "slug": "高端托管",
       "image": "elite-hosting.png",
       "header": {
@@ -1593,7 +1593,7 @@
       ]
     },
     "production-tracker": {
-      "name": "Production Tracker",
+      "name": "制作跟踪",
       "slug": "制作进度跟踪",
       "image": "production-tracker.png",
       "shadow": true,
@@ -1666,7 +1666,7 @@
       }
     },
     "review-engine": {
-      "name": "Review Engine",
+      "name": "审阅引擎",
       "slug": "审阅流程",
       "image": "review-engine.png",
       "shadow": true,
@@ -1734,7 +1734,7 @@
       }
     },
     "studio-database": {
-      "name": "Studio Database",
+      "name": "工作室数据库",
       "slug": "工作室数据库",
       "image": "studio-database.png",
       "header": {
@@ -1805,7 +1805,7 @@
       ]
     },
     "tailor-made-architecture": {
-      "name": "Tailor-Made Architecture",
+      "name": "定制架构",
       "slug": "定制架构",
       "image": "tailor-made-architecture.png",
       "header": {
@@ -1943,7 +1943,7 @@
       }
     },
     "top-notch-support": {
-      "name": "Top Notch Support",
+      "name": "一流支持",
       "slug": "专属支持",
       "image": "top-notch-support.png",
       "shadow": true,

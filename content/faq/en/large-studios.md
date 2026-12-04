@@ -10,14 +10,14 @@ For producers, heads of production and finance directors evaluating Kitsu, CGWir
 
 ## Is Kitsu suited for a studio of 100 people or more?
 
-Kitsu's [Production pricing plan](https://cg-wire.com/pricing) covers up to 100 users, the Studio plan up to 300, and the Enterprise plan has no user limit and adds single sign-on and on-premise installation. Sparx* has been running 600+ people on Kitsu for years, as described in [their case study](https://blog.cg-wire.com/how-sparx-built-a-production-infrastructure-that-could-keep-up-with-its-ambitions). Data volume is not a constraint either: at Ryff, VFX supervisor Pete Draper [tracked 18,300 shots, 2,317 assets and 543 active projects](https://blog.cg-wire.com/how-vfx-supervisor-manages-hundreds-of-projects-with-kitsu/) in a single Kitsu instance. In late 2025, CGWire counted [more than 10,000 professionals using Kitsu daily](https://blog.cg-wire.com/kitsu-v1-0-0-is-out). Large teams work with role-based permissions and studio-wide views filtered by production, department, person and status, so each artist sees their own tasks while producers have an overview of everything.
+Kitsu's [Production pricing plan](https://cg-wire.com/pricing) covers up to 100 users, the Studio plan up to 300, and the Enterprise plan has no user limit and adds single sign-on and on-premise installation. Sparx* (600+ people) has been running on Kitsu for years, as described in [their case study](https://blog.cg-wire.com/how-sparx-built-a-production-infrastructure-that-could-keep-up-with-its-ambitions). Data volume is not a constraint either: at Ryff, VFX supervisor Pete Draper [tracked 18,300 shots, 2,317 assets and 543 active projects](https://blog.cg-wire.com/how-vfx-supervisor-manages-hundreds-of-projects-with-kitsu/) in a single Kitsu instance. In late 2025, CGWire counted [more than 10,000 professionals using Kitsu daily](https://blog.cg-wire.com/kitsu-v1-0-0-is-out). Large teams work with role-based permissions and studio-wide views filtered by production, department, person and status, so each artist sees their own tasks while producers have an overview of everything.
 
 ::quote-content-block{slug="makuta"}
 ::
 
 ## Can Kitsu handle a feature film and a series in parallel?
 
-A single Kitsu instance holds any number of productions, and one artist can be assigned to tasks on several productions at once. Studio-wide views (task lists, team schedule, timesheets) filter by production, person, department and status, so a producer sees a shared animator's load across both projects in one place. Studio Fost ran a [has contributed to four short films, 13 series, 7 feature films, 8 teasers, and 5 title sequences](https://blog.cg-wire.com/fost-animation-studio-kitsu) using multiple Kitsu instances since 2021. Each production keeps its own task types, statuses and validation steps: a series is structured by episode, sequence and shot, a feature by sequence and shot.
+A single Kitsu instance holds any number of productions, and one artist can be assigned to tasks on several productions at once. Studio-wide views (task lists, team schedule, timesheets) filter by production, person, department and status, so a producer sees a shared animator's load across both projects in one place. Studio Fost [has contributed to four short films, 13 series, 7 feature films, 8 teasers, and 5 title sequences](https://blog.cg-wire.com/fost-animation-studio-kitsu) since 2021. Each production keeps its own task types, statuses and validation steps: a series is structured by episode, sequence and shot, a feature by sequence and shot.
 
 ## How does Kitsu handle resource and capacity planning?
 
@@ -34,7 +34,7 @@ In studios running Kitsu, artists typically keep it open all day on their second
 
 CGWire was founded in Paris in 2017 and publishes its company metrics in public at [cg-wire.com/metrics](https://www.cg-wire.com/metrics): revenue, server spend, salaries, cap table and funding history. 
 
-Treasury shows stable growth. The cap table lists five individuals and no investment fund. Total outside funding from 2018 to December 2025 is €856,000, made up of initial funding, public grants (including an Epic Games MegaGrant, CNC and research tax credit) and loans.
+Treasury shows stable growth considering the current state of the industry, with €517K in revenues in 2025 vs €502K in 2024 (+2.99% YoY). The cap table lists five individuals and no investment fund. Total outside funding from 2018 to December 2025 is €856,000, made up of initial funding, public grants (including an Epic Games MegaGrant, CNC and research tax credit) and loans.
 
 Development is continuous: CGWire shipped [weekly releases](https://github.com/cgwire/kitsu/releases) throughout 2026. 
 
@@ -47,6 +47,8 @@ A multi-year plan lets finance teams fix the production-tracking budget for the 
 [Published annual prices](https://cg-wire.com/pricing) are €20 per user per month for Agency (up to 20 users), €30 for Production (up to 100 users) and €35 for Studio (up to 300 users). 
 
 Annual billing is 20% below the monthly rate. Yearly plans can be paid by card, wire transfer or SEPA, and mid-term upgrades are prorated. 
+
+For a subscription over 21 months, the discount jumps to 30%. And 35% above 32 months. 
 
 Contact [sales@cg-wire.com](mailto:sales@cg-wire.com) for a multi-year quote.
 

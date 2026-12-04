@@ -1439,7 +1439,7 @@
   },
   "features": {
     "casting-management": {
-      "name": "Gestion de Casting",
+      "name": "Gestion du casting",
       "slug": "gestion-des-castings",
       "image": "casting-management.png",
       "header": {
@@ -1503,7 +1503,7 @@
       }
     },
     "elite-hosting": {
-      "name": "Elite Hosting",
+      "name": "Hébergement Elite",
       "slug": "hebergement-premium",
       "image": "elite-hosting.png",
       "header": {
@@ -1574,7 +1574,7 @@
       ]
     },
     "production-tracker": {
-      "name": "Production Tracker",
+      "name": "Suivi de production",
       "slug": "suivi-de-production",
       "image": "production-tracker.png",
       "shadow": true,
@@ -1647,7 +1647,7 @@
       }
     },
     "review-engine": {
-      "name": "Review Engine",
+      "name": "Moteur de validation",
       "slug": "moteur-de-revision",
       "image": "review-engine.png",
       "shadow": true,
@@ -1715,7 +1715,7 @@
       }
     },
     "studio-database": {
-      "name": "Studio Database",
+      "name": "Base de données studio",
       "slug": "base-de-donnees-studio",
       "image": "studio-database.png",
       "header": {
@@ -1786,7 +1786,7 @@
       ]
     },
     "tailor-made-architecture": {
-      "name": "Tailor-Made Architecture",
+      "name": "Architecture sur mesure",
       "slug": "architecture-sur-mesure",
       "image": "tailor-made-architecture.png",
       "header": {
@@ -1856,7 +1856,7 @@
       ]
     },
     "team-collaboration": {
-      "name": "Collaboration d'Équipe",
+      "name": "Collaboration d'équipe",
       "slug": "collaboration-equipe",
       "image": "team-collaboration.png",
       "shadow": true,
@@ -1924,7 +1924,7 @@
       }
     },
     "top-notch-support": {
-      "name": "Top Notch Support",
+      "name": "Support de premier plan",
       "slug": "support-premium",
       "image": "top-notch-support.png",
       "shadow": true,

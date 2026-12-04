@@ -1522,7 +1522,7 @@
       }
     },
     "elite-hosting": {
-      "name": "Elite Hosting",
+      "name": "Alojamiento de élite",
       "slug": "alojamiento-premium",
       "image": "elite-hosting.png",
       "header": {
@@ -1593,7 +1593,7 @@
       ]
     },
     "production-tracker": {
-      "name": "Production Tracker",
+      "name": "Seguimiento de producción",
       "slug": "seguimiento-de-produccion",
       "image": "production-tracker.png",
       "shadow": true,
@@ -1666,7 +1666,7 @@
       }
     },
     "review-engine": {
-      "name": "Review Engine",
+      "name": "Motor de revisión",
       "slug": "motor-de-revision",
       "image": "review-engine.png",
       "shadow": true,
@@ -1734,7 +1734,7 @@
       }
     },
     "studio-database": {
-      "name": "Studio Database",
+      "name": "Base de datos del estudio",
       "slug": "base-de-datos-del-estudio",
       "image": "studio-database.png",
       "header": {
@@ -1805,7 +1805,7 @@
       ]
     },
     "tailor-made-architecture": {
-      "name": "Tailor-Made Architecture",
+      "name": "Arquitectura a medida",
       "slug": "arquitectura-a-medida",
       "image": "tailor-made-architecture.png",
       "header": {
@@ -1943,7 +1943,7 @@
       }
     },
     "top-notch-support": {
-      "name": "Top Notch Support",
+      "name": "Soporte de primer nivel",
       "slug": "soporte-premium",
       "image": "top-notch-support.png",
       "shadow": true,

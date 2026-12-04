@@ -1522,7 +1522,7 @@
       }
     },
     "elite-hosting": {
-      "name": "Elite Hosting",
+      "name": "엘리트 호스팅",
       "slug": "프리미엄-호스팅",
       "image": "elite-hosting.png",
       "header": {
@@ -1593,7 +1593,7 @@
       ]
     },
     "production-tracker": {
-      "name": "Production Tracker",
+      "name": "프로덕션 트래커",
       "slug": "제작-진행-관리",
       "image": "production-tracker.png",
       "shadow": true,
@@ -1666,7 +1666,7 @@
       }
     },
     "review-engine": {
-      "name": "Review Engine",
+      "name": "리뷰 엔진",
       "slug": "리뷰-워크플로",
       "image": "review-engine.png",
       "shadow": true,
@@ -1734,7 +1734,7 @@
       }
     },
     "studio-database": {
-      "name": "Studio Database",
+      "name": "스튜디오 데이터베이스",
       "slug": "스튜디오-데이터베이스",
       "image": "studio-database.png",
       "header": {
@@ -1805,7 +1805,7 @@
       ]
     },
     "tailor-made-architecture": {
-      "name": "Tailor-Made Architecture",
+      "name": "맞춤형 아키텍처",
       "slug": "맞춤형-아키텍처",
       "image": "tailor-made-architecture.png",
       "header": {
@@ -1943,7 +1943,7 @@
       }
     },
     "top-notch-support": {
-      "name": "Top Notch Support",
+      "name": "최고 수준의 지원",
       "slug": "전담-지원",
       "image": "top-notch-support.png",
       "shadow": true,
