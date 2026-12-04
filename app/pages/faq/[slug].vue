@@ -29,43 +29,77 @@
 </template>
 
 <script setup>
+const { locale, locales, t } = useI18n()
+const route = useRoute()
+const setI18nParams = useSetI18nParams()
 import { ChevronRight } from 'lucide-vue-next'
 
-const { locale, t } = useI18n()
 const localePath = useLocalePath()
 
-const { slug } = await useI18NSlug()
+// The slug in the URL is the localized one, stored in the entry's frontmatter.
+const slug = computed(() => route.params.slug)
 
+// FAQ entry: looked up by localized slug within the current locale's folder
 const { data: page } = await useAsyncData(
-  `faq-${locale.value}-${slug.value}`,
+  () => `faq-${locale.value}-${slug.value}`,
   () =>
-    queryCollection('faq').path(`/faq/${locale.value}/${slug.value}`).first(),
-  { watch: [locale, slug] }
+    queryCollection('faq')
+      .where('stem', 'LIKE', `faq/${locale.value}/%`)
+      .where('slug', '=', slug.value)
+      .first()
 )
 
 if (!page.value) {
   throw createError({ statusCode: 404, statusMessage: 'FAQ entry not found' })
 }
 
-// Same key and handler as the footer list, so the entries are loaded once.
-const { data: faqPages } = await useAsyncData(
-  `faq-footer-index-${locale.value}`,
-  () =>
-    queryCollection('faq')
-      .where('path', 'LIKE', `/faq/${locale.value}/%`)
-      .all(),
-  { watch: [locale] }
-)
+// Language-independent key shared by every translation of this entry
+// (e.g. `custom-integration` for `faq/fr/custom-integration.md`).
+const filename = computed(() => page.value?.stem?.split('/').pop())
+
+// Localized slugs for the language switcher
+const localeCodes = locales.value.map(l => (typeof l === 'string' ? l : l.code))
+const pageLocale = locale.value
+const otherLocales = localeCodes.filter(loc => loc !== pageLocale)
+
+const useFaqTranslation = loc =>
+  useAsyncData(
+    () => `faq-translation-${loc}-${filename.value}`,
+    () =>
+      queryCollection('faq')
+        .where('stem', '=', `faq/${loc}/${filename.value}`)
+        .select('slug')
+        .first()
+  )
+
+const translations = await Promise.all(otherLocales.map(useFaqTranslation))
+
+const i18nParams = Object.fromEntries([
+  [pageLocale, { slug: slug.value }],
+  ...otherLocales.map((loc, i) => [
+    loc,
+    { slug: translations[i].data.value?.slug }
+  ])
+])
+
+setI18nParams(i18nParams)
+// Same query as the footer list, so the entries are loaded once.
+const { data: faqPages } = await useFaqLinks(locale)
+
+// Same query as the footer, so the alternatives are loaded once.
+const { data: alternativePages } = await usePages(locale, {
+  pageType: 'alternatives',
+  select: ['stem', 'slug', 'tool']
+})
 
 // Same entries and order as the FAQ column of the footer.
-const ALTERNATIVES = { shotgrid: 'Shotgrid', ftrack: 'Ftrack' }
 const moreLinks = computed(() => [
-  ...Object.entries(ALTERNATIVES).map(([key, name]) => ({
-    key,
-    title: `Kitsu vs ${name}`,
+  ...(alternativePages.value || []).map(alternative => ({
+    key: alternative.stem,
+    title: `Kitsu vs ${alternative.tool}`,
     to: localePath({
       name: 'slug-alternative',
-      params: { slug: t(`slugs.${key}`) }
+      params: { slug: alternative.slug }
     })
   })),
   {
@@ -74,13 +108,13 @@ const moreLinks = computed(() => [
     to: localePath('self-hosted')
   },
   ...(faqPages.value || [])
-    .filter(faq => faq.meta.slug !== page.value.meta.slug)
+    .filter(faq => faq.slug !== page.value.slug)
     .map(faq => ({
-      key: faq.meta.slug,
+      key: faq.slug,
       title: faq.title,
       to: localePath({
         name: 'faq-slug',
-        params: { slug: t(`slugs.${faq.meta.slug}`) }
+        params: { slug: faq.slug }
       })
     }))
 ])
@@ -109,8 +143,6 @@ useSEO({
     font-size 1.25rem
     color var(--pg-text-mid, text-slate)
 
-// Text column narrower than the page (about 70 characters per line) for
-// reading; tables and customer stories keep the full page width.
 .faq-body
     margin-top 3rem
 

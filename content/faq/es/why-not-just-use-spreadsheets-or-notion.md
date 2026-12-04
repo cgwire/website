@@ -1,6 +1,6 @@
 ---
 title: "¿Por qué no seguir usando hojas de cálculo o Notion?"
-slug: "why-not-just-use-spreadsheets-or-notion"
+slug: "por-que-no-hojas-de-calculo-o-notion"
 description: "Dónde se quedan cortos las hojas de cálculo y Notion para la producción de animación y VFX, del estado en directo a la revisión de medios, y qué aporta una herramienta dedicada como Kitsu."
 subtitle: ""
 summary: "Kitsu es una herramienta de gestión de producción diseñada para sustituir el mosaico de herramientas genéricas (hojas de cálculo, Notion y costosas licencias de ShotGrid) en el que suelen apoyarse los estudios de animación y VFX. Las hojas de cálculo carecen de seguimiento de estado en directo, control de versiones y mapa de dependencias; Notion se queda corto en revisión de medios y visibilidad del pipeline en tiempo real; y ShotGrid conlleva costes de licencia elevados y complejidad. Estas herramientas \"gratuitas\" o conocidas tienen costes ocultos en horas extra de coordinación, malentendidos, dependencias pasadas por alto y flujos de revisión caóticos. Kitsu cubre estas carencias con versionado automático, seguimiento de dependencias entre assets y planos, flujos de aprobación estructurados y una visibilidad adaptada a cada rol, todo ello disponible en código abierto sin coste inicial y con una API completa para la integración con el pipeline."

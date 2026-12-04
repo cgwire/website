@@ -1,6 +1,6 @@
 ---
 title: "Was passiert, wenn etwas kaputtgeht?"
-slug: "what-happens-if-something-breaks"
+slug: "was-passiert-wenn-etwas-kaputtgeht"
 description: "Der Support hinter Kitsu: direkter Zugang zum Team, das es entwickelt, zugesagte Antwortzeiten, überwachte Instanzen und eine Community von über 400 Studios."
 subtitle: ""
 summary: "Kitsu und CGWire bieten eine solide Support-Struktur, die auf die Realität der Produktion ausgelegt ist: eigener Support mit klar zugesagten Antwortzeiten, direkter Zugang zum Team, das das Produkt entwickelt hat, und eine weltweite Open-Source-Community von über 400 Studios in mehr als 30 Ländern. Cloud-Kunden profitieren von einem SLA mit 99 % Verfügbarkeit, isolierten Instanzen sowie integriertem SSL und integrierter Videoverarbeitung, während On-Premise-Installationen aktiv vom Ops-Team von CGWire überwacht werden. Umfassende Dokumentation, Unterstützung beim Onboarding, eine vollständige REST-API und Integrationen mit gängigen DCC- und Chat-Tools sorgen dafür, dass sich Ihr ganzes Team ohne externe Hilfe einarbeiten kann. Und weil Kitsu Open Source ist, behalten Sie in jedem Fall vollen Zugriff auf den Code und Ihre Daten: ein Sicherheitsnetz, das die meisten Enterprise-Tools nicht bieten können."

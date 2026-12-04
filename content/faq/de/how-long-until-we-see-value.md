@@ -1,6 +1,6 @@
 ---
 title: "Wie lange dauert es, bis sich Kitsu auszahlt?"
-slug: "how-long-until-we-see-value"
+slug: "wann-sich-kitsu-auszahlt"
 description: "Mit den Vorlagen von Kitsu verfolgen Teams ab dem ersten Tag Aufgaben und machen Reviews. Innerhalb einer Woche haben Artists ihre To-do-Listen und Producer ein Live-Dashboard."
 subtitle: ""
 summary: "Teams können wenige Stunden nach der Anmeldung Aufgaben verfolgen, Assets reviewen und Zeiten erfassen: Am ersten Tag stehen ein laufendes Projekt, importierte Asset-Listen und zugewiesene Aufgaben, dank fertiger Pipeline-Vorlagen für 2D, 3D, Kurzfilme und Game-Produktionen. Am Ende der ersten Woche haben Artists persönliche To-do-Listen, der erste Review-Zyklus ist mit zeitgestempelten Annotationen und Versionsvergleichen abgeschlossen, und Producer haben ein Echtzeit-Dashboard, das stundenlanges manuelles Reporting ersetzt. Das Tempo kommt von Startvorlagen, einer minimalen Lernkurve für Artists, Cloud-Hosting ohne IT-Einrichtung und Import-Tools für bestehende Tabellen. Studios in über 30 Ländern, von kleinen Agenturen bis zu großen VFX-Häusern, haben mitten in der Produktion gewechselt, indem sie mit einem Projekt und einem Team begonnen haben. Kitsu ist Open Source und kostenlos selbst zu hosten, ohne Verkaufsgespräch und ohne langwierige Implementierung."

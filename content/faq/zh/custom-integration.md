@@ -1,6 +1,6 @@
 ---
 title: "它能融入我们的流程管线吗？"
-slug: "custom-integration"
+slug: "能否融入我们的流程管线"
 description: "Kitsu 融入您现有的流程管线：REST API、Python SDK、Webhook 以及从 DCC 工具直接发布，无需重建已经运转良好的部分。"
 subtitle: "Kitsu 如何适配真实的制作流程管线"
 summary: "Kitsu 是一款灵活的制作跟踪工具，旨在无缝融入现有的动画流程管线，而不是取而代之。它通过 REST API 和 Python SDK 集中管理制作数据（资产、镜头、任务、审阅和指标），让工作室能够自动化工作流程、同步工具并减少手动工作。艺术家可以直接从 DCC 工具发布，流程管线 TD 则可以构建定制集成，而不会干扰创作工作。Kitsu 支持 Webhook、可配置的工作流程、实时协作，并以开源保证透明，能够适应任何规模和结构的工作室，作为制作核心的共享可信数据来源。"

@@ -1,7 +1,7 @@
 <template>
   <div v-if="page" :class="`kitsu-page ${pageKey}`">
     <SolutionHeaderBlock
-      :page-key="page.slug"
+      :page-key="pageKey"
       :header="page.meta.header"
       :quote="headerQuote"
     />
@@ -28,36 +28,56 @@
 </template>
 
 <script setup>
-const { locale, t } = useI18n()
+const PAGE_TYPE = 'features'
 
-const { slug } = await useI18NSlug()
+const { locale, locales, t } = useI18n()
+const route = useRoute()
+const setI18nParams = useSetI18nParams()
 
-const { data: page } = await useAsyncData(
-  () => `features-${locale.value}-${slug.value}`,
-  () =>
-    queryCollection('jsonPages')
-      .where('lang', '=', locale.value)
-      .where('pageType', '=', 'features')
-      .where('slug', '=', slug.value)
-      .first(),
-  { watch: [locale, slug] }
-)
+// The slug in the URL is the localized one, so it can be used directly.
+const slug = computed(() => route.params.slug)
+
+const { data: page } = await usePage(locale, slug, { pageType: PAGE_TYPE })
 
 if (!page.value) {
   throw createError({ statusCode: 404, statusMessage: 'Feature not found' })
 }
 
-const pageKey = page.value.slug
+// Localized slugs for the language switcher. Translations of a page share the
+// same filename, so other locales are looked up by it.
+const pageLocale = locale.value
+const filename = computed(() => getPageFilename(page.value))
+const localeCodes = locales.value.map((l) => (typeof l === 'string' ? l : l.code))
+const otherLocales = localeCodes.filter((loc) => loc !== pageLocale)
+
+const translations = await Promise.all(
+  otherLocales.map((loc) =>
+    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
+  )
+)
+
+const i18nParams = {
+  [pageLocale]: { slug: slug.value },
+  ...Object.fromEntries(
+    otherLocales.map((loc, i) => [
+      loc,
+      { slug: translations[i].data.value?.slug }
+    ])
+  )
+}
+
+setI18nParams(i18nParams)
+
+const pageKey = getPageFilename(page.value)
 const customerStory = page.value.meta.customerStory
 
 // Optional testimonial featured in the header, referenced by slug (header.quote).
 const quoteSlug = computed(() => page.value?.meta?.header?.quote || null)
-const { queryTestimonial } = useTestimonial(quoteSlug, locale)
-const { data: headerQuote } = await useAsyncData(
-  () => `feature-quote-${locale.value}-${slug.value}`,
-  () => (quoteSlug.value ? queryTestimonial() : null),
-  { watch: [locale, slug] }
-)
+
+const { data: headerQuote } = await usePageByFilename(locale, quoteSlug, {
+  pageType: 'testimonials',
+  select: ['meta']
+})
 
 // Pages selling the managed service and the human relationship close on a
 // contact CTA rather than the signup form.

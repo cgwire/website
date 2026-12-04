@@ -1,6 +1,6 @@
 ---
 title: "Comment faire tourner Kitsu"
-slug: "self-hosted"
+slug: "auto-heberge"
 ---
 
 <div class="section-subtitle has-text-centered mt2">Comment faire tourner Kitsu</div>

@@ -68,6 +68,7 @@
           class="navbar-item has-dropdown is-hoverable"
           :class="{
             active: isActivePage([
+              'features-slug',
               'team-collaboration',
               'production-tracker',
               'review-engine',
@@ -140,6 +141,7 @@
           class="navbar-item has-dropdown is-hoverable"
           :class="{
             active: isActivePage([
+              'for-slug',
               'studios',
               'productions',
               'shorts',
@@ -259,8 +261,11 @@ const solutionMenuOn = ref(false)
 const useCaseMenuOn = ref(false)
 const resourceMenuOn = ref(false)
 
+// Compares route names without their i18n suffix (`features-slug___fr` →
+// `features-slug`): feature and audience pages match `features-slug` and
+// `for-slug`, whatever their localized slug.
 function isActivePage(pages) {
-  return pages.includes(route.name.substring(0, route.name.length - 5))
+  return pages.includes(String(route.name ?? '').split('___')[0])
 }
 
 const toggleNav = () => {

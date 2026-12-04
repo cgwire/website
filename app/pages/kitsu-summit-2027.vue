@@ -224,13 +224,7 @@ const PHOTOS = ['full-room.jpg', 'gwenaelle-dupre.jpg', 'second-room.jpg']
 const { locale } = useI18n()
 const slug = ref('kitsu-summit-2027')
 
-const { pageQuery } = usePage(locale, slug)
-
-const { data: page } = await useAsyncData(
-  `${slug.value}-${locale.value}`,
-  pageQuery,
-  { watch: [slug, locale] }
-)
+const { data: page } = await usePage(locale, slug, { pageType: 'pages' })
 
 const rows = page.value.meta.schedule.schedule
 const isTeam = row => row.company.startsWith('CGWire')

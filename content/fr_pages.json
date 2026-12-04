@@ -127,7 +127,7 @@
     },
     "about": {
       "title": "Notre mission",
-      "slug": "about",
+      "slug": "a-propos",
       "subtitle": "Ce qui nous porte",
       "tagline": "Notre mission",
       "explanation": {
@@ -231,7 +231,7 @@
     },
     "carbon-report": {
       "title": "Carbone",
-      "slug": "carbon-report",
+      "slug": "rapport-carbone",
       "subtitle": "Mesure de notre empreinte environnementale",
       "explanationOne": "Chez CG Wire, nous avons mesuré l'impact de notre activité sur l'environnement. Ce rapport 2024 met en lumière nos principaux postes d'émission, nos marges de progrès, et les actions concrètes que nous engageons pour réduire notre empreinte.",
       "consumption": {
@@ -302,7 +302,7 @@
     },
     "community": {
       "title": "Communauté",
-      "slug": "community",
+      "slug": "communaute",
       "subtitle": "Rejoignez vos pairs",
       "tagline": "Rencontrez notre communauté",
       "explanationOne": "Plus nous progressons sur CGWire, plus nous observons le besoin d'avoir plus de collaborations entre les studios. C'est pourquoi nous alimentons des communautés de professionnels de l'animation en ligne et hors ligne. Les sujets vont au delà de Kitsu. Les TDs et chargés de production se rencontrent et partagent des bonnes pratiques pour résoudre leurs défis du quotidien. Dans la suite, vous trouverez toutes les plateformes que nous utilisons pour cela.",
@@ -327,7 +327,7 @@
     },
     "tutorials": {
       "title": "Tutoriels vidéo Kitsu",
-      "slug": "tutorials",
+      "slug": "tutoriels",
       "subtitle": "Apprenez Kitsu pas à pas",
       "tagline": "Tutoriels vidéo Kitsu",
       "explanationOne": "En 2026, nous avons enregistré une nouvelle série de guides vidéo sur notre chaîne YouTube. Chaque vidéo couvre une partie de Kitsu, des premières séquences d'une production jusqu'aux permissions de votre équipe. Commencez par la playlist qui correspond à ce que vous mettez en place aujourd'hui.",
@@ -365,7 +365,7 @@
     },
     "customer-stories": {
       "title": "Nos clients racontent",
-      "slug": "customer-stories",
+      "slug": "temoignages-clients",
       "header": {
         "title": "Nos clients racontent"
       },
@@ -1037,7 +1037,7 @@
     },
     "pricing": {
       "title": "Offres Kitsu Cloud pour tous les types de studios",
-      "slug": "pricing",
+      "slug": "tarifs",
       "billed": {
         "annualy": "facturés annuellement",
         "toggle": "Facturation annuelle, 20% de réduction"
@@ -1273,7 +1273,7 @@
     },
     "software-integrations": {
       "title": "Intégrations",
-      "slug": "software-integrations",
+      "slug": "integrations-logicielles",
       "header": {
         "tagline": "Intégrations logicielles",
         "subtitle": "Connectez tous vos outils",
@@ -1423,7 +1423,7 @@
     },
     "spreadsheets": {
       "title": "Tableurs",
-      "slug": "spreadsheets",
+      "slug": "tableurs",
       "tagline": "Mettez en place votre workflow avec nos spreadsheets",
       "explanationOne": "Nous savons que vous êtes habitués aux spreadsheets et que démarrer sur un nouvel outil n'est pas facile. Même si vous n'êtes pas prêts à utiliser Kitsu, nous voulons vous aider. Nous avons donc préparé pour vous des feuilles de production éprouvées sur le terrain. Vous pouvez vous en servir comme point de départ pour votre workflow ou les garder tout au long de votre production. Tout est gratuit et sous licence Creative Commons by-nc-sa 2.0. On vous laisse apprécier !",
       "shortPlanningTitle": "Montez votre planning (Court métrage)",
@@ -1443,8 +1443,8 @@
   },
   "features": {
     "casting-management": {
-      "name": "Gestion de Casting",
-      "slug": "casting-management",
+      "name": "Gestion du casting",
+      "slug": "gestion-des-castings",
       "image": "casting-management.png",
       "header": {
         "tagline": "Gestion du casting",
@@ -1507,8 +1507,8 @@
       }
     },
     "elite-hosting": {
-      "name": "Elite Hosting",
-      "slug": "elite-hosting",
+      "name": "Hébergement Elite",
+      "slug": "hebergement-premium",
       "image": "elite-hosting.png",
       "header": {
         "tagline": "Hébergement Elite",
@@ -1578,8 +1578,8 @@
       ]
     },
     "production-tracker": {
-      "name": "Production Tracker",
-      "slug": "production-tracker",
+      "name": "Suivi de production",
+      "slug": "suivi-de-production",
       "image": "production-tracker.png",
       "shadow": true,
       "header": {
@@ -1651,8 +1651,8 @@
       }
     },
     "review-engine": {
-      "name": "Review Engine",
-      "slug": "review-engine",
+      "name": "Moteur de validation",
+      "slug": "moteur-de-revision",
       "image": "review-engine.png",
       "shadow": true,
       "header": {
@@ -1719,8 +1719,8 @@
       }
     },
     "studio-database": {
-      "name": "Studio Database",
-      "slug": "studio-database",
+      "name": "Base de données studio",
+      "slug": "base-de-donnees-studio",
       "image": "studio-database.png",
       "header": {
         "tagline": "Base de données studio",
@@ -1790,8 +1790,8 @@
       ]
     },
     "tailor-made-architecture": {
-      "name": "Tailor-Made Architecture",
-      "slug": "tailor-made-architecture",
+      "name": "Architecture sur mesure",
+      "slug": "architecture-sur-mesure",
       "image": "tailor-made-architecture.png",
       "header": {
         "tagline": "Architecture sur mesure",
@@ -1860,8 +1860,8 @@
       ]
     },
     "team-collaboration": {
-      "name": "Collaboration d'Équipe",
-      "slug": "team-collaboration",
+      "name": "Collaboration d'équipe",
+      "slug": "collaboration-equipe",
       "image": "team-collaboration.png",
       "shadow": true,
       "header": {
@@ -1928,8 +1928,8 @@
       }
     },
     "top-notch-support": {
-      "name": "Top Notch Support",
-      "slug": "top-notch-support",
+      "name": "Support de premier plan",
+      "slug": "support-premium",
       "image": "top-notch-support.png",
       "shadow": true,
       "header": {
@@ -2244,7 +2244,7 @@
   },
   "audiences": {
     "feature-films": {
-      "slug": "feature-films",
+      "slug": "longs-metrages",
       "i18n": {
         "title": "2D, 3D ou VFX",
         "metaTitle": "Kitsu pour les longs métrages",
@@ -2345,7 +2345,7 @@
       ]
     },
     "schools": {
-      "slug": "schools",
+      "slug": "ecoles",
       "i18n": {
         "title": "Projets étudiants",
         "metaTitle": "Kitsu pour les écoles",
@@ -2426,7 +2426,7 @@
       ]
     },
     "shorts": {
-      "slug": "shorts",
+      "slug": "courts-metrages",
       "i18n": {
         "title": "Trailers, Pubs, Docus, Clips et Youtube",
         "metaTitle": "Kitsu pour vos courts métrages",
@@ -2552,7 +2552,7 @@
       ]
     },
     "tvshows": {
-      "slug": "tvshows",
+      "slug": "emissions-tv",
       "i18n": {
         "title": "Séries en 2D, en 3D",
         "metaTitle": "Kitsu pour les Séries Télé",
@@ -2771,7 +2771,7 @@
       ]
     },
     "video-games": {
-      "slug": "video-games",
+      "slug": "jeux-video",
       "i18n": {
         "title": "Kitsu Pour les Jeux Vidéos",
         "metaTitle": "Kitsu Pour les Jeux Vidéos",
@@ -2842,6 +2842,7 @@
     "komposit": {
       "link": "https://www.komposit.be/",
       "elementKey": "komposit",
+      "slug": "komposit",
       "name": "Komposit",
       "type": [
         "shorts"
@@ -2850,6 +2851,7 @@
     "30studio": {
       "link": "https://www.3point0studio.com/",
       "elementKey": "30studio",
+      "slug": "30studio",
       "name": "3.0 Studio",
       "type": [
         "feature-films",
@@ -2859,36 +2861,42 @@
     "abduct": {
       "link": "https://www.abduct.studio/",
       "elementKey": "abduct",
+      "slug": "abduct",
       "name": "Abduct Studio",
       "type": "shorts"
     },
     "alba-sotorra": {
       "link": "https://www.albasotorra.com/",
       "elementKey": "alba-sotorra",
+      "slug": "alba-sotorra",
       "name": "Alba Sotorra",
       "type": "feature-films"
     },
     "amopix": {
       "link": "http://amopix.com/",
       "elementKey": "amopix",
+      "slug": "amopix",
       "name": "Amopix",
       "type": "shorts"
     },
     "animaltank": {
       "link": "https://animaltank.com/",
       "elementKey": "animaltank",
+      "slug": "animaltank",
       "name": "Animaltank",
       "type": "shorts"
     },
     "animaskin": {
       "link": "https://animaskin.no/",
       "elementKey": "animaskin",
+      "slug": "animaskin",
       "name": "Animaskin",
       "type": "shorts"
     },
     "ankama": {
       "link": "https://www.ankama.com/fr/animations",
       "elementKey": "ankama",
+      "slug": "ankama",
       "name": "Ankama Animations",
       "type": [
         "tvshows",
@@ -2898,18 +2906,21 @@
     "aparat": {
       "link": "https://www.aparat-studio.com/",
       "elementKey": "aparat",
+      "slug": "aparat",
       "name": "Aparat",
       "type": "shorts"
     },
     "atelier-de-sevres": {
       "link": "https://www.atelierdesevres.com/",
       "elementKey": "atelier-de-sevres",
+      "slug": "atelier-de-sevres",
       "name": "Atelier de Sèvres",
       "type": "schools"
     },
     "atelier-vfx": {
       "link": "http://www.ateliervfx.com/",
       "elementKey": "atelier-vfx",
+      "slug": "atelier-vfx",
       "name": "Atelier VFX",
       "type": [
         "shorts",
@@ -2919,6 +2930,7 @@
     "autour-de-minuit": {
       "link": "https://www.autourdeminuit.com/",
       "elementKey": "autour-de-minuit",
+      "slug": "autour-de-minuit",
       "name": "Autour De Minuit",
       "type": "feature-films",
       "case_study": "https://blog.cg-wire.com/customer-story-autour-de-minuit/"
@@ -2926,54 +2938,63 @@
     "bart": {
       "link": "https://bartmaalderink.nl/",
       "elementKey": "bart",
+      "slug": "bart",
       "name": "Bart Maalderink",
       "type": "shorts"
     },
     "blender": {
       "link": "https://studio.blender.org/",
       "elementKey": "blender",
+      "slug": "blender",
       "name": "Blender",
       "type": "shorts"
     },
     "bobbypills": {
       "link": "https://www.bobbypills.com/",
       "elementKey": "bobbypills",
+      "slug": "bobbypills",
       "name": "Bobby Pills",
       "type": "tvshows"
     },
     "busgroup": {
       "link": "https://bus.group/",
       "elementKey": "busgroup",
+      "slug": "busgroup",
       "name": "Bus Group",
       "type": "shorts"
     },
     "cabong-studios": {
       "link": "https://www.cabongstudios.com.br/",
       "elementKey": "cabong-studios",
+      "slug": "cabong-studios",
       "name": "Cabong Studios",
       "type": "tvshows"
     },
     "cartuna": {
       "link": "http://www.cartuna.com/",
       "elementKey": "cartuna",
+      "slug": "cartuna",
       "name": "Cartuna",
       "type": "tvshows"
     },
     "circle": {
       "link": "https://circlestudio.com.my/",
       "elementKey": "circle",
+      "slug": "circle",
       "name": "Circle Studios",
       "type": "shorts"
     },
     "cottonwood": {
       "link": "https://www.cottonwood.tv",
       "elementKey": "cottonwood",
+      "slug": "cottonwood",
       "name": "Cottonwood Media",
       "type": "tvshows"
     },
     "cousin-bizarre": {
       "link": "https://cousinbizarre.com/",
       "elementKey": "cousin-bizarre",
+      "slug": "cousin-bizarre",
       "name": "Cousin Bizarre",
       "type": [
         "shorts",
@@ -2983,18 +3004,21 @@
     "creative-seeds": {
       "link": "https://creativeseeds.fr/",
       "elementKey": "creative-seeds",
+      "slug": "creative-seeds",
       "name": "Creative Seeds",
       "type": "schools"
     },
     "dirty-looks": {
       "link": "https://www.dirtylooks.co.uk/",
       "elementKey": "dirty-looks",
+      "slug": "dirty-looks",
       "name": "Dirty Looks",
       "type": "shorts"
     },
     "ecv": {
       "link": "https://www.ecv.fr/en/",
       "elementKey": "ecv",
+      "slug": "ecv",
       "name": "ICA ECV",
       "type": [
         "schools"
@@ -3003,54 +3027,63 @@
     "ellipse": {
       "link": "https://www.ellipseanimation.com/",
       "elementKey": "ellipse",
+      "slug": "ellipse",
       "name": "Ellipse",
       "type": "tvshows"
     },
     "el-reino-infantil": {
       "link": "https://www.youtube.com/c/elreinoinfantil",
       "elementKey": "el-reino-infantil",
+      "slug": "el-reino-infantil",
       "name": "El Reino Infantil",
       "type": "tvshows"
     },
     "emberlight": {
       "link": "https://www.emberlight.se/",
       "elementKey": "emberlight",
+      "slug": "emberlight",
       "name": "Emberlight",
       "type": "shorts"
     },
     "embuscade": {
       "link": "https://www.embuscadefilms.com/",
       "elementKey": "embuscade",
+      "slug": "embuscade",
       "name": "Embuscade Films",
       "type": "tvshows"
     },
     "enclume": {
       "link": "http://www.enclume-animation.com/",
       "elementKey": "enclume",
+      "slug": "enclume",
       "name": "Enclume",
       "type": "shorts"
     },
     "eone": {
       "link": "https://www.entertainmentone.com/",
       "elementKey": "eone",
+      "slug": "eone",
       "name": "EOne",
       "type": "tvshows"
     },
     "esra": {
       "link": "https://www.esra.edu",
       "elementKey": "esra",
+      "slug": "esra",
       "name": "ESRA",
       "type": "schools"
     },
     "folivari": {
       "link": "https://www.folivari.com",
       "elementKey": "folivari",
+      "slug": "folivari",
       "name": "Folivari",
       "type": "tvshows"
     },
     "fost": {
       "link": "https://fost.studio",
       "elementKey": "fost",
+      "slug": "fost",
       "name": "Fost",
       "type": [
         "tvshows",
@@ -3061,210 +3094,245 @@
     "georges-melies": {
       "link": "https://www.ecolegeorgesmelies.fr",
       "elementKey": "georges-melies",
+      "slug": "georges-melies",
       "name": "Ecole Georges Méliès",
       "type": "schools"
     },
     "gobelins": {
       "link": "https://www.gobelins.fr",
       "elementKey": "gobelins",
+      "slug": "gobelins",
       "name": "Les Gobelins",
       "type": "schools"
     },
     "holybird": {
       "link": "https://www.holybird.fr/",
       "elementKey": "holybird",
+      "slug": "holybird",
       "name": "Holy Bird",
       "type": "shorts"
     },
     "hslu": {
       "link": "https://www.hslu.ch/",
       "elementKey": "hslu",
+      "slug": "hslu",
       "name": "Hochschule Luzern",
       "type": "schools"
     },
     "iim": {
       "link": "https://www.iim.fr/",
       "elementKey": "iim",
+      "slug": "iim",
       "name": "IIM",
       "type": "schools"
     },
     "trend-vfx": {
       "link": "https://www.trendvfx.com/",
       "elementKey": "trend-vfx",
+      "slug": "trend-vfx",
       "name": "Trend VFX",
       "type": "vfx"
     },
     "prpvfx": {
       "link": "https://www.prpvfx.com/",
       "elementKey": "prpvfx",
+      "slug": "prpvfx",
       "name": "PRPVFX",
       "type": "vfx"
     },
     "imfx": {
       "link": "https://www.im-fx.com/",
       "elementKey": "imfx",
+      "slug": "imfx",
       "name": "IMFX",
       "type": "vfx"
     },
     "miracle-vfx": {
       "link": "https://miraclevfx.com/",
       "elementKey": "miracle-vfx",
+      "slug": "miracle-vfx",
       "name": "Miracle Visual Effects",
       "type": "vfx"
     },
     "ltt": {
       "link": "https://www.ltt-vfx.com/",
       "elementKey": "ltt",
+      "slug": "ltt",
       "name": "Les Tontons Truqueurs",
       "type": "vfx"
     },
     "digikore": {
       "link": "https://digikore.com/",
       "elementKey": "digikore",
+      "slug": "digikore",
       "name": "Digikore Studios",
       "type": "vfx"
     },
     "chocolate-tribe": {
       "link": "https://www.chocolatetribe.co.za/",
       "elementKey": "chocolate-tribe",
+      "slug": "chocolate-tribe",
       "name": "ChocolateTribe",
       "type": "vfx"
     },
     "the-marmalade": {
       "link": "https://www.themarmalade.com/",
       "elementKey": "the-marmalade",
+      "slug": "the-marmalade",
       "name": "The Marmalade",
       "type": "vfx"
     },
     "boson-post": {
       "link": "https://www.bosonpost.com.br/",
       "elementKey": "boson-post",
+      "slug": "boson-post",
       "name": "Bóson Post",
       "type": "vfx"
     },
     "riodepost": {
       "link": "https://www.riodepost.com/",
       "elementKey": "riodepost",
+      "slug": "riodepost",
       "name": "RIOdePost",
       "type": "vfx"
     },
     "jam-media": {
       "link": "https://www.jammedia.com/",
       "elementKey": "jam-media",
+      "slug": "jam-media",
       "name": "JAM Media",
       "type": "tvshows"
     },
     "xilam": {
       "link": "https://xilam.com/",
       "elementKey": "xilam",
+      "slug": "xilam",
       "name": "Xilam Animation",
       "type": "tvshows"
     },
     "monsta": {
       "link": "https://monsta.com/",
       "elementKey": "monsta",
+      "slug": "monsta",
       "name": "Monsta",
       "type": "tvshows"
     },
     "studio-gale": {
       "link": "https://www.studiogale.com/",
       "elementKey": "studio-gale",
+      "slug": "studio-gale",
       "name": "Studio Gale",
       "type": "tvshows"
     },
     "flux-animation": {
       "link": "https://fluxmedia.co.nz/",
       "elementKey": "flux-animation",
+      "slug": "flux-animation",
       "name": "Flux Animation Studio",
       "type": "tvshows"
     },
     "studio-liddell": {
       "link": "https://www.studioliddell.com/",
       "elementKey": "studio-liddell",
+      "slug": "studio-liddell",
       "name": "Studio Liddell",
       "type": "tvshows"
     },
     "redknuckles": {
       "link": "https://www.redknuckles.co.uk/",
       "elementKey": "redknuckles",
+      "slug": "redknuckles",
       "name": "Red Knuckles",
       "type": ["shorts", "vfx"]
     },
     "caribara": {
       "link": "https://www.caribara-animation.com/",
       "elementKey": "caribara",
+      "slug": "caribara",
       "name": "Caribara Animation",
       "type": "tvshows"
     },
     "b-water": {
       "link": "https://b-waterstudios.com/",
       "elementKey": "b-water",
+      "slug": "b-water",
       "name": "B-Water Animation Studios",
       "type": "tvshows"
     },
     "dream-farm": {
       "link": "https://dreamfarmstudios.com/",
       "elementKey": "dream-farm",
+      "slug": "dream-farm",
       "name": "Dream Farm Studios",
       "type": "tvshows"
     },
     "xanthus": {
       "link": "https://www.xanthus.com.tw/",
       "elementKey": "xanthus",
+      "slug": "xanthus",
       "name": "Xanthus Animation Studio",
       "type": "tvshows"
     },
     "visinema": {
       "link": "https://visinema.co/",
       "elementKey": "visinema",
+      "slug": "visinema",
       "name": "Visinema Studios",
       "type": "feature-films"
     },
     "golden-wolf": {
       "link": "https://www.goldenwolf.tv/",
       "elementKey": "golden-wolf",
+      "slug": "golden-wolf",
       "name": "Golden Wolf",
       "type": "shorts"
     },
     "zographic": {
       "link": "https://zographic.com/",
       "elementKey": "zographic",
+      "slug": "zographic",
       "name": "Zographic Films",
       "type": "shorts"
     },
     "coala-filmes": {
       "link": "https://coalafilmes.com.br/",
       "elementKey": "coala-filmes",
+      "slug": "coala-filmes",
       "name": "Coala Filmes",
       "type": "shorts"
     },
     "punkrobot": {
       "link": "https://punkrobot.cl/",
       "elementKey": "punkrobot",
+      "slug": "punkrobot",
       "name": "Punkrobot",
       "type": "shorts"
     },
     "bloober": {
       "link": "https://blooberteam.com/",
       "elementKey": "bloober",
+      "slug": "bloober",
       "name": "Bloober Team",
       "type": "video-games"
     },
     "new3dge": {
       "link": "https://www.new3dge.com/",
       "elementKey": "new3dge",
+      "slug": "new3dge",
       "name": "New3dge",
       "type": "schools"
     },
     "lisaa": {
       "link": "https://www.lisaa.com/",
       "elementKey": "lisaa",
+      "slug": "lisaa",
       "name": "LISAA",
       "type": "schools"
     },
     "dusk": {
       "link": "https://www.duskvfx.fr/",
       "elementKey": "dusk",
+      "slug": "dusk",
       "name": "Dusk",
       "type": [
         "feature-films",
@@ -3274,6 +3342,7 @@
     "imagovfx": {
       "link": "https://www.imagovfx.com/",
       "elementKey": "imagovfx",
+      "slug": "imagovfx",
       "name": "Imago VFX",
       "type": [
         "shorts",
@@ -3283,72 +3352,84 @@
     "impossible-objects": {
       "link": "https://www.impossible-objects.co/",
       "elementKey": "impossible-objects",
+      "slug": "impossible-objects",
       "name": "Impossible Objects",
       "type": "shorts"
     },
     "ina-campus": {
       "link": "https://campus.ina.fr/",
       "elementKey": "ina-campus",
+      "slug": "ina-campus",
       "name": "INA Campus",
       "type": "schools"
     },
     "karendash": {
       "link": "https://krndsh.com/",
       "elementKey": "karendash",
+      "slug": "karendash",
       "name": "Karendash",
       "type": "shorts"
     },
     "lanimea": {
       "link": "https://lanimea.com/",
       "elementKey": "lanimea",
+      "slug": "lanimea",
       "name": "Lanimea",
       "type": "schools"
     },
     "les-fees-speciales": {
       "link": "https://les-fees-speciales.coop/",
       "elementKey": "les-fees-speciales",
+      "slug": "les-fees-speciales",
       "name": "Les Fées Spéciales",
       "type": "feature-films"
     },
     "les-films-du-poisson-rouge": {
       "link": "https://lesfilmsdupoissonrouge.com/",
       "elementKey": "les-films-du-poisson-rouge",
+      "slug": "les-films-du-poisson-rouge",
       "name": "Les films du poisson rouge",
       "type": "shorts"
     },
     "lesvalseurs": {
       "link": "https://lesvalseurs.com/",
       "elementKey": "lesvalseurs",
+      "slug": "lesvalseurs",
       "name": "Les Valseurs",
       "type": "feature-films"
     },
     "lidem": {
       "link": "https://www.lidembarcelona.com/fr/",
       "elementKey": "lidem",
+      "slug": "lidem",
       "name": "L'idem",
       "type": "schools"
     },
     "lofi-studio": {
       "link": "https://lofistudio.com/",
       "elementKey": "lofi-studio",
+      "slug": "lofi-studio",
       "name": "Lofi Studio",
       "type": "shorts"
     },
     "madlab": {
       "link": "https://madlab-animations.com",
       "elementKey": "madlab",
+      "slug": "madlab",
       "name": "Madlab",
       "type": "tvshows"
     },
     "make-animation-school": {
       "link": "https://www.a.com/",
       "elementKey": "make-animation-school",
+      "slug": "make-animation-school",
       "name": "Make Animation School",
       "type": "schools"
     },
     "makuta": {
       "link": "https://makutavfx.com/",
       "elementKey": "makuta",
+      "slug": "makuta",
       "name": "Makuta",
       "type": [
         "feature-films",
@@ -3359,48 +3440,56 @@
     "malilart": {
       "link": "https://malilart.com",
       "elementKey": "malilart",
+      "slug": "malilart",
       "name": "Malilart",
       "type": "tvshows"
     },
     "mamoncillo": {
       "link": "https://mamoncillo.co/",
       "elementKey": "mamoncillo",
+      "slug": "mamoncillo",
       "name": "Mamoncillo",
       "type": "tvshows"
     },
     "manic-monday": {
       "link": "https://www.manicmonday.tv/",
       "elementKey": "manic-monday",
+      "slug": "manic-monday",
       "name": "Manic Monday",
       "type": "shorts"
     },
     "mdhr": {
       "link": "https://studiomdhr.com/",
       "elementKey": "mdhr",
+      "slug": "mdhr",
       "name": "Studio MDHR",
       "type": "video-games"
     },
     "mikrofilm": {
       "link": "https://www.mikrofilm.no/",
       "elementKey": "mikrofilm",
+      "slug": "mikrofilm",
       "name": "Mikrofilm",
       "type": "shorts"
     },
     "millimages": {
       "link": "https://www.millimages.com/",
       "elementKey": "millimages",
+      "slug": "millimages",
       "name": "Millimages",
       "type": "tvshows"
     },
     "mindseye-creative": {
       "link": "https://www.mindseyecreative.ca/",
       "elementKey": "mindseye-creative",
+      "slug": "mindseye-creative",
       "name": "MindsEye Creative",
       "type": "tvshows"
     },
     "miyu": {
       "link": "https://www.miyu.fr/",
       "elementKey": "miyu",
+      "slug": "miyu",
       "name": "Miyu",
       "type": [
         "feature-films",
@@ -3411,12 +3500,14 @@
     "monello": {
       "link": "https://www.monello.fr/",
       "elementKey": "monello",
+      "slug": "monello",
       "name": "Monello",
       "type": "tvshows"
     },
     "monkeys": {
       "link": "https://www.monkeys.tv/",
       "elementKey": "monkeys",
+      "slug": "monkeys",
       "name": "Monkeys",
       "type": [
         "shorts",
@@ -3426,66 +3517,77 @@
     "naive": {
       "link": "https://naive.se/",
       "elementKey": "naive",
+      "slug": "naive",
       "name": "Naive",
       "type": "shorts"
     },
     "nextgen-academy": {
       "link": "https://www.nextgenskillsacademy.com/",
       "elementKey": "nextgen-academy",
+      "slug": "nextgen-academy",
       "name": "Nextgen School Academy",
       "type": "schools"
     },
     "nfb": {
       "link": "https://www.nfb.ca/",
       "elementKey": "nfb",
+      "slug": "nfb",
       "name": "NFB",
       "type": "shorts"
     },
     "niko-picto": {
       "link": "https://nikopicto.com/",
       "elementKey": "niko-picto",
+      "slug": "niko-picto",
       "name": "Niko Picto",
       "type": "shorts"
     },
     "nki": {
       "link": "https://nki.tv/",
       "elementKey": "nki",
+      "slug": "nki",
       "name": "NKI",
       "type": "shorts"
     },
     "nocroma": {
       "link": "https://www.nocroma.com/",
       "elementKey": "nocroma",
+      "slug": "nocroma",
       "name": "Nocroma",
       "type": "shorts"
     },
     "normaal": {
       "link": "https://normaal.fr/",
       "elementKey": "normaal",
+      "slug": "normaal",
       "name": "Normaal",
       "type": "tvshows"
     },
     "novanima": {
       "link": "https://novanima.eu/",
       "elementKey": "novanima",
+      "slug": "novanima",
       "name": "Novanima",
       "type": "shorts"
     },
     "odee": {
       "link": "https://www.odcreate.me",
       "elementKey": "odee",
+      "slug": "odee",
       "name": "Odee",
       "type": "shorts"
     },
     "onyx": {
       "link": "http://www.onyx-productions.com/onyx/index.php",
       "elementKey": "onyx",
+      "slug": "onyx",
       "name": "Onyx Films",
       "type": "feature-films"
     },
     "outlookvfx": {
       "link": "https://www.ovfx.com/",
       "elementKey": "outlookvfx",
+      "slug": "outlookvfx",
       "name": "Outlook VFX",
       "type": [
         "shorts",
@@ -3495,48 +3597,56 @@
     "parallel14": {
       "link": "https://parallel14.com/",
       "elementKey": "parallel14",
+      "slug": "parallel14",
       "name": "Parallel 14",
       "type": "schools"
     },
     "parmi-les-lucioles": {
       "link": "https://www.parmilesluciolesfilms.fr/",
       "elementKey": "parmi-les-lucioles",
+      "slug": "parmi-les-lucioles",
       "name": "Parmi les lucioles",
       "type": "feature-films"
     },
     "philmcgi": {
       "link": "https://philmcgi.com/",
       "elementKey": "philmcgi",
+      "slug": "philmcgi",
       "name": "Philm CGI",
       "type": "tvshows"
     },
     "pikkukala": {
       "link": "https://pikkukala.com/",
       "elementKey": "pikkukala",
+      "slug": "pikkukala",
       "name": "Pikkukala",
       "type": "shorts"
     },
     "pole-nord": {
       "link": "https://www.polenord.studio/",
       "elementKey": "pole-nord",
+      "slug": "pole-nord",
       "name": "Pôle Nord Studio",
       "type": "shorts"
     },
     "polycat": {
       "link": "https://www.polycat.com/",
       "elementKey": "polycat",
+      "slug": "polycat",
       "name": "Polycat",
       "type": "shorts"
     },
     "pyjama": {
       "link": "https://pyjama.fi/",
       "elementKey": "pyjama",
+      "slug": "pyjama",
       "name": "Pyjama Studios",
       "type": "shorts"
     },
     "rockinvfx": {
       "link": "https://rockinvfx.com/",
       "elementKey": "rockinvfx",
+      "slug": "rockinvfx",
       "name": "Rockin VFX",
       "type": [
         "shorts",
@@ -3546,36 +3656,42 @@
     "rubika": {
       "link": "https://www.rubika-edu.com/",
       "elementKey": "rubika",
+      "slug": "rubika",
       "name": "Rubika",
       "type": "schools"
     },
     "signos": {
       "link": "http://www.signos.com.co/",
       "elementKey": "signos",
+      "slug": "signos",
       "name": "Signos",
       "type": "shorts"
     },
     "silverspoon": {
       "link": "https://www.silverspoonanimation.com/",
       "elementKey": "silverspoon",
+      "slug": "silverspoon",
       "name": "Silver Spoon Animation",
       "type": "shorts"
     },
     "sparx": {
       "link": "https://www.sparx.com/",
       "elementKey": "sparx",
+      "slug": "sparx",
       "name": "SPARX",
       "type": "video-games"
     },
     "squarefilms": {
       "link": "https://www.squarefilms.fr/",
       "elementKey": "squarefilms",
+      "slug": "squarefilms",
       "name": "Square Films",
       "type": "shorts"
     },
     "stim": {
       "link": "https://www.stimstudio.com/en/",
       "elementKey": "stim",
+      "slug": "stim",
       "name": "Stim Studio",
       "type": [
         "shorts",
@@ -3586,54 +3702,63 @@
     "sun-and-moon": {
       "link": "https://sunandmoonstudios.co.uk/",
       "elementKey": "sun-and-moon",
+      "slug": "sun-and-moon",
       "name": "Sun & Moon Animation Studio",
       "type": "tvshows"
     },
     "tant-mieux-prod": {
       "link": "https://www.tantmieuxprod.net/",
       "elementKey": "tant-mieux-prod",
+      "slug": "tant-mieux-prod",
       "name": "Tant Mieux Prod",
       "type": "tvshows"
     },
     "tato": {
       "link": "https://tato.studio/",
       "elementKey": "tato",
+      "slug": "tato",
       "name": "TATO",
       "type": "video-games"
     },
     "tetsuo": {
       "link": "https://tetsuoanimation.com/",
       "elementKey": "tetsuo",
+      "slug": "tetsuo",
       "name": "Tetsuo Animation",
       "type": "shorts"
     },
     "tnzpv": {
       "link": "https://nousvoir.com",
       "elementKey": "tnzpv",
+      "slug": "tnzpv",
       "name": "TNZPV",
       "type": "tvshows"
     },
     "trailer-farm": {
       "link": "https://thetrailerfarm.com/",
       "elementKey": "trailer-farm",
+      "slug": "trailer-farm",
       "name": "The Trailer Farm",
       "type": "video-games"
     },
     "traumhaus": {
       "link": "https://traumhaus-studios.de/",
       "elementKey": "traumhaus",
+      "slug": "traumhaus",
       "name": "Traumhaus",
       "type": "feature-films"
     },
     "uniko": {
       "link": "https://www.uniko.com.es/",
       "elementKey": "uniko",
+      "slug": "uniko",
       "name": "Uniko",
       "type": "feature-films"
     },
     "viridian": {
       "link": "https://www.viridianfx.co.uk/",
       "elementKey": "viridian",
+      "slug": "viridian",
       "name": "ViridianVFX",
       "type": [
         "shorts",
@@ -3643,6 +3768,7 @@
     "warriorsvfx": {
       "link": "https://www.warriorsvfx.com.br/",
       "elementKey": "warriorsvfx",
+      "slug": "warriorsvfx",
       "name": "Warriors VFX",
       "type": [
         "shorts",
@@ -3652,42 +3778,49 @@
     "welab": {
       "link": "https://weloveabattle.com/",
       "elementKey": "welab",
+      "slug": "welab",
       "name": "We Love a Battle",
       "type": "shorts"
     },
     "werlen-meyer": {
       "link": "https://www.werlenmeyer.com/",
       "elementKey": "werlen-meyer",
+      "slug": "werlen-meyer",
       "name": "Werlen Meyer",
       "type": "shorts"
     },
     "wizz": {
       "link": "https://wizz.fr/en",
       "elementKey": "wizz",
+      "slug": "wizz",
       "name": "Wizz",
       "type": "shorts"
     },
     "woodblock": {
       "link": "https://woodblock.tv/",
       "elementKey": "woodblock",
+      "slug": "woodblock",
       "name": "Wooblock",
       "type": "shorts"
     },
     "ynov": {
       "link": "https://www.ynov.com/",
       "elementKey": "ynov",
+      "slug": "ynov",
       "name": "Ynov",
       "type": "schools"
     },
     "zodiak": {
       "link": "https://www.banijay.com/company/zodiak-kids-family-studio-france/",
       "elementKey": "zodiak",
+      "slug": "zodiak",
       "name": "Zodiak Kids",
       "type": "tvshows"
     },
     "20-stm": {
       "link": "https://20stm.com/",
       "elementKey": "20-stm",
+      "slug": "20-stm",
       "name": "20 STM",
       "type": [
         "feature-films",
@@ -3698,6 +3831,7 @@
     "adrenalin-group": {
       "link": "https://adrenalin.com.sg/",
       "elementKey": "adrenalin-group",
+      "slug": "adrenalin-group",
       "name": "Adrenalin Group",
       "type": [
         "shorts"
@@ -3706,6 +3840,7 @@
     "aixcreative": {
       "link": "https://dayda.studio/",
       "elementKey": "aixcreative",
+      "slug": "aixcreative",
       "name": "AIxCreative",
       "type": [
         "shorts"
@@ -3714,6 +3849,7 @@
     "big-company": {
       "link": "https://www.bigcompany.fr/",
       "elementKey": "big-company",
+      "slug": "big-company",
       "name": "Big Company",
       "type": [
         "feature-films",
@@ -3724,6 +3860,7 @@
     "brainypixel": {
       "link": "https://www.brainypixel.com/",
       "elementKey": "brainypixel",
+      "slug": "brainypixel",
       "name": "Brainy Pixel Productions",
       "type": [
         "shorts"
@@ -3732,6 +3869,7 @@
     "camello": {
       "link": "https://www.camelloaudiovisual.com/",
       "elementKey": "camello",
+      "slug": "camello",
       "name": "Camello AV",
       "type": [
         "feature-films",
@@ -3742,6 +3880,7 @@
     "chromatik": {
       "link": "https://www.chromatik-studio.fr/",
       "elementKey": "chromatik",
+      "slug": "chromatik",
       "name": "Chromatik",
       "type": [
         "feature-films",
@@ -3752,6 +3891,7 @@
     "darjeeling": {
       "link": "https://www.darjeelingprod.com/",
       "elementKey": "darjeeling",
+      "slug": "darjeeling",
       "name": "Darjeeling",
       "type": [
         "feature-films",
@@ -3763,6 +3903,7 @@
     "doghouse": {
       "link": "https://doghousefilms.eu/en/",
       "elementKey": "doghouse",
+      "slug": "doghouse",
       "name": "Doghouse Films",
       "type": [
         "feature-films",
@@ -3773,6 +3914,7 @@
     "enanimation": {
       "link": "https://www.enanimation.it/",
       "elementKey": "enanimation",
+      "slug": "enanimation",
       "name": "Enanimation Srl",
       "type": [
         "feature-films",
@@ -3783,6 +3925,7 @@
     "filmakersmonkeys": {
       "link": "https://filmakersmonkeys.com/",
       "elementKey": "filmakersmonkeys",
+      "slug": "filmakersmonkeys",
       "name": "Filmakers Monkeys",
       "type": [
         "feature-films",
@@ -3792,6 +3935,7 @@
     "folimage": {
       "link": "https://www.folimage.fr/en/",
       "elementKey": "folimage",
+      "slug": "folimage",
       "name": "Folimage Studio",
       "type": [
         "feature-films",
@@ -3802,6 +3946,7 @@
     "gaoshan": {
       "link": "https://www.gaoshanpictures.com/",
       "elementKey": "gaoshan",
+      "slug": "gaoshan",
       "name": "Gao Shan Pictures",
       "type": [
         "feature-films"
@@ -3810,6 +3955,7 @@
     "isart": {
       "link": "https://www.isart.com/",
       "elementKey": "isart",
+      "slug": "isart",
       "name": "ISART digital",
       "type": [
         "schools"
@@ -3818,6 +3964,7 @@
     "jaibo": {
       "link": "https://jaibofilms.com/",
       "elementKey": "jaibo",
+      "slug": "jaibo",
       "name": "Jaibo Films",
       "type": [
         "feature-films",
@@ -3827,6 +3974,7 @@
     "kiddigraph": {
       "link": "https://www.k3dvfx.com/",
       "elementKey": "kiddigraph",
+      "slug": "kiddigraph",
       "name": "KIDDIGRAPH STUDIO",
       "type": [
         "feature-films",
@@ -3836,6 +3984,7 @@
     "lacabane": {
       "link": "https://lacabaneproductions.com/",
       "elementKey": "lacabane",
+      "slug": "lacabane",
       "name": "LA CABANE PRODUCTIONS",
       "type": [
         "feature-films",
@@ -3846,6 +3995,7 @@
     "lachouette": {
       "link": "https://www.chouetteco.com/",
       "elementKey": "lachouette",
+      "slug": "lachouette",
       "name": "La Chouette Compagnie",
       "type": [
         "feature-films",
@@ -3856,6 +4006,7 @@
     "lamola": {
       "link": "https://lamola.studio/en/",
       "elementKey": "lamola",
+      "slug": "lamola",
       "name": "LaMola",
       "type": [
         "feature-films",
@@ -3866,6 +4017,7 @@
     "lesmonstres": {
       "link": "https://www.les-monstres.com/",
       "elementKey": "lesmonstres",
+      "slug": "lesmonstres",
       "name": "les monstres",
       "type": [
         "feature-films",
@@ -3876,6 +4028,7 @@
     "magicalworld": {
       "link": "https://www.youtube.com/@Magicalworldproductions",
       "elementKey": "magicalworld",
+      "slug": "magicalworld",
       "name": "Magical World Productions",
       "type": [
         "shorts"
@@ -3884,6 +4037,7 @@
     "mago": {
       "link": "https://magoproduction.com/",
       "elementKey": "mago",
+      "slug": "mago",
       "name": "Mago Productions",
       "type": [
         "feature-films",
@@ -3894,6 +4048,7 @@
     "maur": {
       "link": "https://www.maurfilm.com/en/",
       "elementKey": "maur",
+      "slug": "maur",
       "name": "MAUR film",
       "type": [
         "feature-films",
@@ -3904,6 +4059,7 @@
     "msf": {
       "link": "https://megaspacefighter.com/en/",
       "elementKey": "msf",
+      "slug": "msf",
       "name": "MegaSpaceFighter",
       "type": [
         "shorts"
@@ -3912,6 +4068,7 @@
     "mrmiyagi": {
       "link": "https://www.instagram.com/miyagifilms/",
       "elementKey": "mrmiyagi",
+      "slug": "mrmiyagi",
       "name": "Mr Miyagi Films",
       "type": [
         "feature-films",
@@ -3922,6 +4079,7 @@
     "nalu": {
       "link": "https://www.naluanimation.com",
       "elementKey": "nalu",
+      "slug": "nalu",
       "name": "Nalu Animation",
       "type": [
         "feature-films",
@@ -3932,6 +4090,7 @@
     "ocidental": {
       "link": "https://www.instagram.com/ocidental_filmes/",
       "elementKey": "ocidental",
+      "slug": "ocidental",
       "name": "Ocidental Filmes",
       "type": [
         "feature-films",
@@ -3942,6 +4101,7 @@
     "offensive": {
       "link": "https://offensivegroup.com/",
       "elementKey": "offensive",
+      "slug": "offensive",
       "name": "Offensive Marketing Group",
       "type": [
         "shorts"
@@ -3950,6 +4110,7 @@
     "phanta": {
       "link": "https://phanta-animation.com/",
       "elementKey": "phanta",
+      "slug": "phanta",
       "name": "Phanta Animation",
       "type": [
         "feature-films",
@@ -3960,6 +4121,7 @@
     "polvo": {
       "link": "https://www.polvoprod.com/",
       "elementKey": "polvo",
+      "slug": "polvo",
       "name": "Polvo Prod",
       "type": [
         "shorts"
@@ -3968,6 +4130,7 @@
     "ejt": {
       "link": "https://www.ejt-labo.com/",
       "elementKey": "ejt",
+      "slug": "ejt",
       "name": "Promenons-nous dans les bois / Studio EJT-labo",
       "type": [
         "feature-films",
@@ -3978,6 +4141,7 @@
     "rouge": {
       "link": "https://withrouge.com/",
       "elementKey": "rouge",
+      "slug": "rouge",
       "name": "ROUGE Collective",
       "type": [
         "feature-films",
@@ -3988,6 +4152,7 @@
     "scrawl": {
       "link": "https://scrawlanimation.com/",
       "elementKey": "scrawl",
+      "slug": "scrawl",
       "name": "Scrawl Animation",
       "type": [
         "feature-films",
@@ -3998,6 +4163,7 @@
     "skjaldborn": {
       "link": "https://www.skjaldborn.com/",
       "elementKey": "skjaldborn",
+      "slug": "skjaldborn",
       "name": "Skjaldborn",
       "type": [
         "feature-films",
@@ -4008,6 +4174,7 @@
     "snowcloud": {
       "link": "https://www.snowcloud.se/",
       "elementKey": "snowcloud",
+      "slug": "snowcloud",
       "name": "Snowcloud Films AB",
       "type": [
         "feature-films",
@@ -4018,6 +4185,7 @@
     "spindlehorse": {
       "link": "https://spindlehorse.com/",
       "elementKey": "spindlehorse",
+      "slug": "spindlehorse",
       "name": "Spindlehorse",
       "type": [
         "tvshows"
@@ -4026,6 +4194,7 @@
     "squarefish": {
       "link": "https://squarefish.eu/",
       "elementKey": "squarefish",
+      "slug": "squarefish",
       "name": "Squarefish",
       "type": [
         "feature-films",
@@ -4036,6 +4205,7 @@
     "stay": {
       "link": "https://stay-studio.net/",
       "elementKey": "stay",
+      "slug": "stay",
       "name": "Stay株式会社",
       "type": [
         ""
@@ -4044,6 +4214,7 @@
     "unagi": {
       "link": "https://studio-unagi.com/",
       "elementKey": "unagi",
+      "slug": "unagi",
       "name": "Studio Unagi",
       "type": [
         "feature-films",
@@ -4054,6 +4225,7 @@
     "terminus": {
       "link": "https://terminus-studio.com/",
       "elementKey": "terminus",
+      "slug": "terminus",
       "name": "Terminus",
       "type": [
         "feature-films",
@@ -4064,6 +4236,7 @@
     "thinkots": {
       "link": "https://www.thinkots.com/",
       "elementKey": "thinkots",
+      "slug": "thinkots",
       "name": "ThinkOTS",
       "type": [
         "video-games"
@@ -4072,6 +4245,7 @@
     "vfxtechnologies": {
       "link": "https://www.vfxtechnologies.com/",
       "elementKey": "vfxtechnologies",
+      "slug": "vfxtechnologies",
       "name": "VFX Technologies",
       "type": [
         "feature-films",
@@ -4083,6 +4257,7 @@
     "eraseuneavez": {
       "link": "https://www.instagram.com/eraseunavezfilms2019/",
       "elementKey": "eraseuneavez",
+      "slug": "eraseuneavez",
       "name": "Érase una vez films",
       "type": [
         "feature-films",

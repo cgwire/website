@@ -187,27 +187,58 @@
 </template>
 
 <script setup>
+const PAGE_TYPE = 'pages'
+
+const { locale, t, localeCodes } = useI18n()
+const route = useRoute()
 const router = useRouter()
 
-const { locale, t } = useI18n()
-const slug = ref('kitsu')
+const setI18nParams = useSetI18nParams()
 
-const { pageQuery } = usePage(locale, slug)
+const slug = computed(() =>
+  decodeURIComponent(route.path.split('/').filter(Boolean).pop() ?? '')
+)
 
-const { data: page } = await useAsyncData(
-  `${slug.value}-${locale.value}`,
-  pageQuery,
-  { watch: [slug, locale] }
+const { data: page } = await usePage(locale, slug, {
+  pageType: PAGE_TYPE
+})
+
+if (!page.value) {
+  throw createError({
+    statusCode: 404,
+    statusMessage: 'Page not found',
+    fatal: true
+  })
+}
+
+// Translations of a page share the same filename (e.g. `pages/fr/about.json`).
+const filename = computed(() => getPageFilename(page.value))
+
+const translations = await Promise.all(
+  localeCodes.value.map((loc) =>
+    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
+  )
+)
+
+setI18nParams(
+  Object.fromEntries(
+    localeCodes.value.map((loc, i) => [
+      loc,
+      {
+        slug:
+          loc === locale.value ? slug.value : translations[i].data.value?.slug
+      }
+    ])
+  )
 )
 
 // The figures are the ones of the home page, kept in a single place.
-const { pageQuery: indexPageQuery } = usePage(locale, ref('index'))
-const { data: indexPage } = await useAsyncData(
-  `index-${locale.value}`,
-  indexPageQuery,
-  { watch: [locale] }
-)
-const stats = computed(() => indexPage.value.meta.kitsu.stats)
+const { data: stats } = await usePageByFilename(locale, 'index', {
+  pageType: 'pages',
+  select: ['meta'],
+  key: 'kitsu-stats',
+  transform: page => page?.meta?.kitsu?.stats
+})
 
 // Questions a studio asks when it evaluates the product. The footer lists
 // every question.
@@ -226,7 +257,6 @@ useSEO({
   imagePath: 'teaser.png'
 })
 
-const route = useRoute()
 const currentTab = ref('2D')
 
 // The tab lives in the URL (?tab=VFX). On the statically generated build the
@@ -255,13 +285,11 @@ const TAB_STORIES = {
   Games: ['sparx']
 }
 
-const { queryCustomerStories } = useCustomerStories(locale)
-
-const { data: customerStories } = await useAsyncData(
-  `kitsu-customer-stories-${locale.value}`,
-  queryCustomerStories,
-  { watch: [locale] }
-)
+const { data: customerStories } = await usePages(locale, {
+  pageType: 'customer_stories',
+  select: ['stem', 'meta'],
+  filenames: [...new Set(Object.values(TAB_STORIES).flat())]
+})
 
 const tabStories = computed(() =>
   (TAB_STORIES[currentTab.value] || [])

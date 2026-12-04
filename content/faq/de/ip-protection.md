@@ -1,6 +1,6 @@
 ---
 title: "Können wir unser geistiges Eigentum in die Cloud geben?"
-slug: "ip-protection"
+slug: "geistiges-eigentum-in-der-cloud"
 description: "Wie Kitsu Ihr geistiges Eigentum in der Cloud schützt: Datenhoheit, verschlüsseltes Hosting nach EU-Recht, rollenbasierter Zugriff und bei Bedarf selbst gehosteter Betrieb On-Premise."
 subtitle: "Ein praktischer Blick darauf, wie Kitsu Ihre Arbeit schützt, ohne Sie auszubremsen"
 summary: "Studios müssen sich nicht zwischen dem Komfort der Cloud und der Kontrolle über ihr geistiges Eigentum entscheiden. Kitsu gibt Studios die volle Hoheit über ihre Daten, verschlüsseltes Hosting nach europäischem Datenschutzrecht, feingranulare rollenbasierte Zugriffsrechte und die Möglichkeit, On-Premise selbst zu hosten, für eine vollständige Netzwerkisolierung. Weil es Open Source ist, gibt es keine Blackbox, und ein Wechsel ist jederzeit ohne Hürden möglich."

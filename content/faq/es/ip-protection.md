@@ -1,6 +1,6 @@
 ---
 title: "¿Podemos poner nuestra propiedad intelectual en la nube?"
-slug: "ip-protection"
+slug: "propiedad-intelectual-en-la-nube"
 description: "Cómo protege Kitsu su propiedad intelectual en la nube: propiedad de los datos, alojamiento cifrado bajo la legislación de la UE, acceso por rol y autoalojamiento on-premise si lo necesita."
 subtitle: "Una mirada práctica a cómo Kitsu protege su trabajo sin frenarle"
 summary: "Los estudios no tienen que elegir entre la comodidad de la nube y el control de su propiedad intelectual. Kitsu ofrece a los estudios la plena propiedad de sus datos, un alojamiento cifrado sujeto a la legislación europea de protección de datos, controles de acceso granulares por rol y la opción de autoalojarlo on-premise para un aislamiento total de la red. Al ser de código abierto, no hay caja negra, y marcharse nunca supone fricción."

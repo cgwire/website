@@ -2,21 +2,30 @@ import { readFileSync, readdirSync } from 'node:fs'
 import { resolve, dirname } from 'node:path'
 import { fileURLToPath } from 'url'
 import i18nRoutes from './i18n/routes.js'
+import { locales, localeCodes, defaultLocale } from './i18n/locales.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 
-const PRERENDER_LANGS = ['en', 'fr', 'ja', 'es', 'de', 'zh', 'ko']
-const PRERENDER_DEFAULT_LANG = 'en'
+const PRERENDER_LANGS = localeCodes
+const PRERENDER_DEFAULT_LANG = defaultLocale
 
 function readJson(relPath) {
   return JSON.parse(readFileSync(resolve(__dirname, relPath), 'utf8'))
 }
 
+// Localized slugs of a markdown folder (e.g. `content/faq/fr`), read from the
+// `slug` frontmatter of each file. Falls back to the filename.
 function readMdSlugs(relDir) {
   try {
     return readdirSync(resolve(__dirname, relDir))
       .filter(f => f.endsWith('.md'))
-      .map(f => f.replace(/\.md$/, ''))
+      .map(f => {
+        const src = readFileSync(resolve(__dirname, relDir, f), 'utf8')
+        const match = src.match(/^slug:\s*(.+)$/m)
+        return match
+          ? match[1].trim().replace(/^["']|["']$/g, '')
+          : f.replace(/\.md$/, '')
+      })
   } catch {
     return []
   }
@@ -24,15 +33,12 @@ function readMdSlugs(relDir) {
 
 // Build the explicit list of routes to prerender. The native crawler misses
 // dynamic pages not linked from already-rendered pages (studios, partners…),
-// so we enumerate them from the content JSON + i18n slug maps.
+// so we enumerate them from the content collections. Each locale's slugs are
+// the `slug` fields of its own content files, already localized.
 function buildPrerenderRoutes() {
-  const enPages = readJson('content/en_pages.json')
-  const locales = Object.fromEntries(
-    PRERENDER_LANGS.map(lang => [lang, readJson(`i18n/locales/${lang}.json`)])
+  const pagesByLang = Object.fromEntries(
+    PRERENDER_LANGS.map(lang => [lang, readJson(`content/${lang}_pages.json`)])
   )
-
-  const localeSlug = (lang, slug) =>
-    locales[lang]?.slugs?.[slug] || slug
 
   const withPrefix = (lang, path) =>
     lang === PRERENDER_DEFAULT_LANG ? path : `/${lang}${path}`
@@ -40,9 +46,9 @@ function buildPrerenderRoutes() {
   const routes = new Set()
 
   // Studios: no i18n route entry, served at /studios/[slug] in all locales
-  for (const slug of Object.keys(enPages.studios || {})) {
-    for (const lang of PRERENDER_LANGS) {
-      routes.add(withPrefix(lang, `/studios/${slug}`))
+  for (const lang of PRERENDER_LANGS) {
+    for (const studio of Object.values(pagesByLang[lang].studios || {})) {
+      if (studio.slug) routes.add(withPrefix(lang, `/studios/${studio.slug}`))
     }
   }
 
@@ -56,33 +62,27 @@ function buildPrerenderRoutes() {
   for (const { collection, routeKey } of jsonCollections) {
     const patterns = i18nRoutes[routeKey]
     if (!patterns) continue
-    const slugs = Object.keys(enPages[collection] || {})
-    for (const slug of slugs) {
-      for (const lang of PRERENDER_LANGS) {
-        const pattern = patterns[lang]
-        if (!pattern) continue
-        const path = pattern.replace('[slug]', localeSlug(lang, slug))
-        routes.add(withPrefix(lang, path))
+    for (const lang of PRERENDER_LANGS) {
+      const pattern = patterns[lang]
+      if (!pattern) continue
+      for (const page of Object.values(pagesByLang[lang][collection] || {})) {
+        if (!page.slug) continue
+        routes.add(withPrefix(lang, pattern.replace('[slug]', page.slug)))
       }
     }
   }
 
-  // Markdown-backed collections (faq, tools)
-  const mdCollections = [
-    { folder: 'faq', routeKey: 'faq-slug' },
-    { folder: 'tools', routeKey: 'free-tools-slug' }
-  ]
+  // Markdown-backed collections
+  const mdCollections = [{ folder: 'faq', routeKey: 'faq-slug' }]
 
   for (const { folder, routeKey } of mdCollections) {
     const patterns = i18nRoutes[routeKey]
     if (!patterns) continue
-    const slugs = readMdSlugs(`content/${folder}/en`)
-    for (const slug of slugs) {
-      for (const lang of PRERENDER_LANGS) {
-        const pattern = patterns[lang]
-        if (!pattern) continue
-        const path = pattern.replace('[slug]', localeSlug(lang, slug))
-        routes.add(withPrefix(lang, path))
+    for (const lang of PRERENDER_LANGS) {
+      const pattern = patterns[lang]
+      if (!pattern) continue
+      for (const slug of readMdSlugs(`content/${folder}/${lang}`)) {
+        routes.add(withPrefix(lang, pattern.replace('[slug]', slug)))
       }
     }
   }
@@ -225,31 +225,11 @@ export default defineNuxtConfig({
   ],
   i18n: {
     baseUrl: 'https://www.cg-wire.com',
-    defaultLocale: 'en',
+    defaultLocale,
     fallbackLocale: 'en',
     customRoutes: 'config',
     pages: i18nRoutes,
-    locales: [
-      {
-        code: 'en',
-        language: 'en-US',
-        file: 'en.json'
-      },
-      {
-        code: 'fr',
-        language: 'fr-FR',
-        file: 'fr.json'
-      },
-      {
-        code: 'ja',
-        language: 'ja-JP',
-        file: 'ja.json'
-      },
-      { code: 'es', language: 'es-ES', file: 'es.json' },
-      { code: 'de', language: 'de-DE', file: 'de.json' },
-      { code: 'zh', language: 'zh-CN', file: 'zh.json' },
-      { code: 'ko', language: 'ko-KR', file: 'ko.json' }
-    ],
+    locales,
     lazy: true,
     langDir: 'locales/',
     detectBrowserLanguage: false
@@ -303,6 +283,13 @@ export default defineNuxtConfig({
           additionalData: `@import "${resolve(__dirname, 'app/assets/styles/variables.styl')}"\n`
         }
       }
+    },
+    optimizeDeps: {
+      include: [
+        '@vue/devtools-core',
+        '@vue/devtools-kit',
+        'vue-matomo'
+      ]
     }
   },
   nitro: {

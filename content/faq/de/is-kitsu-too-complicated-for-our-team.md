@@ -1,6 +1,6 @@
 ---
 title: "Wie einfach ist Kitsu für unser Team?"
-slug: "is-kitsu-too-complicated-for-our-team"
+slug: "wie-einfach-ist-kitsu"
 description: "Kitsu zeigt jeder Rolle nur das, was sie braucht: Artists sehen ihre Aufgaben und ihr Feedback, Supervisoren ihre Reviews. Das Onboarding dauert Minuten, keine Schulungstage."
 subtitle: ""
 summary: "Kitsu ist ein rollenbasiertes Tool für Produktionsmanagement, das die komplizierte Einarbeitung vieler Studio-Software vermeidet: Artists sehen nach dem Login nur ihre Aufgabenliste, Referenzen und ihr Feedback, während Supervisoren, Producer und Kunden jeweils eine Ansicht passend zu ihren Aufgaben bekommen. So muss sich niemand durch die Komplexität einer anderen Rolle kämpfen. Das Onboarding dauert Minuten (ein Einladungslink, eine Aufgabenliste und ein erster Upload), ohne Schulungen oder Handbücher, und die aufgeräumte Oberfläche dreht sich um eine einzige Frage: „Was braucht diese Person gerade?“ Kitsu zeigt, dass leistungsfähige Produktionstools nicht kompliziert sein müssen, und über 400 Studios in mehr als 30 Ländern setzen darauf."

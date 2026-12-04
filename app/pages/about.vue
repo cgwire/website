@@ -1,12 +1,10 @@
 <template>
-  <!-- HERO -->
   <section class="hero">
     <span class="eyebrow">{{ page.meta.subtitle }}</span>
     <h1 class="hero-title">{{ page.meta.tagline }}</h1>
     <p class="hero-lead">{{ page.meta.explanation.one }}</p>
   </section>
 
-  <!-- MISSION -->
   <section class="section content about">
     <div class="has-text-centered">
       <NuxtImg
@@ -29,7 +27,6 @@
     </div>
   </section>
 
-  <!-- VALUES -->
   <div class="band-light values">
     <section class="section">
       <h2>
@@ -87,7 +84,6 @@
     </section>
   </div>
 
-  <!-- HOW WE WORK -->
   <section class="section values values-white">
     <h2 data-aos="fade-up">
       <span class="section-title has-text-centered">
@@ -144,7 +140,6 @@
     </ul>
   </section>
 
-  <!-- TEAM -->
   <section class="section content about">
     <h2 data-aos="fade-up">
       <span class="section-title has-text-centered">
@@ -168,7 +163,6 @@
       <TeamMember :member="page.meta.team.team.elsa" />
     </div>
 
-    <!-- CREDITS -->
     <div class="credits">
       <h2 class="credits-title">{{ page.meta.design.title }}</h2>
       <p>
@@ -180,7 +174,6 @@
     </div>
   </section>
 
-  <!-- TRANSPARENCY -->
   <section class="section transparency">
     <h2>
       <span class="section-title has-text-centered">
@@ -226,15 +219,47 @@
 import metricsArt from '~/assets/images/metrics/header-right.png'
 import carbonArt from '~/assets/images/carbon-report/carbon-header-illustration.png'
 
-const { locale, t } = useI18n()
-const slug = ref('about')
+const PAGE_TYPE = 'pages'
 
-const { pageQuery } = usePage(locale, slug)
+const { locale, t, localeCodes } = useI18n()
+const route = useRoute()
+const setI18nParams = useSetI18nParams()
 
-const { data: page } = await useAsyncData(
-  `${slug.value}-${locale.value}`,
-  pageQuery,
-  { watch: [slug, locale] }
+const slug = computed(() =>
+  decodeURIComponent(route.path.split('/').filter(Boolean).pop() ?? '')
+)
+
+const { data: page } = await usePage(locale, slug, {
+  pageType: PAGE_TYPE
+})
+
+if (!page.value) {
+  throw createError({
+    statusCode: 404,
+    statusMessage: 'Page not found',
+    fatal: true
+  })
+}
+
+// Translations of a page share the same filename (e.g. `pages/fr/about.json`).
+const filename = computed(() => getPageFilename(page.value))
+
+const translations = await Promise.all(
+  localeCodes.value.map((loc) =>
+    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
+  )
+)
+
+setI18nParams(
+  Object.fromEntries(
+    localeCodes.value.map((loc, i) => [
+      loc,
+      {
+        slug:
+          loc === locale.value ? slug.value : translations[i].data.value?.slug
+      }
+    ])
+  )
 )
 
 useSEO({

@@ -1,6 +1,6 @@
 ---
 title: "¿Es fácil para nuestro equipo usar Kitsu?"
-slug: "is-kitsu-too-complicated-for-our-team"
+slug: "es-facil-usar-kitsu"
 description: "Kitsu muestra a cada rol solo lo que necesita: los artistas ven sus tareas y sus comentarios, los supervisores sus revisiones. La incorporación lleva minutos, no días de formación."
 subtitle: ""
 summary: "Kitsu es una herramienta de gestión de producción basada en roles, diseñada para eliminar la complejidad de incorporación que lastra a la mayoría del software para estudios: los artistas inician sesión y solo ven su lista de tareas, sus referencias y sus comentarios, mientras que supervisores, productores y clientes tienen cada uno una vista adaptada a sus responsabilidades, de modo que nadie tiene que lidiar con la complejidad de otro rol. Con una incorporación que lleva minutos (un enlace de invitación, una lista de tareas y una primera subida), sin sesiones de formación ni manuales, y una interfaz limpia construida en torno a una sola pregunta, \"¿qué necesita esta persona ahora mismo?\", Kitsu demuestra que las herramientas de producción potentes no tienen por qué ser complicadas, y más de 400 estudios en más de 30 países confían en él."

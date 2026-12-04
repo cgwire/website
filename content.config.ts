@@ -7,10 +7,11 @@ import {
   defineCollectionSource
 } from '@nuxt/content'
 import { z } from 'zod'
+import { localeCodes } from './i18n/locales.js'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 
-const LANGUAGES = ['en', 'fr', 'ja', 'es', 'de', 'zh', 'ko']
+const LANGUAGES = localeCodes
 
 const COLLECTIONS = [
   { key: 'pages' },
@@ -164,7 +165,9 @@ export default defineContentConfig({
       type: 'page',
       source: pagesSource,
       schema: z.object({
-        slug: z.string(),
+        slug: z.string().optional(),
+        name: z.string().optional(),
+        tool: z.string().optional(),
         localizedSlug: z.string(),
         pageType: z.string(),
         lang: z.string()
@@ -173,15 +176,13 @@ export default defineContentConfig({
     }),
     faq: defineCollection({
       type: 'page',
-      source: 'faq/**/*.md'
-    }),
-    tools: defineCollection({
-      type: 'page',
-      source: 'tools/**/*.md',
+      source: 'faq/**/*.md',
+      // `slug` is the localized URL slug; the filename is the shared key
+      // across locales (faq/<lang>/<filename>.md).
       schema: z.object({
-        title: z.string(),
         slug: z.string()
-      })
+      }),
+      indexes: [{ columns: ['slug'] }]
     })
   }
 })

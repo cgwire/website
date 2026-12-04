@@ -1,5 +1,6 @@
 <template>
   <customer-story-block
+    v-if="customerStory"
     :story-url="customerStory.meta.link"
     :studio-name="customerStory.meta.studio"
     :quote="customerStory.meta.quote"
@@ -10,18 +11,16 @@
 
 <script setup>
 const props = defineProps({
+  // Key of the story in the `customer_stories` object (e.g. `miyu`)
   slug: String
 })
 
 const { locale } = useI18n()
-const slug = computed(() => props.slug)
 
-const { queryCustomerStory } = useCustomerStory(slug, locale)
-
-const { data: customerStory } = await useAsyncData(
-  `customer-story-content-block-${locale.value}-${slug.value}`,
-  queryCustomerStory,
-  { watch: [locale, slug] }
+const { data: customerStory } = await usePageByFilename(
+  locale,
+  () => props.slug,
+  { pageType: 'customer_stories', select: ['meta'] }
 )
 </script>
 

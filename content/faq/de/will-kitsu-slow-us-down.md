@@ -1,6 +1,6 @@
 ---
 title: "Wie hilft Kitsu unserem Team, schneller zu arbeiten?"
-slug: "will-kitsu-slow-us-down"
+slug: "schneller-arbeiten-mit-kitsu"
 description: "Wie Kitsu Zeit spart: ein Live-Aktivitäts-Feed statt Statusnachfragen, Annotationen auf dem Frame, Versionsvergleich nebeneinander und Freigaben von überall."
 subtitle: ""
 summary: "Kitsu soll die versteckten Zeitkosten unkoordinierter Produktionsabläufe beseitigen: die überflüssigen Statusnachfragen, manuellen Tabellen-Updates und verstreuten Review-Notizen, die jede Woche unbemerkt Stunden kosten. Der Echtzeit-Aktivitäts-Feed und das Benachrichtigungssystem halten das ganze Team automatisch auf dem gleichen Stand, sobald sich ein Aufgabenstatus ändert, ohne Abstimmungsmeetings oder Nachfassnachrichten. Mit der integrierten Review-Engine annotieren Supervisoren direkt auf dem Frame, vergleichen Versionen nebeneinander und geben frei oder fordern Retakes an, von überall aus. So schrumpfen Freigabezyklen von mehreren Tagen auf wenige Stunden. Kitsu lässt sich nahtlos mit DCC-Tools, Slack, Discord und eigenen Pipelines über Python- und REST-APIs verbinden, sodass Artists in ihren gewohnten Tools bleiben, während die Produktionsdaten zentral bleiben. Über 400 Studios in mehr als 30 Ländern vertrauen auf Kitsu, entwickelt von Menschen, die Produktionsdruck kennen. Und jede Funktion wird nur ausgeliefert, wenn sie Zeit spart."

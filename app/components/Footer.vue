@@ -11,7 +11,7 @@
           />
         </nuxt-link>
         <p class="footer-mission">
-          {{ page.meta.main.subtitle }}
+          {{ subtitle }}
         </p>
         <div class="footer-social">
           <a
@@ -68,28 +68,16 @@
               $t('header.title.customer-stories')
             }}</nuxt-link>
           </li>
-          <li>
+          <li v-for="feature in featurePages" :key="feature.stem">
             <nuxt-link
               :to="
                 $localePath({
                   name: 'features-slug',
-                  params: { slug: $t('slugs.production-tracker') }
+                  params: { slug: feature.slug }
                 })
               "
             >
-              {{ $t('header.title.production-tracker') }}
-            </nuxt-link>
-          </li>
-          <li>
-            <nuxt-link
-              :to="
-                $localePath({
-                  name: 'features-slug',
-                  params: { slug: $t('slugs.review-engine') }
-                })
-              "
-            >
-              {{ $t('header.title.review-engine') }}
+              {{ feature.name }}
             </nuxt-link>
           </li>
           <li>
@@ -181,28 +169,16 @@
       <div class="footer-col footer-col--faq">
         <p class="footer-title">{{ $t('pricing.faq.title') }}</p>
         <ul class="footer-links">
-          <li>
+          <li v-for="alternative in alternativePages" :key="alternative.stem">
             <nuxt-link
               :to="
                 $localePath({
                   name: 'slug-alternative',
-                  params: { slug: $t('slugs.shotgrid') }
+                  params: { slug: alternative.slug }
                 })
               "
             >
-              Kitsu vs Shotgrid
-            </nuxt-link>
-          </li>
-          <li>
-            <nuxt-link
-              :to="
-                $localePath({
-                  name: 'slug-alternative',
-                  params: { slug: $t('slugs.ftrack') }
-                })
-              "
-            >
-              Kitsu vs Ftrack
+              Kitsu vs {{ alternative.tool }}
             </nuxt-link>
           </li>
           <li>
@@ -211,12 +187,12 @@
             </nuxt-link>
           </li>
 
-          <li v-for="faq in faqPages" :key="faq.meta.slug">
+          <li v-for="faq in faqPages" :key="faq.stem">
             <nuxt-link
               :to="
                 $localePath({
                   name: 'faq-slug',
-                  params: { slug: $t(`slugs.${faq.meta.slug}`) }
+                  params: { slug: faq.slug }
                 })
               "
             >
@@ -237,22 +213,29 @@
 
 <script setup>
 const { locale } = useI18n()
-const slug = ref('index')
 
-const { pageQuery } = usePage(locale, slug)
-
-const { data: page } = await useAsyncData(`index-${locale.value}`, pageQuery, {
-  watch: [slug, locale]
+// Only the tagline of the home page, not the whole page.
+const { data: subtitle } = await usePageByFilename(locale, 'index', {
+  pageType: 'pages',
+  select: ['meta'],
+  key: 'subtitle',
+  transform: page => page?.meta?.main?.subtitle ?? ''
 })
 
-const { data: faqPages } = await useAsyncData(
-  `faq-footer-index-${locale.value}`,
-  () =>
-    queryCollection('faq')
-      .where('path', 'LIKE', `/faq/${locale.value}/%`)
-      .all(),
-  { watch: [locale] }
-)
+// The `slug` of a jsonPages entry is already the localized one, so it can be
+// passed to the route as is. Only the fields needed for the links are
+// selected, since the footer is rendered on every page.
+const { data: featurePages } = await usePages(locale, {
+  pageType: 'features',
+  select: ['stem', 'slug', 'name']
+})
+
+const { data: alternativePages } = await usePages(locale, {
+  pageType: 'alternatives',
+  select: ['stem', 'slug', 'tool']
+})
+
+const { data: faqPages } = await useFaqLinks(locale)
 </script>
 
 <style lang="stylus" scoped>

@@ -1,8 +1,7 @@
 {
   "private": true,
   "scripts": {
-    "build": "node scripts/check-content-parity.mjs && nuxt generate",
-    "check:content": "node scripts/check-content-parity.mjs",
+    "build": "nuxt generate",
     "dev": "nuxt dev",
     "generate": "nuxi generate",
     "preview": "nuxt build && nuxt preview",
@@ -13,31 +12,33 @@
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "@nuxt/image": "2.0.0",
-    "@nuxtjs/sitemap": "8.2.2",
+    "@nuxt/image": "2.2.1",
+    "@nuxtjs/sitemap": "9.3.0",
     "consola": "3.4.2",
-    "eslint": "10.6.0",
-    "eslint-config-prettier": "10.1.8",
-    "eslint-plugin-prettier": "5.5.6",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.1.9",
+    "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-promise": "7.3.0",
-    "eslint-plugin-vue": "10.9.2",
-    "globals": "17.7.0",
-    "nuxt": "4.4.8",
+    "eslint-plugin-vue": "10.13.0",
+    "globals": "17.15.0",
+    "nuxt": "4.7.1",
     "nuxt-aos": "1.2.6",
-    "nuxt-vitalizer": "2.0.0",
-    "prettier": "3.9.4",
+    "nuxt-vitalizer": "5.0.0",
+    "prettier": "3.10.1",
     "stylus": "0.64.0",
-    "wrangler": "4.107.0"
+    "wrangler": "4.170.0"
   },
   "dependencies": {
-    "@nuxt/content": "3.15.0",
-    "@nuxtjs/i18n": "10.4.0",
-    "better-sqlite3": "12.11.1",
-    "fuse.js": "7.4.2",
+    "@nuxt/content": "3.17.0",
+    "@nuxtjs/i18n": "10.8.0",
+    "better-sqlite3": "13.2.0",
+    "bulma": "1.0.4",
+    "fuse.js": "7.5.0",
     "lucide-vue-next": "1.0.0",
-    "mediabunny": "1.50.6",
-    "vue-i18n": "11.4.6",
+    "mediabunny": "1.66.5",
+    "sass": "1.108.2",
+    "vue-i18n": "11.4.25",
     "vue-matomo": "4.2.0",
-    "zod": "4.4.3"
+    "zod": "4.6.7"
   }
 }

@@ -397,14 +397,49 @@ import metrics from '~/data/metrics.json'
 import heroArtLeft from '~/assets/images/metrics/header-left.png'
 import heroArtRight from '~/assets/images/metrics/header-right.png'
 
-const { locale } = useI18n()
-const slug = ref('metrics')
-const { pageQuery } = usePage(locale, slug)
-const { data: page } = await useAsyncData(
-  `${slug.value}-${locale.value}`,
-  pageQuery,
-  { watch: [slug, locale] }
+const PAGE_TYPE = 'pages'
+
+const { locale, localeCodes } = useI18n()
+const route = useRoute()
+const setI18nParams = useSetI18nParams()
+
+const slug = computed(() =>
+  decodeURIComponent(route.path.split('/').filter(Boolean).pop() ?? '')
 )
+
+const { data: page } = await usePage(locale, slug, {
+  pageType: PAGE_TYPE
+})
+
+if (!page.value) {
+  throw createError({
+    statusCode: 404,
+    statusMessage: 'Page not found',
+    fatal: true
+  })
+}
+
+// Translations of a page share the same filename (e.g. `pages/fr/about.json`).
+const filename = computed(() => getPageFilename(page.value))
+
+const translations = await Promise.all(
+  localeCodes.value.map((loc) =>
+    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
+  )
+)
+
+setI18nParams(
+  Object.fromEntries(
+    localeCodes.value.map((loc, i) => [
+      loc,
+      {
+        slug:
+          loc === locale.value ? slug.value : translations[i].data.value?.slug
+      }
+    ])
+  )
+)
+
 const m = computed(() => page.value.meta)
 
 // Nuxt Content promotes title/description/seo to the page root, not page.meta.

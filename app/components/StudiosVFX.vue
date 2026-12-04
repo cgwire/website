@@ -5,42 +5,41 @@
       :key="studio.meta.elementKey"
       :link="studio.meta.link"
       :element-key="studio.meta.elementKey"
-      :name="studio.meta.name"
+      :name="studio.name"
     />
   </ul>
 </template>
 
 <script setup>
+const TYPE = 'vfx'
+
 const { locale } = useI18n()
-const type = ref('vfx')
 
-const { buildStudiosQuery } = useStudios(locale, type)
-
-const { data: studios } = await useAsyncData(
-  () => `studios-${type.value}-${locale.value}`,
-  buildStudiosQuery,
-  { watch: [locale, type] }
-)
+// Same cached query as StudiosList, so no extra fetch.
+const { data: allStudios } = await usePages(locale, {
+  pageType: 'studios',
+  select: ['name', 'meta']
+})
 
 // Reuse the curated ranking from the VFX audience page: listed studios
-// first, in that order, the rest in their natural order.
-const { data: audience } = await useAsyncData(
-  () => `audience-order-vfx-${locale.value}`,
-  () =>
-    queryCollection('jsonPages')
-      .where('lang', '=', locale.value)
-      .where('pageType', '=', 'audiences')
-      .where('slug', '=', 'vfx')
-      .first(),
-  { watch: [locale] }
-)
+// first, in that order, the rest in their natural order. Found by filename,
+// since the slug of the page is localized.
+const { data: ranking } = await usePageByFilename(locale, TYPE, {
+  pageType: 'audiences',
+  select: ['meta'],
+  key: 'studios',
+  transform: page => page?.meta?.studios ?? []
+})
 
 const orderedStudios = computed(() => {
-  const order = audience.value?.meta?.studios || []
+  const studios = (allStudios.value ?? []).filter(studio =>
+    studio.meta?.type?.includes(TYPE)
+  )
+  const order = ranking.value ?? []
   const rank = studio => {
     const index = order.indexOf(studio.meta.elementKey)
     return index === -1 ? order.length : index
   }
-  return [...(studios.value || [])].sort((a, b) => rank(a) - rank(b))
+  return studios.sort((a, b) => rank(a) - rank(b))
 })
 </script>

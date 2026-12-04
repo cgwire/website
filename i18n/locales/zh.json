@@ -84,7 +84,8 @@
     },
     "navigation": "主导航",
     "skipToContent": "跳至内容",
-    "menu": "菜单"
+    "menu": "菜单",
+    "language": "语言"
   },
   "productions": {
     "title": "使用 Kitsu 跟踪的作品",
@@ -246,42 +247,5 @@
       "team-collaboration": "Kitsu 将任务、预览和反馈整合进同一工作流程，艺术家、总监和导演无论在现场还是远程，都基于同一可信数据源工作。",
       "top-notch-support": "通过应用内聊天平均 30 分钟内答复，支持团队由前制作经理组成。每次对话均会保存并跟踪。"
     }
-  },
-  "slugs": {
-    "tailor-made-architecture": "tailor-made-architecture",
-    "casting-management": "casting-management",
-    "elite-hosting": "elite-hosting",
-    "production-tracker": "production-tracker",
-    "review-engine": "review-engine",
-    "studio-database": "studio-database",
-    "team-collaboration": "team-collaboration",
-    "top-notch-support": "top-notch-support",
-    "schools": "schools",
-    "shorts": "shorts",
-    "tvshows": "tvshows",
-    "video-games": "video-games",
-    "vfx": "vfx",
-    "feature-films": "feature-films",
-    "shotgrid": "shotgrid",
-    "ftrack": "ftrack",
-    "ip-protection": "ip-protection",
-    "migration": "migration",
-    "change-management": "change-management",
-    "custom-integration": "custom-integration",
-    "mp4-to-webm-file-converter": "mp4-to-webm-file-converter",
-    "can-kitsu-scale-with-us": "can-kitsu-scale-with-us",
-    "do-we-lose-control-over-our-production-pipeline": "do-we-lose-control-over-our-production-pipeline",
-    "how-long-until-we-see-value": "how-long-until-we-see-value",
-    "is-kitsu-too-complicated-for-our-team": "is-kitsu-too-complicated-for-our-team",
-    "is-kitsu-worth-the-cost": "is-kitsu-worth-the-cost",
-    "what-happens-if-something-breaks": "what-happens-if-something-breaks",
-    "who-else-is-using-kitsu": "who-else-is-using-kitsu",
-    "why-not-just-use-spreadsheets-or-notion": "why-not-just-use-spreadsheets-or-notion",
-    "will-kitsu-slow-us-down": "will-kitsu-slow-us-down",
-    "should-you-self-host": "should-you-self-host",
-    "fost": "fost",
-    "miyu": "miyu",
-    "makuta": "makuta",
-    "autour-de-minuit": "autour-de-minuit"
   }
 }

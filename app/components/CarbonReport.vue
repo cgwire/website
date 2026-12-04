@@ -527,21 +527,30 @@
 </template>
 
 <script setup>
+const PAGE_TYPE = 'pages'
+
+const { locale, t } = useI18n()
 import cloudIcon from '~/assets/images/carbon-report/cloud-small.png'
 import foodIcon from '~/assets/images/carbon-report/food-small.png'
 import japanIcon from '~/assets/images/carbon-report/japan-small.png'
 import usaIcon from '~/assets/images/carbon-report/usa.png'
 
-const { locale, t } = useI18n()
-const slug = ref('carbon-report')
+// Rendered under /carbon-report and /carbon-report/[year], so the last segment
+// of the URL is not always the page slug: look the slug up by filename.
+const { data: slugs } = await usePageSlugs(locale, [PAGE_TYPE])
+const slug = computed(() => slugs.value?.[PAGE_TYPE]?.['carbon-report'])
 
-const { pageQuery } = usePage(locale, slug)
+const { data: page } = await usePage(locale, slug, {
+  pageType: PAGE_TYPE
+})
 
-const { data: page } = await useAsyncData(
-  `${slug.value}-${locale.value}`,
-  pageQuery,
-  { watch: [slug, locale] }
-)
+if (!page.value) {
+  throw createError({
+    statusCode: 404,
+    statusMessage: 'Page not found',
+    fatal: true
+  })
+}
 
 const props = defineProps({
   year: { type: Number, required: true }

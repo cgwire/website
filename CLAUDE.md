@@ -17,7 +17,7 @@ For the broader workspace (Kitsu, Zou, gazu and how they relate to this site), s
 ```
 app/
   components/        Reusable Vue components (Footer, ComparisonTable, Trial, UserLogos, ...)
-  composables/       usePage, useI18NSlug, useSEO, useStudio, useTestimonials, ...
+  composables/       usePage (usePage, usePages, usePageSlugs, usePageTranslation), useSEO, ...
   data/              Static JS data (e.g. self-hosted-features.js)
   layouts/           Page layouts (tool-alternative, studio, ...)
   pages/             Top-level routes; dynamic ones via [slug].vue patterns
@@ -34,11 +34,10 @@ content/
                            audiences, studios, testimonials, customer_stories
   pages/{en,fr,ja}/*.md    Long-form markdown pages (privacy, terms, self-hosted, ...)
   faq/{en,fr,ja}/*.md      FAQ entries
-  tools/{en,fr,ja}/*.md    Free-tool landing pages
 
 i18n/
   routes.js                Localized URL templates per named route
-  locales/{en,fr,ja}.json  UI strings and per-slug URL translations
+  locales/{en,fr,ja}.json  UI strings
 
 content.config.ts          Defines the jsonPages collection (custom source from *_pages.json)
 nuxt.config.ts             Build config + the explicit prerender route generator
@@ -49,12 +48,11 @@ scripts/                   Tooling that is not part of the runtime
 
 ## Content system
 
-Four content shapes coexist:
+Three content shapes coexist:
 
-1. **`jsonPages`** — custom `defineCollectionSource` reading from `content/{lang}_pages.json`. Each top-level key (`pages`, `alternatives`, `audiences`, `features`, `studios`, `testimonials`, `customer_stories`) becomes a `pageType`. The object key is the slug.
+1. **`jsonPages`** — custom `defineCollectionSource` reading from `content/{lang}_pages.json`. Each top-level key (`pages`, `alternatives`, `audiences`, `features`, `studios`, `testimonials`, `customer_stories`) becomes a `pageType`. The object key is the filename, shared by every translation of a page; the `slug` field is the localized URL slug.
 2. **`markdownPages`** — long-form markdown under `content/pages/{lang}/`.
-3. **`faq`** — markdown under `content/faq/{lang}/`.
-4. **`tools`** — markdown under `content/tools/{lang}/`.
+3. **`faq`** — markdown under `content/faq/{lang}/`. The filename is the shared key, the `slug` frontmatter is the localized URL slug.
 
 In `content.config.ts`, `pagesSource.getItem` returns a JSON-stringified payload, not a JS object. Nuxt Content uses the returned `content` string to compute a checksum for its dev cache; returning an object would coerce to `"[object Object]"` and the cache would never invalidate on edits. See `content.config.ts` for the rationale comment.
 
@@ -62,13 +60,14 @@ In `content.config.ts`, `pagesSource.getItem` returns a JSON-stringified payload
 
 - Default locale: `en` (no URL prefix). FR uses `/fr/...`, JA uses `/ja/...`.
 - Per-route URL templates live in `i18n/routes.js` (e.g. `slug-alternative`, `features-slug`).
-- Per-slug translations live in `i18n/locales/{lang}.json` under `slugs.*`.
-- `useI18NSlug.js` resolves the URL slug back to the canonical English slug for the query. It uses `te()` to fall back silently when no translation exists (e.g., studio slugs are universal across locales).
+- Localized slugs live in the content itself: the `slug` field of each entry in `content/{lang}_pages.json` and the `slug` frontmatter of `content/faq/{lang}/*.md`. The locale files hold no slugs. For a page in `pages`, the slug is the last segment of its localized route in `routes.js`.
+- A dynamic page queries by `route.params.slug` within the current locale (`usePage`), then finds its translations by filename (`usePageTranslation`, `getPageFilename`) to fill `useSetI18nParams` for the language switcher.
+- A link to a dynamic page gets the localized slug from the collection: `usePages` with `select` for a list, `usePageSlugs(locale, [pageType])` for a filename to slug map. Components reference testimonials, stories, features and FAQ entries by filename, never by slug.
 
 ## Build and deploy
 
 - `npm run build` runs `nuxt generate`. Output lives in `.output/public/` only — `preset: "static"`, no `server/` directory.
-- `nuxt.config.ts` builds the full list of dynamic routes to prerender by reading `content/en_pages.json`, the FAQ/tools markdown filenames, and applying i18n slug translations. The native crawler misses many dynamic routes (notably the studios pages) when they are not linked from already-prerendered pages, so this list is the authoritative one.
+- `nuxt.config.ts` builds the full list of dynamic routes to prerender from each locale's `content/{lang}_pages.json` and the `slug` frontmatter of each locale's FAQ files. The native crawler misses many dynamic routes (notably the studios pages) when they are not linked from already-prerendered pages, so this list is the authoritative one.
 - `failOnError: true` is set on the prerenderer: a render failure aborts the build instead of dropping the page silently from the output.
 - Deploys: Cloudflare Workers via `wrangler deploy`, and Netlify (zero-config, picks up `nuxt generate` automatically).
 
@@ -76,7 +75,7 @@ In `content.config.ts`, `pagesSource.getItem` returns a JSON-stringified payload
 
 - **Nuxt Content's dev cache lives outside `.nuxt`**. It is in `.data/content/contents.sqlite`. When editing files under `content/`, `rm -rf .nuxt .data && npm run dev` is the reliable reset. `rm -rf .nuxt` alone leaves the SQLite cache untouched and your edits invisible.
 - **JSON content edits do not hot-reload** the collections in dev. Restart the dev server after editing `*_pages.json`.
-- **Slug translations are bidirectional** in `i18n/locales/{lang}.json`: `slugs.casting-management` maps to the FR slug, and `slugs.gestion-des-castings` maps back to the canonical EN slug. Both directions are required for the URL → query lookup.
+- **A new translation needs its `slug`**: an entry without one in `{lang}_pages.json`, or a FAQ file without `slug` frontmatter, has no URL in that locale and is left out of the prerender list.
 
 ## Responsive layout
 

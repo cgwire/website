@@ -5,7 +5,7 @@
       :key="studio.meta.elementKey"
       :link="studio.meta.link"
       :element-key="studio.meta.elementKey"
-      :name="studio.meta.name"
+      :name="studio.name"
     />
   </ul>
 </template>
@@ -16,13 +16,17 @@ const props = defineProps({
 })
 
 const { locale } = useI18n()
-const type = computed(() => props.type)
 
-const { buildStudiosQuery } = useStudios(locale, type)
+// Every studio for the locale, in one cached query shared by all lists:
+// switching `type` only re-filters, it never refetches.
+const { data: allStudios } = await usePages(locale, {
+  pageType: 'studios',
+  select: ['name', 'meta']
+})
 
-const { data: studios } = await useAsyncData(
-  () => `studios-${type.value}-${locale.value}`,
-  buildStudiosQuery,
-  { watch: [locale, type] }
+const studios = computed(() =>
+  (allStudios.value ?? []).filter(studio =>
+    studio.meta?.type?.includes(props.type)
+  )
 )
 </script>

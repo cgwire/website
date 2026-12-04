@@ -1,20 +1,20 @@
 <template>
-  <div v-if="quote" class="lean-quote">
+  <div v-if="testimonial" class="lean-quote">
     <blockquote class="lean-quote-text block-colored">
       <p>
-        {{ quote.meta.quote }}
+        {{ testimonial.meta.quote }}
       </p>
       <footer class="lean-quote-author">
         <NuxtImg
           class="lean-quote-avatar"
-          :src="quote.meta.image"
-          :alt="quote.meta.interviewee"
+          :src="testimonial.meta.image"
+          :alt="testimonial.meta.interviewee"
         />
-        {{ quote.meta.interviewee }},
+        {{ testimonial.meta.interviewee }},
         {{
           $t('main.roleAt', {
-            role: quote.meta.role,
-            studio: quote.meta.studio
+            role: testimonial.meta.role,
+            studio: testimonial.meta.studio
           })
         }}
       </footer>
@@ -24,18 +24,16 @@
 
 <script setup>
 const props = defineProps({
+  // Key of the testimonial in the `testimonials` object (e.g. `wizz-1`)
   slug: String
 })
 
 const { locale } = useI18n()
-const slug = computed(() => props.slug)
 
-const { queryTestimonial } = useTestimonial(slug, locale)
-
-const { data: quote } = await useAsyncData(
-  `quote-content-block-${locale.value}-${slug.value}`,
-  queryTestimonial,
-  { watch: [locale, slug] }
+const { data: testimonial } = await usePageByFilename(
+  locale,
+  () => props.slug,
+  { pageType: 'testimonials', select: ['meta'] }
 )
 </script>
 
