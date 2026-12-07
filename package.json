@@ -32,11 +32,8 @@
     "@nuxt/content": "3.17.0",
     "@nuxtjs/i18n": "10.8.0",
     "better-sqlite3": "13.2.0",
-    "bulma": "1.0.4",
     "fuse.js": "7.5.0",
     "lucide-vue-next": "1.0.0",
-    "mediabunny": "1.66.5",
-    "sass": "1.108.2",
     "vue-i18n": "11.4.25",
     "vue-matomo": "4.2.0",
     "zod": "4.6.7"
