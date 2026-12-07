@@ -141,3 +141,10 @@
 /en/kitsu               /kitsu/
 /en/spreadsheets.html                        /spreadsheets/
 /shotgrid/                                   /shotgrid-alternative/
+
+/free-tools /
+/free-tools/* /
+/fr/outils-gratuits /fr/
+/fr/outils-gratuits/* /fr/
+/ja/%E7%84%A1%E6%96%99%E3%83%84%E3%83%BC%E3%83%AB /ja/
+/ja/%E7%84%A1%E6%96%99%E3%83%84%E3%83%BC%E3%83%AB/* /ja/
