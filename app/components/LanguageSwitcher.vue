@@ -14,13 +14,6 @@
       aria-controls="locale-dropdown"
       @click="isOpen = !isOpen"
     >
-      <img
-        class="locale-flag"
-        :src="flagOf(currentLocale)"
-        alt=""
-        width="20"
-        height="15"
-      />
       <span class="locale-code">{{ locale }}</span>
       <chevron-down class="locale-chevron" :size="14" aria-hidden="true" />
     </button>
