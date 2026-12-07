@@ -74,7 +74,7 @@ setI18nParams(
         slug:
           loc === pageLocale
             ? slug.value
-            : translations[i].data.value?.slug
+            : (translations[i].data.value?.slug ?? '') // no translation: an empty slug drops its hreflang link
       }
     ])
   )

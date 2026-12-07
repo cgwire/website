@@ -184,7 +184,7 @@ const i18nParams = Object.fromEntries([
   [pageLocale, { slug: slug.value }],
   ...otherLocales.map((loc, i) => [
     loc,
-    { slug: translations[i].data.value?.slug }
+    { slug: translations[i].data.value?.slug ?? '' } // no translation: an empty slug drops its hreflang link
   ])
 ])
 

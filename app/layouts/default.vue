@@ -1,7 +1,22 @@
 <script setup>
 const head = useLocaleHead()
+const availableLocales = useAvailableLocales()
 
-useHead(() => ({ meta: head.value.meta, link: head.value.link }))
+// Leaves out the hreflang and og:locale:alternate tags of the locales a content
+// page has no translation in: i18n would point them at a URL that does not exist.
+const isAvailable = tag => {
+  const code = tag.id?.match(/^i18n-(?:og-)?alt-([a-z]+)/)?.[1]
+  return (
+    !code || !availableLocales.value || availableLocales.value.includes(code)
+  )
+}
+
+// og:locale, canonical and hreflang for the pages that do not call
+// useSetI18nParams (same keys, so the dynamic pages override them).
+useHead(() => ({
+  meta: head.value.meta.filter(isAvailable),
+  link: head.value.link.filter(isAvailable)
+}))
 useDarkMode()
 </script>
 
@@ -24,6 +39,8 @@ useDarkMode()
 </template>
 
 <style lang="stylus" scoped>
+// First stop of the keyboard, shown only when it has the focus, over the
+// fixed header.
 div.body .skip-link
   position fixed
   top 0
@@ -37,6 +54,7 @@ div.body .skip-link
   &:focus
     transform none
 
+// The main block takes the focus from the skip link, it shows no ring.
 main:focus
   outline none
 </style>
