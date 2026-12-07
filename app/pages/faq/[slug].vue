@@ -29,9 +29,8 @@
 </template>
 
 <script setup>
-const { locale, locales, t } = useI18n()
+const { locale, t } = useI18n()
 const route = useRoute()
-const setI18nParams = useSetI18nParams()
 import { ChevronRight } from 'lucide-vue-next'
 
 const localePath = useLocalePath()
@@ -53,36 +52,8 @@ if (!page.value) {
   throw createError({ statusCode: 404, statusMessage: 'FAQ entry not found' })
 }
 
-// Language-independent key shared by every translation of this entry
-// (e.g. `custom-integration` for `faq/fr/custom-integration.md`).
-const filename = computed(() => page.value?.stem?.split('/').pop())
+await useTranslatedSlugs(page, { collection: 'faq' })
 
-// Localized slugs for the language switcher
-const localeCodes = locales.value.map(l => (typeof l === 'string' ? l : l.code))
-const pageLocale = locale.value
-const otherLocales = localeCodes.filter(loc => loc !== pageLocale)
-
-const useFaqTranslation = loc =>
-  useAsyncData(
-    () => `faq-translation-${loc}-${filename.value}`,
-    () =>
-      queryCollection('faq')
-        .where('stem', '=', `faq/${loc}/${filename.value}`)
-        .select('slug')
-        .first()
-  )
-
-const translations = await Promise.all(otherLocales.map(useFaqTranslation))
-
-const i18nParams = Object.fromEntries([
-  [pageLocale, { slug: slug.value }],
-  ...otherLocales.map((loc, i) => [
-    loc,
-    { slug: translations[i].data.value?.slug ?? '' } // no translation: an empty slug drops its hreflang link
-  ])
-])
-
-setI18nParams(i18nParams)
 // Same query as the footer list, so the entries are loaded once.
 const { data: faqPages } = await useFaqLinks(locale)
 

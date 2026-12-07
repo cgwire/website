@@ -85,7 +85,7 @@ export default defineConfig([
         usePageByFilename: 'readonly',
         usePages: 'readonly',
         usePageSlugs: 'readonly',
-        usePageTranslation: 'readonly',
+        useTranslatedSlugs: 'readonly',
         getPageFilename: 'readonly',
         useFaqLinks: 'readonly',
         useAvailableLocales: 'readonly',

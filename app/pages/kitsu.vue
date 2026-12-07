@@ -187,20 +187,12 @@
 </template>
 
 <script setup>
-const PAGE_TYPE = 'pages'
-
-const { locale, t, localeCodes } = useI18n()
+const { locale, t } = useI18n()
 const route = useRoute()
 const router = useRouter()
 
-const setI18nParams = useSetI18nParams()
-
-const slug = computed(() =>
-  decodeURIComponent(route.path.split('/').filter(Boolean).pop() ?? '')
-)
-
-const { data: page } = await usePage(locale, slug, {
-  pageType: PAGE_TYPE
+const { data: page } = await usePageByFilename(locale, 'kitsu', {
+  pageType: 'pages'
 })
 
 if (!page.value) {
@@ -210,27 +202,6 @@ if (!page.value) {
     fatal: true
   })
 }
-
-// Translations of a page share the same filename (e.g. `pages/fr/about.json`).
-const filename = computed(() => getPageFilename(page.value))
-
-const translations = await Promise.all(
-  localeCodes.value.map(loc =>
-    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
-  )
-)
-
-setI18nParams(
-  Object.fromEntries(
-    localeCodes.value.map((loc, i) => [
-      loc,
-      {
-        slug:
-          loc === locale.value ? slug.value : translations[i].data.value?.slug
-      }
-    ])
-  )
-)
 
 // The figures are the ones of the home page, kept in a single place.
 const { data: stats } = await usePageByFilename(locale, 'index', {

@@ -85,8 +85,7 @@
 const PAGE_TYPE = 'alternatives'
 
 const route = useRoute()
-const { locale, locales } = useI18n()
-const setI18nParams = useSetI18nParams()
+const { locale } = useI18n()
 
 // The localized slug comes straight from the URL (/fr/<slug>-alternative).
 const slug = computed(() => route.params.slug)
@@ -99,30 +98,7 @@ if (!comparison.value) {
   throw createError({ statusCode: 404, statusMessage: 'Comparison not found' })
 }
 
-// Translations of a page share the same filename across locale folders
-// (e.g. alternatives/en/ftrack.json <-> alternatives/fr/ftrack.json).
-const filename = computed(() => getPageFilename(comparison.value))
-
-const pageLocale = locale.value
-const otherLocales = locales.value
-  .map(l => (typeof l === 'string' ? l : l.code))
-  .filter(code => code !== pageLocale)
-
-const translations = await Promise.all(
-  otherLocales.map(loc =>
-    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
-  )
-)
-
-setI18nParams({
-  [pageLocale]: { slug: slug.value },
-  ...Object.fromEntries(
-    otherLocales.map((loc, i) => [
-      loc,
-      { slug: translations[i].data.value?.slug ?? '' } // no translation: an empty slug drops its hreflang link
-    ])
-  )
-})
+await useTranslatedSlugs(comparison, { pageType: PAGE_TYPE })
 
 useSEO({
   title: `CGWire | Kitsu vs ${comparison.value.meta.tool}`,

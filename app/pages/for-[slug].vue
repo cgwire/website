@@ -149,9 +149,8 @@
 <script setup>
 const PAGE_TYPE = 'audiences'
 
-const { t, locale, locales } = useI18n()
+const { t, locale } = useI18n()
 const route = useRoute()
-const setI18nParams = useSetI18nParams()
 
 // The slug in the URL is the localized one, stored in the page's JSON.
 const slug = computed(() => route.params.slug)
@@ -169,26 +168,7 @@ const audiencePage = computed(() => audience.value?.meta)
 // (e.g. `animation-studios` for `audiences/fr/animation-studios.json`).
 const filename = computed(() => getPageFilename(audience.value))
 
-// Localized slugs for the language switcher
-const localeCodes = locales.value.map(l => (typeof l === 'string' ? l : l.code))
-const pageLocale = locale.value
-const otherLocales = localeCodes.filter(loc => loc !== pageLocale)
-
-const translations = await Promise.all(
-  otherLocales.map(loc =>
-    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
-  )
-)
-
-const i18nParams = Object.fromEntries([
-  [pageLocale, { slug: slug.value }],
-  ...otherLocales.map((loc, i) => [
-    loc,
-    { slug: translations[i].data.value?.slug ?? '' } // no translation: an empty slug drops its hreflang link
-  ])
-])
-
-setI18nParams(i18nParams)
+await useTranslatedSlugs(audience, { pageType: PAGE_TYPE })
 
 // Studios of this audience only: the filter runs in the transform, so the
 // payload does not carry the whole list.

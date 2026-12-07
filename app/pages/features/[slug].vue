@@ -30,9 +30,8 @@
 <script setup>
 const PAGE_TYPE = 'features'
 
-const { locale, locales, t } = useI18n()
+const { locale, t } = useI18n()
 const route = useRoute()
-const setI18nParams = useSetI18nParams()
 
 // The slug in the URL is the localized one, so it can be used directly.
 const slug = computed(() => route.params.slug)
@@ -43,30 +42,7 @@ if (!page.value) {
   throw createError({ statusCode: 404, statusMessage: 'Feature not found' })
 }
 
-// Localized slugs for the language switcher. Translations of a page share the
-// same filename, so other locales are looked up by it.
-const pageLocale = locale.value
-const filename = computed(() => getPageFilename(page.value))
-const localeCodes = locales.value.map(l => (typeof l === 'string' ? l : l.code))
-const otherLocales = localeCodes.filter(loc => loc !== pageLocale)
-
-const translations = await Promise.all(
-  otherLocales.map(loc =>
-    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
-  )
-)
-
-const i18nParams = {
-  [pageLocale]: { slug: slug.value },
-  ...Object.fromEntries(
-    otherLocales.map((loc, i) => [
-      loc,
-      { slug: translations[i].data.value?.slug ?? '' } // no translation: an empty slug drops its hreflang link
-    ])
-  )
-}
-
-setI18nParams(i18nParams)
+await useTranslatedSlugs(page, { pageType: PAGE_TYPE })
 
 const pageKey = getPageFilename(page.value)
 const customerStory = page.value.meta.customerStory

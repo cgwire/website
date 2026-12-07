@@ -160,18 +160,10 @@
 const yearly = ref(true)
 const isExpanded = reactive({})
 
-const PAGE_TYPE = 'pages'
+const { locale } = useI18n()
 
-const { locale, localeCodes } = useI18n()
-const route = useRoute()
-const setI18nParams = useSetI18nParams()
-
-const slug = computed(() =>
-  decodeURIComponent(route.path.split('/').filter(Boolean).pop() ?? '')
-)
-
-const { data: page } = await usePage(locale, slug, {
-  pageType: PAGE_TYPE
+const { data: page } = await usePageByFilename(locale, 'pricing', {
+  pageType: 'pages'
 })
 
 if (!page.value) {
@@ -181,27 +173,6 @@ if (!page.value) {
     fatal: true
   })
 }
-
-// Translations of a page share the same filename (e.g. `pages/fr/about.json`).
-const filename = computed(() => getPageFilename(page.value))
-
-const translations = await Promise.all(
-  localeCodes.value.map(loc =>
-    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
-  )
-)
-
-setI18nParams(
-  Object.fromEntries(
-    localeCodes.value.map((loc, i) => [
-      loc,
-      {
-        slug:
-          loc === locale.value ? slug.value : translations[i].data.value?.slug
-      }
-    ])
-  )
-)
 
 useSEO({
   title: 'CGWire | ' + page.value.title,

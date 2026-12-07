@@ -41,9 +41,8 @@
 <script setup>
 const PAGE_TYPE = 'studios'
 
-const { t, locale, locales } = useI18n()
+const { t, locale } = useI18n()
 const route = useRoute()
-const setI18nParams = useSetI18nParams()
 
 const slug = computed(() => route.params.slug)
 
@@ -53,32 +52,7 @@ if (!studio.value) {
   throw createError({ statusCode: 404, statusMessage: 'Studio not found' })
 }
 
-// Language switcher: the translations of a studio share the same filename
-// (e.g. `studios/fr/foo.json` <-> `studios/ja/foo.json`), so look up the slug
-// of each locale through it.
-const pageLocale = locale.value
-const localeCodes = locales.value.map(l => (typeof l === 'string' ? l : l.code))
-const filename = computed(() => getPageFilename(studio.value))
-
-const translations = await Promise.all(
-  localeCodes.map(loc =>
-    usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
-  )
-)
-
-setI18nParams(
-  Object.fromEntries(
-    localeCodes.map((loc, i) => [
-      loc,
-      {
-        slug:
-          loc === pageLocale
-            ? slug.value
-            : (translations[i].data.value?.slug ?? '') // no translation: an empty slug drops its hreflang link
-      }
-    ])
-  )
-)
+await useTranslatedSlugs(studio, { pageType: PAGE_TYPE })
 
 useSEO({
   title: `${studio.value.meta.name} | CGWire Studios`,

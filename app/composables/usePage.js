@@ -228,32 +228,48 @@ export function getPageFilename(page) {
 }
 
 /**
- * Fetches the translation of a page in another locale, found by its filename.
- * Only `slug` is selected, since this is used to build the localized URLs for
- * the language switcher.
+ * Sets the localized slugs of a content page for the language switcher and
+ * the hreflang links, from one query over its translations (they share its
+ * filename). A locale without a translation gets an empty slug: i18n then
+ * leaves its hreflang link out instead of pointing it at a 404.
  *
  * Usage:
- *   const { data } = await usePageTranslation(filename, 'fr', { pageType: 'features' })
- *   data.value?.slug
+ *   await useTranslatedSlugs(page, { pageType: 'features' })
+ *   await useTranslatedSlugs(page, { collection: 'faq' })
  */
-export function usePageTranslation(filename, locale, { pageType } = {}) {
-  return useAsyncData(
-    () =>
-      `page-translation-${pageType ?? 'any'}-${toValue(locale)}-${toValue(filename)}`,
+export async function useTranslatedSlugs(
+  page,
+  { collection = 'jsonPages', pageType } = {}
+) {
+  // Both before the await: they need the component instance.
+  const { localeCodes } = useI18n()
+  const setI18nParams = useSetI18nParams()
+  const filename = getPageFilename(toValue(page))
+  const isFaq = collection === 'faq'
+
+  const { data: translations } = await useAsyncData(
+    `translated-slugs-${collection}-${pageType ?? 'any'}-${filename}`,
     () => {
-      const name = toValue(filename)
-      if (!name) return null
+      let query = queryCollection(collection).where(
+        'stem',
+        'LIKE',
+        `%/${filename}`
+      )
+      if (pageType) query = query.where('pageType', '=', pageType)
+      return query.select(isFaq ? 'stem' : 'lang', 'slug').all()
+    }
+  )
 
-      let query = queryCollection('jsonPages')
-        .where('lang', '=', toValue(locale))
-        .where('stem', 'LIKE', `%/${name}`)
-
-      if (pageType) {
-        query = query.where('pageType', '=', pageType)
-      }
-
-      return query.select('slug').first()
-    },
-    { watch: [() => toValue(locale), () => toValue(filename)] }
+  // FAQ entries have no `lang` field: `faq/fr/migration` -> `fr`
+  const slugs = Object.fromEntries(
+    (translations.value ?? []).map(t => [
+      isFaq ? t.stem.split('/')[1] : t.lang,
+      t.slug
+    ])
+  )
+  setI18nParams(
+    Object.fromEntries(
+      localeCodes.value.map(loc => [loc, { slug: slugs[loc] ?? '' }])
+    )
   )
 }
