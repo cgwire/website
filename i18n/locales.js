@@ -10,9 +10,10 @@ export const locales = [
   { code: 'es', name: 'Español', language: 'es-ES', file: 'es.json' },
   { code: 'de', name: 'Deutsch', language: 'de-DE', file: 'de.json' },
   { code: 'zh', name: '中文', language: 'zh-CN', file: 'zh.json' },
-  { code: 'ko', name: '한국어', language: 'ko-KR', file: 'ko.json' }
+  { code: 'ko', name: '한국어', language: 'ko-KR', file: 'ko.json' },
+  { code: 'pt', name: 'Português', language: 'pt-BR', file: 'pt.json' }
 ]
 
-export const localeCodes = locales.map((l) => l.code)
+export const localeCodes = locales.map(l => l.code)
 
 export const defaultLocale = localeCodes[0]

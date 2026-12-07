@@ -6,7 +6,8 @@ export const routes = {
     es: '/contacto',
     de: '/kontakt',
     zh: '/联系我们',
-    ko: '/문의하기'
+    ko: '/문의하기',
+    pt: '/contato'
   },
   about: {
     en: '/about',
@@ -15,7 +16,8 @@ export const routes = {
     es: '/sobre-nosotros',
     de: '/ueber-uns',
     zh: '/关于我们',
-    ko: '/회사소개'
+    ko: '/회사소개',
+    pt: '/sobre-nos'
   },
   metrics: {
     en: '/metrics',
@@ -24,7 +26,8 @@ export const routes = {
     es: '/metrics',
     de: '/metrics',
     zh: '/metrics',
-    ko: '/metrics'
+    ko: '/metrics',
+    pt: '/metrics'
   },
   'customer-stories': {
     en: '/customer-stories',
@@ -33,7 +36,8 @@ export const routes = {
     es: '/casos-de-clientes',
     de: '/kundenberichte',
     zh: '/客户案例',
-    ko: '/고객-사례'
+    ko: '/고객-사례',
+    pt: '/casos-de-clientes'
   },
   pricing: {
     en: '/pricing',
@@ -42,7 +46,8 @@ export const routes = {
     es: '/precios',
     de: '/preise',
     zh: '/价格',
-    ko: '/요금제'
+    ko: '/요금제',
+    pt: '/precos'
   },
   productions: {
     en: '/productions',
@@ -51,7 +56,8 @@ export const routes = {
     es: '/producciones',
     de: '/produktionen',
     zh: '/制作作品',
-    ko: '/제작-작품'
+    ko: '/제작-작품',
+    pt: '/producoes'
   },
   privacy: {
     en: '/privacy',
@@ -60,7 +66,8 @@ export const routes = {
     es: '/privacidad',
     de: '/datenschutz',
     zh: '/隐私政策',
-    ko: '/개인정보처리방침'
+    ko: '/개인정보처리방침',
+    pt: '/privacidade'
   },
   spreadsheets: {
     en: '/spreadsheets',
@@ -69,7 +76,8 @@ export const routes = {
     es: '/hojas-de-calculo',
     de: '/tabellen',
     zh: '/电子表格',
-    ko: '/스프레드시트'
+    ko: '/스프레드시트',
+    pt: '/planilhas'
   },
   terms: {
     en: '/terms',
@@ -78,7 +86,8 @@ export const routes = {
     es: '/terminos-y-condiciones',
     de: '/agb',
     zh: '/服务条款',
-    ko: '/이용약관'
+    ko: '/이용약관',
+    pt: '/termos-e-condicoes'
   },
   'kitsu-summit-2027': {
     en: '/kitsu-summit-2027',
@@ -87,7 +96,8 @@ export const routes = {
     es: '/kitsu-summit-2027',
     de: '/kitsu-summit-2027',
     zh: '/kitsu-summit-2027',
-    ko: '/kitsu-summit-2027'
+    ko: '/kitsu-summit-2027',
+    pt: '/kitsu-summit-2027'
   },
   'carbon-report': {
     en: '/carbon-report',
@@ -96,7 +106,8 @@ export const routes = {
     es: '/informe-de-carbono',
     de: '/co2-bericht',
     zh: '/碳排放报告',
-    ko: '/탄소-보고서'
+    ko: '/탄소-보고서',
+    pt: '/relatorio-de-carbono'
   },
   'carbon-report-year': {
     en: '/carbon-report/[year]',
@@ -105,7 +116,8 @@ export const routes = {
     es: '/informe-de-carbono/[year]',
     de: '/co2-bericht/[year]',
     zh: '/碳排放报告/[year]',
-    ko: '/탄소-보고서/[year]'
+    ko: '/탄소-보고서/[year]',
+    pt: '/relatorio-de-carbono/[year]'
   },
   community: {
     en: '/community',
@@ -114,7 +126,8 @@ export const routes = {
     es: '/comunidad',
     de: '/community',
     zh: '/用户社区',
-    ko: '/커뮤니티'
+    ko: '/커뮤니티',
+    pt: '/comunidade'
   },
   tutorials: {
     en: '/tutorials',
@@ -123,7 +136,8 @@ export const routes = {
     es: '/tutoriales',
     de: '/tutorials',
     zh: '/视频教程',
-    ko: '/튜토리얼'
+    ko: '/튜토리얼',
+    pt: '/tutoriais'
   },
   'self-hosted': {
     en: '/self-hosted',
@@ -132,7 +146,8 @@ export const routes = {
     es: '/autoalojado',
     de: '/selbst-gehostet',
     zh: '/私有化部署',
-    ko: '/자체-호스팅'
+    ko: '/자체-호스팅',
+    pt: '/auto-hospedado'
   },
   'software-integrations': {
     en: '/software-integrations',
@@ -141,7 +156,8 @@ export const routes = {
     es: '/integraciones-de-software',
     de: '/software-integrationen',
     zh: '/软件集成',
-    ko: '/소프트웨어-연동'
+    ko: '/소프트웨어-연동',
+    pt: '/integracoes-de-software'
   },
   studios: {
     en: '/studios',
@@ -150,7 +166,8 @@ export const routes = {
     es: '/estudios',
     de: '/studios',
     zh: '/制作公司',
-    ko: '/스튜디오'
+    ko: '/스튜디오',
+    pt: '/estudios'
   },
   'slug-alternative': {
     en: '/[slug]-alternative',
@@ -159,7 +176,8 @@ export const routes = {
     es: '/alternativa-a-[slug]',
     de: '/[slug]-alternative',
     zh: '/[slug]替代方案',
-    ko: '/[slug]-대안'
+    ko: '/[slug]-대안',
+    pt: '/alternativa-ao-[slug]'
   },
   'features-slug': {
     en: '/features/[slug]',
@@ -168,7 +186,8 @@ export const routes = {
     es: '/funcionalidades/[slug]',
     de: '/funktionen/[slug]',
     zh: '/功能/[slug]',
-    ko: '/기능/[slug]'
+    ko: '/기능/[slug]',
+    pt: '/funcionalidades/[slug]'
   },
   'for-slug': {
     en: '/for-[slug]',
@@ -177,7 +196,8 @@ export const routes = {
     es: '/para-[slug]',
     de: '/fuer-[slug]',
     zh: '/行业-[slug]',
-    ko: '/업종별-[slug]'
+    ko: '/업종별-[slug]',
+    pt: '/para-[slug]'
   },
   'faq-slug': {
     en: '/faq/[slug]',
@@ -186,7 +206,8 @@ export const routes = {
     es: '/preguntas-frecuentes/[slug]',
     de: '/haeufige-fragen/[slug]',
     zh: '/常见问题/[slug]',
-    ko: '/자주-묻는-질문/[slug]'
+    ko: '/자주-묻는-질문/[slug]',
+    pt: '/perguntas-frequentes/[slug]'
   }
 }
 
