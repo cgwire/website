@@ -105,11 +105,11 @@ const filename = computed(() => getPageFilename(comparison.value))
 
 const pageLocale = locale.value
 const otherLocales = locales.value
-  .map((l) => (typeof l === 'string' ? l : l.code))
-  .filter((code) => code !== pageLocale)
+  .map(l => (typeof l === 'string' ? l : l.code))
+  .filter(code => code !== pageLocale)
 
 const translations = await Promise.all(
-  otherLocales.map((loc) =>
+  otherLocales.map(loc =>
     usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
   )
 )

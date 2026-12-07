@@ -203,7 +203,7 @@ export function usePageSlugs(locale, pageTypes) {
     {
       watch: [() => toValue(locale)],
       default: () => ({}),
-      transform: (pages) => {
+      transform: pages => {
         const slugs = {}
         for (const page of pages ?? []) {
           const filename = getPageFilename(page)

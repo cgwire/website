@@ -10,7 +10,7 @@ const CONTENT_ROUTES = {
 }
 
 // FAQ entries have no `lang` field: `faq/fr/migration` -> `fr`
-const localeOf = (page) => page.lang ?? page.stem?.split('/')[1]
+const localeOf = page => page.lang ?? page.stem?.split('/')[1]
 
 /**
  * Returns the locale codes the current page exists in, as a computed array,
@@ -64,7 +64,7 @@ export function useAvailableLocales() {
         : translations.select('stem', 'slug')
       // A translation without a slug has no URL in its locale.
       const pages = await translations.all()
-      return pages.filter((p) => p.slug).map(localeOf)
+      return pages.filter(p => p.slug).map(localeOf)
     },
     { default: () => null }
   )

@@ -47,11 +47,11 @@ if (!page.value) {
 // same filename, so other locales are looked up by it.
 const pageLocale = locale.value
 const filename = computed(() => getPageFilename(page.value))
-const localeCodes = locales.value.map((l) => (typeof l === 'string' ? l : l.code))
-const otherLocales = localeCodes.filter((loc) => loc !== pageLocale)
+const localeCodes = locales.value.map(l => (typeof l === 'string' ? l : l.code))
+const otherLocales = localeCodes.filter(loc => loc !== pageLocale)
 
 const translations = await Promise.all(
-  otherLocales.map((loc) =>
+  otherLocales.map(loc =>
     usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
   )
 )

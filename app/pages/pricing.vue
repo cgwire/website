@@ -186,7 +186,7 @@ if (!page.value) {
 const filename = computed(() => getPageFilename(page.value))
 
 const translations = await Promise.all(
-  localeCodes.value.map((loc) =>
+  localeCodes.value.map(loc =>
     usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
   )
 )

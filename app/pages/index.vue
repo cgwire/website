@@ -1,6 +1,6 @@
 <template>
   <div class="home">
-     <section class="section content introduction">
+    <section class="section content introduction">
       <div class="flexrow">
         <div class="flexrow-item introduction-text">
           <h1 class="title">{{ page.meta.main.title }}</h1>
@@ -39,11 +39,11 @@
           />
         </div>
       </div>
-    </section> 
+    </section>
 
-     <UserLogos /> 
+    <UserLogos />
 
-     <div class="production-success" id="flow">
+    <div class="production-success" id="flow">
       <NuxtImg
         class="production-cover"
         src="/images/backgrounds/flow.png"
@@ -88,9 +88,9 @@
       <p class="has-text-centered main-tagline-explanation">
         {{ page.meta.main.explanation.one }}
       </p>
-    </section> 
+    </section>
 
-     <section class="section content landing-block mt4" data-aos="fade-up">
+    <section class="section content landing-block mt4" data-aos="fade-up">
       <div class="flexrow">
         <div class="flexrow-item landing-text">
           <h2 class="subtitle">
@@ -117,9 +117,9 @@
           />
         </div>
       </div>
-    </section> 
+    </section>
 
-     <section class="section content landing-block" data-aos="fade-up">
+    <section class="section content landing-block" data-aos="fade-up">
       <div class="flexrow reverse">
         <div class="flexrow-item landing-picture">
           <NuxtImg
@@ -146,9 +146,9 @@
           </p>
         </div>
       </div>
-    </section> 
+    </section>
 
-     <section class="section content landing-block" data-aos="fade-up">
+    <section class="section content landing-block" data-aos="fade-up">
       <div class="flexrow">
         <div class="flexrow-item landing-text">
           <h2 class="subtitle">
@@ -175,9 +175,9 @@
           />
         </div>
       </div>
-    </section> 
+    </section>
 
-     <div class="production-success" id="sevenbears">
+    <div class="production-success" id="sevenbears">
       <NuxtImg
         class="production-cover"
         src="/images/backgrounds/sevenbears.png"
@@ -210,18 +210,18 @@
       7 bears - 3D Netflix Series - 10x27'<br />
       <em>Folivari</em><br />
       {{ page.meta.kitsu.tracked }}
-    </div> 
+    </div>
 
-     <section class="section content landing-block" data-aos="fade-up">
+    <section class="section content landing-block" data-aos="fade-up">
       <h2 class="subtitle main-tagline">
         {{ page.meta.main.explanation.title.four }}
       </h2>
       <p class="has-text-centered main-tagline-explanation">
         {{ page.meta.main.explanation.text.four }}
       </p>
-    </section> 
+    </section>
 
-     <section class="mt4 features">
+    <section class="mt4 features">
       <div class="tabs flexcolumn">
         <div class="flexrow tab-list">
           <button
@@ -329,9 +329,9 @@
           </Transition>
         </div>
       </div>
-    </section> 
+    </section>
 
-     <section class="section content landing-block" data-aos="fade-up">
+    <section class="section content landing-block" data-aos="fade-up">
       <h2 class="subtitle main-tagline">
         {{ page.meta.kitsu.stats.title }}
       </h2>
@@ -340,9 +340,9 @@
       </p>
 
       <StatsBlock :stats="page.meta.kitsu.stats" />
-    </section> 
+    </section>
 
-     <section
+    <section
       class="section content testimonials-section mt8"
       data-aos="fade-up"
     >
@@ -376,9 +376,9 @@
           </blockquote>
         </div>
       </div>
-    </section> 
+    </section>
 
-     <section class="flexcolumn landing-block mt8">
+    <section class="flexcolumn landing-block mt8">
       <h2 class="subtitle main-tagline">
         {{ page.meta.kitsu.scale.stories }}
       </h2>
@@ -412,9 +412,9 @@
           {{ page.meta.kitsu.scale.storiesReadMore }}
         </nuxt-link>
       </p>
-    </section> 
+    </section>
 
-     <div class="production-success" id="mushmush">
+    <div class="production-success" id="mushmush">
       <NuxtImg
         class="production-cover"
         src="/images/backgrounds/mushmush.jpg"
@@ -445,14 +445,14 @@
           d="M0,153L34.3,138.8C68.6,125,137,96,206,82.2C274.3,68,343,68,411,79.3C480,91,549,113,617,124.7C685.7,136,754,136,823,121.8C891.4,108,960,79,1029,68C1097.1,57,1166,62,1234,68C1302.9,74,1371,79,1440,90.7C1508.6,102,1577,119,1646,127.5C1714.3,136,1783,136,1851,113.3C1920,91,1989,45,2057,45.3C2125.7,45,2194,91,2263,102C2331.4,113,2400,91,2469,85C2537.1,79,2606,91,2674,79.3C2742.9,68,2811,34,2880,22.7C2948.6,11,3017,23,3086,45.3C3154.3,68,3223,102,3291,119C3360,136,3429,136,3497,113.3C3565.7,91,3634,45,3703,34C3771.4,23,3840,45,3909,62.3C3977.1,79,4046,91,4114,79.3C4182.9,68,4251,34,4320,42.5C4388.6,51,4457,102,4526,102C4594.3,102,4663,51,4731,51C4800,51,4869,102,4903,127.5L4937.1,153L4937.1,170L4902.9,170C4868.6,170,4800,170,4731,170C4662.9,170,4594,170,4526,170C4457.1,170,4389,170,4320,170C4251.4,170,4183,170,4114,170C4045.7,170,3977,170,3909,170C3840,170,3771,170,3703,170C3634.3,170,3566,170,3497,170C3428.6,170,3360,170,3291,170C3222.9,170,3154,170,3086,170C3017.1,170,2949,170,2880,170C2811.4,170,2743,170,2674,170C2605.7,170,2537,170,2469,170C2400,170,2331,170,2263,170C2194.3,170,2126,170,2057,170C1988.6,170,1920,170,1851,170C1782.9,170,1714,170,1646,170C1577.1,170,1509,170,1440,170C1371.4,170,1303,170,1234,170C1165.7,170,1097,170,1029,170C960,170,891,170,823,170C754.3,170,686,170,617,170C548.6,170,480,170,411,170C342.9,170,274,170,206,170C137.1,170,69,170,34,170L0,170Z"
         ></path>
       </svg>
-    </div> 
+    </div>
 
-     <div class="production-type">
+    <div class="production-type">
       Mush Mush, 3D TV Series - 52x11 minutes <br />
       2 seasons<br />
       <em>La Cabane</em><br />
       {{ page.meta.kitsu.tracked }}
-    </div> 
+    </div>
 
     <section class="section supporters" data-aos="fade-up">
       <h2 class="subtitle tagline mb1">
@@ -582,12 +582,12 @@ const { data: customerStories } = await usePages(locale, {
 
 const pairedStudies = computed(() =>
   (customerStories.value ?? []).reduce(
-      (rows, study, i) =>
-        i % 2 === 0
-          ? [...rows, [study]]
-          : [...rows.slice(0, -1), [...rows.at(-1), study]],
-      []
-    )
+    (rows, study, i) =>
+      i % 2 === 0
+        ? [...rows, [study]]
+        : [...rows.slice(0, -1), [...rows.at(-1), study]],
+    []
+  )
 )
 
 // One quote per studio so the homepage stays varied: the collection is ordered

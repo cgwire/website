@@ -50,8 +50,9 @@ const { data: stories } = await usePages(locale, {
 
 const customerStory = computed(
   () =>
-    (stories.value ?? []).find(story => getPageFilename(story) === props.slug) ??
-    null
+    (stories.value ?? []).find(
+      story => getPageFilename(story) === props.slug
+    ) ?? null
 )
 
 const playerRef = ref(null)

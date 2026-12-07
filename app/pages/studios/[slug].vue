@@ -57,11 +57,11 @@ if (!studio.value) {
 // (e.g. `studios/fr/foo.json` <-> `studios/ja/foo.json`), so look up the slug
 // of each locale through it.
 const pageLocale = locale.value
-const localeCodes = locales.value.map((l) => (typeof l === 'string' ? l : l.code))
+const localeCodes = locales.value.map(l => (typeof l === 'string' ? l : l.code))
 const filename = computed(() => getPageFilename(studio.value))
 
 const translations = await Promise.all(
-  localeCodes.map((loc) =>
+  localeCodes.map(loc =>
     usePageTranslation(filename, loc, { pageType: PAGE_TYPE })
   )
 )
@@ -72,7 +72,9 @@ setI18nParams(
       loc,
       {
         slug:
-          loc === pageLocale ? slug.value : translations[i].data.value?.slug
+          loc === pageLocale
+            ? slug.value
+            : translations[i].data.value?.slug
       }
     ])
   )
