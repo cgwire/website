@@ -331,8 +331,8 @@ button.navbar-link
   width 100%
 
 div.body .summit-banner
-  background #D3F4DF
-  border-bottom 1px solid #A9E8C0
+  background #FFDD57
+  border-bottom 1px solid #F2CC3D
   color darkgrey
   display block
   font-size 16px
@@ -345,7 +345,7 @@ div.body .summit-banner
     text-decoration underline
 
 .summit-banner-link
-  color darken(cgwiregreen, 30%)
+  color darkgrey
   font-weight 700
   margin-left 0.75em
   white-space nowrap
