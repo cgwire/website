@@ -251,6 +251,14 @@
     </nav>
   </header>
   <div class="header-padding"></div>
+  <nuxt-link
+    v-if="!isActivePage(['kitsu-summit', 'kitsu-summit-2027'])"
+    class="summit-banner"
+    :to="$localePath('kitsu-summit-2027')"
+  >
+    <span>{{ $t('header.summit') }}</span>
+    <span class="summit-banner-link">{{ $t('header.summitLink') }} →</span>
+  </nuxt-link>
 </template>
 
 <script setup>
@@ -321,6 +329,44 @@ button.navbar-link
   font inherit
   text-align left
   width 100%
+
+div.body .summit-banner
+  background #D3F4DF
+  border-bottom 1px solid #A9E8C0
+  color darkgrey
+  display block
+  font-size 16px
+  line-height 1.5
+  padding 12px 24px
+  text-align center
+  text-wrap balance
+
+  &:hover .summit-banner-link
+    text-decoration underline
+
+.summit-banner-link
+  color darken(cgwiregreen, 30%)
+  font-weight 700
+  margin-left 0.75em
+  white-space nowrap
+
+html.has-dark-mode.theme-dark div.body .summit-banner
+  background #2E4B3F
+  border-bottom-color #236340
+  color #DCDDDE
+
+html.has-dark-mode.theme-dark .summit-banner-link
+  color cgwiregreen-light
+
+@media(max-width: 800px)
+  .summit-banner-link
+    display block
+    margin-left 0
+
+// The desktop bar is 70px tall but .header-padding only 60px.
+@media(min-width: 1216px)
+  div.body .summit-banner
+    margin-top 10px
 
 @media(max-width: 1215px)
   .discord
