@@ -1591,7 +1591,7 @@
           "title": "常に最新の状態を保てます",
           "subtitle": "中断のないアップデート",
           "content": "CGWireのチームが、Kitsuと運用スタック全体のすべてのアップデートとセキュリティパッチを代わりに適用します。メンテナンスウィンドウのスケジュール設定や、エンジニアを本番作業から引き離すことなく、最新バージョンを維持できます。",
-          "image": "kitsu-updates-animated.svg",
+          "image": "kitsu-continuous-updates.png",
           "colored": true,
           "gradient": 3
         }
@@ -1873,7 +1873,7 @@
           "title": "伸縮自在なストレージを活用しましょう",
           "subtitle": "ローカルオブジェクトストレージ",
           "content": "プロダクションアセットとプレビューをサードパーティのクラウドに保存するということは、彼らのアクセスポリシー、保持ルール、障害モードを受け入れることを意味します。インフラストラクチャ上に設定されたローカルオブジェクトストレージを使用すると、スタジオがデータを所有し、アクセスを定義します。完全なコントロール、依存関係なし。",
-          "image": "kitsu-onpremise.png",
+          "image": "kitsu-elastic-storage.png",
           "colored": true,
           "gradient": 3
         }
@@ -2017,8 +2017,7 @@
           "title": "私たちと一緒に製品を形作る",
           "subtitle": "ロードマップへの影響力",
           "content": "Kitsuが特定のニーズをカバーしていない場合、私たちは単にチケットを記録するだけではありません。機能の範囲を定義して構築するためにあなたと一緒に取り組みます。あなたのプロダクション要件が次に構築されるものを直接形作ります。",
-          "image": "kitsu-roadmap-animated.svg",
-          "imageDark": "kitsu-roadmap-animated-dark.svg",
+          "image": "kitsu-roadmap-influence.png",
           "colored": true,
           "gradient": 3
         }

@@ -1591,7 +1591,7 @@
           "subtitle": "Atualizações sem interrupção",
           "title": "Fique sempre atualizado",
           "content": "A equipe da CGWire aplica cada atualização e cada correção de segurança por você, no Kitsu e em toda a stack de operação. Você fica sempre na versão mais recente sem precisar agendar janelas de manutenção nem tirar engenheiros do trabalho de produção.",
-          "image": "kitsu-updates-animated.svg",
+          "image": "kitsu-continuous-updates.png",
           "colored": true,
           "gradient": 3
         }
@@ -1873,7 +1873,7 @@
           "subtitle": "Armazenamento de objetos local",
           "title": "Aproveite um armazenamento elástico",
           "content": "Guardar assets e previews de produção em uma nuvem de terceiros significa aceitar as políticas de acesso, as regras de retenção e as falhas dela. Com um armazenamento de objetos local configurado na sua infraestrutura, o seu estúdio é dono dos dados e define os acessos. Controle total, sem dependências.",
-          "image": "kitsu-onpremise.png",
+          "image": "kitsu-elastic-storage.png",
           "colored": true,
           "gradient": 3
         }
@@ -2017,8 +2017,7 @@
           "title": "Construa o produto com a gente",
           "subtitle": "Influência no roadmap",
           "content": "Quando o Kitsu não atende a uma necessidade específica, não nos limitamos a registrar um ticket. Trabalhamos com você para definir o escopo e desenvolver a funcionalidade. As necessidades da sua produção definem diretamente o que será desenvolvido a seguir.",
-          "image": "kitsu-roadmap-animated.svg",
-          "imageDark": "kitsu-roadmap-animated-dark.svg",
+          "image": "kitsu-roadmap-influence.png",
           "colored": true,
           "gradient": 3
         }

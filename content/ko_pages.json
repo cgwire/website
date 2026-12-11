@@ -1591,7 +1591,7 @@
           "subtitle": "중단 없는 업데이트",
           "title": "항상 최신 상태 유지",
           "content": "CGWire 팀이 Kitsu와 전체 운영 스택의 모든 업데이트와 보안 패치를 대신 적용합니다. 유지 보수 시간을 잡거나 엔지니어를 프로덕션 작업에서 빼지 않고도 최신 버전을 사용할 수 있습니다.",
-          "image": "kitsu-updates-animated.svg",
+          "image": "kitsu-continuous-updates.png",
           "colored": true,
           "gradient": 3
         }
@@ -1873,7 +1873,7 @@
           "subtitle": "로컬 오브젝트 스토리지",
           "title": "탄력적인 스토리지 활용",
           "content": "프로덕션 에셋과 프리뷰를 외부 클라우드에 저장하면 그 업체의 접근 정책, 보존 규칙, 장애 방식을 받아들여야 합니다. 고객의 인프라에 로컬 오브젝트 스토리지를 구성하면 스튜디오가 데이터를 소유하고 접근 권한을 정의합니다. 완전한 통제, 의존성 없음.",
-          "image": "kitsu-onpremise.png",
+          "image": "kitsu-elastic-storage.png",
           "colored": true,
           "gradient": 3
         }
@@ -2017,8 +2017,7 @@
           "title": "함께 만드는 제품",
           "subtitle": "로드맵에 대한 영향력",
           "content": "Kitsu가 특정 요구를 충족하지 못할 때, 저희는 티켓만 기록하고 끝내지 않습니다. 고객과 함께 기능의 범위를 정하고 개발합니다. 여러분의 프로덕션 요구 사항이 다음 개발 내용을 직접 결정합니다.",
-          "image": "kitsu-roadmap-animated.svg",
-          "imageDark": "kitsu-roadmap-animated-dark.svg",
+          "image": "kitsu-roadmap-influence.png",
           "colored": true,
           "gradient": 3
         }

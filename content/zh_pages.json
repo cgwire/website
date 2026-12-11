@@ -1591,7 +1591,7 @@
           "subtitle": "更新不中断",
           "title": "始终保持最新",
           "content": "CGWire 团队代您完成每一次更新和安全补丁，涵盖 Kitsu 及整个运行环境。您始终使用最新版本，无需安排维护窗口，也无需把工程师从制作工作中抽调出来。",
-          "image": "kitsu-updates-animated.svg",
+          "image": "kitsu-continuous-updates.png",
           "colored": true,
           "gradient": 3
         }
@@ -1873,7 +1873,7 @@
           "subtitle": "本地对象存储",
           "title": "享受弹性存储",
           "content": "将制作资产和预览存放在第三方云中，意味着要接受对方的访问策略、保留规则和故障模式。在您的基础设施上配置本地对象存储，数据归您的工作室所有，访问权限由您定义。完全掌控，不受外部依赖。",
-          "image": "kitsu-onpremise.png",
+          "image": "kitsu-elastic-storage.png",
           "colored": true,
           "gradient": 3
         }
@@ -2017,8 +2017,7 @@
           "title": "与我们一起塑造产品",
           "subtitle": "参与路线图",
           "content": "当 Kitsu 无法满足某项特定需求时，我们不只是登记一张工单，而是与您一起明确需求并开发该功能。您的制作需求直接决定我们接下来开发什么。",
-          "image": "kitsu-roadmap-animated.svg",
-          "imageDark": "kitsu-roadmap-animated-dark.svg",
+          "image": "kitsu-roadmap-influence.png",
           "colored": true,
           "gradient": 3
         }
