@@ -244,7 +244,7 @@ const { data: faqPages } = await useFaqLinks(locale)
   border-top: 3px solid var(--cgwiregreen);
   background: #fff;
   font-size: 0.875rem;
-  color: var(--darkgrey);
+  color: var(--text-main);
 
   /* Bulma already pads the footer by 1.5rem on each side: on a phone it is
      the only gutter, the same one as the page sections. */
@@ -301,7 +301,7 @@ const { data: faqPages } = await useFaqLinks(locale)
 }
 
 .footer-mission {
-  color: var(--mediumgrey);
+  color: var(--text-muted);
   line-height: 1.6;
   font-size: 0.82rem;
   margin: 0;
@@ -313,7 +313,7 @@ const { data: faqPages } = await useFaqLinks(locale)
   margin-top: 0.25rem;
 
   a {
-    color: var(--mediumgrey);
+    color: var(--text-muted);
     display: flex;
     align-items: center;
     transition: color 0.2s;
@@ -334,7 +334,7 @@ const { data: faqPages } = await useFaqLinks(locale)
   grid-column: 1 / -1;
   grid-row: auto;
   order: 999;
-  border-top: 1px solid #eee;
+  border-top: 1px solid var(--pg-border, #eee);
   padding-top: 1.5rem;
 
   /* Links wrap on one line instead of stacking */
@@ -367,7 +367,7 @@ const { data: faqPages } = await useFaqLinks(locale)
   }
 
   a {
-    color: var(--darkgrey);
+    color: var(--text-main);
     text-decoration: none;
     transition: color 0.15s;
 
@@ -398,7 +398,7 @@ const { data: faqPages } = await useFaqLinks(locale)
 
 .footer-copyright {
   margin: 0;
-  color: var(--mediumgrey);
+  color: var(--text-muted);
   font-size: 0.78rem;
   text-align: center;
 }

@@ -7,7 +7,7 @@ body,
 div.body {
   .integrations {
     .integration-group {
-      background: var(--lightblue);
+      background: var(--surface-blue);
       border-radius: 20px;
       margin-top: 2rem;
       padding: 3.5rem 2rem;

@@ -60,5 +60,3 @@ defineProps({
   supporters: Object
 })
 </script>
-
-<style scoped></style>

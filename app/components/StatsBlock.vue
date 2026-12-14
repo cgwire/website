@@ -59,7 +59,7 @@ div.body {
     }
 
     .number-block-title {
-      color: #888;
+      color: var(--pg-text-light, #888);
       font-size: 1.2em;
       text-transform: uppercase;
       font-weight: bold;

@@ -246,20 +246,14 @@ useSEO({
   background: linear-gradient(
     180deg,
     var(--pg-purple, #f1eafa) 0%,
-    var(--pg-bg, #fff) 100%
+    var(--page-bg) 100%
   );
   padding: 5rem 1.5rem 2.5rem;
   text-align: center;
 }
 
 .eyebrow {
-  display: block;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
-  font-size: 0.9rem;
-  font-weight: 700;
-  color: var(--purple);
-  margin-bottom: 1rem;
+  color: var(--purple-text);
 }
 
 .hero-title {
@@ -276,17 +270,7 @@ useSEO({
   margin: 0 auto;
 }
 
-/* --- BANDS & SECTIONS ---
-   Same max width as the metrics bands (capped by the global .section rule),
-   centered with auto margins at any viewport. */
-.band-light {
-  background: var(--pg-blue, var(--lightblue));
-  border-radius: 32px;
-  margin: 0 auto;
-  width: calc(100% - 3rem);
-  max-width: 1400px;
-}
-
+/* --- SECTIONS --- */
 .values {
   img {
     max-width: 300px;
@@ -297,7 +281,7 @@ useSEO({
    tint it so the cards keep their shape outside the colored band. */
 .values-white {
   .section-item-img:before {
-    background-color: var(--pg-blue, var(--lightblue));
+    background-color: var(--surface-blue);
   }
 }
 
@@ -353,7 +337,7 @@ useSEO({
   }
 
   .tile-link {
-    color: var(--cgwiregreen);
+    color: var(--green-text);
     font-weight: 700;
   }
 
@@ -366,7 +350,7 @@ useSEO({
 
 /* Each tile takes the hue of the page it links to. */
 .tile-metrics {
-  background: var(--pg-blue, var(--lightblue));
+  background: var(--surface-blue);
 }
 
 .tile-carbon {
@@ -374,11 +358,6 @@ useSEO({
 }
 
 @media (max-width: 860px) {
-  .band-light {
-    width: calc(100% - 1.5rem);
-    border-radius: 20px;
-  }
-
   .transparency-tiles {
     flex-direction: column;
   }
@@ -389,7 +368,7 @@ useSEO({
   margin: 5rem auto 0;
   max-width: 640px;
   text-align: center;
-  color: var(--pg-text-light, var(--mediumgrey));
+  color: var(--text-muted);
   font-size: 0.9rem;
 
   p {
@@ -402,7 +381,7 @@ useSEO({
   font-weight: 700;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--pg-text-light, var(--text-slate));
+  color: var(--text-slate);
   margin-bottom: 0.75rem;
 }
 </style>

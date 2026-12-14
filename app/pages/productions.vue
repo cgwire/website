@@ -42,8 +42,7 @@ useSEO({
 
 <style scoped>
 .productions-page {
-  background: #ffffff;
-  color: #1b1e24;
+  color: var(--pg-text-mid, #1b1e24);
 }
 
 /* --- Hero --- */
@@ -64,7 +63,7 @@ useSEO({
 .prod-title {
   font-size: 2.8rem;
   font-weight: bold;
-  color: #14161a;
+  color: var(--pg-text, #14161a);
   margin: 0;
   line-height: 1.1;
 }
@@ -85,7 +84,7 @@ useSEO({
   overflow: hidden;
   border-radius: 14px;
   aspect-ratio: 460 / 260;
-  background: #e9ecf1;
+  background: var(--pg-card, #e9ecf1);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
 
   img {

@@ -781,7 +781,7 @@ const transportationTrainValue = computed(() => {
   --light-grey: var(--pg-border, #e5e5e5);
   --light-green: var(--pg-green, #ecffd9);
   --light-blue: var(--pg-blue, #d4e5f7);
-  --light-purple: var(--pg-purple, #f9f6fd);
+  --light-purple: var(--surface-purple);
   --border-purple: #c5a9e8;
   --border-blue: #79ade5;
   --text-color: var(--pg-text, #363636);
@@ -814,7 +814,7 @@ const transportationTrainValue = computed(() => {
   background-image:
     url('/assets/images/carbon-report/carbon-header-left.png'),
     url('/assets/images/carbon-report/carbon-header-right.png'),
-    linear-gradient(180deg, var(--light-green) 0%, var(--pg-bg, white) 100%);
+    linear-gradient(180deg, var(--light-green) 0%, var(--page-bg) 100%);
   background-size: 16%, 16%, cover;
   background-position:
     top left,
@@ -831,7 +831,7 @@ const transportationTrainValue = computed(() => {
 
   .carbon-title {
     align-items: center;
-    color: var(--cgwiregreen);
+    color: var(--green-text);
     display: flex;
     font-size: 18px;
     gap: 1rem;
@@ -848,7 +848,7 @@ const transportationTrainValue = computed(() => {
     a {
       border: 1px solid var(--cgwiregreen);
       border-radius: 50px;
-      color: var(--cgwiregreen);
+      color: var(--green-text);
       padding: 0.2rem 0.9rem;
 
       &.active {
@@ -902,7 +902,7 @@ const transportationTrainValue = computed(() => {
   border-radius: 50px;
   border: 2px solid var(--light-grey);
   padding: 4px;
-  background: var(--pg-card, white);
+  background: var(--surface);
   width: 100%;
   max-width: 552px;
 }
@@ -923,7 +923,7 @@ const transportationTrainValue = computed(() => {
   }
 
   &.btn-secondary {
-    background: var(--pg-card, white);
+    background: var(--surface);
     color: var(--text-light);
     border-radius: 50px;
 
@@ -948,7 +948,7 @@ const transportationTrainValue = computed(() => {
   border-radius: 20px;
   padding: 30px;
   text-align: left;
-  background: var(--pg-card, white);
+  background: var(--surface);
   transition: transform 0.2s ease;
 
   &:hover {
@@ -1141,7 +1141,7 @@ html:not(.has-dark-mode.theme-dark) .dark-graph {
   }
 
   .evolution-card {
-    background: var(--pg-card, white);
+    background: var(--surface);
     border: 1px solid var(--light-grey);
     border-radius: 20px;
     padding: 12px;
@@ -1229,7 +1229,7 @@ html:not(.has-dark-mode.theme-dark) .dark-graph {
 
   .event-card {
     flex: 1;
-    background: var(--pg-card, white);
+    background: var(--surface);
     border: 1px solid var(--border-purple);
     border-radius: 20px;
     overflow: hidden;
@@ -1287,7 +1287,7 @@ html:not(.has-dark-mode.theme-dark) .dark-graph {
 
     /* "-1 to -3" is wider than the other single figures. */
     &.is-saving {
-      color: var(--cgwiregreen);
+      color: var(--green-text);
       font-size: 40px;
     }
   }
@@ -1322,7 +1322,7 @@ html:not(.has-dark-mode.theme-dark) .dark-graph {
     background-image: linear-gradient(
       180deg,
       var(--light-green) 0%,
-      var(--pg-bg, white) 100%
+      var(--page-bg) 100%
     );
     background-size: cover;
     background-position: center;

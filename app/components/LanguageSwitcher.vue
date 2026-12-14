@@ -120,7 +120,6 @@ watch(() => route.path, close)
   position: relative;
   display: flex;
   align-items: center;
-  font-family: var(--font-sans, inherit);
 
   ul {
     list-style: none;
@@ -166,7 +165,7 @@ watch(() => route.path, close)
 
   &:hover,
   &:focus-visible {
-    color: var(--color-primary, #00b242);
+    color: var(--cgwiregreen);
   }
 }
 
@@ -224,13 +223,13 @@ watch(() => route.path, close)
   }
 
   .locale-check {
-    color: var(--color-primary, #00b242);
+    color: var(--cgwiregreen);
   }
 
   &:hover,
   &:focus-visible {
     background: var(--color-surface, #f5f5f5);
-    color: var(--color-primary, #00b242);
+    color: var(--cgwiregreen);
   }
 
   &.is-current {
@@ -327,8 +326,8 @@ watch(() => route.path, close)
     }
 
     &.is-current {
-      border-color: var(--color-primary, #00b242);
-      color: var(--color-primary, #00b242);
+      border-color: var(--cgwiregreen);
+      color: var(--cgwiregreen);
     }
   }
 }

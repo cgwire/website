@@ -43,13 +43,6 @@ div.body {
       }
     }
 
-    /* Same frame as the feature pages screenshots (.screenshot). */
-    img {
-      border-radius: 0.5em;
-      border: 1px solid #eee;
-      box-shadow: 0 0 6px 3px #f1f1f1;
-    }
-
     .illustration {
       flex: 0;
       img {
@@ -81,10 +74,7 @@ div.body {
     }
   }
 
-  .community a {
-    color: inherit;
-  }
-
+  .community a,
   .community a:hover {
     color: inherit;
   }
@@ -97,9 +87,7 @@ div.body {
           padding-right: 0;
         }
       }
-    }
 
-    .community {
       .community-link {
         font-size: 0.9em;
       }

@@ -40,7 +40,7 @@ defineProps({
 
 table.table {
   th {
-    background: var(--lightgrey);
+    background: var(--surface-grey);
   }
 
   .feature-cell {

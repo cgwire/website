@@ -302,18 +302,18 @@ const hovered = computed(() => {
 }
 
 .grid line {
-  stroke: #e9ecf1;
+  stroke: var(--pg-border, #e9ecf1);
   stroke-width: 1;
 }
 
 .hover-guide {
-  stroke: #c9d2dc;
+  stroke: var(--pg-text-light, #c9d2dc);
   stroke-width: 1;
   stroke-dasharray: 3 4;
 }
 
 .hover-dot {
-  fill: #fff;
+  fill: var(--surface);
   stroke-width: 2.5;
 }
 
@@ -331,7 +331,7 @@ const hovered = computed(() => {
   right: 6px;
   transform: translateY(-50%);
   font-size: 12px;
-  color: #9aa5b1;
+  color: var(--pg-text-light, #9aa5b1);
   white-space: nowrap;
 }
 
@@ -364,7 +364,7 @@ const hovered = computed(() => {
   position: absolute;
   transform: translateX(-50%);
   font-size: 12px;
-  color: #9aa5b1;
+  color: var(--pg-text-light, #9aa5b1);
   white-space: nowrap;
 }
 
@@ -373,8 +373,8 @@ const hovered = computed(() => {
   position: absolute;
   transform: translate(-50%, -100%);
   margin-top: -12px;
-  background: #fff;
-  border: 1px solid #e4e9ef;
+  background: var(--surface);
+  border: 1px solid var(--pg-border, #e4e9ef);
   border-radius: 10px;
   box-shadow: 0 6px 20px rgba(20, 30, 50, 0.12);
   padding: 0.5rem 0.7rem;
@@ -387,7 +387,7 @@ const hovered = computed(() => {
   display: block;
   font-size: 0.72rem;
   font-weight: 600;
-  color: #9aa5b1;
+  color: var(--pg-text-light, #9aa5b1);
   margin-bottom: 0.2rem;
 }
 
@@ -412,7 +412,7 @@ const hovered = computed(() => {
 
 .tip-val {
   font-weight: 700;
-  color: #1b1e24;
+  color: var(--pg-text, #1b1e24);
   margin-left: auto;
 }
 

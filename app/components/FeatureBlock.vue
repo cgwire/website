@@ -1,18 +1,12 @@
 <template>
   <div class="first-wave" v-if="feature.colored">
     <svg viewBox="0 40 1440 160">
-      <path
-        class="feature-wave"
-        :fill="topWaveColor"
-        :style="waveStyle(topWaveColor)"
-        :d="topPath"
-      />
+      <path :style="{ fill: topWaveColor }" :d="topPath" />
     </svg>
   </div>
   <section
     :class="{
       'block-colored': feature.colored,
-      gradient: feature.gradient === true,
       [`gradient-${gradientStep}`]: gradientStep,
       block: !feature.colored,
       'block-last': last && !feature.colored
@@ -70,12 +64,7 @@
     :class="{ 'wave-last': last }"
     v-if="feature.colored"
   >
-    <path
-      class="feature-wave"
-      :fill="bottomWaveColor"
-      :style="waveStyle(bottomWaveColor)"
-      :d="bottomPath"
-    />
+    <path :style="{ fill: bottomWaveColor }" :d="bottomPath" />
   </svg>
 </template>
 
@@ -115,32 +104,18 @@ const gradientStep = computed(() => {
   return null
 })
 
+// Each wave has the color of the band edge it touches (variables.css).
 const topWaveColor = computed(() => {
-  if (gradientStep.value === 2) return '#F6F7FE'
-  if (gradientStep.value === 3) return '#F7F7FE'
-  return '#F4F8FF'
+  if (gradientStep.value === 2) return 'var(--band-mid1)'
+  if (gradientStep.value === 3) return 'var(--band-mid2)'
+  return 'var(--band-blue)'
 })
 
 const bottomWaveColor = computed(() => {
-  if (gradientStep.value === 1) return '#F6F7FE'
-  if (gradientStep.value === 2) return '#F7F7FE'
-  if (gradientStep.value === 3) return '#F9F6FD'
-  if (props.feature.gradient === true) return '#F9F6FD'
-  return '#F4F8FF'
-})
-
-// Dark theme counterparts of the wave colors, matching the band gradients
-// defined in app/assets/styles/dark.css.
-const DARK_WAVE_COLORS = {
-  '#F4F8FF': '#2B4160',
-  '#F6F7FE': '#333E60',
-  '#F7F7FE': '#3C3A60',
-  '#F9F6FD': '#453760'
-}
-
-const waveStyle = color => ({
-  '--wave-light': color,
-  '--wave-dark': DARK_WAVE_COLORS[color]
+  if (gradientStep.value === 1) return 'var(--band-mid1)'
+  if (gradientStep.value === 2) return 'var(--band-mid2)'
+  if (gradientStep.value === 3) return 'var(--band-purple)'
+  return 'var(--band-blue)'
 })
 </script>
 
@@ -150,24 +125,16 @@ const waveStyle = color => ({
   top: 10px;
 }
 
-.block-colored.gradient {
-  background: linear-gradient(
-    0deg,
-    rgba(249, 246, 253, 1) 35%,
-    rgba(244, 248, 255, 1) 100%
-  );
-}
-
 .block-colored.gradient-1 {
-  background: linear-gradient(0deg, #f6f7fe 0%, #f4f8ff 100%);
+  background: linear-gradient(0deg, var(--band-mid1), var(--band-blue));
 }
 
 .block-colored.gradient-2 {
-  background: linear-gradient(0deg, #f7f7fe 0%, #f6f7fe 100%);
+  background: linear-gradient(0deg, var(--band-mid2), var(--band-mid1));
 }
 
 .block-colored.gradient-3 {
-  background: linear-gradient(0deg, #f9f6fd 0%, #f7f7fe 100%);
+  background: linear-gradient(0deg, var(--band-purple), var(--band-mid2));
 }
 
 /* The last block of the page needs air before whatever section follows. A plain
@@ -184,9 +151,5 @@ svg.wave-last {
 
 .screenshot {
   border-radius: 10px;
-}
-
-.feature-wave {
-  fill: var(--wave-light);
 }
 </style>

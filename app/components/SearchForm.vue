@@ -222,7 +222,7 @@ onUnmounted(() => {
   transition: background 0.15s;
 }
 .search-trigger:hover {
-  background: #f4f4f4;
+  background: var(--color-surface, #f4f4f4);
   color: var(--color-text, #18181b);
 }
 

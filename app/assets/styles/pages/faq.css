@@ -12,8 +12,8 @@ div.body {
       margin-top: 3em;
 
       .question {
-        background: var(--lightblue);
-        border: 1px solid #dbe8ff; /* lightblue darkened 5% */
+        background: var(--surface-blue);
+        border: 1px solid var(--border-blue);
         border-radius: 8px;
         color: #666; /* grey darkened 20% */
         font-size: 1em;

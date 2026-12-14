@@ -23,7 +23,7 @@ defineProps({
 
 <style scoped>
 .ppl {
-  background: var(--lightblue);
+  background: var(--surface-blue);
   border-radius: 20px;
   margin: 1em;
 }

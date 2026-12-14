@@ -22,7 +22,7 @@ div.body {
     }
 
     .extra-block {
-      background: var(--lightgrey);
+      background: var(--surface-grey);
       border-radius: 1em;
       padding: 1em;
       max-width: 900px;
@@ -38,10 +38,10 @@ div.body {
     }
 
     .infos {
-      background: #f9f6fd; /* purple lightened 95% */
+      background: var(--surface-purple);
       border: 1px solid #ede5f8; /* purple lightened 85% */
       border-radius: 1em;
-      color: var(--purple);
+      color: var(--purple-text);
       padding: 1em;
     }
   }
@@ -75,7 +75,7 @@ div.body {
     min-width: 240px;
     max-width: 280px;
     box-shadow: 0 4px 16px rgba(0, 100, 0, 0.2);
-    background: white;
+    background: var(--surface);
     border-radius: 1em;
     display: flex;
     flex-direction: column;
@@ -83,7 +83,7 @@ div.body {
     .pricing-title {
       font-size: 1.3em;
       font-weight: bold;
-      color: var(--mediumgrey);
+      color: var(--text-muted);
       padding: 0.8em;
     }
 
@@ -95,7 +95,7 @@ div.body {
 
     .pricing-price-info {
       font-size: 0.8em;
-      color: var(--mediumgrey);
+      color: var(--text-muted);
       font-style: italic;
     }
 
@@ -139,7 +139,7 @@ div.body {
   }
 
   .pricing-details {
-    color: var(--mediumgrey);
+    color: var(--text-muted);
     font-style: italic;
   }
 }

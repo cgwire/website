@@ -21,7 +21,7 @@ div.body {
       h2.main-subtitle {
         font-size: 1.1em;
         font-weight: 400;
-        color: var(--darkgrey);
+        color: var(--text-main);
         line-height: 1.5em;
         margin-bottom: 2em;
       }
@@ -64,8 +64,8 @@ div.body {
       align-items: flex-start;
       background: linear-gradient(
         0deg,
-        rgba(249, 246, 253, 1) 35%,
-        rgba(244, 248, 255, 1) 100%
+        var(--surface-purple) 35%,
+        var(--surface-blue) 100%
       );
       border-radius: 1em;
       border: 1px solid #c5a9e8; /* purple lightened 50% */

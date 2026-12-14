@@ -116,6 +116,6 @@ useSEO({
 .tutorial-cta {
   margin-top: 1rem;
   font-weight: bold;
-  color: #00b242;
+  color: var(--cgwiregreen);
 }
 </style>

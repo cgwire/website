@@ -88,7 +88,7 @@ const gradient = computed(() => {
     width: 96px;
     height: 96px;
     border-radius: 50%;
-    background: var(--pg-card, #fff);
+    background: var(--surface);
   }
 }
 
@@ -127,7 +127,7 @@ const gradient = computed(() => {
 .legend-val {
   margin-left: auto;
   padding-left: 1rem;
-  color: var(--pg-text-light, var(--text-slate));
+  color: var(--text-slate);
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }

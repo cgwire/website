@@ -556,13 +556,12 @@ const why = computed(() => [
 <style scoped>
 .metrics-page {
   --text-color: var(--pg-text, #1b1e24);
-  --text-light: var(--pg-text-light, var(--text-slate));
+  --text-light: var(--text-slate);
   --light-green: var(--pg-green, #ecffd9);
-  --light-band: var(--pg-blue, var(--lightblue));
   --hero-top: var(--pg-hero-blue, #e3eefc); /* light tint of the CGWire blue */
   --border-soft: var(--pg-border, #e4e9ef);
 
-  background: var(--pg-card, #fff);
+  background: var(--page-bg);
   color: var(--text-color);
 }
 
@@ -577,22 +576,11 @@ const why = computed(() => [
   text-align: center;
 }
 
-/* Centered at any viewport; auto margins keep the band centered where a
-   fixed side margin would pin it left. The 1400px cap overrides the global
-   .section max-width, shared with the about and carbon bands. */
-.band-light {
-  background: var(--light-band);
-  border-radius: 32px;
-  margin: 0 auto;
-  width: calc(100% - 3rem);
-  max-width: 1400px;
-}
-
 /* --- HERO --- */
 .hero {
   background-image:
     var(--art-left), var(--art-right),
-    linear-gradient(180deg, var(--hero-top) 0%, var(--pg-bg, #fff) 100%);
+    linear-gradient(180deg, var(--hero-top) 0%, var(--page-bg) 100%);
   background-repeat: no-repeat, no-repeat, no-repeat;
   background-position:
     top left,
@@ -615,13 +603,7 @@ const why = computed(() => [
 }
 
 .eyebrow {
-  display: block;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
-  font-size: 0.9rem;
-  font-weight: 700;
-  color: var(--cgwiregreen);
-  margin-bottom: 1rem;
+  color: var(--green-text);
 
   &:first-child {
     margin-top: 3em;
@@ -685,13 +667,13 @@ const why = computed(() => [
   color: var(--text-light);
 
   &:hover {
-    background: var(--pg-card, #fff);
+    background: var(--surface);
   }
 }
 
 .btn-outline {
-  background: var(--pg-card, #fff);
-  color: var(--cgwiregreen);
+  background: var(--surface);
+  color: var(--green-text);
   border: 2px solid var(--cgwiregreen);
 
   &:hover {
@@ -744,7 +726,7 @@ const why = computed(() => [
   padding: 1.5rem;
   border: 1px solid var(--border-soft);
   border-radius: 16px;
-  background: var(--pg-card, #fff);
+  background: var(--surface);
   text-align: left;
   transition:
     transform 0.2s ease,
@@ -760,7 +742,7 @@ const why = computed(() => [
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--cgwiregreen);
+  color: var(--green-text);
   font-weight: 700;
 }
 
@@ -777,7 +759,7 @@ const why = computed(() => [
 
 /* --- CHARTS --- */
 .chart-card {
-  background: var(--pg-card, #fff);
+  background: var(--surface);
   border: 1px solid var(--border-soft);
   border-radius: 20px;
   padding: 1.5rem 1.25rem 1rem;
@@ -816,7 +798,7 @@ const why = computed(() => [
   border: 1px solid var(--border-soft);
   border-radius: 18px;
   padding: 1.75rem;
-  background: var(--pg-card, #fff);
+  background: var(--surface);
   text-align: left;
   transition: transform 0.2s ease;
 
@@ -890,7 +872,7 @@ const why = computed(() => [
 }
 
 .metric-block {
-  background: var(--pg-card, #fff);
+  background: var(--surface);
   border: 1px solid var(--border-soft);
   border-radius: 18px;
   padding: 2rem;
@@ -937,7 +919,7 @@ const why = computed(() => [
 .pay-panel {
   flex: 1.1;
   min-width: 0;
-  background: var(--pg-card, #fff);
+  background: var(--surface);
   border: 1px solid var(--border-soft);
   border-radius: 20px;
   padding: 1rem 1.75rem;
@@ -978,7 +960,7 @@ const why = computed(() => [
   margin-left: 0.45rem;
   padding: 0.12rem 0.5rem;
   border-radius: 50px;
-  background: #d6e5ff; /* lightblue darkened 6% */
+  background: var(--pg-blue, #d6e5ff); /* surface-blue darkened 6% */
   color: var(--text-light);
   font-size: 0.72rem;
   font-weight: 600;
@@ -995,7 +977,7 @@ const why = computed(() => [
 .server-bill {
   flex: 1;
   min-width: 0;
-  background: var(--pg-card, #fff);
+  background: var(--surface);
   border: 1px solid var(--border-soft);
   border-radius: 20px;
   padding: 2rem;
@@ -1083,7 +1065,7 @@ const why = computed(() => [
 .tool-pill {
   padding: 0.35rem 0.85rem;
   border-radius: 50px;
-  background: var(--pg-card, #fff);
+  background: var(--surface);
   border: 1px solid var(--border-soft);
   font-size: 0.9rem;
   color: var(--pg-text-mid, #3a4149);
@@ -1093,7 +1075,7 @@ const why = computed(() => [
   max-width: 900px;
   margin: 2rem auto 0;
   overflow-x: auto;
-  background: var(--pg-card, #fff);
+  background: var(--surface);
   border: 1px solid var(--border-soft);
   border-radius: 20px;
   box-shadow: 0 4px 18px rgba(20, 30, 50, 0.05);
@@ -1183,7 +1165,7 @@ const why = computed(() => [
     background: linear-gradient(
       to bottom,
       rgba(255, 255, 255, 0),
-      var(--pg-bg, #fff)
+      var(--page-bg)
     );
     pointer-events: none;
   }
@@ -1196,13 +1178,13 @@ const why = computed(() => [
   gap: 1rem;
   padding: 1.1rem 1.5rem;
   margin-bottom: 0.5rem;
-  background: var(--pg-blue, var(--lightblue));
+  background: var(--surface-blue);
   border-radius: 10px;
   text-align: left;
 }
 
 .funding-date {
-  color: var(--cgwiregreen);
+  color: var(--green-text);
   font-weight: 700;
   font-size: 0.95rem;
 }
@@ -1222,7 +1204,7 @@ const why = computed(() => [
 }
 
 .see-all {
-  background: var(--pg-card, #fff);
+  background: var(--surface);
   border: 2px solid var(--border-soft);
 }
 
@@ -1239,7 +1221,7 @@ const why = computed(() => [
   padding: 1.5rem;
   border: 1px solid var(--border-soft);
   border-radius: 18px;
-  background: var(--pg-card, #fff);
+  background: var(--surface);
   text-align: center;
 }
 
@@ -1284,7 +1266,7 @@ const why = computed(() => [
   border-radius: 50px;
   border: 2px solid var(--border-soft);
   padding: 4px;
-  background: var(--pg-card, #fff);
+  background: var(--surface);
 
   .btn {
     padding: 0.7rem 1.5rem;
@@ -1312,17 +1294,12 @@ const why = computed(() => [
     background-image: linear-gradient(
       180deg,
       var(--hero-top) 0%,
-      var(--pg-bg, #fff) 100%
+      var(--page-bg) 100%
     );
     background-size: cover;
     background-position: center;
     min-height: auto;
     padding: 3.5rem 1rem 2.5rem;
-  }
-
-  .band-light {
-    width: calc(100% - 1.5rem);
-    border-radius: 20px;
   }
 
   /* With the section padding, the gutter is 1.5rem. */

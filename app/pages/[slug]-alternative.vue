@@ -137,7 +137,7 @@ table.table {
   tr.is-emphasized {
     td {
       font-weight: 700;
-      background: #f0f7ff;
+      background: var(--pg-blue, #f0f7ff);
     }
   }
 }
@@ -164,7 +164,7 @@ table.table {
 
   .compare-qa-a {
     margin: 0;
-    color: #2a2a2a;
+    color: var(--pg-text-mid, #2a2a2a);
   }
 }
 </style>

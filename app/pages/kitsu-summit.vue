@@ -417,6 +417,10 @@ useSEO({
   --border-color: var(--pg-border, #e5e7eb);
   --shadow-light: 0 2px 10px rgba(0, 0, 0, 0.1);
   --shadow-medium: 0 4px 20px rgba(0, 0, 0, 0.15);
+
+  /* The hero is scaled up (transform), so it goes past both sides of the
+     screen. */
+  overflow-x: clip;
 }
 
 /* ========================================
@@ -428,16 +432,17 @@ useSEO({
   padding: 0 2rem;
 }
 
+.section-header h2,
+.registration-info h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 1rem;
+}
+
 .section-header {
   text-align: center;
   margin-bottom: 3rem;
-
-  h2 {
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: var(--text-dark);
-    margin-bottom: 1rem;
-  }
 
   p {
     font-size: 1.2rem;
@@ -445,11 +450,6 @@ useSEO({
     max-width: 600px;
     margin: 0 auto;
   }
-}
-
-/* The hero is scaled up (transform), so it goes past both sides of the screen. */
-.kitsu-summit-page {
-  overflow-x: clip;
 }
 
 /* ========================================
@@ -465,7 +465,7 @@ useSEO({
   backdrop-filter: blur(3px);
 
   .hero-logo {
-    background: var(--pg-card, white);
+    background: var(--surface);
     border-radius: 50%;
     box-shadow: 0 4px 15px rgba(194, 240, 171, 0.3);
     width: 200px;
@@ -501,7 +501,7 @@ useSEO({
 
   .hero-badge {
     display: inline-block;
-    background: var(--pg-card, white);
+    background: var(--surface);
     color: var(--pg-text, #2c3e50);
     padding: 1rem 1.5rem;
     border-radius: 20px;
@@ -547,7 +547,7 @@ useSEO({
    ======================================== */
 .about-section {
   padding: 6rem 0;
-  background: var(--pg-card, white);
+  background: var(--surface);
 }
 
 .stats-grid {
@@ -559,7 +559,7 @@ useSEO({
 .stat-item {
   text-align: center;
   padding: 2rem;
-  background: var(--pg-blue, var(--lightblue));
+  background: var(--surface-blue);
   border-radius: 15px;
   transition: transform 0.3s ease;
 
@@ -595,7 +595,7 @@ useSEO({
 }
 
 .conference-card {
-  background: var(--pg-card, white);
+  background: var(--surface);
   border-radius: 15px;
   padding: 2rem;
   box-shadow: var(--shadow-light);
@@ -632,7 +632,7 @@ useSEO({
     .conference-speaker {
       text-align: center;
       font-weight: 600;
-      color: var(--cgwiregreen);
+      color: var(--green-text);
     }
 
     .conference-company {
@@ -665,17 +665,17 @@ useSEO({
     }
 
     &.animation3d {
-      color: var(--cgwiregreen);
+      color: var(--green-text);
       background: var(--pg-green, #e8f5e8);
     }
 
     &.vfx {
       color: var(--text-dark);
-      background: var(--pg-blue, var(--lightblue));
+      background: var(--surface-blue);
     }
 
     &.ai {
-      color: var(--cgwiregreen);
+      color: var(--green-text);
       background: var(--pg-green, #e8f5e8);
     }
 
@@ -689,15 +689,6 @@ useSEO({
 /* ========================================
    REGISTRATION SECTION
    ======================================== */
-.registration-info {
-  h2 {
-    font-size: 2.5rem;
-    font-weight: 700;
-    color: var(--text-dark);
-    margin-bottom: 1rem;
-  }
-}
-
 .registration-picture {
   text-align: center;
 
@@ -708,7 +699,7 @@ useSEO({
 
 .registration-section {
   padding: 6rem 0;
-  background: var(--pg-card, white);
+  background: var(--surface);
 }
 
 .registration-content {
@@ -877,7 +868,7 @@ useSEO({
    ======================================== */
 .schedule-section {
   padding: 6rem 0;
-  background: var(--pg-card, white);
+  background: var(--surface);
 }
 
 .schedule-container {
@@ -892,7 +883,7 @@ useSEO({
   display: grid;
   grid-template-columns: 120px 1fr 1fr;
   background: var(--pg-blue, #e4e9ff);
-  color: #668;
+  color: var(--pg-text-mid, #668);
   font-weight: 700;
   padding: 1.5rem;
   gap: 1rem;
@@ -946,7 +937,7 @@ useSEO({
 }
 
 .schedule-item {
-  background: var(--pg-blue, var(--lightblue));
+  background: var(--surface-blue);
   padding: 1rem;
   border-bottom-right-radius: 10px;
   border-top-right-radius: 10px;
@@ -961,7 +952,7 @@ useSEO({
 
 .schedule-company {
   font-weight: 700;
-  color: var(--cgwiregreen);
+  color: var(--green-text);
   font-size: 1rem;
   margin-bottom: 0.25rem;
 }
@@ -1008,7 +999,10 @@ useSEO({
 }
 
 .background-transition-section {
-  background: linear-gradient(rgb(248, 249, 250), var(--pg-blue, #d4e5f7));
+  background: linear-gradient(
+    var(--pg-card-alt, #f8f9fa),
+    var(--pg-blue, #d4e5f7)
+  );
   height: 100px;
 }
 

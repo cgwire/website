@@ -372,14 +372,14 @@ useHead(() => ({
 
 /* === V1 - Founder's note === */
 .partners-paper {
-  background: var(--pg-card, #fff);
+  background: var(--surface);
   border-radius: 16px;
   padding: 56px 64px 48px;
   box-shadow:
     0 24px 60px rgba(31, 31, 40, 0.08),
     0 2px 0 rgba(0, 0, 0, 0.02);
   border: 1px solid var(--pg-border, #eceae3);
-  color: var(--pg-text, var(--darkgrey));
+  color: var(--pg-text, var(--text-main));
   font-size: 17px;
   line-height: 1.55;
   font-family:
@@ -423,7 +423,7 @@ useHead(() => ({
 .partners-emph {
   font-size: 1.15rem !important;
   padding: 18px 22px;
-  background: var(--pg-green, var(--lightgreen));
+  background: var(--surface-green);
   border-left: 4px solid var(--cgwiregreen);
   border-radius: 0 10px 10px 0;
   margin-top: 20px !important;
@@ -447,7 +447,7 @@ useHead(() => ({
   font-weight: 800;
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--cgwiregreen);
+  color: var(--green-text);
   margin: 0 0 14px;
 }
 
@@ -496,7 +496,7 @@ useHead(() => ({
 
 .partners-price--featured {
   border-color: var(--cgwiregreen);
-  background: var(--pg-green, var(--lightgreen));
+  background: var(--surface-green);
 }
 
 .partners-price-name {
@@ -509,7 +509,7 @@ useHead(() => ({
   font-weight: 900;
   font-size: 1.15rem;
   font-variant-numeric: tabular-nums;
-  color: var(--pg-text, var(--darkgrey));
+  color: var(--pg-text, var(--text-main));
 
   span {
     font-weight: 500;
@@ -541,7 +541,7 @@ useHead(() => ({
   }
 
   strong {
-    color: var(--pg-text, var(--darkgrey));
+    color: var(--pg-text, var(--text-main));
   }
 }
 
@@ -575,6 +575,7 @@ useHead(() => ({
   color: var(--pg-text-light, #777);
 }
 
+/* The logo tiles stay light in the dark theme. */
 .partners-founders-list {
   list-style: none;
   padding: 0;
@@ -588,7 +589,7 @@ useHead(() => ({
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    color: var(--darkgrey);
+    color: #1f1f28;
     background: #fbfaf6;
     border: 1px solid #d5d3cb;
     padding: 18px 32px;
@@ -614,13 +615,13 @@ useHead(() => ({
 
 .partners-tier--platinum {
   .partners-tier-lbl {
-    color: #4b5563;
+    color: var(--pg-text-light, #4b5563);
   }
 
   .partners-founders-list li a {
     position: relative;
     overflow: hidden;
-    color: var(--darkgrey);
+    color: #1f1f28;
     border: 2px solid transparent;
     background:
       linear-gradient(#fafafa, #fafafa) padding-box,
@@ -649,7 +650,7 @@ useHead(() => ({
     }
 
     &:hover {
-      color: var(--darkgrey);
+      color: #1f1f28;
       background:
         linear-gradient(#ffffff, #ffffff) padding-box,
         linear-gradient(135deg, #9aa1ad, #ffffff 40%, #6b7280 70%, #d5d8de)

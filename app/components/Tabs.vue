@@ -36,18 +36,15 @@ const toggleTab = tab => {
 
 <style scoped>
 .tabs {
-  --light-grey: #e5e5e5;
-  --text-light: #868686;
-
   display: flex;
   justify-content: stretch;
   gap: 1rem;
   margin: auto;
   margin-bottom: 4rem;
   border-radius: 50px;
-  border: 1px solid var(--light-grey);
+  border: 1px solid var(--pg-border, #e5e5e5);
   padding: 4px;
-  background: white;
+  background: var(--surface);
   font-weight: 300;
   max-width: 860px;
   box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
@@ -69,12 +66,12 @@ const toggleTab = tab => {
   }
 
   &.btn-secondary {
-    background: white;
-    color: var(--text-light);
+    background: var(--surface);
+    color: var(--pg-text-light, #868686);
     border-radius: 50px;
 
     &:hover {
-      background: var(--light-grey);
+      background: var(--pg-card-alt, #e5e5e5);
     }
   }
 }

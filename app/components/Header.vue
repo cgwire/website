@@ -319,8 +319,6 @@ watch(
   align-items: center;
 }
 
-html header .navbar .navbar-item.top.discord:hover .navbar-item-title,
-body header .navbar .navbar-item.top.discord:hover .navbar-item-title,
 div.body header .navbar .navbar-item.discord.top:hover .navbar-item-title {
   padding-bottom: 0;
   padding-top: 0;
@@ -340,7 +338,7 @@ button.navbar-link {
 div.body .summit-banner {
   background: #ffdd57;
   border-bottom: 1px solid #f2cc3d;
-  color: var(--darkgrey);
+  color: var(--text-main);
   display: block;
   font-size: 16px;
   line-height: 1.5;
@@ -354,16 +352,16 @@ div.body .summit-banner {
 }
 
 .summit-banner-link {
-  color: var(--darkgrey);
+  color: var(--text-main);
   font-weight: 700;
   margin-left: 0.75em;
   white-space: nowrap;
 }
 
 html.has-dark-mode.theme-dark div.body .summit-banner {
-  background: #2e4b3f;
-  border-bottom-color: #236340;
-  color: #dcddde;
+  background: var(--dark-green-surface);
+  border-bottom-color: var(--dark-green-border);
+  color: var(--dark-text);
 }
 
 html.has-dark-mode.theme-dark .summit-banner-link {

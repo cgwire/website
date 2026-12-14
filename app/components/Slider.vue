@@ -60,7 +60,7 @@ defineEmits(['update:modelValue'])
   font-size: 1.6rem;
   font-weight: 600;
   min-width: 180px;
-  color: #0f172a;
+  color: var(--pg-text, #0f172a);
 }
 
 .slider-container {
@@ -76,7 +76,7 @@ defineEmits(['update:modelValue'])
   width: 100%;
   height: 6px;
   border-radius: 999px;
-  background: #e5e7eb;
+  background: var(--pg-card-alt, #e5e7eb);
   outline: none;
   position: relative;
   cursor: pointer;

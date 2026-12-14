@@ -174,7 +174,7 @@ useSEO({
     padding: 1rem 1.25rem;
     border: 1px solid var(--pg-border, #dbe8ff);
     border-radius: 12px;
-    background: var(--pg-card, var(--lightblue));
+    background: var(--pg-card, var(--surface-blue));
     color: var(--pg-text, #363636);
     font-weight: 600;
     line-height: 1.3;

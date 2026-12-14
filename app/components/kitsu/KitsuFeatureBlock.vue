@@ -160,16 +160,16 @@ const featurePath = computed(() => {
   display: block;
   max-width: 600px;
   margin: 0 auto;
-  background-color: #c2f0ab;
+  background-color: var(--pg-green, #c2f0ab);
   border: 10px solid #ffffff66;
   padding: 32px;
 
   &.purple {
-    background-color: #e9e1ec;
+    background-color: var(--pg-purple, #e9e1ec);
   }
 
   &.blue {
-    background-color: #e0e8ff;
+    background-color: var(--pg-blue, #e0e8ff);
   }
 
   img {
@@ -192,7 +192,7 @@ const featurePath = computed(() => {
   }
 
   .feature-img-wrapper {
-    background-color: #f9f6fd;
+    background-color: var(--surface-purple);
   }
 }
 

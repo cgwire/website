@@ -313,7 +313,7 @@ section {
 }
 
 .s-edge-card {
-  fill: var(--pg-card, white);
+  fill: var(--surface);
 }
 
 .s-edge-alt {
@@ -435,13 +435,13 @@ section {
 }
 
 .s-past {
-  background: var(--pg-card, white);
+  background: var(--surface);
 }
 
 /* Soft landing after the hero: the seats keep their full height, a cloud edge
    here would cover them. */
 .s-about {
-  background: linear-gradient(var(--sky), var(--pg-card, white) 10rem);
+  background: linear-gradient(var(--sky), var(--surface) 10rem);
 }
 
 .s-about,

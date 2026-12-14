@@ -1,15 +1,21 @@
 /* ========================================================================
-   UTILITY CLASSES
-   ======================================================================== */
-
-/* ============================================================================
    FONTS
-   ============================================================================ */
+   ======================================================================== */
 
 @font-face {
   font-family: lato;
   src: url('~/assets/fonts/lato.woff2');
   font-display: swap;
+}
+
+/* Outside the block below: nested there, these rules would get the weight of
+   `div.body` and win over the link colors of the components. */
+body a {
+  color: var(--cgwiregreen);
+}
+
+body a:hover {
+  color: var(--cgwiregreen-alt);
 }
 
 html,
@@ -18,6 +24,10 @@ div.body {
   margin: 0;
   font-family: lato, sans-serif;
   font-size: 18px;
+
+  /* ========================================================================
+     UTILITY CLASSES
+     ======================================================================== */
 
   .hidden {
     display: none;
@@ -87,16 +97,6 @@ div.body {
     height: 60px;
   }
 
-  body {
-    a {
-      color: var(--cgwiregreen);
-    }
-
-    a:hover {
-      color: var(--cgwiregreen-alt);
-    }
-  }
-
   h2.subtitle {
     margin-top: 1em;
     margin-bottom: 1em;
@@ -132,6 +132,21 @@ div.body {
      SECTIONS & LAYOUT
      ======================================================================== */
 
+  /* Colored band with round corners (about, metrics). Before .section, whose
+     max-width wins when a band is also a section. */
+  .band-light {
+    background: var(--surface-blue);
+    border-radius: 32px;
+    margin: 0 auto;
+    width: calc(100% - 3rem);
+    max-width: 1400px;
+
+    @media (max-width: 860px) {
+      width: calc(100% - 1.5rem);
+      border-radius: 20px;
+    }
+  }
+
   .section {
     max-width: calc(1200px + 1.5rem * 2);
     margin: auto;
@@ -147,12 +162,13 @@ div.body {
         margin-top: 1em;
       }
     }
+  }
 
-    .screenshot {
-      border-radius: 0.5em;
-      border: 1px solid #eee;
-      box-shadow: 0 0 6px 3px #f1f1f1;
-    }
+  .section .screenshot,
+  .community img {
+    border-radius: 0.5em;
+    border: 1px solid #eee;
+    box-shadow: 0 0 6px 3px #f1f1f1;
   }
 
   .section-list {
@@ -219,10 +235,10 @@ div.body {
   }
 
   .block-colored {
-    background-color: var(--lightblue);
+    background-color: var(--band-blue);
 
     .button--alt {
-      background-color: var(--lightblue);
+      background-color: var(--band-blue);
     }
   }
 

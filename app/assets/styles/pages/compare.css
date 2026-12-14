@@ -56,7 +56,7 @@ div.body {
       background: transparent;
 
       th {
-        background: var(--pg-card, var(--lightgrey));
+        background: var(--surface-grey);
         color: var(--pg-text, #363636);
       }
 

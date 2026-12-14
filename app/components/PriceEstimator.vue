@@ -117,7 +117,7 @@ const price = computed(() => perUserPrice.value * users.value)
 .pricing-table {
   margin: 2rem 0;
   padding: 1.5rem;
-  background: #f8f9fa;
+  background: var(--pg-card, #f8f9fa);
   border-radius: 8px;
 }
 
@@ -136,7 +136,7 @@ const price = computed(() => perUserPrice.value * users.value)
 .pricing-value {
   font-size: 1.2rem;
   font-weight: 600;
-  color: #333;
+  color: var(--pg-text, #333);
 }
 
 .pricing-row.total {

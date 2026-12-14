@@ -37,7 +37,7 @@ const { data: stories, pending } = await usePages(locale, {
 .stories-status {
   text-align: center;
   padding: 3rem 1rem;
-  color: rgba(0, 0, 0, 0.6);
+  color: var(--text-medium);
 }
 
 .stories-grid {

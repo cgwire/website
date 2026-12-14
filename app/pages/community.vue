@@ -83,13 +83,13 @@
       <div class="flexrow-item illustration">
         <a class="" href="https://github.com/cgwire/kitsu">
           <NuxtImg
-            class="light-shot"
+            class="only-light"
             src="/images/community/github.png"
             alt="Github repository"
             format="webp"
           />
           <NuxtImg
-            class="dark-shot"
+            class="only-dark"
             src="/images/community/github-dark.png"
             alt="Github repository"
             format="webp"
@@ -161,10 +161,5 @@ useSEO({
 <style scoped>
 .illustration {
   flex: 1;
-}
-
-/* Dark screenshots, swapped in by dark.css. */
-html:not(.has-dark-mode.theme-dark) .dark-shot {
-  display: none;
 }
 </style>

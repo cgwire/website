@@ -62,7 +62,7 @@ const { decided, accept, decline } = useCookieConsent()
 }
 
 .cookie-button.accept {
-  background: #00b242;
+  background: var(--cgwiregreen);
   color: white;
 }
 

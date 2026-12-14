@@ -39,7 +39,7 @@ defineEmits(['update:modelValue'])
 
 .toggle-label {
   font-size: 16px;
-  color: #333;
+  color: var(--pg-text-mid, #333);
   user-select: none;
 }
 
@@ -50,7 +50,7 @@ defineEmits(['update:modelValue'])
   padding: 0;
   border: none;
   border-radius: 28px;
-  background-color: #e4e4e4;
+  background-color: var(--pg-card-alt, #e4e4e4);
   cursor: pointer;
   transition: background-color 0.3s ease;
   outline: none;

@@ -24,21 +24,11 @@ defineProps({
 </template>
 
 <style scoped>
-.faq-item {
-  max-width: 650px;
-  margin: auto;
-}
+/* The box itself is styled by pages/faq.css. */
 .question {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-radius: 8px;
-  font-size: 1em;
-  margin-bottom: 0.5em;
-  padding: 0.8em;
-  padding-right: 1.6em;
-  position: relative;
-  cursor: pointer;
 }
 .chevron {
   flex-shrink: 0;

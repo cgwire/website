@@ -57,12 +57,6 @@ div.body {
       font-size: 0.7em;
     }
 
-    header {
-      a.navbar-lang-item {
-        text-align: center;
-      }
-    }
-
     .landing-block,
     .introduction {
       .flexrow {
@@ -350,12 +344,6 @@ div.body {
     header .navbar {
       .navbar-start {
         margin-left: 24px;
-      }
-
-      a.navbar-lang-item {
-        margin: 0 1em 0 0;
-        text-align: left;
-        width: auto;
       }
 
       .search-trigger {

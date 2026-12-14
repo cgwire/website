@@ -71,11 +71,7 @@ const marqueeLogos = [...brands, ...brands]
 
 .brand-wheel::before {
   position: absolute;
-  background-image: linear-gradient(
-    to right,
-    rgba(255, 255, 255, 1) 0%,
-    rgba(255, 255, 255, 0) 100%
-  );
+  background-image: linear-gradient(to right, var(--page-bg), transparent);
   content: '';
   height: 100%;
   width: 5%;
@@ -85,11 +81,7 @@ const marqueeLogos = [...brands, ...brands]
 
 .brand-wheel::after {
   position: absolute;
-  background-image: linear-gradient(
-    to left,
-    rgba(255, 255, 255, 1) 0%,
-    rgba(255, 255, 255, 0) 100%
-  );
+  background-image: linear-gradient(to left, var(--page-bg), transparent);
   content: '';
   height: 100%;
   width: 5%;

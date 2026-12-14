@@ -43,5 +43,3 @@ defineProps({
   image: String
 })
 </script>
-
-<style scoped></style>

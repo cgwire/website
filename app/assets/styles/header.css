@@ -178,14 +178,6 @@ div.body {
       }
     }
 
-    a.navbar-lang-item {
-      font-size: 0.8em;
-      margin: 0.1em;
-      padding-top: 3px;
-      width: 30px;
-      color: #bbb;
-    }
-
     .navbar-link:after {
       border-color: var(--cgwiregreen-alt);
     }
@@ -197,7 +189,7 @@ div.body {
 
     .navbar-link,
     .navbar-item {
-      color: var(--darkgrey);
+      color: var(--text-main);
 
       img.icon {
         max-width: 20px;
@@ -208,7 +200,7 @@ div.body {
 
     .navbar-link:hover,
     .navbar-item:hover {
-      color: var(--darkgrey);
+      color: var(--text-main);
     }
 
     .navbar-item.active {
@@ -259,10 +251,6 @@ div.body {
 
     .navbar img {
       max-height: 2.5em;
-    }
-
-    .navbar-lang-item.active {
-      color: black;
     }
 
     .navbar hr {

@@ -23,5 +23,3 @@ const { data: customerStory } = await usePageByFilename(
   { pageType: 'customer_stories', select: ['meta'] }
 )
 </script>
-
-<style scoped></style>

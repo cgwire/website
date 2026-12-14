@@ -117,13 +117,13 @@ section {
   padding: 0.8rem 1.6rem;
   border: 2px solid var(--cgwiregreen);
   border-radius: 2em;
-  background: white;
+  background: var(--page-bg);
   color: var(--cgwiregreen);
   font-weight: bold;
   transition: background 0.2s ease;
 
   &:hover {
-    background: var(--lightblue);
+    background: var(--surface-blue);
   }
 }
 
@@ -152,7 +152,7 @@ ul.header-stats {
 
   .stat-label {
     font-size: 0.85rem;
-    color: var(--mediumgrey);
+    color: var(--text-muted);
   }
 }
 
@@ -176,7 +176,7 @@ ul.header-stats {
     font-size: 1.05rem;
     line-height: 1.55;
     font-style: italic;
-    color: var(--darkgrey);
+    color: var(--text-main);
   }
 
   .header-quote-author {
@@ -188,11 +188,11 @@ ul.header-stats {
     text-align: left;
     font-size: 0.85rem;
     line-height: 1.35;
-    color: var(--mediumgrey);
+    color: var(--text-muted);
 
     strong {
       display: block;
-      color: var(--darkgrey);
+      color: var(--text-main);
       font-weight: 700;
       font-style: normal;
     }
