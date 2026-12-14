@@ -37,7 +37,8 @@ const { data: testimonial } = await usePageByFilename(
 )
 </script>
 
-<style lang="stylus" scoped>
-.lean-quote
-    padding 0
+<style scoped>
+.lean-quote {
+  padding: 0;
+}
 </style>

@@ -1,0 +1,773 @@
+/* ============================================================================
+   DARK MODE
+   ============================================================================
+
+   The dark theme applies when both classes are on <html>: `has-dark-mode`,
+   set by the default layout and the error page (useDarkMode()), and
+   `theme-dark`, set from the browser's color scheme or the visitor's choice in
+   the header toggle (ThemeToggle.vue). Rules must stay scoped under that
+   selector. Page-specific rules live in the sections at the end of the file. */
+
+:root {
+  /* Neutrals come from Kitsu's own dark theme so the site matches the product
+     screenshots. Tinted surfaces keep the hue of their light counterparts
+     (lightblue, lightpurple) instead of turning everything grey. */
+  --dark-bg: #2f3136;
+  --dark-chrome: #202225;
+  --dark-surface: #36393f;
+  --dark-surface-alt: #40444b;
+  --dark-border: #4e5159;
+  --dark-text: #dcddde;
+  --dark-text-strong: #ffffff;
+  --dark-text-muted: #a3a6aa;
+
+  --dark-blue: #2f4e7a;
+  --dark-blue-border: #3f6fae;
+  --dark-purple-surface: #4e3d78;
+  --dark-purple-border: #7452b0;
+  --dark-purple: #c6a6f5;
+
+  --dark-green-surface: #2e4b3f;
+  --dark-green-border: #236340;
+
+  /* Shadows on dark surfaces need to be dark, the light theme's grey glow
+     disappears on them. */
+  --dark-shadow: 0 0 6px 3px rgba(0, 0, 0, 0.45);
+  --dark-border-soft: rgba(255, 255, 255, 0.12);
+
+  /* Large colored bands (feature pages) use lighter tints than cards. Keep in
+     sync with DARK_WAVE_COLORS in app/components/FeatureBlock.vue. */
+  --dark-band-blue: #2b4160;
+  --dark-band-mid1: #333e60;
+  --dark-band-mid2: #3c3a60;
+  --dark-band-purple: #453760;
+}
+
+/* Helpers to show a picture only in one of the two themes. */
+html .only-dark {
+  display: none;
+}
+
+/* The meta tag says both themes exist: the light theme must claim its own. */
+html {
+  color-scheme: light;
+}
+
+html.has-dark-mode.theme-dark {
+  color-scheme: dark;
+  background-color: var(--dark-bg);
+
+  /* Read by SearchForm.vue (and anything else using these tokens). */
+  --color-bg: var(--dark-surface);
+  --color-surface: var(--dark-surface-alt);
+  --color-border: var(--dark-border);
+  --color-border-strong: var(--dark-text-muted);
+  --color-text: var(--dark-text-strong);
+  --color-muted: var(--dark-text-muted);
+
+  /* Read by pages whose styles use var(--pg-*, <light value>): about,
+     metrics, carbon-report, kitsu-summit, partners. */
+  --pg-bg: var(--dark-bg);
+  --pg-card: var(--dark-surface);
+  --pg-card-alt: var(--dark-surface-alt);
+  --pg-text: var(--dark-text-strong);
+  --pg-text-mid: var(--dark-text);
+  --pg-text-light: var(--dark-text-muted);
+  --pg-border: var(--dark-border);
+  --pg-blue: var(--dark-blue);
+  --pg-green: var(--dark-green-surface);
+  --pg-purple: var(--dark-purple-surface);
+  --pg-hero-blue: var(--dark-band-blue);
+  --pg-warm: #4a3f2e;
+
+  .only-dark {
+    display: revert;
+  }
+
+  .only-light {
+    display: none;
+  }
+
+  body {
+    background-color: var(--dark-bg);
+    color: var(--dark-text);
+  }
+
+  div.body {
+    color: var(--dark-text);
+
+    /* --- Typography --- */
+
+    strong,
+    .title,
+    .content h1,
+    .content h2,
+    .content h3,
+    .content h4,
+    .content h5,
+    .content h6,
+    h2.subtitle {
+      color: var(--dark-text-strong);
+    }
+
+    .subtitle,
+    p {
+      color: var(--dark-text);
+    }
+
+    .section-subtitle {
+      color: var(--dark-text-muted);
+    }
+
+    section.introduction h2.main-subtitle {
+      color: var(--dark-text);
+    }
+
+    /* --- Buttons --- */
+
+    .button--alt,
+    .button--alt:focus {
+      background-color: transparent;
+    }
+
+    /* ====================================================================
+       SHARED ELEMENTS (Bulma and app.css)
+       ==================================================================== */
+
+    hr {
+      background-color: var(--dark-border);
+    }
+
+    code,
+    pre {
+      background-color: var(--dark-surface);
+      color: var(--dark-text);
+    }
+
+    .content blockquote {
+      background-color: var(--dark-surface-alt);
+      border-left-color: var(--dark-text-muted);
+      color: var(--dark-text-strong);
+    }
+
+    .table {
+      background-color: transparent;
+      color: var(--dark-text);
+
+      th {
+        color: var(--dark-text-strong);
+      }
+
+      td,
+      th {
+        border-color: var(--dark-border);
+      }
+    }
+
+    .block-colored {
+      background-color: var(--dark-band-blue);
+
+      .button--alt {
+        background-color: transparent;
+      }
+    }
+
+    .section-item-img:before {
+      background-color: var(--dark-surface);
+    }
+
+    .modules .module-block {
+      background: var(--dark-blue);
+      border-color: var(--dark-blue-border);
+
+      &:hover,
+      &:focus-visible {
+        border-color: #7399cc; /* dark-blue-border lightened 30% */
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      .module-description {
+        color: var(--dark-text-muted);
+
+        &:before {
+          color: var(--cgwiregreen-light);
+        }
+      }
+
+      img {
+        background: rgba(0, 0, 0, 0.18);
+      }
+    }
+
+    .successes img {
+      background-color: var(--dark-surface);
+      box-shadow: var(--dark-shadow);
+    }
+
+    /* The dark awards illustration is transparent and blends into the page. */
+    .best-supporter > img {
+      box-shadow: none;
+    }
+
+    .js-tabs {
+      .js-tablist__link {
+        color: var(--dark-text);
+      }
+
+      .js-tabcontent {
+        background-color: var(--dark-surface);
+      }
+    }
+
+    .quote,
+    .video {
+      background-color: var(--dark-surface);
+    }
+
+    .quote-text,
+    .video-text,
+    .video-text a {
+      color: var(--dark-text);
+    }
+
+    .community-link:hover {
+      background: var(--dark-green-surface);
+    }
+
+    /* --- Trusted by marquee --- */
+
+    .brand-wheel::before {
+      background-image: linear-gradient(
+        to right,
+        var(--dark-bg) 0%,
+        rgba(47, 49, 54, 0) 100%
+      ); /* dark-bg at opacity 0 */
+    }
+
+    .brand-wheel::after {
+      background-image: linear-gradient(
+        to left,
+        var(--dark-bg) 0%,
+        rgba(47, 49, 54, 0) 100%
+      ); /* dark-bg at opacity 0 */
+    }
+
+    .brand-wheel img,
+    .supporter-list img {
+      filter: invert(1) hue-rotate(180deg); /* black logos turn white, colors keep their hue */
+    }
+
+    /* --- Header --- */
+
+    header,
+    header .navbar,
+    header .navbar-menu,
+    header .navbar-brand {
+      background-color: var(--dark-chrome);
+    }
+
+    header {
+      .main-logo {
+        filter: invert(1) hue-rotate(180deg);
+      }
+
+      .navbar-link,
+      .navbar-item,
+      .navbar-link:hover,
+      .navbar-item:hover {
+        color: var(--dark-text-strong);
+      }
+
+      .navbar-link:hover,
+      .navbar-item:hover,
+      a.navbar-item:focus-within,
+      .navbar-item.has-dropdown:hover .navbar-link {
+        background-color: transparent;
+      }
+
+      .navbar .navbar-item.top:hover .navbar-item-title,
+      .navbar
+        .navbar-item.is-hoverable.has-dropdown:hover
+        .navbar-link:first-child
+        .navbar-item-title {
+        background: var(--dark-surface-alt);
+      }
+
+      a.navbar-lang-item {
+        color: var(--dark-text-muted);
+      }
+
+      .navbar .navbar-item.top.theme-toggle {
+        color: var(--dark-text-muted);
+
+        &:hover {
+          color: var(--cgwiregreen);
+        }
+      }
+
+      .navbar-lang-item.active {
+        color: var(--dark-text-strong);
+      }
+
+      .navbar-dropdown {
+        background-color: var(--dark-surface);
+        border-color: var(--dark-border);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+
+        .hosting-solutions {
+          border-left-color: var(--dark-border);
+        }
+      }
+
+      .navbar-item.subnav-element:hover {
+        background-color: var(--dark-surface-alt);
+      }
+
+      .navbar .navbar-item.subnav-element.flexcolumn .subnav-text,
+      .subnav-text {
+        color: var(--dark-text-muted);
+      }
+
+      .navbar-burger span {
+        background-color: var(--dark-text-strong);
+      }
+
+      /* Keep the CTA green: the hover reset above would clear it. */
+      .navbar-item.signup,
+      .navbar-item.signup:hover {
+        background-color: var(--cgwiregreen);
+        color: white;
+      }
+
+      .navbar-item.signup:hover {
+        background-color: var(--cgwiregreen-alt);
+      }
+    }
+
+    /* --- Home --- */
+
+    .introduction-picture video {
+      border-radius: 2em;
+    }
+
+    .landing-picture img {
+      border-radius: 1em;
+    }
+
+    .screenshot,
+    .community img {
+      border-color: var(--dark-border-soft);
+      box-shadow: var(--dark-shadow);
+    }
+
+    .community .light-shot {
+      display: none;
+    }
+
+    .production-success svg path {
+      fill: var(--dark-bg);
+    }
+
+    .production-type {
+      background: var(--dark-blue);
+      color: var(--dark-text);
+    }
+
+    .features .tabs {
+      background: linear-gradient(
+        0deg,
+        var(--dark-purple-surface) 35%,
+        var(--dark-blue) 100%
+      );
+      border-color: var(--dark-purple-border);
+
+      .tab {
+        color: var(--dark-purple);
+
+        &.selected {
+          border-bottom-color: var(--dark-purple);
+        }
+      }
+    }
+
+    .number-block-title {
+      color: var(--dark-text-muted);
+    }
+
+    .testimonials-grid .lean-quote-text {
+      background-color: var(--dark-blue);
+      border-color: var(--dark-blue-border);
+      color: var(--dark-text);
+    }
+
+    .customer-story.landing-block {
+      background: var(--dark-purple-surface);
+      border-color: var(--dark-purple-border);
+      color: var(--dark-text);
+
+      .story-title,
+      .section-subtitle {
+        color: var(--dark-text-strong);
+      }
+
+      p,
+      p.interviewee {
+        color: var(--dark-text);
+      }
+
+      img {
+        box-shadow: none;
+      }
+    }
+
+    .supporters {
+      background: var(--dark-surface);
+    }
+
+    /* --- Pricing --- */
+
+    .pricing-page {
+      .extra-block {
+        background: var(--dark-surface);
+      }
+
+      .infos {
+        background: var(--dark-purple-surface);
+        border-color: var(--dark-purple-border);
+        color: var(--dark-purple);
+      }
+    }
+
+    section.pricing .button.is-outlined,
+    .pricing-block .pricing-cta .button.is-outlined {
+      background: transparent;
+    }
+
+    .pricing-block {
+      background: var(--dark-surface);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+
+      .pricing-features li {
+        color: var(--dark-text-muted);
+        border-bottom-color: var(--dark-border);
+      }
+    }
+
+    /* --- FAQ (pricing page and others) --- */
+
+    .content div.faq .question {
+      background: var(--dark-blue);
+      border-color: var(--dark-blue-border);
+      color: var(--dark-text);
+    }
+
+    /* ====================================================================
+       SHARED COMPONENTS (scoped styles)
+       ==================================================================== */
+
+    /* FeatureBlock.vue: feature pages bands and waves. */
+    .block-colored.gradient {
+      background: linear-gradient(
+        0deg,
+        var(--dark-band-purple) 35%,
+        var(--dark-band-blue) 100%
+      );
+    }
+
+    .block-colored.gradient-1 {
+      background: linear-gradient(
+        0deg,
+        var(--dark-band-mid1) 0%,
+        var(--dark-band-blue) 100%
+      );
+    }
+
+    .block-colored.gradient-2 {
+      background: linear-gradient(
+        0deg,
+        var(--dark-band-mid2) 0%,
+        var(--dark-band-mid1) 100%
+      );
+    }
+
+    .block-colored.gradient-3 {
+      background: linear-gradient(
+        0deg,
+        var(--dark-band-purple) 0%,
+        var(--dark-band-mid2) 100%
+      );
+    }
+
+    .feature-wave {
+      fill: var(--wave-dark);
+    }
+
+    /* SolutionHeaderBlock.vue */
+    .docs-cta {
+      background: transparent;
+
+      &:hover {
+        background: var(--dark-blue);
+      }
+    }
+
+    .header-quote .header-quote-text {
+      background-color: transparent;
+      color: var(--dark-text);
+    }
+
+    .header-quote .header-quote-author,
+    ul.header-stats .stat-label {
+      color: var(--dark-text-muted);
+    }
+
+    /* Tabs.vue (Kitsu page audience switcher) */
+    .tabs:has(.btn) {
+      background: var(--dark-surface);
+      border-color: var(--dark-border);
+
+      .btn.btn-secondary {
+        background: transparent;
+        color: var(--dark-text-muted);
+
+        &:hover {
+          background: var(--dark-surface-alt);
+        }
+      }
+    }
+
+    /* kitsu/KitsuFeatureBlock.vue */
+    .kitsu-feature-block .feature-img-wrapper {
+      background-color: var(--dark-green-surface);
+      border-color: rgba(255, 255, 255, 0.08);
+
+      &.purple {
+        background-color: var(--dark-purple-surface);
+      }
+
+      &.blue {
+        background-color: var(--dark-blue);
+      }
+    }
+
+    .kitsu-feature-block.flexrow-reverse .feature-img-wrapper {
+      background-color: var(--dark-purple-surface);
+    }
+
+    /* ComparisonTable.vue and [slug]-alternative.vue */
+    table.table {
+      th {
+        background: var(--dark-surface);
+      }
+
+      .feature-cell {
+        background: var(--dark-chrome);
+      }
+
+      tr.is-emphasized td,
+      tr.is-emphasized th {
+        background: var(--dark-blue);
+      }
+    }
+
+    .compare-table-note {
+      color: var(--dark-text-muted);
+    }
+
+    .compare-qa .compare-qa-a {
+      color: var(--dark-text);
+    }
+
+    /* TeamMember.vue */
+    .ppl {
+      background: var(--dark-blue);
+    }
+
+    /* ToggleButton.vue */
+    .toggle-label {
+      color: var(--dark-text);
+    }
+
+    .toggle-button:not(.is-active) {
+      background-color: var(--dark-surface-alt);
+    }
+
+    /* Slider.vue */
+    .slider-value {
+      color: var(--dark-text-strong);
+    }
+
+    .slider {
+      background: var(--dark-surface-alt);
+    }
+
+    /* PriceEstimator.vue */
+    .estimator {
+      .pricing-table {
+        background: var(--dark-surface);
+      }
+
+      .pricing-label {
+        color: var(--dark-text-muted);
+      }
+
+      .pricing-value {
+        color: var(--dark-text-strong);
+      }
+
+      .pricing-row.total .pricing-label,
+      .pricing-row.total .pricing-value {
+        color: var(--cgwiregreen);
+      }
+    }
+
+    /* SearchForm.vue: the trigger hover is hard-coded light. */
+    .search-trigger:hover {
+      background: var(--dark-surface-alt);
+    }
+
+    /* --- Footer --- */
+
+    .footer {
+      background: var(--dark-chrome);
+      color: var(--dark-text);
+
+      .footer-logo {
+        filter: invert(1) hue-rotate(180deg);
+      }
+
+      .footer-links a {
+        color: var(--dark-text);
+
+        &:hover {
+          color: var(--cgwiregreen);
+        }
+      }
+
+      .footer-col--faq {
+        border-top-color: var(--dark-border);
+      }
+
+      .footer-mission,
+      .footer-copyright,
+      .footer-social a {
+        color: var(--dark-text-muted);
+      }
+    }
+
+    /* ====================================================================
+       PAGES
+       ==================================================================== */
+
+    /* --- Productions --- */
+
+    .productions-page {
+      background: transparent;
+      color: var(--dark-text);
+
+      .prod-eyebrow {
+        color: var(--dark-text-muted);
+      }
+
+      .prod-title {
+        color: var(--dark-text-strong);
+      }
+
+      .prod-card {
+        background: var(--dark-surface);
+      }
+    }
+
+    /* --- Software integrations --- */
+
+    .integrations {
+      .integration-group {
+        background: var(--dark-surface);
+      }
+
+      .community-subtitle {
+        color: var(--dark-text-muted);
+      }
+
+      /* Logos are made for light backgrounds: keep light tiles, tinted
+         with the site blue. */
+      .software {
+        background: linear-gradient(160deg, #d3dff2, #b4c7e6);
+        border-color: var(--dark-blue-border);
+
+        &[href]:hover {
+          border-color: #7fa6dd;
+        }
+      }
+    }
+
+    /* --- Free tools --- */
+
+    .tools-page {
+      .header-eyebrow,
+      .tools-header .header-desc,
+      .tool-card-desc {
+        color: var(--dark-text-muted);
+      }
+
+      .tool-card {
+        background: var(--dark-surface);
+        border-color: var(--dark-border);
+        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+      }
+
+      .tool-card-footer {
+        border-top-color: var(--dark-border);
+      }
+
+      .tag {
+        background-color: var(--dark-green-surface);
+        border-color: var(--dark-green-border);
+      }
+    }
+
+    /* Page roots painted white in light mode. */
+    .metrics-page {
+      background: var(--dark-bg);
+
+      .pay-badge {
+        background: var(--dark-blue);
+      }
+    }
+
+    /* Graphs have dark text baked in: swap to the -dark variants. */
+    .carbon-report {
+      .big-graph:not(.dark-graph),
+      .small-graph:not(.dark-graph) {
+        display: none;
+      }
+    }
+
+    .summit-page {
+      --summit-accent: #d8ab9b;
+      --summit-night: #2b3b50;
+
+      /* These sit on fixed colors in both themes, keep them off the dark text color. */
+      .s-hero-text p {
+        color: #16335a;
+      }
+
+      .s-hero-text .s-date {
+        color: #bf5a01;
+      }
+
+      .s-next-date {
+        color: #c9bf68;
+      }
+    }
+
+    .kitsu-summit-page .sponsors-grid .sponsor-item img {
+      background-color: white;
+    }
+
+    /* Bulma striped tables. */
+    .table.is-striped tbody tr:not(.is-selected):nth-child(even) {
+      background-color: var(--dark-surface);
+    }
+  }
+}

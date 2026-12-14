@@ -158,11 +158,13 @@ useSEO({
 })
 </script>
 
-<style lang="stylus" scoped>
-.illustration
-    flex 1
+<style scoped>
+.illustration {
+  flex: 1;
+}
 
-// Dark screenshots, swapped in by dark.styl.
-html:not(.has-dark-mode.theme-dark) .dark-shot
-    display none
+/* Dark screenshots, swapped in by dark.css. */
+html:not(.has-dark-mode.theme-dark) .dark-shot {
+  display: none;
+}
 </style>

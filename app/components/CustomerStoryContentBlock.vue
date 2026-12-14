@@ -24,4 +24,4 @@ const { data: customerStory } = await usePageByFilename(
 )
 </script>
 
-<style lang="stylus" scoped></style>
+<style scoped></style>

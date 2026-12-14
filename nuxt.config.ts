@@ -130,7 +130,7 @@ export default defineNuxtConfig({
         // (Firefox iOS and Android) from recoloring it, they turn the SVG waves
         // black. Nuxt drops a meta without content.
         { name: 'darkreader-lock', content: 'true' },
-        // The theme class sets the color-scheme that applies (dark.styl).
+        // The theme class sets the color-scheme that applies (dark.css).
         { name: 'color-scheme', content: 'light dark' },
         {
           name: 'keywords',
@@ -207,10 +207,9 @@ export default defineNuxtConfig({
     }
   },
   css: [
-    '~/assets/styles/app.styl',
+    '~/assets/styles/app.css',
     '~/assets/styles/bulma.css',
-    '~/assets/styles/dark.styl'
-    // { src: "~/assets/styles/app.styl", lang: "stylus" },
+    '~/assets/styles/dark.css'
     // '~/node_modules/lite-youtube-embed/src/lite-yt-embed.css'
   ],
   components: true,
@@ -277,13 +276,6 @@ export default defineNuxtConfig({
     }
   },
   vite: {
-    css: {
-      preprocessorOptions: {
-        stylus: {
-          additionalData: `@import "${resolve(__dirname, 'app/assets/styles/variables.styl')}"\n`
-        }
-      }
-    },
     optimizeDeps: {
       include: [
         '@vue/devtools-core',

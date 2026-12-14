@@ -68,14 +68,17 @@ useSEO({
 })
 </script>
 
-<style lang="stylus" scoped>
-.customers
-  margin auto
+<style scoped>
+.customers {
+  margin: auto;
+}
 
-.body h2.section-subtitle.user-title
-  margin-bottom 1em
-  margin-top 3em
+.body h2.section-subtitle.user-title {
+  margin-bottom: 1em;
+  margin-top: 3em;
+}
 
-.body h2.section-subtitle.user-title:first-child
-  margin-top 0
+.body h2.section-subtitle.user-title:first-child {
+  margin-top: 0;
+}
 </style>

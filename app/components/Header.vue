@@ -291,107 +291,130 @@ watch(
 )
 </script>
 
-<style lang="stylus" scoped>
-.hidden
-  display none
+<style scoped>
+.hidden {
+  display: none;
+}
 
 .navbar-item.is-active .navbar-dropdown.hidden,
 .navbar-item.is-hoverable:focus .navbar-dropdown.hidden,
 .navbar-item.is-hoverable:focus-within .navbar-dropdown.hidden,
-.navbar-item.is-hoverable:hover .navbar-dropdown.hidden
-  display none
+.navbar-item.is-hoverable:hover .navbar-dropdown.hidden {
+  display: none;
+}
 
-.discord
-  padding 0
-  margin-left 0
+.discord {
+  padding: 0;
+  margin-left: 0;
 
-  img
-    margin-top 0.5rem
+  img {
+    margin-top: 0.5rem;
+  }
+}
 
-// Discord link kept visible in the mobile header bar (next to the burger),
-// since the desktop .discord link lives in the collapsed menu.
-.discord-mobile
-  display none
-  align-items center
+/* Discord link kept visible in the mobile header bar (next to the burger),
+   since the desktop .discord link lives in the collapsed menu. */
+.discord-mobile {
+  display: none;
+  align-items: center;
+}
 
 html header .navbar .navbar-item.top.discord:hover .navbar-item-title,
 body header .navbar .navbar-item.top.discord:hover .navbar-item-title,
-div.body header .navbar .navbar-item.discord.top:hover .navbar-item-title
-    padding-bottom 0
-    padding-top 0
+div.body header .navbar .navbar-item.discord.top:hover .navbar-item-title {
+  padding-bottom: 0;
+  padding-top: 0;
+}
 
-// The dropdown triggers are buttons (keyboard reachable): drop the native
-// button look so they render like the Bulma navbar links they replace.
-button.navbar-link
-  appearance none
-  background none
-  border 0
-  font inherit
-  text-align left
-  width 100%
+/* The dropdown triggers are buttons (keyboard reachable): drop the native
+   button look so they render like the Bulma navbar links they replace. */
+button.navbar-link {
+  appearance: none;
+  background: none;
+  border: 0;
+  font: inherit;
+  text-align: left;
+  width: 100%;
+}
 
-div.body .summit-banner
-  background #FFDD57
-  border-bottom 1px solid #F2CC3D
-  color darkgrey
-  display block
-  font-size 16px
-  line-height 1.5
-  padding 12px 24px
-  text-align center
-  text-wrap balance
+div.body .summit-banner {
+  background: #ffdd57;
+  border-bottom: 1px solid #f2cc3d;
+  color: var(--darkgrey);
+  display: block;
+  font-size: 16px;
+  line-height: 1.5;
+  padding: 12px 24px;
+  text-align: center;
+  text-wrap: balance;
 
-  &:hover .summit-banner-link
-    text-decoration underline
+  &:hover .summit-banner-link {
+    text-decoration: underline;
+  }
+}
 
-.summit-banner-link
-  color darkgrey
-  font-weight 700
-  margin-left 0.75em
-  white-space nowrap
+.summit-banner-link {
+  color: var(--darkgrey);
+  font-weight: 700;
+  margin-left: 0.75em;
+  white-space: nowrap;
+}
 
-html.has-dark-mode.theme-dark div.body .summit-banner
-  background #2E4B3F
-  border-bottom-color #236340
-  color #DCDDDE
+html.has-dark-mode.theme-dark div.body .summit-banner {
+  background: #2e4b3f;
+  border-bottom-color: #236340;
+  color: #dcddde;
+}
 
-html.has-dark-mode.theme-dark .summit-banner-link
-  color cgwiregreen-light
+html.has-dark-mode.theme-dark .summit-banner-link {
+  color: var(--cgwiregreen-light);
+}
 
-@media(max-width: 800px)
-  .summit-banner-link
-    display block
-    margin-left 0
+@media (max-width: 800px) {
+  .summit-banner-link {
+    display: block;
+    margin-left: 0;
+  }
+}
 
-// The desktop bar is 70px tall but .header-padding only 60px.
-@media(min-width: 1216px)
-  div.body .summit-banner
-    margin-top 10px
+/* The desktop bar is 70px tall but .header-padding only 60px. */
+@media (min-width: 1216px) {
+  div.body .summit-banner {
+    margin-top: 10px;
+  }
+}
 
-@media(max-width: 1215px)
-  .discord
-    display none
+@media (max-width: 1215px) {
+  .discord {
+    display: none;
+  }
 
-  .discord-mobile
-    display flex
-    margin-left auto
-    padding 0 0.75rem
+  .discord-mobile {
+    display: flex;
+    margin-left: auto;
+    padding: 0 0.75rem;
+  }
 
-  .navbar-brand .navbar-burger
-    margin-left 0
+  .navbar-brand .navbar-burger {
+    margin-left: 0;
+  }
 
-  // The desktop bar is 70px tall; on mobile only the 52px brand row shows,
-  // so fit the bar to it and shrink the spacer below the fixed header.
-  div.body header .navbar
-    height auto
+  /* The desktop bar is 70px tall; on mobile only the 52px brand row shows,
+     so fit the bar to it and shrink the spacer below the fixed header. */
+  div.body header .navbar {
+    height: auto;
+  }
 
-  div.body .header-padding
-    height 52px
+  div.body .header-padding {
+    height: 52px;
+  }
 
-  // The header is fixed: an open menu taller than the screen must scroll
-  // inside itself, the page behind it does not move.
-  .navbar-menu.is-active
-    max-height calc(100dvh - 52px)
-    overflow-y auto
-    overscroll-behavior contain
+  /* The header is fixed: an open menu taller than the screen must scroll
+     inside itself, the page behind it does not move. */
+  .navbar-menu.is-active {
+    max-height: calc(100dvh - 52px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
 </style>

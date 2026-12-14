@@ -1,0 +1,284 @@
+/* ========================================================================
+   UTILITY CLASSES
+   ======================================================================== */
+
+/* ============================================================================
+   FONTS
+   ============================================================================ */
+
+@font-face {
+  font-family: lato;
+  src: url('~/assets/fonts/lato.woff2');
+  font-display: swap;
+}
+
+html,
+body,
+div.body {
+  margin: 0;
+  font-family: lato, sans-serif;
+  font-size: 18px;
+
+  .hidden {
+    display: none;
+  }
+
+  /* Spacing */
+
+  .pt0 {
+    padding-top: 0;
+  }
+
+  .mt0 {
+    margin-top: 0;
+  }
+
+  .mt1 {
+    margin-top: 1rem;
+  }
+
+  .mt2 {
+    margin-top: 2rem;
+  }
+
+  .mt4 {
+    margin-top: 4rem;
+  }
+
+  .mt8 {
+    margin-top: 8rem;
+  }
+
+  .mb4 {
+    margin-bottom: 4rem;
+  }
+
+  /* Flex */
+
+  .flex {
+    display: flex;
+  }
+
+  .flexrow {
+    display: flex;
+    align-items: center;
+  }
+
+  .flexcolumn {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .flexrow-item {
+    align-items: center;
+    margin-right: 2em;
+  }
+
+  .flex-aic {
+    align-items: center;
+  }
+
+  /* ========================================================================
+     BASE & TYPOGRAPHY
+     ======================================================================== */
+
+  .header-padding {
+    height: 60px;
+  }
+
+  body {
+    a {
+      color: var(--cgwiregreen);
+    }
+
+    a:hover {
+      color: var(--cgwiregreen-alt);
+    }
+  }
+
+  h2.subtitle {
+    margin-top: 1em;
+    margin-bottom: 1em;
+    font-size: 1.5em;
+    text-align: center;
+  }
+
+  h2.subtitle.tagline {
+    font-size: 1.9em;
+    line-height: 1.3em;
+    max-width: 800px;
+    margin: auto;
+    font-weight: bold;
+    margin-bottom: 1em;
+  }
+
+  .section-title {
+    display: block;
+    font-size: 2.8rem;
+    margin-bottom: 2rem;
+  }
+
+  .section-subtitle {
+    display: block;
+    margin-bottom: 0.9rem;
+    font-size: 1.11rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--text-slate);
+  }
+
+  /* ========================================================================
+     SECTIONS & LAYOUT
+     ======================================================================== */
+
+  .section {
+    max-width: calc(1200px + 1.5rem * 2);
+    margin: auto;
+
+    &.narrower {
+      max-width: calc(960px + 1.5rem * 2);
+    }
+
+    .block {
+      margin: 4em 0 0 0;
+
+      h3 {
+        margin-top: 1em;
+      }
+    }
+
+    .screenshot {
+      border-radius: 0.5em;
+      border: 1px solid #eee;
+      box-shadow: 0 0 6px 3px #f1f1f1;
+    }
+  }
+
+  .section-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .section-item {
+    padding: 1.5rem;
+    text-align: center;
+  }
+
+  .section-item-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    min-height: 10rem;
+    margin-bottom: 1rem;
+
+    &:before {
+      position: absolute;
+      z-index: 1;
+      top: 50%;
+      left: 50%;
+      transform: translateX(-50%) translateY(-50%);
+      content: '';
+      display: block;
+      width: 10rem;
+      height: 10rem;
+      background-color: white;
+      border-radius: 50%;
+    }
+
+    img {
+      position: relative;
+      z-index: 1;
+    }
+  }
+
+  .section-item-title {
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+
+  .section-item-text {
+    font-size: 1.1rem;
+  }
+
+  /* ========================================================================
+     BLOCKS (colored, dark, etc.)
+     ======================================================================== */
+
+  .block,
+  .block-colored {
+    margin: 0;
+    padding-top: 2em;
+
+    svg {
+      top: -20px;
+    }
+  }
+
+  .block-colored {
+    background-color: var(--lightblue);
+
+    .button--alt {
+      background-color: var(--lightblue);
+    }
+  }
+
+  /* ========================================================================
+     BUTTONS & INPUTS
+     ======================================================================== */
+
+  .button,
+  .button:focus {
+    color: white;
+    background-color: var(--cgwiregreen);
+    border: 1px solid var(--cgwiregreen);
+    border-radius: 2em;
+    padding: 1.2em;
+  }
+
+  .button:hover {
+    color: white;
+    background-color: var(--cgwiregreen-alt);
+    border: 1px solid var(--cgwiregreen-alt);
+  }
+
+  .button--alt,
+  .button--alt:focus {
+    color: var(--cgwiregreen);
+    background-color: white;
+    border: 1px solid var(--cgwiregreen);
+  }
+
+  .button--alt:hover {
+    color: var(--cgwiregreen);
+    background-color: rgba(0, 178, 66, 0.1); /* cgwiregreen at opacity 0.1 */
+    border-color: var(--cgwiregreen);
+  }
+
+  .button--with-icon {
+    display: inline-flex;
+    justify-content: space-between;
+    img {
+      margin-right: 0.5rem;
+    }
+  }
+
+  .button.is-large {
+    font-size: 1.2em;
+  }
+
+  /* Motion */
+
+  /* The blocks that fade in on scroll (AOS) are shown at once for the visitors
+     who ask for less motion. */
+  @media (prefers-reduced-motion: reduce) {
+    [data-aos] {
+      opacity: 1 !important;
+      transform: none !important;
+      transition: none !important;
+    }
+  }
+}

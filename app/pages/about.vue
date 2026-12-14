@@ -240,139 +240,169 @@ useSEO({
 })
 </script>
 
-<style lang="stylus" scoped>
-$hero-top = var(--pg-purple, #f1eafa)
+<style scoped>
+/* --- HERO --- */
+.hero {
+  background: linear-gradient(
+    180deg,
+    var(--pg-purple, #f1eafa) 0%,
+    var(--pg-bg, #fff) 100%
+  );
+  padding: 5rem 1.5rem 2.5rem;
+  text-align: center;
+}
 
-// --- HERO ---
-.hero
-  background linear-gradient(180deg, $hero-top 0%, var(--pg-bg, #fff) 100%)
-  padding 5rem 1.5rem 2.5rem
-  text-align center
+.eyebrow {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--purple);
+  margin-bottom: 1rem;
+}
 
-.eyebrow
-  display block
-  text-transform uppercase
-  letter-spacing 0.18em
-  font-size 0.9rem
-  font-weight 700
-  color purple
-  margin-bottom 1rem
+.hero-title {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1.1;
+  margin: 0 auto 1.5rem;
+}
 
-.hero-title
-  font-size 3rem
-  font-weight 900
-  line-height 1.1
-  margin 0 auto 1.5rem
+.hero-lead {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  max-width: 760px;
+  margin: 0 auto;
+}
 
-.hero-lead
-  font-size 1.25rem
-  line-height 1.6
-  max-width 760px
-  margin 0 auto
+/* --- BANDS & SECTIONS ---
+   Same max width as the metrics bands (capped by the global .section rule),
+   centered with auto margins at any viewport. */
+.band-light {
+  background: var(--pg-blue, var(--lightblue));
+  border-radius: 32px;
+  margin: 0 auto;
+  width: calc(100% - 3rem);
+  max-width: 1400px;
+}
 
-// --- BANDS & SECTIONS ---
-// Same max width as the metrics bands (capped by the global .section rule),
-// centered with auto margins at any viewport.
-.band-light
-  background var(--pg-blue, lightblue)
-  border-radius 32px
-  margin 0 auto
-  width calc(100% - 3rem)
-  max-width 1400px
+.values {
+  img {
+    max-width: 300px;
+  }
+}
 
-.values
-  img
-    max-width 300px
+/* On white, the global white circle behind each illustration disappears:
+   tint it so the cards keep their shape outside the colored band. */
+.values-white {
+  .section-item-img:before {
+    background-color: var(--pg-blue, var(--lightblue));
+  }
+}
 
-// On white, the global white circle behind each illustration disappears:
-// tint it so the cards keep their shape outside the colored band.
-.values-white
-  .section-item-img:before
-    background-color var(--pg-blue, lightblue)
+.about {
+  p {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
 
-.about
-  p
-    max-width 800px
-    margin-left auto
-    margin-right auto
+/* --- TRANSPARENCY TILES --- */
+.transparency {
+  text-align: center;
+}
 
-// --- TRANSPARENCY TILES ---
-.transparency
-  text-align center
+/* Same visible width as the metrics content (1160px container minus its 2rem
+   side paddings). */
+.transparency-tiles {
+  display: flex;
+  gap: 1.5rem;
+  max-width: 1096px;
+  margin: 0 auto;
+}
 
-// Same visible width as the metrics content (1160px container minus its 2rem
-// side paddings).
-.transparency-tiles
-  display flex
-  gap 1.5rem
-  max-width 1096px
-  margin 0 auto
+.transparency-tile {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  border-radius: 20px;
+  padding: 2rem;
+  text-align: left;
+  color: inherit;
+  transition: transform 0.2s ease;
 
-.transparency-tile
-  flex 1
-  display flex
-  align-items center
-  gap 1.5rem
-  border-radius 20px
-  padding 2rem
-  text-align left
-  color inherit
-  transition transform 0.2s ease
+  &:hover {
+    transform: translateY(-4px);
+  }
 
-  &:hover
-    transform translateY(-4px)
+  h3 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+  }
 
-  h3
-    font-size 1.35rem
-    font-weight 700
-    margin-bottom 0.5rem
+  p {
+    margin-bottom: 1rem;
+  }
 
-  p
-    margin-bottom 1rem
+  .tile-text {
+    flex: 1;
+  }
 
-  .tile-text
-    flex 1
+  .tile-link {
+    color: var(--cgwiregreen);
+    font-weight: 700;
+  }
 
-  .tile-link
-    color cgwiregreen
-    font-weight 700
+  .tile-img {
+    max-height: 170px;
+    width: auto;
+    max-width: 35%;
+  }
+}
 
-  .tile-img
-    max-height 170px
-    width auto
-    max-width 35%
+/* Each tile takes the hue of the page it links to. */
+.tile-metrics {
+  background: var(--pg-blue, var(--lightblue));
+}
 
-// Each tile takes the hue of the page it links to.
-.tile-metrics
-  background var(--pg-blue, lightblue)
+.tile-carbon {
+  background: var(--pg-green, #ecffd9);
+}
 
-.tile-carbon
-  background var(--pg-green, #ecffd9)
+@media (max-width: 860px) {
+  .band-light {
+    width: calc(100% - 1.5rem);
+    border-radius: 20px;
+  }
 
-@media (max-width 860px)
-  .band-light
-    width calc(100% - 1.5rem)
-    border-radius 20px
+  .transparency-tiles {
+    flex-direction: column;
+  }
+}
 
-  .transparency-tiles
-    flex-direction column
+/* --- CREDITS --- */
+.credits {
+  margin: 5rem auto 0;
+  max-width: 640px;
+  text-align: center;
+  color: var(--pg-text-light, var(--mediumgrey));
+  font-size: 0.9rem;
 
-// --- CREDITS ---
-.credits
-  margin 5rem auto 0
-  max-width 640px
-  text-align center
-  color var(--pg-text-light, mediumgrey)
-  font-size 0.9rem
+  p {
+    margin-bottom: 0.5rem;
+  }
+}
 
-  p
-    margin-bottom 0.5rem
-
-.credits-title
-  font-size 0.8rem
-  font-weight 700
-  letter-spacing 0.18em
-  text-transform uppercase
-  color var(--pg-text-light, text-slate)
-  margin-bottom 0.75rem
+.credits-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--pg-text-light, var(--text-slate));
+  margin-bottom: 0.75rem;
+}
 </style>

@@ -38,23 +38,26 @@ useDarkMode()
   </div>
 </template>
 
-<style lang="stylus" scoped>
-// First stop of the keyboard, shown only when it has the focus, over the
-// fixed header.
-div.body .skip-link
-  position fixed
-  top 0
-  left 0
-  z-index 2001
-  padding 0.5em 1em
-  background #232323
-  color white
-  transform translateY(-100%)
+<style scoped>
+/* First stop of the keyboard, shown only when it has the focus, over the
+   fixed header. */
+div.body .skip-link {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2001;
+  padding: 0.5em 1em;
+  background: #232323;
+  color: white;
+  transform: translateY(-100%);
 
-  &:focus
-    transform none
+  &:focus {
+    transform: none;
+  }
+}
 
-// The main block takes the focus from the skip link, it shows no ring.
-main:focus
-  outline none
+/* The main block takes the focus from the skip link, it shows no ring. */
+main:focus {
+  outline: none;
+}
 </style>

@@ -1,0 +1,17 @@
+/* Every rule of the imported sheets sits under `html, body, div.body`: each
+   file opens that block itself. The order of the imports is the cascade
+   order: do not sort them. */
+@import './variables.css';
+@import './base.css';
+@import './components.css';
+@import './header.css';
+@import './pages/landing.css';
+@import './pages/kitsu.css';
+@import './pages/community.css';
+@import './pages/integrations.css';
+@import './pages/studios.css';
+@import './pages/about.css';
+@import './pages/pricing.css';
+@import './pages/compare.css';
+@import './pages/faq.css';
+@import './responsive.css';

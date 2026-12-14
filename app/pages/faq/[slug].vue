@@ -96,84 +96,99 @@ useSEO({
 })
 </script>
 
-<style lang="stylus" scoped>
-.faq-header
-    margin-top 5rem
+<style scoped>
+.faq-header {
+  margin-top: 5rem;
 
-    // Same title block as the alternative pages.
-    .section-subtitle
-        margin-bottom 0
+  /* Same title block as the alternative pages. */
+  .section-subtitle {
+    margin-bottom: 0;
+  }
 
-    .section-title
-        margin .2em 0 .5em
-        font-size 2.3em
+  .section-title {
+    margin: 0.2em 0 0.5em;
+    font-size: 2.3em;
+  }
+}
 
-.faq-lead
-    max-width 36em
-    margin 0 auto
-    font-size 1.25rem
-    color var(--pg-text-mid, text-slate)
+.faq-lead {
+  max-width: 36em;
+  margin: 0 auto;
+  font-size: 1.25rem;
+  color: var(--pg-text-mid, var(--text-slate));
+}
 
-.faq-body
-    margin-top 3rem
+.faq-body {
+  margin-top: 3rem;
 
-    & > :deep(:not(.customer-story):not(table))
-        max-width 760px
-        margin-left auto
-        margin-right auto
+  & > :deep(:not(.customer-story):not(table)) {
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+  }
 
-    // Section headings spaced and sized like the alternative pages. Doubled
-    // class to outweigh Bulma's ".content h2:not(:first-child)" margins.
-    &.long-form :deep(h2)
-        margin-top 4.4em
-        margin-bottom .67em
-        font-size 1.5em
+  /* Section headings spaced and sized like the alternative pages. Doubled
+     class to outweigh Bulma's ".content h2:not(:first-child)" margins. */
+  &.long-form :deep(h2) {
+    margin-top: 4.4em;
+    margin-bottom: 0.67em;
+    font-size: 1.5em;
+  }
 
-    &.long-form :deep(h3)
-        margin-top 2em
-        margin-bottom .5em
-        font-size 1.2em
+  &.long-form :deep(h3) {
+    margin-top: 2em;
+    margin-bottom: 0.5em;
+    font-size: 1.2em;
+  }
 
-    & > :deep(:first-child)
-        margin-top 0
+  & > :deep(:first-child) {
+    margin-top: 0;
+  }
+}
 
-.faq-more
-    padding-top 4rem
-    padding-bottom 5rem
+.faq-more {
+  padding-top: 4rem;
+  padding-bottom: 5rem;
+}
 
-.faq-more-title
-    margin-bottom 1.5rem
-    font-size 1.5rem
-    font-weight bold
+.faq-more-title {
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
 
-.faq-more-list
-    display grid
-    grid-template-columns repeat(auto-fill, minmax(240px, 1fr))
-    gap .75rem
-    margin 0
-    padding 0
-    list-style none
+.faq-more-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
 
-    a
-        display flex
-        align-items center
-        justify-content space-between
-        gap 1rem
-        height 100%
-        padding 1rem 1.25rem
-        border 1px solid var(--pg-border, #dbe8ff)
-        border-radius 12px
-        background var(--pg-card, lightblue)
-        color var(--pg-text, #363636)
-        font-weight 600
-        line-height 1.3
-        transition border-color .15s
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    height: 100%;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--pg-border, #dbe8ff);
+    border-radius: 12px;
+    background: var(--pg-card, var(--lightblue));
+    color: var(--pg-text, #363636);
+    font-weight: 600;
+    line-height: 1.3;
+    transition: border-color 0.15s;
 
-        &:hover
-        &:focus-visible
-            border-color cgwiregreen
+    &:hover,
+    &:focus-visible {
+      border-color: var(--cgwiregreen);
+    }
+  }
 
-    svg
-        flex 0 0 auto
-        color cgwiregreen
+  svg {
+    flex: 0 0 auto;
+    color: var(--cgwiregreen);
+  }
+}
 </style>

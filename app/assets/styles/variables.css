@@ -1,0 +1,32 @@
+/* The site palette. Read with var(--name) by the global sheets and by the
+   components' scoped styles. */
+:root {
+  --lightblue: #f4f8ff;
+  --lightgrey: #f5f5f5;
+  --lightgreen: #f4fff8;
+  --mediumgrey: #999999;
+  --text-medium: #666;
+  --text-slate: #54656f;
+  --darkgrey: #1f1f28;
+  --cgwiregreen: #00b242;
+  --cgwiregreentransparent: #00b242cc;
+  --cgwiregreen-alt: #67be4b;
+  --cgwiregreen-light: #7ae3a0;
+  --purple: #8a53d1;
+  --lightpurple: #f9f6fd; /* purple + 95% */
+  --light-shadow: 0 0 6px 3px #e1e1e1;
+  --rainbow-1: #ff6bc2;
+  --rainbow-2: #c149c4;
+  --rainbow-3: #8a53d1;
+  --rainbow-4: #92d277;
+  --rainbow-5: #2bd1b8;
+  --rainbow-6: #24c15e;
+  --rainbow-7: #257cde;
+  --rainbow-8: #4c4ba2;
+  --rainbow-9: #ffab0d;
+  --rainbow-10: #25b1f3;
+  --rainbow-11: #ff700d;
+  --rainbow-12: #9bbe27;
+  --rainbow-13: #ff195e;
+  --rainbow-14: #ce2358;
+}

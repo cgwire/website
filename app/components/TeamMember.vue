@@ -21,12 +21,14 @@ defineProps({
 })
 </script>
 
-<style lang="stylus" scoped>
-.ppl
-  background lightblue
-  border-radius 20px
-  margin 1em
+<style scoped>
+.ppl {
+  background: var(--lightblue);
+  border-radius: 20px;
+  margin: 1em;
+}
 
-img
-  box-shadow 0 0 4px #B4B8BF
+img {
+  box-shadow: 0 0 4px #b4b8bf;
+}
 </style>

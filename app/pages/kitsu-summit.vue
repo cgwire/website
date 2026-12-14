@@ -407,621 +407,749 @@ useSEO({
 })
 </script>
 
-<style scoped lang="stylus">
-// ========================================
-// VARIABLES
-// ========================================
-text-dark = var(--pg-text, #2C3E50)
-text-light = var(--pg-text-light, #7F8C8D)
-border-color = var(--pg-border, #E5E7EB)
-shadow-light = 0 2px 10px rgba(0, 0, 0, 0.1)
-shadow-medium = 0 4px 20px rgba(0, 0, 0, 0.15)
-
-// ========================================
-// LAYOUT COMPONENTS
-// ========================================
-.container
-  max-width: 1200px
-  margin: 0 auto
-  padding: 0 2rem
-
-.section-header
-  text-align: center
-  margin-bottom: 3rem
-
-  h2
-    font-size: 2.5rem
-    font-weight: 700
-    color: text-dark
-    margin-bottom: 1rem
-
-  p
-    font-size: 1.2rem
-    color: text-light
-    max-width: 600px
-    margin: 0 auto
-
-// The hero is scaled up (transform), so it goes past both sides of the screen.
-.kitsu-summit-page
-  overflow-x: clip
-
-// ========================================
-// HERO SECTION
-// ========================================
-.hero-section
-  background: url('~/assets/images/community/meetup.jpg') no-repeat center center
-  background-size: cover
-  transform: scale(1.1)
-  position: relative
-  overflow: hidden
-  backdrop-filter: blur(3px)
-
-  .hero-logo
-    background: var(--pg-card, white)
-    border-radius: 50%
-    box-shadow: 0 4px 15px rgba(194, 240, 171, 0.3)
-    width: 200px
-    height: 200px
-    margin: auto
-    display: flex
-    align-items: center
-    justify-content: center
-    margin-bottom: 2rem
-
-  .container
-    margin auto
-    max-width: 800px
-    width: 100%
-
-  .blur-background
-    background: rgba(10, 10, 10, 0.3)
-    padding: 6rem 0
-
-.hero-content
-  text-align: center
-
-  .hero-logo
-    img
-      width: 150px
-      height: 150px
-
-  .hero-badge
-    display: inline-block
-    background: var(--pg-card, white)
-    color: var(--pg-text, #2C3E50)
-    padding: 1rem 1.5rem
-    border-radius: 20px
-    font-size: 3.5rem
-    font-weight: 600
-    margin-bottom: 1.5rem
-    box-shadow: 0 4px 15px rgba(194, 240, 171, 0.4)
-    position: relative
-    overflow: hidden
-
-  .hero-title
-    font-size: 4rem
-    font-family: Monument,system-ui,sans-serif
-    text-transform: uppercase
-    font-weight: 800
-    line-height: 1.1
-    color: white
-    margin-bottom: 1.5rem
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7)
-
-.hero-details
-  display: flex
-  gap: 2rem
-  color: white
-  margin-bottom: 2.5rem
-  justify-content: center
-
-  .detail-item
-    display: flex
-    align-items: center
-    gap: 0.5rem
-    font-weight: 600
-    color: white
-    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8)
-
-// ========================================
-// ABOUT SECTION
-// ========================================
-.about-section
-  padding: 6rem 0
-  background: var(--pg-card, white)
-
-.stats-grid
-  display: grid
-  grid-template-columns: repeat(3, 1fr)
-  gap: 2rem
-
-.stat-item
-  text-align: center
-  padding: 2rem
-  background: var(--pg-blue, lightblue)
-  border-radius: 15px
-  transition: transform 0.3s ease
-
-  &:hover
-    transform: translateY(-5px)
-
-  .stat-number
-    font-size: 3rem
-    font-weight: 800
-    margin-bottom: 0.5rem
-
-  .stat-label
-    font-size: 1.1rem
-    color: text-light
-    font-weight: 600
-
-// ========================================
-// CONFERENCES SECTION
-// ========================================
-.conferences-section
-  padding: 6rem 0
-  background: var(--pg-card-alt, #F8F9FA)
-
-.conferences-grid
-  display: grid
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr))
-  gap: 2rem
-
-.conference-card
-  background: var(--pg-card, white)
-  border-radius: 15px
-  padding: 2rem
-  box-shadow: shadow-light
-  transition: all 0.3s ease
-  position: relative
-  overflow: hidden
-
-  &:hover
-    transform: translateY(-5px)
-    box-shadow: shadow-medium
-
-  img
-    margin: auto
-    display: block
-    border-radius: 50%
-    width: 150px
-    height: 150px
-
-  .conference-content
-    margin-bottom: 1rem
-    display: flex
-    flex-direction: column
-    gap: 0.5rem
-
-    h3
-      font-size: 1.3rem
-      font-weight: 700
-      color: text-dark
-      margin-bottom: 0.5rem
-
-    .conference-speaker
-      text-align: center
-      font-weight: 600
-      color: cgwiregreen
-
-    .conference-company
-      text-align: center
-      color: text-light
-      font-size: 0.9rem
-      margin-bottom: 1rem
-      line-height: 0.8em
-
-    .conference-description
-      color: text-light
-      line-height: 1.6
-
-  .conference-category
-    position: absolute
-    bottom: 1rem
-    left: 1rem
-    margin-left: 1em
-    padding: 0.25rem 0.75rem
-    border-radius: 15px
-    font-size: 0.8rem
-    font-weight: 600
-
-    &.animation2d
-      color: #1976D2
-      background: var(--pg-blue, #DBEAFE)
-
-    &.animation3d
-      color: cgwiregreen
-      background: var(--pg-green, #E8F5E8)
-
-    &.vfx
-      color: text-dark
-      background: var(--pg-blue, lightblue)
-
-    &.ai
-      color: cgwiregreen
-      background: var(--pg-green, #E8F5E8)
-
-    &.kitsu
-      color: #F57C00
-      background: var(--pg-warm, #FFF3E0)
-
-// ========================================
-// REGISTRATION SECTION
-// ========================================
-.registration-info
-  h2
-    font-size: 2.5rem
-    font-weight: 700
-    color: text-dark
-    margin-bottom: 1rem
-
-.registration-picture
-  text-align center
-
-  img
-    border-radius 15px
-
-.registration-section
-  padding: 6rem 0
-  background: var(--pg-card, white)
-
-.registration-content
-  display: grid
-  grid-template-columns: 1fr 1fr
-  gap: 4rem
-  align-items: center
-
-.registration-benefits
-  margin: 2rem 0
-
-  .benefit-item
-    display: flex
-    align-items: center
-    gap: 1rem
-    margin-bottom: 1rem
-
-    .icon
-      font-size: 1.2rem
-
-    span
-      color: text-dark
-      font-weight: 500
-
-.registration-content
-  .price-label
-    font-size: 1.2rem
-    color: text-light
-
-.registration-price
-  display: flex
-  align-items: center
-  gap: 1rem
-  margin-top: 2rem
-
-  .price-amount
-    font-size: 2.5rem
-    font-weight: 800
-    color: cgwiregreen
-
-.access-section
-  padding: 6rem 0
-  background: var(--pg-card-alt, #F8F9FA)
-
-  p
-    margin-bottom: 1rem
-
-    i
-      font-size: 1.2rem
-      color: text-light
-
-  h2.small
-    font-size: 1.5rem
-    font-weight: 700
-    color: text-dark
-    margin-bottom: 1rem
-    margin-top: 2rem
-
-  .access-venue-info
-    display: flex
-    flex-direction: row
-    gap: 1rem
-
-  .access-venue-info-content
-    min-width: 500px
-
-  .map-container
-    flex: 1
-    margin: 2rem 0
-    border-radius: 15px
-    overflow: hidden
-    box-shadow: shadow-medium
-
-    iframe
-      border-radius: 15px
-      width: 100%
-      height: 450px
-
-  .access-hotels
-    display: grid
-    grid-template-columns: repeat(3, 1fr)
-    gap: 2rem
-    align-items: center
-    font-size: 0.9rem
-
-    a
-      color: text-dark
-
-    img
-      border-radius: 15px
-
-.sponsors-title
-  margin-top: 5rem
-
-.sponsors-grid
-  display: grid
-  margin-top: 2rem
-  grid-template-columns: repeat(3, minmax(0, 1fr))
-  gap: 2rem
-  align-items: center
-  justify-items: center
-
-  .sponsor-item
-    text-align: center
-    width: 100%
-    display: flex
-    align-items: center
-    justify-content: center
-
-    img
-      max-width: 300px
-      width: 100%
-      height: auto
-      box-shadow: shadow-light
-      border-radius: 15px
-
-// ========================================
-// CTA SECTION
-// ========================================
-.cta-section
-  padding: 4em 0 0 0
-  background: var(--pg-blue, #d4e5f7)
-  text-align: center
-
-  .cta-content
-    h2
-      font-size: 2.5rem
-      font-weight: 700
-      margin-bottom: 1rem
-
-    p
-      font-size: 1.2rem
-      margin-bottom: 2rem
-      opacity: 0.9
-
-// ========================================
-// SCHEDULE SECTION
-// ========================================
-.schedule-section
-  padding: 6rem 0
-  background: var(--pg-card, white)
-
-.schedule-container
-  max-width: 1000px
-  margin: 0 auto
-  border-radius: 15px
-  overflow: hidden
-  box-shadow: shadow-light
-
-.schedule-header
-  display: grid
-  grid-template-columns: 120px 1fr 1fr
-  background: var(--pg-blue, #e4e9ff)
-  color: #668
-  font-weight: 700
-  padding: 1.5rem
-  gap: 1rem
-
-  .schedule-time-header
-    font-size: 1.1rem
-
-  .schedule-room-header
-    font-size: 1.1rem
-    text-align: center
-
-.schedule-row
-  display: grid
-  grid-template-columns: 120px 1fr 1fr
-  gap: 1rem
-  padding: 1.5rem
-  border-bottom: 1px solid border-color
-  transition: background 0.2s ease
-
-  &:last-child
-    border-bottom: none
-
-  &:nth-child(even)
-    background: var(--pg-card-alt, #FAFAFA)
-
-.schedule-time
-  font-weight: 700
-  font-size: 1.1rem
-  display: flex
-  align-items: center
-
-.schedule-room
-  display: flex
-  flex-direction: column
-  gap: 1rem
-
-  &:first-of-type
-    padding-right: 1rem
-
-  &:last-of-type
-    padding-left: 1rem
-
-.schedule-item
-  background: var(--pg-blue, lightblue)
-  padding: 1rem
-  border-bottom-right-radius: 10px
-  border-top-right-radius: 10px
-  border-left: 4px solid cgwiregreen
-  box-shadow: shadow-light
-  transition: transform 0.2s ease
-
-  &:hover
-    transform: translateX(5px)
-
-.schedule-company
-  font-weight: 700
-  color: cgwiregreen
-  font-size: 1rem
-  margin-bottom: 0.25rem
-
-.schedule-speaker
-  font-weight: 600
-  color: text-dark
-  font-size: 0.95rem
-  margin-bottom: 0.5rem
-
-.schedule-title
-  color: text-light
-  font-size: 0.9rem
-  line-height: 1.4
-
-.schedule-row-break
-  grid-column: 1 / -1
-  text-align: center
-  padding: 1.5rem
-  background: var(--pg-card-alt, #F0F0F0)
-  border-bottom: 1px solid border-color
-  font-weight: 700
-  font-size: 1.1rem
-  color: text-dark
-
-.schedule-break-content
-  grid-column: 1 / -1
-  text-align: center
-  font-weight: 700
-  font-size: 1.1rem
-  color: text-dark
-  display: flex
-  align-items: center
-  justify-content: center
-
-  .schedule-break-label
-    color: text-dark
-    font-size: 1.5rem
-    font-weight: 600
-
-.background-transition-section
-  background: linear-gradient(rgb(248, 249, 250), var(--pg-blue, #d4e5f7))
-  height: 100px
-
-.food
-  margin-top 2rem
-  text-align left
-
-  h2
-    color var(--pg-text-light, #999)
-    font-size 0.9rem
-    font-weight bold
-    text-transform uppercase
-
-  div
-    display flex
-  img
-    border-radius: 15px
-    box-shadow: shadow-light
-    width: 100%
-    max-width: 300px
-
-  span
-    align-self: center
-    font-style italic
-    margin-left: 1rem
-    max-width 40%
-
-// ========================================
-// RESPONSIVE DESIGN
-// ========================================
-@media (max-width: 768px)
-  .container
-    padding: 0 1rem
-
-  .hero-section
-    .hero-logo
-      margin-top 4rem
-
-    // The hero is scaled up: without this padding the title touches both
-    // edges of an iPad screen.
-    .hero-title
-      font-size: 2.5rem
-      padding: 0 2rem
-
-    .hero-details
-      flex-direction: column
-      gap: 1rem
-
-    .detail-item
-      span
-        margin auto
-
-  .stats-grid
-    grid-template-columns: repeat(1, 1fr)
-
-  .conferences-grid
-    grid-template-columns: 1fr
-
-  .registration-content
-    grid-template-columns: 1fr
-
-  .access-section
-    .access-venue-info
-      flex-direction: column
-
-    .access-venue-info-content
-      min-width: 0
-
-    .access-hotels
-      width: 100%
-      grid-template-columns: repeat(1, 1fr)
-
-  .schedule-header
-    display: none
-
-  .schedule-container
-    box-shadow: none
-
-  .schedule-row
-    grid-template-columns: 1fr
-    padding: 1rem
-
-  .schedule-time
-    margin-bottom: 0.5rem
-
-  .schedule-room
-    padding: 0
-
-  .schedule-row-break
-    grid-column: auto
-    padding: 1rem
-
-  .schedule-break-content
-    grid-column: auto
-    padding: 0
-
-@media (max-width: 600px)
-  .hero-section
-    .hero-badge
-      font-size: 1.5rem
-
-    .blur-background
-      padding: 1rem
-
-    .hero-title
-      font-size: 1.5rem
-      padding: 0 1rem
-
-  .sponsors-grid
-    grid-template-columns: 1fr
+<style scoped>
+.kitsu-summit-page {
+  /* ========================================
+     VARIABLES
+     ======================================== */
+  --text-dark: var(--pg-text, #2c3e50);
+  --text-light: var(--pg-text-light, #7f8c8d);
+  --border-color: var(--pg-border, #e5e7eb);
+  --shadow-light: 0 2px 10px rgba(0, 0, 0, 0.1);
+  --shadow-medium: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ========================================
+   LAYOUT COMPONENTS
+   ======================================== */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+
+  h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+  }
+
+  p {
+    font-size: 1.2rem;
+    color: var(--text-light);
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+/* The hero is scaled up (transform), so it goes past both sides of the screen. */
+.kitsu-summit-page {
+  overflow-x: clip;
+}
+
+/* ========================================
+   HERO SECTION
+   ======================================== */
+.hero-section {
+  background: url('~/assets/images/community/meetup.jpg') no-repeat center
+    center;
+  background-size: cover;
+  transform: scale(1.1);
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(3px);
+
+  .hero-logo {
+    background: var(--pg-card, white);
+    border-radius: 50%;
+    box-shadow: 0 4px 15px rgba(194, 240, 171, 0.3);
+    width: 200px;
+    height: 200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+  }
+
+  .container {
+    margin: auto;
+    max-width: 800px;
+    width: 100%;
+  }
+
+  .blur-background {
+    background: rgba(10, 10, 10, 0.3);
+    padding: 6rem 0;
+  }
+}
+
+.hero-content {
+  text-align: center;
+
+  .hero-logo {
+    img {
+      width: 150px;
+      height: 150px;
+    }
+  }
+
+  .hero-badge {
+    display: inline-block;
+    background: var(--pg-card, white);
+    color: var(--pg-text, #2c3e50);
+    padding: 1rem 1.5rem;
+    border-radius: 20px;
+    font-size: 3.5rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 15px rgba(194, 240, 171, 0.4);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-title {
+    font-size: 4rem;
+    font-family: Monument, system-ui, sans-serif;
+    text-transform: uppercase;
+    font-weight: 800;
+    line-height: 1.1;
+    color: white;
+    margin-bottom: 1.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  }
+}
+
+.hero-details {
+  display: flex;
+  gap: 2rem;
+  color: white;
+  margin-bottom: 2.5rem;
+  justify-content: center;
+
+  .detail-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+  }
+}
+
+/* ========================================
+   ABOUT SECTION
+   ======================================== */
+.about-section {
+  padding: 6rem 0;
+  background: var(--pg-card, white);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 2rem;
+  background: var(--pg-blue, var(--lightblue));
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  .stat-number {
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+  }
+
+  .stat-label {
+    font-size: 1.1rem;
+    color: var(--text-light);
+    font-weight: 600;
+  }
+}
+
+/* ========================================
+   CONFERENCES SECTION
+   ======================================== */
+.conferences-section {
+  padding: 6rem 0;
+  background: var(--pg-card-alt, #f8f9fa);
+}
+
+.conferences-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.conference-card {
+  background: var(--pg-card, white);
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: var(--shadow-light);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+  }
+
+  img {
+    margin: auto;
+    display: block;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+  }
+
+  .conference-content {
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    h3 {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .conference-speaker {
+      text-align: center;
+      font-weight: 600;
+      color: var(--cgwiregreen);
+    }
+
+    .conference-company {
+      text-align: center;
+      color: var(--text-light);
+      font-size: 0.9rem;
+      margin-bottom: 1rem;
+      line-height: 0.8em;
+    }
+
+    .conference-description {
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+  }
+
+  .conference-category {
+    position: absolute;
+    bottom: 1rem;
+    left: 1rem;
+    margin-left: 1em;
+    padding: 0.25rem 0.75rem;
+    border-radius: 15px;
+    font-size: 0.8rem;
+    font-weight: 600;
+
+    &.animation2d {
+      color: #1976d2;
+      background: var(--pg-blue, #dbeafe);
+    }
+
+    &.animation3d {
+      color: var(--cgwiregreen);
+      background: var(--pg-green, #e8f5e8);
+    }
+
+    &.vfx {
+      color: var(--text-dark);
+      background: var(--pg-blue, var(--lightblue));
+    }
+
+    &.ai {
+      color: var(--cgwiregreen);
+      background: var(--pg-green, #e8f5e8);
+    }
+
+    &.kitsu {
+      color: #f57c00;
+      background: var(--pg-warm, #fff3e0);
+    }
+  }
+}
+
+/* ========================================
+   REGISTRATION SECTION
+   ======================================== */
+.registration-info {
+  h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+  }
+}
+
+.registration-picture {
+  text-align: center;
+
+  img {
+    border-radius: 15px;
+  }
+}
+
+.registration-section {
+  padding: 6rem 0;
+  background: var(--pg-card, white);
+}
+
+.registration-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.registration-benefits {
+  margin: 2rem 0;
+
+  .benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+
+    .icon {
+      font-size: 1.2rem;
+    }
+
+    span {
+      color: var(--text-dark);
+      font-weight: 500;
+    }
+  }
+}
+
+.registration-content {
+  .price-label {
+    font-size: 1.2rem;
+    color: var(--text-light);
+  }
+}
+
+.registration-price {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2rem;
+
+  .price-amount {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--cgwiregreen);
+  }
+}
+
+.access-section {
+  padding: 6rem 0;
+  background: var(--pg-card-alt, #f8f9fa);
+
+  p {
+    margin-bottom: 1rem;
+
+    i {
+      font-size: 1.2rem;
+      color: var(--text-light);
+    }
+  }
+
+  h2.small {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+  }
+
+  .access-venue-info {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+  }
+
+  .access-venue-info-content {
+    min-width: 500px;
+  }
+
+  .map-container {
+    flex: 1;
+    margin: 2rem 0;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow-medium);
+
+    iframe {
+      border-radius: 15px;
+      width: 100%;
+      height: 450px;
+    }
+  }
+
+  .access-hotels {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    align-items: center;
+    font-size: 0.9rem;
+
+    a {
+      color: var(--text-dark);
+    }
+
+    img {
+      border-radius: 15px;
+    }
+  }
+}
+
+.sponsors-title {
+  margin-top: 5rem;
+}
+
+.sponsors-grid {
+  display: grid;
+  margin-top: 2rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  align-items: center;
+  justify-items: center;
+
+  .sponsor-item {
+    text-align: center;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    img {
+      max-width: 300px;
+      width: 100%;
+      height: auto;
+      box-shadow: var(--shadow-light);
+      border-radius: 15px;
+    }
+  }
+}
+
+/* ========================================
+   CTA SECTION
+   ======================================== */
+.cta-section {
+  padding: 4em 0 0 0;
+  background: var(--pg-blue, #d4e5f7);
+  text-align: center;
+
+  .cta-content {
+    h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+      opacity: 0.9;
+    }
+  }
+}
+
+/* ========================================
+   SCHEDULE SECTION
+   ======================================== */
+.schedule-section {
+  padding: 6rem 0;
+  background: var(--pg-card, white);
+}
+
+.schedule-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: var(--shadow-light);
+}
+
+.schedule-header {
+  display: grid;
+  grid-template-columns: 120px 1fr 1fr;
+  background: var(--pg-blue, #e4e9ff);
+  color: #668;
+  font-weight: 700;
+  padding: 1.5rem;
+  gap: 1rem;
+
+  .schedule-time-header {
+    font-size: 1.1rem;
+  }
+
+  .schedule-room-header {
+    font-size: 1.1rem;
+    text-align: center;
+  }
+}
+
+.schedule-row {
+  display: grid;
+  grid-template-columns: 120px 1fr 1fr;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+  transition: background 0.2s ease;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:nth-child(even) {
+    background: var(--pg-card-alt, #fafafa);
+  }
+}
+
+.schedule-time {
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+}
+
+.schedule-room {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  &:first-of-type {
+    padding-right: 1rem;
+  }
+
+  &:last-of-type {
+    padding-left: 1rem;
+  }
+}
+
+.schedule-item {
+  background: var(--pg-blue, var(--lightblue));
+  padding: 1rem;
+  border-bottom-right-radius: 10px;
+  border-top-right-radius: 10px;
+  border-left: 4px solid var(--cgwiregreen);
+  box-shadow: var(--shadow-light);
+  transition: transform 0.2s ease;
+
+  &:hover {
+    transform: translateX(5px);
+  }
+}
+
+.schedule-company {
+  font-weight: 700;
+  color: var(--cgwiregreen);
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.schedule-speaker {
+  font-weight: 600;
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.schedule-title {
+  color: var(--text-light);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.schedule-row-break {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 1.5rem;
+  background: var(--pg-card-alt, #f0f0f0);
+  border-bottom: 1px solid var(--border-color);
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text-dark);
+}
+
+.schedule-break-content {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .schedule-break-label {
+    color: var(--text-dark);
+    font-size: 1.5rem;
+    font-weight: 600;
+  }
+}
+
+.background-transition-section {
+  background: linear-gradient(rgb(248, 249, 250), var(--pg-blue, #d4e5f7));
+  height: 100px;
+}
+
+.food {
+  margin-top: 2rem;
+  text-align: left;
+
+  h2 {
+    color: var(--pg-text-light, #999);
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
+  div {
+    display: flex;
+  }
+  img {
+    border-radius: 15px;
+    box-shadow: var(--shadow-light);
+    width: 100%;
+    max-width: 300px;
+  }
+
+  span {
+    align-self: center;
+    font-style: italic;
+    margin-left: 1rem;
+    max-width: 40%;
+  }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  .hero-section {
+    .hero-logo {
+      margin-top: 4rem;
+    }
+
+    /* The hero is scaled up: without this padding the title touches both
+       edges of an iPad screen. */
+    .hero-title {
+      font-size: 2.5rem;
+      padding: 0 2rem;
+    }
+
+    .hero-details {
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .detail-item {
+      span {
+        margin: auto;
+      }
+    }
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .conferences-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .registration-content {
+    grid-template-columns: 1fr;
+  }
+
+  .access-section {
+    .access-venue-info {
+      flex-direction: column;
+    }
+
+    .access-venue-info-content {
+      min-width: 0;
+    }
+
+    .access-hotels {
+      width: 100%;
+      grid-template-columns: repeat(1, 1fr);
+    }
+  }
+
+  .schedule-header {
+    display: none;
+  }
+
+  .schedule-container {
+    box-shadow: none;
+  }
+
+  .schedule-row {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+
+  .schedule-time {
+    margin-bottom: 0.5rem;
+  }
+
+  .schedule-room {
+    padding: 0;
+  }
+
+  .schedule-row-break {
+    grid-column: auto;
+    padding: 1rem;
+  }
+
+  .schedule-break-content {
+    grid-column: auto;
+    padding: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-section {
+    .hero-badge {
+      font-size: 1.5rem;
+    }
+
+    .blur-background {
+      padding: 1rem;
+    }
+
+    .hero-title {
+      font-size: 1.5rem;
+      padding: 0 1rem;
+    }
+  }
+
+  .sponsors-grid {
+    grid-template-columns: 1fr;
+  }
+}
 </style>

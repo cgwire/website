@@ -238,145 +238,168 @@ const { data: alternativePages } = await usePages(locale, {
 const { data: faqPages } = await useFaqLinks(locale)
 </script>
 
-<style lang="stylus" scoped>
+<style scoped>
+/* ── Footer shell ────────────────────────────────────────────────────────────── */
+.footer {
+  border-top: 3px solid var(--cgwiregreen);
+  background: #fff;
+  font-size: 0.875rem;
+  color: var(--darkgrey);
 
-// ── Footer shell ──────────────────────────────────────────────────────────────
-.footer
-  border-top 3px solid cgwiregreen
-  background #fff
-  font-size 0.875rem
-  color darkgrey
+  /* Bulma already pads the footer by 1.5rem on each side: on a phone it is
+     the only gutter, the same one as the page sections. */
+  @media (max-width: 560px) {
+    padding-bottom: 2rem;
+  }
+}
 
-  // Bulma already pads the footer by 1.5rem on each side: on a phone it is
-  // the only gutter, the same one as the page sections.
-  @media (max-width 560px)
-    padding-bottom 2rem
+/* ── Main grid ─────────────────────────────────────────────────────────────────
+   Row 1: brand (220px) | company | resources
+   Row 2: FAQ spanning all 3 columns */
+.footer-main {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 2rem;
+  row-gap: 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 2rem;
 
-// ── Main grid ─────────────────────────────────────────────────────────────────
-// Row 1: brand (220px) | company | resources
-// Row 2: FAQ spanning all 3 columns
-.footer-main
-  display grid
-  grid-template-columns 2fr 1fr 1fr 1fr
-  grid-template-rows auto auto
-  column-gap 2rem
-  row-gap 2rem
-  max-width 1100px
-  margin 0 auto
-  padding 3rem 1.5rem 2rem
+  /* Under 1024px the page sections have a 1.5rem gutter, the one Bulma
+     already gives to the footer. */
+  @media (max-width: 1023px) {
+    padding-left: 0;
+    padding-right: 0;
+  }
 
-  // Under 1024px the page sections have a 1.5rem gutter, the one Bulma
-  // already gives to the footer.
-  @media (max-width 1023px)
-    padding-left 0
-    padding-right 0
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1.5rem;
+  }
 
-  @media (max-width 900px)
-    grid-template-columns 1fr 1fr
-    column-gap 1.5rem
+  @media (max-width: 560px) {
+    grid-template-columns: 1fr;
+    padding: 0 0 1.5rem;
+  }
+}
 
-  @media (max-width 560px)
-    grid-template-columns 1fr
-    padding 0 0 1.5rem
+/* ── Brand column ────────────────────────────────────────────────────────────── */
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
 
-// ── Brand column ──────────────────────────────────────────────────────────────
-.footer-brand
-  display flex
-  flex-direction column
-  gap 1rem
+.footer-logo-link {
+  display: inline-block;
+}
 
-.footer-logo-link
-  display inline-block
+.footer-logo {
+  height: 36px;
+  width: auto;
+}
 
-.footer-logo
-  height 36px
-  width auto
+.footer-mission {
+  color: var(--mediumgrey);
+  line-height: 1.6;
+  font-size: 0.82rem;
+  margin: 0;
+}
 
-.footer-mission
-  color mediumgrey
-  line-height 1.6
-  font-size 0.82rem
-  margin 0
+.footer-social {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
 
-.footer-social
-  display flex
-  gap 0.75rem
-  margin-top 0.25rem
+  a {
+    color: var(--mediumgrey);
+    display: flex;
+    align-items: center;
+    transition: color 0.2s;
 
-  a
-    color mediumgrey
-    display flex
-    align-items center
-    transition color 0.2s
+    &:hover {
+      color: var(--cgwiregreen);
+    }
+  }
+}
 
-    &:hover
-      color cgwiregreen
+/* ── Generic column ──────────────────────────────────────────────────────────── */
+.footer-col {
+  padding-top: 0.25rem;
+}
 
-// ── Generic column ────────────────────────────────────────────────────────────
-.footer-col
-  padding-top 0.25rem
+/* FAQ column: second row, spans the full grid width */
+.footer-col--faq {
+  grid-column: 1 / -1;
+  grid-row: auto;
+  order: 999;
+  border-top: 1px solid #eee;
+  padding-top: 1.5rem;
 
-// FAQ column: second row, spans the full grid width
-.footer-col--faq
-  grid-column 1 / -1
-  grid-row auto
-  order 999
-  border-top 1px solid #EEE
-  padding-top 1.5rem
+  /* Links wrap on one line instead of stacking */
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+  }
+}
 
-  // Links wrap on one line instead of stacking
-  .footer-links
-    display flex
-    flex-wrap wrap
-    gap 0.5rem 2rem
+/* ── Titles ──────────────────────────────────────────────────────────────────── */
+.footer-title {
+  color: var(--cgwiregreen);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.72rem;
+  margin-bottom: 1.25rem;
+  padding: 0;
+}
 
-// ── Titles ────────────────────────────────────────────────────────────────────
-.footer-title
-  color cgwiregreen
-  font-weight 700
-  text-transform uppercase
-  letter-spacing 0.06em
-  font-size 0.72rem
-  margin-bottom 1.25rem
-  padding 0
+/* ── Link lists ──────────────────────────────────────────────────────────────── */
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
 
-// ── Link lists ────────────────────────────────────────────────────────────────
-.footer-links
-  list-style none
-  margin 0
-  padding 0
+  li {
+    margin-bottom: 0.65rem;
+  }
 
-  li
-    margin-bottom 0.65rem
+  a {
+    color: var(--darkgrey);
+    text-decoration: none;
+    transition: color 0.15s;
 
-  a
-    color darkgrey
-    text-decoration none
-    transition color 0.15s
+    &:hover {
+      color: var(--cgwiregreen);
+      text-decoration: underline;
+    }
+  }
+}
 
-    &:hover
-      color cgwiregreen
-      text-decoration underline
+/* ── Copyright bar ───────────────────────────────────────────────────────────── */
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.85rem 1.5rem;
+  max-width: 100%;
+  text-align: center;
 
-// ── Copyright bar ─────────────────────────────────────────────────────────────
-.footer-bottom
-  display flex
-  align-items center
-  justify-content center
-  flex-wrap wrap
-  gap 0.5rem
-  padding 0.85rem 1.5rem
-  max-width 100%
-  text-align center
+  @media (max-width: 560px) {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.85rem 0;
+  }
+}
 
-  @media (max-width 560px)
-    flex-direction column
-    align-items flex-start
-    padding 0.85rem 0
-
-.footer-copyright
-  margin 0
-  color mediumgrey
-  font-size 0.78rem
-  text-align center
+.footer-copyright {
+  margin: 0;
+  color: var(--mediumgrey);
+  font-size: 0.78rem;
+  text-align: center;
+}
 </style>

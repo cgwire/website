@@ -86,9 +86,11 @@ defineProps({
 })
 </script>
 
-<style scoped lang="stylus">
-body .successes
-  img
-    padding: 0
-    border-radius: 30px
+<style scoped>
+body .successes {
+  img {
+    padding: 0;
+    border-radius: 30px;
+  }
+}
 </style>

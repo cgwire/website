@@ -108,49 +108,63 @@ useSEO({
 })
 </script>
 
-<style lang="stylus" scoped>
-.compare-hero-image
-  img
-    display block
-    margin 0 auto
-    max-width 100%
-    height auto
+<style scoped>
+.compare-hero-image {
+  img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+  }
+}
 
-.compare-table-wrap
-  margin 1.5em 0
-  overflow-x auto
+.compare-table-wrap {
+  margin: 1.5em 0;
+  overflow-x: auto;
+}
 
-.compare-table-caption
-  margin-bottom .6em
+.compare-table-caption {
+  margin-bottom: 0.6em;
+}
 
-.compare-table-note
-  font-size .9em
-  color text-medium
-  margin-top .6em
+.compare-table-note {
+  font-size: 0.9em;
+  color: var(--text-medium);
+  margin-top: 0.6em;
+}
 
-table.table
-  tr.is-emphasized
-    td
-      font-weight 700
-      background #f0f7ff
+table.table {
+  tr.is-emphasized {
+    td {
+      font-weight: 700;
+      background: #f0f7ff;
+    }
+  }
+}
 
-.compare-cta
-  margin 2em 0
+.compare-cta {
+  margin: 2em 0;
 
-  a.button
-    font-weight 600
+  a.button {
+    font-weight: 600;
+  }
+}
 
-.compare-qa
-  margin 1em 0
+.compare-qa {
+  margin: 1em 0;
 
-  .compare-qa-item
-    margin-bottom 1.4em
+  .compare-qa-item {
+    margin-bottom: 1.4em;
+  }
 
-  .compare-qa-q
-    font-weight 700
-    margin-bottom .35em
+  .compare-qa-q {
+    font-weight: 700;
+    margin-bottom: 0.35em;
+  }
 
-  .compare-qa-a
-    margin 0
-    color #2a2a2a
+  .compare-qa-a {
+    margin: 0;
+    color: #2a2a2a;
+  }
+}
 </style>

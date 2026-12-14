@@ -126,104 +126,127 @@ const featurePath = computed(() => {
 })
 </script>
 
-<style scoped lang="stylus">
-.kitsu-feature-block-content
-  margin-right: 3em
-  max-width: 400px
-  width: 50%
+<style scoped>
+.kitsu-feature-block-content {
+  margin-right: 3em;
+  max-width: 400px;
+  width: 50%;
 
-  // Same size as the h1 these titles used to be.
-  h3
-    font-size: 2em
-    margin-bottom: 0.5em
+  /* Same size as the h1 these titles used to be. */
+  h3 {
+    font-size: 2em;
+    margin-bottom: 0.5em;
 
-    a
-      color: inherit
+    a {
+      color: inherit;
 
-      &:hover
-        color: cgwiregreen
+      &:hover {
+        color: var(--cgwiregreen);
+      }
+    }
+  }
+}
 
-// The column and the image have a width that does not depend on the file, so
-// the panel has its final size before the image loads. The basis is the
-// max-width of the panel.
-.kitsu-feature-block-image
-  flex: 0 1 600px
-  min-width: 0
+/* The column and the image have a width that does not depend on the file, so
+   the panel has its final size before the image loads. The basis is the
+   max-width of the panel. */
+.kitsu-feature-block-image {
+  flex: 0 1 600px;
+  min-width: 0;
+}
 
-.feature-img-wrapper
-  border-radius: 20px
-  display: block
-  max-width: 600px
-  margin: 0 auto
-  background-color: #c2f0ab
-  border: 10px solid #ffffff66
-  padding: 32px
+.feature-img-wrapper {
+  border-radius: 20px;
+  display: block;
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #c2f0ab;
+  border: 10px solid #ffffff66;
+  padding: 32px;
 
-  &.purple
-    background-color: #e9e1ec
+  &.purple {
+    background-color: #e9e1ec;
+  }
 
-  &.blue
-    background-color: #e0e8ff
+  &.blue {
+    background-color: #e0e8ff;
+  }
 
-  img
-    // An inline image on the baseline leaves a line descender gap under it.
-    // Not display block: it would override the only-light and only-dark rules.
-    vertical-align: top
-    border-radius: 20px
-    margin 0
-    width: 100%
+  img {
+    /* An inline image on the baseline leaves a line descender gap under it.
+       Not display block: it would override the only-light and only-dark rules. */
+    vertical-align: top;
+    border-radius: 20px;
+    margin: 0;
+    width: 100%;
+  }
+}
 
-.flexrow-reverse
-  flex-direction: row-reverse
-  justify-content: flex-end
+.flexrow-reverse {
+  flex-direction: row-reverse;
+  justify-content: flex-end;
 
-  .kitsu-feature-block-content
-    margin-left: 3em
-    margin-right: 0
+  .kitsu-feature-block-content {
+    margin-left: 3em;
+    margin-right: 0;
+  }
 
-  .feature-img-wrapper
-    background-color: #f9f6fd
+  .feature-img-wrapper {
+    background-color: #f9f6fd;
+  }
+}
 
-.kitsu-feature-block
-  padding: 1em
-  margin-bottom: 8em
+.kitsu-feature-block {
+  padding: 1em;
+  margin-bottom: 8em;
+}
 
-// The page column is 1000px wide: on larger screens the rows go beyond it,
-// up to 1240px, so the screenshots stay readable.
-@media (min-width: 1100px)
-  .kitsu-feature-block
-    margin-left: calc((100% - min(1240px, 100vw - 4em)) / 2)
-    margin-right: calc((100% - min(1240px, 100vw - 4em)) / 2)
+/* The page column is 1000px wide: on larger screens the rows go beyond it,
+   up to 1240px, so the screenshots stay readable. */
+@media (min-width: 1100px) {
+  .kitsu-feature-block {
+    margin-left: calc((100% - min(1240px, 100vw - 4em)) / 2);
+    margin-right: calc((100% - min(1240px, 100vw - 4em)) / 2);
+  }
 
-  .kitsu-feature-block-image
-    flex-basis: 760px
+  .kitsu-feature-block-image {
+    flex-basis: 760px;
+  }
 
-  .feature-img-wrapper
-    max-width: 760px
+  .feature-img-wrapper {
+    max-width: 760px;
+  }
+}
 
-@media (max-width: 768px)
-  .kitsu-feature-block
-    flex-direction: column-reverse
-    // The page section already gives the side gutter.
-    padding: 1em 0
+@media (max-width: 768px) {
+  .kitsu-feature-block {
+    flex-direction: column-reverse;
+    /* The page section already gives the side gutter. */
+    padding: 1em 0;
+  }
 
-  .kitsu-feature-block-content
-    margin-right: 0
-    margin-left: 0
-    margin-top: 2em
-    width: 100%
+  .kitsu-feature-block-content {
+    margin-right: 0;
+    margin-left: 0;
+    margin-top: 2em;
+    width: 100%;
+  }
 
-  .kitsu-feature-block-image
-    flex: none
-    width: 100%
+  .kitsu-feature-block-image {
+    flex: none;
+    width: 100%;
+  }
 
-  .feature-img-wrapper
-    border-width: 6px
-    padding: 8px
-    width: 100%
+  .feature-img-wrapper {
+    border-width: 6px;
+    padding: 8px;
+    width: 100%;
+  }
 
-  .flexrow-reverse
-
-    .kitsu-feature-block-content
-      margin-left: 0
+  .flexrow-reverse {
+    .kitsu-feature-block-content {
+      margin-left: 0;
+    }
+  }
+}
 </style>

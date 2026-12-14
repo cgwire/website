@@ -53,58 +53,69 @@ useSEO({
 })
 </script>
 
-<style lang="stylus" scoped>
-.tutorials-header
-    max-width 760px
-    margin 4rem auto 3rem
-    padding 0 1.5rem
+<style scoped>
+.tutorials-header {
+  max-width: 760px;
+  margin: 4rem auto 3rem;
+  padding: 0 1.5rem;
+}
 
-.tutorials-lead
-    margin-top 1.5rem
-    font-size 1.15rem
-    line-height 1.7
+.tutorials-lead {
+  margin-top: 1.5rem;
+  font-size: 1.15rem;
+  line-height: 1.7;
+}
 
-.tutorials-grid
-    display grid
-    grid-template-columns repeat(auto-fit, minmax(280px, 1fr))
-    gap 2.5rem
-    max-width 1200px
-    margin 0 auto
-    padding 0 1.5rem
+.tutorials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
 
-.tutorial-card
-    display flex
-    flex-direction column
-    color inherit
+.tutorial-card {
+  display: flex;
+  flex-direction: column;
+  color: inherit;
 
-    h2
-        margin 1.25rem 0 .5rem
-        font-size 1.4rem
-        font-weight bold
+  h2 {
+    margin: 1.25rem 0 0.5rem;
+    font-size: 1.4rem;
+    font-weight: bold;
+  }
 
-    p
-        flex 1
-        line-height 1.6
-        opacity .8
+  p {
+    flex: 1;
+    line-height: 1.6;
+    opacity: 0.8;
+  }
+}
 
-.tutorial-thumb
-    display block
-    overflow hidden
-    aspect-ratio 16 / 9
-    border-radius 16px
+.tutorial-thumb {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
 
-    img
-        width 100%
-        height 100%
-        object-fit cover
-        transition transform .3s
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s;
+  }
+}
 
-.tutorial-card:hover
-    .tutorial-thumb img
-        transform scale(1.04)
+.tutorial-card:hover {
+  .tutorial-thumb img {
+    transform: scale(1.04);
+  }
+}
 
-.tutorial-cta
-    margin-top 1rem
-    font-weight bold
-    color #00B242
+.tutorial-cta {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #00b242;
+}
 </style>

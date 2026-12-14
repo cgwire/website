@@ -130,7 +130,7 @@ const bottomWaveColor = computed(() => {
 })
 
 // Dark theme counterparts of the wave colors, matching the band gradients
-// defined in app/assets/styles/dark.styl.
+// defined in app/assets/styles/dark.css.
 const DARK_WAVE_COLORS = {
   '#F4F8FF': '#2B4160',
   '#F6F7FE': '#333E60',
@@ -144,36 +144,49 @@ const waveStyle = color => ({
 })
 </script>
 
-<style lang="stylus" scoped>
-.first-wave
-  position relative
-  top 10px
+<style scoped>
+.first-wave {
+  position: relative;
+  top: 10px;
+}
 
-.block-colored.gradient
-  background linear-gradient(0deg, rgba(249,246,253,1) 35%, rgba(244,248,255,1) 100%)
+.block-colored.gradient {
+  background: linear-gradient(
+    0deg,
+    rgba(249, 246, 253, 1) 35%,
+    rgba(244, 248, 255, 1) 100%
+  );
+}
 
-.block-colored.gradient-1
-  background linear-gradient(0deg, #F6F7FE 0%, #F4F8FF 100%)
+.block-colored.gradient-1 {
+  background: linear-gradient(0deg, #f6f7fe 0%, #f4f8ff 100%);
+}
 
-.block-colored.gradient-2
-  background linear-gradient(0deg, #F7F7FE 0%, #F6F7FE 100%)
+.block-colored.gradient-2 {
+  background: linear-gradient(0deg, #f7f7fe 0%, #f6f7fe 100%);
+}
 
-.block-colored.gradient-3
-  background linear-gradient(0deg, #F9F6FD 0%, #F7F7FE 100%)
+.block-colored.gradient-3 {
+  background: linear-gradient(0deg, #f9f6fd 0%, #f7f7fe 100%);
+}
 
-// The last block of the page needs air before whatever section follows. A plain
-// block has no wave at all, a colored one has a wave cropped tight to its curve:
-// neither leaves any slack, so both get an explicit bottom margin.
-// Doubled class to outweigh the global "div.body .block { margin 0 }" rule.
-.block.block-last
-  margin-bottom 16rem
+/* The last block of the page needs air before whatever section follows. A plain
+   block has no wave at all, a colored one has a wave cropped tight to its curve:
+   neither leaves any slack, so both get an explicit bottom margin.
+   Doubled class to outweigh the global "div.body .block { margin 0 }" rule. */
+.block.block-last {
+  margin-bottom: 16rem;
+}
 
-svg.wave-last
-  margin-bottom 8rem
+svg.wave-last {
+  margin-bottom: 8rem;
+}
 
-.screenshot
-  border-radius 10px
+.screenshot {
+  border-radius: 10px;
+}
 
-.feature-wave
-  fill var(--wave-light)
+.feature-wave {
+  fill: var(--wave-light);
+}
 </style>

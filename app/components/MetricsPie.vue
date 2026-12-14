@@ -65,65 +65,76 @@ const gradient = computed(() => {
 })
 </script>
 
-<style lang="stylus" scoped>
-.metrics-pie
-  display: flex
-  align-items: center
-  gap: 1.5rem
-  margin: 0
+<style scoped>
+.metrics-pie {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 0;
+}
 
-.pie
-  flex: none
-  width: 160px
-  height: 160px
-  border-radius: 50%
-  display: grid
-  place-items: center
+.pie {
+  flex: none;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
 
-  // donut hole
-  &::before
-    content: ''
-    grid-area: 1 / 1
-    width: 96px
-    height: 96px
-    border-radius: 50%
-    background: var(--pg-card, #fff)
+  /* donut hole */
+  &::before {
+    content: '';
+    grid-area: 1 / 1;
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background: var(--pg-card, #fff);
+  }
+}
 
-.pie-total
-  grid-area: 1 / 1
-  font-size: 1.6rem
-  font-weight: 800
-  color: var(--pg-text, #1b1e24)
+.pie-total {
+  grid-area: 1 / 1;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--pg-text, #1b1e24);
+}
 
-.pie-legend
-  display: flex
-  flex-direction: column
-  gap: 0.5rem
-  font-size: 0.95rem
-  min-width: 0
+.pie-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  min-width: 0;
+}
 
-.legend-row
-  display: flex
-  align-items: center
-  gap: 0.5rem
+.legend-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
 
-.legend-swatch
-  flex: none
-  width: 12px
-  height: 12px
-  border-radius: 3px
+.legend-swatch {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+}
 
-.legend-name
-  color: var(--pg-text, #1b1e24)
+.legend-name {
+  color: var(--pg-text, #1b1e24);
+}
 
-.legend-val
-  margin-left: auto
-  padding-left: 1rem
-  color: var(--pg-text-light, text-slate)
-  font-variant-numeric: tabular-nums
-  white-space: nowrap
+.legend-val {
+  margin-left: auto;
+  padding-left: 1rem;
+  color: var(--pg-text-light, var(--text-slate));
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
 
-@media (max-width: 480px)
-  .metrics-pie
-    flex-direction: column
+@media (max-width: 480px) {
+  .metrics-pie {
+    flex-direction: column;
+  }
+}
 </style>
