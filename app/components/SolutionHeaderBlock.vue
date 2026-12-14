@@ -92,103 +92,117 @@ function useAsset(path) {
 }
 </script>
 
-<style lang="stylus" scoped>
-video
-  border-radius 2em
-  width 100%
-  height auto
+<style scoped>
+video {
+  border-radius: 2em;
+  width: 100%;
+  height: auto;
+}
 
-:deep(img)
-  width 100%
-  height auto
-  border-radius 2em
+:deep(img) {
+  width: 100%;
+  height: auto;
+  border-radius: 2em;
+}
 
-section
-  padding-bottom 0
+section {
+  padding-bottom: 0;
+}
 
-// Secondary CTA under the header (e.g. "Read the API docs"). Outline style so
-// it never competes with the primary Try Kitsu button at the page bottom.
-.docs-cta
-  display inline-block
-  margin-top 1.8rem
-  padding 0.8rem 1.6rem
-  border 2px solid cgwiregreen
-  border-radius 2em
-  background white
-  color cgwiregreen
-  font-weight bold
-  transition background 0.2s ease
+/* Secondary CTA under the header (e.g. "Read the API docs"). Outline style so
+   it never competes with the primary Try Kitsu button at the page bottom. */
+.docs-cta {
+  display: inline-block;
+  margin-top: 1.8rem;
+  padding: 0.8rem 1.6rem;
+  border: 2px solid var(--cgwiregreen);
+  border-radius: 2em;
+  background: white;
+  color: var(--cgwiregreen);
+  font-weight: bold;
+  transition: background 0.2s ease;
 
-  &:hover
-    background lightblue
+  &:hover {
+    background: var(--lightblue);
+  }
+}
 
-// Measured figures shown under the header text (uptime goal, backups...).
-// Doubled selector to outweigh the global Bulma .content ul margins.
-ul.header-stats
-  display flex
-  flex-wrap wrap
-  gap 1.5rem 2.5rem
-  list-style none
-  margin 1.8rem 0 0
-  padding 0
+/* Measured figures shown under the header text (uptime goal, backups...).
+   Doubled selector to outweigh the global Bulma .content ul margins. */
+ul.header-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem 2.5rem;
+  list-style: none;
+  margin: 1.8rem 0 0;
+  padding: 0;
 
-  li
-    display flex
-    flex-direction column
-    margin 0
+  li {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+  }
 
-  .stat-value
-    font-size 1.7rem
-    font-weight 800
-    color cgwiregreen
-    line-height 1.2
+  .stat-value {
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: var(--cgwiregreen);
+    line-height: 1.2;
+  }
 
-  .stat-label
-    font-size 0.85rem
-    color mediumgrey
+  .stat-label {
+    font-size: 0.85rem;
+    color: var(--mediumgrey);
+  }
+}
 
-// Featured testimonial in the header. A green accent bar echoes the brand
-// without competing with the tagline. The avatar rule below has to out-specify
-// the component's global `:deep(img) { width 100% }` used for the illustration.
-.header-quote
-  margin 2.2rem 0 0
-  padding 0.1rem 0 0.1rem 1.3rem
-  border-left 3px solid cgwiregreen
-  max-width 32rem
+/* Featured testimonial in the header. A green accent bar echoes the brand
+   without competing with the tagline. The avatar rule below has to out-specify
+   the component's global `:deep(img) { width 100% }` used for the illustration. */
+.header-quote {
+  margin: 2.2rem 0 0;
+  padding: 0.1rem 0 0.1rem 1.3rem;
+  border-left: 3px solid var(--cgwiregreen);
+  max-width: 32rem;
 
-  // Neutralise Bulma's .content blockquote box (whitesmoke bg + grey border)
-  // so only the figure's green accent bar remains.
-  .header-quote-text
-    margin 0
-    padding 0
-    background transparent
-    border-left 0
-    text-align left
-    font-size 1.05rem
-    line-height 1.55
-    font-style italic
-    color darkgrey
+  /* Neutralise Bulma's .content blockquote box (whitesmoke bg + grey border)
+     so only the figure's green accent bar remains. */
+  .header-quote-text {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    border-left: 0;
+    text-align: left;
+    font-size: 1.05rem;
+    line-height: 1.55;
+    font-style: italic;
+    color: var(--darkgrey);
+  }
 
-  .header-quote-author
-    display flex
-    align-items center
-    justify-content flex-start
-    gap 0.7rem
-    margin-top 1rem
-    text-align left
-    font-size 0.85rem
-    line-height 1.35
-    color mediumgrey
+  .header-quote-author {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.7rem;
+    margin-top: 1rem;
+    text-align: left;
+    font-size: 0.85rem;
+    line-height: 1.35;
+    color: var(--mediumgrey);
 
-    strong
-      display block
-      color darkgrey
-      font-weight 700
-      font-style normal
+    strong {
+      display: block;
+      color: var(--darkgrey);
+      font-weight: 700;
+      font-style: normal;
+    }
 
-    :deep(img)
-      width 44px
-      height 44px
-      border-radius 50%
-      flex 0 0 auto
+    & :deep(img) {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      flex: 0 0 auto;
+    }
+  }
+}
 </style>

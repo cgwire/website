@@ -32,20 +32,25 @@ defineProps({
 })
 </script>
 
-<style lang="stylus" scoped>
-.comparison-table-wrap
-  margin 1.5em 0
-  overflow-x auto
+<style scoped>
+.comparison-table-wrap {
+  margin: 1.5em 0;
+  overflow-x: auto;
+}
 
-table.table
-  th
-    background lightgrey
+table.table {
+  th {
+    background: var(--lightgrey);
+  }
 
-  .feature-cell
-    width 18%
-    min-width 140px
-    background #fafafa
+  .feature-cell {
+    width: 18%;
+    min-width: 140px;
+    background: #fafafa;
+  }
 
-  thead th
-    text-align center
+  thead th {
+    text-align: center;
+  }
+}
 </style>

@@ -271,123 +271,160 @@ const tabStories = computed(() =>
 )
 </script>
 
-<style lang="stylus" scoped>
-.content
-    section
-        margin auto
-        max-width 1000px
+<style scoped>
+.content {
+  section {
+    margin: auto;
+    max-width: 1000px;
 
-        div.section-subtitle
-            margin-top 5em
+    div.section-subtitle {
+      margin-top: 5em;
+    }
 
-        h2.section-title
-            margin-top 0.5em
+    h2.section-title {
+      margin-top: 0.5em;
+    }
+  }
 
-    .section-explanation
-        margin auto
-        margin-bottom 3em
-        max-width 800px
-        text-align center
+  .section-explanation {
+    margin: auto;
+    margin-bottom: 3em;
+    max-width: 800px;
+    text-align: center;
+  }
+}
 
-.kitsu-page
-  padding-top 0
+.kitsu-page {
+  padding-top: 0;
+}
 
-// Same gap above the first feature block on every tab.
-.features
-  margin-top 8em
+/* Same gap above the first feature block on every tab. */
+.features {
+  margin-top: 8em;
+}
 
-.kitsu-header-wrapper
-  background-image url('~/assets/images/illustrations/kitsu-header.webp')
-  background-size 100%
-  background-position 0 0
-  // The box ends where the picture ends (2400 by 900), so the shadow sits
-  // right under it.
-  height 37.5vw
-  max-height 600px
-  background-repeat no-repeat
-  box-shadow 0 12px 14px -12px rgba(0, 0, 0, 0.35)
+.kitsu-header-wrapper {
+  background-image: url('~/assets/images/illustrations/kitsu-header.webp');
+  background-size: 100%;
+  background-position: 0 0;
+  /* The box ends where the picture ends (2400 by 900), so the shadow sits
+     right under it. */
+  height: 37.5vw;
+  max-height: 600px;
+  background-repeat: no-repeat;
+  box-shadow: 0 12px 14px -12px rgba(0, 0, 0, 0.35);
+}
 
-.stories
-  justify-content center
+.stories {
+  justify-content: center;
+}
 
-.content .kitsu-header.flexrow
-    max-width 1000px
-    margin auto
-    margin-bottom 3em
-    margin-top 2em
-    align-items center
+.content .kitsu-header.flexrow {
+  max-width: 1000px;
+  margin: auto;
+  margin-bottom: 3em;
+  margin-top: 2em;
+  align-items: center;
 
-    .kitsu-explanation
-        font-size 1.2em
-        margin-top 1em
-        margin-bottom 1em
+  .kitsu-explanation {
+    font-size: 1.2em;
+    margin-top: 1em;
+    margin-bottom: 1em;
+  }
 
-    h1
-        font-size 3em
-        font-weight bold
-        line-height 1.2em
-        margin-bottom 0
+  h1 {
+    font-size: 3em;
+    font-weight: bold;
+    line-height: 1.2em;
+    margin-bottom: 0;
+  }
+}
 
-.modules
-    display inline-flex
-    margin-bottom 10px
+.modules {
+  display: inline-flex;
+  margin-bottom: 10px;
+}
 
-.kitsu-header.flexrow
-  padding 2em
-  margin auto
-  text-align center
-  margin-bottom 10em
+.kitsu-header.flexrow {
+  padding: 2em;
+  margin: auto;
+  text-align: center;
+  margin-bottom: 10em;
+}
 
-.main-title
-  margin-top 4em
+.main-title {
+  margin-top: 4em;
+}
 
-div.body
-  // Above 800px the page section has no gutter: on an iPad its content
-  // touches the edges of the screen, and three story cards are wider than
-  // the screen. The section gets a gutter and the cards shrink to fit.
-  @media(min-width: 801px) and (max-width: 1150px)
-    .kitsu-page > section
-      padding-left 1em
-      padding-right 1em
+/* The media queries hold `div.body`, not the reverse: Vue scopes a rule that
+   has no rule directly inside it, and div.body is not in this component. */
 
-    .stories section.customer-story
-      min-width 0
+/* Above 800px the page section has no gutter: on an iPad its content
+   touches the edges of the screen, and three story cards are wider than
+   the screen. The section gets a gutter and the cards shrink to fit. */
+@media (min-width: 801px) and (max-width: 1150px) {
+  div.body {
+    .kitsu-page > section {
+      padding-left: 1em;
+      padding-right: 1em;
+    }
 
-      :deep(img)
-        max-width 100%
+    .stories section.customer-story {
+      min-width: 0;
 
-  // The margin of the last card moved the centered row to the left.
-  @media(min-width: 801px)
-    .stories section.customer-story:last-child
-      margin-right 0
+      & :deep(img) {
+        max-width: 100%;
+      }
+    }
+  }
+}
 
-  @media(max-width: 800px)
-    section
-      padding 1em
+/* The margin of the last card moved the centered row to the left. */
+@media (min-width: 801px) {
+  div.body {
+    .stories section.customer-story:last-child {
+      margin-right: 0;
+    }
+  }
+}
 
-    .kitsu-header-wrapper
-      background-size 200%
-      background-position 80%
-      height 75vw
-      max-height 500px
+@media (max-width: 800px) {
+  div.body {
+    section {
+      padding: 1em;
+    }
 
-    .kitsu-header.flexrow
-      flex-direction column
-      padding 2em 1em
+    .kitsu-header-wrapper {
+      background-size: 200%;
+      background-position: 80%;
+      height: 75vw;
+      max-height: 500px;
+    }
 
-      // No padding of its own: the title would be wider than a 360px screen.
-      .main-title
-        padding 0
+    .kitsu-header.flexrow {
+      flex-direction: column;
+      padding: 2em 1em;
 
-    // The FAQ and the story cards sit in the page section: its gutter is
-    // enough, so they line up with the module cards.
-    section.use-case
-      padding-left 0
-      padding-right 0
+      /* No padding of its own: the title would be wider than a 360px screen. */
+      .main-title {
+        padding: 0;
+      }
+    }
 
-    .stories
-        flex-direction column
+    /* The FAQ and the story cards sit in the page section: its gutter is
+       enough, so they line up with the module cards. */
+    section.use-case {
+      padding-left: 0;
+      padding-right: 0;
+    }
 
-        section.customer-story
-            margin 0 0 1em 0
+    .stories {
+      flex-direction: column;
+
+      section.customer-story {
+        margin: 0 0 1em 0;
+      }
+    }
+  }
+}
 </style>

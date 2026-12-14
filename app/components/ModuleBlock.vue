@@ -31,23 +31,27 @@ defineProps({
 })
 </script>
 
-<style lang="stylus" scoped>
-ul
-  margin-left 0em
-  list-style none
+<style scoped>
+ul {
+  margin-left: 0em;
+  list-style: none;
+}
 
-li
-  padding-left 1.3em
-  position relative
+li {
+  padding-left: 1.3em;
+  position: relative;
+}
 
-li:before
-  color cgwiregreen
-  content '✓'
-  font-weight bold
-  left 0
-  position absolute
+li:before {
+  color: var(--cgwiregreen);
+  content: '✓';
+  font-weight: bold;
+  left: 0;
+  position: absolute;
+}
 
-.module-block h3
-  font-size 1.3rem
-  margin-top 0.5em
+.module-block h3 {
+  font-size: 1.3rem;
+  margin-top: 0.5em;
+}
 </style>

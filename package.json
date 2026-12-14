@@ -25,7 +25,6 @@
     "nuxt-aos": "1.2.6",
     "nuxt-vitalizer": "5.0.0",
     "prettier": "3.10.1",
-    "stylus": "0.64.0",
     "wrangler": "4.170.0"
   },
   "dependencies": {

@@ -288,131 +288,153 @@ const hovered = computed(() => {
 })
 </script>
 
-<style lang="stylus" scoped>
-.metrics-chart
-  position: relative
-  margin: 0
-  width: 100%
+<style scoped>
+.metrics-chart {
+  position: relative;
+  margin: 0;
+  width: 100%;
+}
 
-.chart-svg
-  width: 100%
-  height: 320px
-  display: block
+.chart-svg {
+  width: 100%;
+  height: 320px;
+  display: block;
+}
 
-.grid line
-  stroke: #e9ecf1
-  stroke-width: 1
+.grid line {
+  stroke: #e9ecf1;
+  stroke-width: 1;
+}
 
-.hover-guide
-  stroke: #c9d2dc
-  stroke-width: 1
-  stroke-dasharray: 3 4
+.hover-guide {
+  stroke: #c9d2dc;
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
 
-.hover-dot
-  fill: #fff
-  stroke-width: 2.5
+.hover-dot {
+  fill: #fff;
+  stroke-width: 2.5;
+}
 
-.y-axis
-  position: absolute
-  top: 0
-  left: 0
-  height: 320px
-  width: 48px
-  pointer-events: none
+.y-axis {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 320px;
+  width: 48px;
+  pointer-events: none;
+}
 
-.y-tick
-  position: absolute
-  right: 6px
-  transform: translateY(-50%)
-  font-size: 12px
-  color: #9aa5b1
-  white-space: nowrap
+.y-tick {
+  position: absolute;
+  right: 6px;
+  transform: translateY(-50%);
+  font-size: 12px;
+  color: #9aa5b1;
+  white-space: nowrap;
+}
 
-.bar
-  transition: filter 0.12s ease
+.bar {
+  transition: filter 0.12s ease;
+}
 
-.bar-active
-  filter: brightness(1.15)
+.bar-active {
+  filter: brightness(1.15);
+}
 
-.area-fill
-  opacity: 0.16
-  pointer-events: none
+.area-fill {
+  opacity: 0.16;
+  pointer-events: none;
+}
 
-.area-line
-  fill: none
-  stroke-width: 2.5
-  pointer-events: none
+.area-line {
+  fill: none;
+  stroke-width: 2.5;
+  pointer-events: none;
+}
 
-.x-axis
-  position: relative
-  height: 18px
-  margin-top: 4px
+.x-axis {
+  position: relative;
+  height: 18px;
+  margin-top: 4px;
+}
 
-.x-tick
-  position: absolute
-  transform: translateX(-50%)
-  font-size: 12px
-  color: #9aa5b1
-  white-space: nowrap
+.x-tick {
+  position: absolute;
+  transform: translateX(-50%);
+  font-size: 12px;
+  color: #9aa5b1;
+  white-space: nowrap;
+}
 
-// --- tooltip ---
-.chart-tip
-  position: absolute
-  transform: translate(-50%, -100%)
-  margin-top: -12px
-  background: #fff
-  border: 1px solid #e4e9ef
-  border-radius: 10px
-  box-shadow: 0 6px 20px rgba(20, 30, 50, 0.12)
-  padding: 0.5rem 0.7rem
-  pointer-events: none
-  white-space: nowrap
-  z-index: 3
+/* --- tooltip --- */
+.chart-tip {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  margin-top: -12px;
+  background: #fff;
+  border: 1px solid #e4e9ef;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(20, 30, 50, 0.12);
+  padding: 0.5rem 0.7rem;
+  pointer-events: none;
+  white-space: nowrap;
+  z-index: 3;
+}
 
-.tip-label
-  display: block
-  font-size: 0.72rem
-  font-weight: 600
-  color: #9aa5b1
-  margin-bottom: 0.2rem
+.tip-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #9aa5b1;
+  margin-bottom: 0.2rem;
+}
 
-.tip-row
-  display: flex
-  align-items: center
-  gap: 0.4rem
-  font-size: 0.9rem
-  line-height: 1.5
+.tip-row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
 
-.tip-dot
-  width: 9px
-  height: 9px
-  border-radius: 3px
-  flex: none
+.tip-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  flex: none;
+}
 
-.tip-name
-  color: text-slate
+.tip-name {
+  color: var(--text-slate);
+}
 
-.tip-val
-  font-weight: 700
-  color: #1b1e24
-  margin-left: auto
+.tip-val {
+  font-weight: 700;
+  color: #1b1e24;
+  margin-left: auto;
+}
 
-.chart-legend
-  display: flex
-  justify-content: center
-  gap: 1.5rem
-  margin-top: 1rem
+.chart-legend {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
 
-.legend-item
-  display: inline-flex
-  align-items: center
-  gap: 0.4rem
-  font-size: 0.9rem
-  color: text-slate
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  color: var(--text-slate);
+}
 
-.legend-swatch
-  width: 14px
-  height: 14px
-  border-radius: 4px
-  display: inline-block
+.legend-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  display: inline-block;
+}
 </style>

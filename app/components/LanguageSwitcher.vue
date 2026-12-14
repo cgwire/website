@@ -113,184 +113,223 @@ onUnmounted(() => document.removeEventListener('click', onDocumentClick))
 watch(() => route.path, close)
 </script>
 
-<style lang="stylus">
-// Global: the header's own rules are global and nested deep, and the menu
-// layout below 1216px follows the navbar breakpoint of bulma.css.
-.locale-selector
-    position relative
-    display flex
-    align-items center
-    font-family var(--font-sans, inherit)
+<style>
+/* Global: the header's own rules are global and nested deep, and the menu
+   layout below 1216px follows the navbar breakpoint of bulma.css. */
+.locale-selector {
+  position: relative;
+  display: flex;
+  align-items: center;
+  font-family: var(--font-sans, inherit);
 
-    ul
-        list-style none
-        margin 0
-        padding 0
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+}
 
-.locale-flag
-    display block
-    flex-shrink 0
-    width 20px
-    height 15px
-    border-radius 2px
-    object-fit cover
-    // Keeps the white of the Japanese and Korean flags visible on white.
-    box-shadow 0 0 0 1px rgba(0, 0, 0, 0.12)
+.locale-flag {
+  display: block;
+  flex-shrink: 0;
+  width: 20px;
+  height: 15px;
+  border-radius: 2px;
+  object-fit: cover;
+  /* Keeps the white of the Japanese and Korean flags visible on white. */
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.12);
+}
 
-.locale-code
-    font-size 13px
-    font-weight 600
-    letter-spacing 0.03em
-    text-transform uppercase
+.locale-code {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
 
-.locale-current
-    appearance none
-    display flex
-    align-items center
-    gap 6px
-    background none
-    border 0
-    border-radius 6px
-    color var(--color-text, #4a4a4a)
-    cursor pointer
-    font inherit
-    padding 6px 6px
+.locale-current {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: 0;
+  border-radius: 6px;
+  color: var(--color-text, #4a4a4a);
+  cursor: pointer;
+  font: inherit;
+  padding: 6px 6px;
 
-    .locale-chevron
-        transition transform 0.2s ease
+  .locale-chevron {
+    transition: transform 0.2s ease;
+  }
 
-    &:hover
-    &:focus-visible
-        color var(--color-primary, #00b242)
+  &:hover,
+  &:focus-visible {
+    color: var(--color-primary, #00b242);
+  }
+}
 
-.locale-dropdown
-    position absolute
-    top 100%
-    left 0
-    z-index 100
-    min-width 180px
-    margin-top 4px !important
-    padding 4px !important
-    background-color var(--color-bg, white)
-    border 1px solid var(--color-border, #e5e5e5)
-    border-radius 8px
-    box-shadow 0 8px 24px rgba(0, 0, 0, 0.12)
-    opacity 0
-    pointer-events none
-    transform translateY(-4px)
-    visibility hidden
-    transition opacity 0.15s ease, transform 0.15s ease, visibility 0s linear 0.15s
+.locale-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 100;
+  min-width: 180px;
+  margin-top: 4px !important;
+  padding: 4px !important;
+  background-color: var(--color-bg, white);
+  border: 1px solid var(--color-border, #e5e5e5);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-4px);
+  visibility: hidden;
+  transition:
+    opacity 0.15s ease,
+    transform 0.15s ease,
+    visibility 0s linear 0.15s;
 
-    // Bridges the gap above the menu, so the pointer keeps the hover on its
-    // way down from the button.
-    &::before
-        content ""
-        position absolute
-        top -8px
-        left 0
-        right 0
-        height 8px
+  /* Bridges the gap above the menu, so the pointer keeps the hover on its
+     way down from the button. */
+  &::before {
+    content: '';
+    position: absolute;
+    top: -8px;
+    left: 0;
+    right: 0;
+    height: 8px;
+  }
+}
 
-.locale-option
-    display flex
-    align-items center
-    gap 10px
-    padding 8px 10px
-    border-radius 6px
-    color var(--color-text, #4a4a4a)
-    font-size 15px
-    text-decoration none
-    white-space nowrap
+.locale-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  color: var(--color-text, #4a4a4a);
+  font-size: 15px;
+  text-decoration: none;
+  white-space: nowrap;
 
-    .locale-name
-        flex 1
+  .locale-name {
+    flex: 1;
+  }
 
-    .locale-code
-        color var(--color-muted, #999)
-        font-size 12px
+  .locale-code {
+    color: var(--color-muted, #999);
+    font-size: 12px;
+  }
 
-    .locale-check
-        color var(--color-primary, #00b242)
+  .locale-check {
+    color: var(--color-primary, #00b242);
+  }
 
-    &:hover
-    &:focus-visible
-        background var(--color-surface, #f5f5f5)
-        color var(--color-primary, #00b242)
+  &:hover,
+  &:focus-visible {
+    background: var(--color-surface, #f5f5f5);
+    color: var(--color-primary, #00b242);
+  }
 
-    &.is-current
-        font-weight 600
+  &.is-current {
+    font-weight: 600;
+  }
+}
 
-// Desktop bar: a dropdown, on hover (mouse) or click (touch, keyboard).
-@media (min-width: 1216px)
-    .locale-selector.is-open
-        .locale-dropdown
-            opacity 1
-            pointer-events auto
-            transform translateY(0)
-            visibility visible
-            transition opacity 0.15s ease, transform 0.15s ease
+/* Desktop bar: a dropdown, on hover (mouse) or click (touch, keyboard). */
+@media (min-width: 1216px) {
+  .locale-selector.is-open {
+    .locale-dropdown {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+      visibility: visible;
+      transition:
+        opacity 0.15s ease,
+        transform 0.15s ease;
+    }
 
-        .locale-chevron
-            transform rotate(180deg)
+    .locale-chevron {
+      transform: rotate(180deg);
+    }
+  }
 
-    @media (hover: hover)
-        .locale-selector:hover
-            .locale-dropdown
-                opacity 1
-                pointer-events auto
-                transform translateY(0)
-                visibility visible
-                transition opacity 0.15s ease, transform 0.15s ease
+  @media (hover: hover) {
+    .locale-selector:hover {
+      .locale-dropdown {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+        visibility: visible;
+        transition:
+          opacity 0.15s ease,
+          transform 0.15s ease;
+      }
 
-            .locale-chevron
-                transform rotate(180deg)
+      .locale-chevron {
+        transform: rotate(180deg);
+      }
+    }
+  }
+}
 
-// Burger menu: no dropdown in a menu that already scrolls. Every locale is a
-// flag chip, the row wraps on narrow phones.
-@media (max-width: 1215px)
-    .locale-selector
-        flex 1 1 auto
-        min-width 0
-        padding 0.5rem 0
+/* Burger menu: no dropdown in a menu that already scrolls. Every locale is a
+   flag chip, the row wraps on narrow phones. */
+@media (max-width: 1215px) {
+  .locale-selector {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0.5rem 0;
+  }
 
-    .locale-current
-        display none
+  .locale-current {
+    display: none;
+  }
 
-    .locale-dropdown
-        position static
-        display flex
-        flex-wrap wrap
-        gap 8px
-        min-width 0
-        margin 0 !important
-        padding 0 !important
-        background none
-        border 0
-        box-shadow none
-        opacity 1
-        pointer-events auto
-        transform none
-        visibility visible
+  .locale-dropdown {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-width: 0;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: none;
+    border: 0;
+    box-shadow: none;
+    opacity: 1;
+    pointer-events: auto;
+    transform: none;
+    visibility: visible;
 
-        &::before
-            display none
+    &::before {
+      display: none;
+    }
+  }
 
-    .locale-option
-        gap 8px
-        padding 8px 12px
-        border 1px solid var(--color-border, #e5e5e5)
-        border-radius 999px
-        min-height 40px
+  .locale-option {
+    gap: 8px;
+    padding: 8px 12px;
+    border: 1px solid var(--color-border, #e5e5e5);
+    border-radius: 999px;
+    min-height: 40px;
 
-        .locale-name
-        .locale-check
-            display none
+    .locale-name,
+    .locale-check {
+      display: none;
+    }
 
-        .locale-code
-            color inherit
-            font-size 13px
+    .locale-code {
+      color: inherit;
+      font-size: 13px;
+    }
 
-        &.is-current
-            border-color var(--color-primary, #00b242)
-            color var(--color-primary, #00b242)
+    &.is-current {
+      border-color: var(--color-primary, #00b242);
+      color: var(--color-primary, #00b242);
+    }
+  }
+}
 </style>

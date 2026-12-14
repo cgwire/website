@@ -20,10 +20,11 @@ defineProps({
 })
 </script>
 
-<style lang="stylus" scoped>
-.text-block
-  margin-top: 8em
-  margin-bottom: 4em
-  text-align: center
-  padding: 1em
+<style scoped>
+.text-block {
+  margin-top: 8em;
+  margin-bottom: 4em;
+  text-align: center;
+  padding: 1em;
+}
 </style>

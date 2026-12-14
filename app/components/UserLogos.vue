@@ -54,119 +54,145 @@ const brands = [
 const marqueeLogos = [...brands, ...brands]
 </script>
 
-<style lang="stylus" scoped>
-.brand-wheel-container
-  max-width 960px
-  margin auto
+<style scoped>
+.brand-wheel-container {
+  max-width: 960px;
+  margin: auto;
+}
 
-.brand-wheel
-  flex-direction row
-  align-items center
-  display flex
-  overflow hidden
-  position relative
-  height 80px
+.brand-wheel {
+  flex-direction: row;
+  align-items: center;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  height: 80px;
+}
 
-.brand-wheel::before
-  position absolute
-  background-image linear-gradient(
+.brand-wheel::before {
+  position: absolute;
+  background-image: linear-gradient(
     to right,
     rgba(255, 255, 255, 1) 0%,
     rgba(255, 255, 255, 0) 100%
-  )
-  content ""
-  height 100%
-  width 5%
-  z-index 2
-  pointer-events none
+  );
+  content: '';
+  height: 100%;
+  width: 5%;
+  z-index: 2;
+  pointer-events: none;
+}
 
-.brand-wheel::after
-  position absolute
-  background-image linear-gradient(
+.brand-wheel::after {
+  position: absolute;
+  background-image: linear-gradient(
     to left,
     rgba(255, 255, 255, 1) 0%,
     rgba(255, 255, 255, 0) 100%
-  )
-  content ""
-  height 100%
-  width 5%
-  z-index 2
-  pointer-events none
-  right 0
+  );
+  content: '';
+  height: 100%;
+  width: 5%;
+  z-index: 2;
+  pointer-events: none;
+  right: 0;
+}
 
-.brand-slide
-  flex-shrink 0
-  position absolute
-  animation scrolling 60s linear infinite
-  min-width 100%
-  display flex
-  justify-content space-around
+.brand-slide {
+  flex-shrink: 0;
+  position: absolute;
+  animation: scrolling 60s linear infinite;
+  min-width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
 
-.brand-wheel:hover .brand-slide
-  animation-play-state paused
+.brand-wheel:hover .brand-slide {
+  animation-play-state: paused;
+}
 
-.logo-div
-  display inline-flex
-  align-self center
-  animation fade-in 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955) forwards
-  padding 0 20px
+.logo-div {
+  display: inline-flex;
+  align-self: center;
+  animation: fade-in 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955) forwards;
+  padding: 0 20px;
 
-  img
-    width 120px
-    max-width 120px
-    min-width 120px
+  img {
+    width: 120px;
+    max-width: 120px;
+    min-width: 120px;
+  }
+}
 
-@keyframes scrolling
-  from
-    transform translateX(0%)
-  to
-    transform translateX(-50%)
+@keyframes scrolling {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
 
-@keyframes fade-in
-  0%
-    opacity 0
-  100%
-    opacity 1
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
 
-// For the visitors who ask for less motion: one static set of logos on
-// several rows, in place of the scrolling one. The rows keep the height of
-// the scrolling band, which cuts the empty top and bottom of the square logos.
-@media (prefers-reduced-motion: reduce)
-  .brand-wheel
-    height auto
+/* For the visitors who ask for less motion: one static set of logos on
+   several rows, in place of the scrolling one. The rows keep the height of
+   the scrolling band, which cuts the empty top and bottom of the square logos. */
+@media (prefers-reduced-motion: reduce) {
+  .brand-wheel {
+    height: auto;
 
-    &::before
-    &::after
-      display none
+    &::before,
+    &::after {
+      display: none;
+    }
+  }
 
-  .brand-slide
-    animation none
-    position static
-    width 100%
-    flex-wrap wrap
-    justify-content center
+  .brand-slide {
+    animation: none;
+    position: static;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 
-  .logo-div
-    height 80px
-    align-items center
-    overflow hidden
+  .logo-div {
+    height: 80px;
+    align-items: center;
+    overflow: hidden;
 
-    &.duplicate
-      display none
+    &.duplicate {
+      display: none;
+    }
+  }
+}
 
-// Three smaller logos per row on a phone, else the block is six rows tall.
-@media (prefers-reduced-motion: reduce) and (max-width: 800px)
-  .logo-div
-    height 60px
-    padding 0 10px
+/* Three smaller logos per row on a phone, else the block is six rows tall. */
+@media (prefers-reduced-motion: reduce) and (max-width: 800px) {
+  .logo-div {
+    height: 60px;
+    padding: 0 10px;
 
-    img
-      width 90px
-      max-width 90px
-      min-width 90px
+    img {
+      width: 90px;
+      max-width: 90px;
+      min-width: 90px;
+    }
+  }
+}
 
-@media (max-width: 768px)
-  .trusted
-    .section-subtitle
-      display none
+@media (max-width: 768px) {
+  .trusted {
+    .section-subtitle {
+      display: none;
+    }
+  }
+}
 </style>

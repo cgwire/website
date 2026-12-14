@@ -109,15 +109,17 @@ useSEO({
 })
 </script>
 
-<style lang="stylus" scoped>
-// No section around these labels: this padding is their side gutter.
-.section-subtitle
-  padding 0 1em
+<style scoped>
+/* No section around these labels: this padding is their side gutter. */
+.section-subtitle {
+  padding: 0 1em;
+}
 
-.subtitle
-  font-size 2em
-  font-weight bold
-  margin-bottom 0
-  position relative
-  top 40px
+.subtitle {
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 0;
+  position: relative;
+  top: 40px;
+}
 </style>

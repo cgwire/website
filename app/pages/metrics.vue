@@ -553,708 +553,853 @@ const why = computed(() => [
 ])
 </script>
 
-<style lang="stylus" scoped>
-$text-color = var(--pg-text, #1b1e24)
-$text-light = var(--pg-text-light, text-slate)
-$light-green = var(--pg-green, #ecffd9)
-$light-band = var(--pg-blue, lightblue)
-$hero-top = var(--pg-hero-blue, #e3eefc)  // light tint of the CGWire blue
-$border-soft = var(--pg-border, #e4e9ef)
-
-.metrics-page
-  background: var(--pg-card, #fff)
-  color: $text-color
-
-.container
-  max-width: 1160px
-  margin: 0 auto
-  padding: 0 2rem
-
-.section
-  padding: 4.5rem 1rem
-  text-align: center
-
-// Centered at any viewport; auto margins keep the band centered where a
-// fixed side margin would pin it left. The 1400px cap overrides the global
-// .section max-width, shared with the about and carbon bands.
-.band-light
-  background: $light-band
-  border-radius: 32px
-  margin: 0 auto
-  width: calc(100% - 3rem)
-  max-width: 1400px
-
-// --- HERO ---
-.hero
-  background-image: var(--art-left), var(--art-right), linear-gradient(180deg, $hero-top 0%, var(--pg-bg, #fff) 100%)
-  background-repeat: no-repeat, no-repeat, no-repeat
-  background-position: top left, top right, center
-  // Size the corner art by a fixed HEIGHT (not width %): the images are tall, so a
-  // width % made them overflow the hero on wide screens and clip at the bottom.
-  // min-height must stay >= the taller image so nothing is cut.
-  background-size: auto 560px, auto 400px, cover
-  padding: 5rem 1rem 3rem
-  min-height: 580px
-  text-align: center
-
-.hero-fade
-  height: 1px
-
-.eyebrow
-  display: block
-  text-transform: uppercase
-  letter-spacing: 0.18em
-  font-size: 0.9rem
-  font-weight: 700
-  color: cgwiregreen
-  margin-bottom: 1rem
-
-  &:first-child
-    margin-top 3em
-
-.hero-title
-  // Fluid size so the single line never overflows between 860px and 1200px.
-  font-size: clamp(2.4rem, 4.3vw, 3rem)
-  font-weight: 900
-  line-height: 1.1
-  margin: 2.5rem auto 1.5rem
-  white-space: nowrap
-
-.hero-lead
-  font-size: 1.2rem
-  line-height: 1.6
-  color: var(--pg-text-mid, #3a4149)
-  max-width: 720px
-  margin: 0 auto 2rem
-
-.hero-cta
-  display: flex
-  gap: 1rem
-  justify-content: center
-  flex-wrap: wrap
-
-.hero-updated
-  margin-top: 1.5rem
-  font-size: 0.9rem
-  color: $text-light
-
-// --- BUTTONS ---
-.btn
-  display: inline-block
-  padding: 0.85rem 1.75rem
-  border-radius: 50px
-  border: none
-  font-size: 1rem
-  font-weight: 600
-  cursor: pointer
-  text-decoration: none
-  transition: all 0.2s ease
-
-.btn-primary
-  background: cgwiregreen
-  color: white
-
-  &:hover
-    filter: brightness(0.95)
-
-.btn-secondary
-  background: transparent
-  color: $text-light
-
-  &:hover
-    background: var(--pg-card, #fff)
-
-.btn-outline
-  background: var(--pg-card, #fff)
-  color: cgwiregreen
-  border: 2px solid cgwiregreen
-
-  &:hover
-    background: $light-green
-
-// --- TITLES ---
-.kicker
-  font-size: 1.4rem
-  font-weight: 700
-  margin-bottom: 2rem
-
-.content-title
-  font-size: 2.3rem
-  font-weight: 800
-  line-height: 1.25
-  margin: 0 auto 1rem
-  max-width: 760px
-
-.content-description
-  font-size: 1.15rem
-  line-height: 1.6
-  color: var(--pg-text-mid, #3a4149)
-  max-width: 720px
-  margin: 0 auto 2.5rem
-
-.left
-  text-align: left
-  margin-left: 0
-
-// --- LATEST UPDATES ---
-.update-cards
-  display: grid
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr))
-  gap: 1.25rem
-  max-width: 760px
-  margin: 0 auto
-
-.update-card
-  display: flex
-  flex-direction: column
-  align-items: flex-start
-  gap: 0.5rem
-  padding: 1.5rem
-  border: 1px solid $border-soft
-  border-radius: 16px
-  background: var(--pg-card, #fff)
-  text-align: left
-  transition: transform 0.2s ease, box-shadow 0.2s ease
-
-  &:hover
-    transform: translateY(-3px)
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06)
-
-.update-badge
-  font-size: 0.75rem
-  text-transform: uppercase
-  letter-spacing: 0.08em
-  color: cgwiregreen
-  font-weight: 700
-
-.update-title
-  font-size: 1.2rem
-  font-weight: 700
-  color: $text-color
-
-.update-link
-  color: $text-light
-  font-size: 0.95rem
-
-// --- CHARTS ---
-.chart-card
-  background: var(--pg-card, #fff)
-  border: 1px solid $border-soft
-  border-radius: 20px
-  padding: 1.5rem 1.25rem 1rem
-  box-shadow: 0 4px 18px rgba(20, 30, 50, 0.05)
-
-.two-col
-  display: flex
-  align-items: center
-  gap: 3rem
-  text-align: left
-
-.two-col-text
-  flex: 1
-
-.grow
-  flex: 1.4
-  min-width: 0
-
-// --- DATA CARDS ---
-.data-cards
-  display: grid
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr))
-  gap: 1rem
-  margin-top: 2rem
-
-  &.captable
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr))
-
-.data-card
-  border: 1px solid $border-soft
-  border-radius: 18px
-  padding: 1.75rem
-  background: var(--pg-card, #fff)
-  text-align: left
-  transition: transform 0.2s ease
-
-  &:hover
-    transform: translateY(-4px)
-
-.card-value
-  font-size: 2.6rem
-  font-weight: 800
-  color: $text-color
-  line-height: 1.1
-
-.card-role
-  font-size: 1.05rem
-  font-weight: 700
-  margin-top: 0.4rem
-
-.card-info
-  font-size: 0.9rem
-  color: $text-light
-  font-style: italic
-
-// --- STAT CARD ---
-.two-blocks
-  display: grid
-  grid-template-columns: repeat(2, 1fr)
-  gap: 1.5rem
-  text-align: left
-
-.pie-cards
-  display: grid
-  grid-template-columns: repeat(2, 1fr)
-  gap: 1.5rem
-  margin-top: 1.5rem
-  text-align: left
-
-.pie-cards-single
-  grid-template-columns: minmax(0, 560px)
-  justify-content: center
-
-.pie-heading
-  margin-top: 3rem
-
-.pie-card
-  padding: 1.5rem 1.75rem
-
-.pie-card-total
-  border: 2px solid cgwiregreen
-
-.pie-title
-  font-size: 1.15rem
-  font-weight: 700
-  margin-bottom: 1.25rem
-
-.pie-foot
-  margin: 1.25rem 0 0
-  font-size: 0.9rem
-  color: $text-light
-
-.metric-block
-  background: var(--pg-card, #fff)
-  border: 1px solid $border-soft
-  border-radius: 18px
-  padding: 2rem
-  transition: transform 0.2s ease
-
-  &:hover
-    transform: translateY(-4px)
-
-.metric-value
-  display: block
-  font-size: 3.2rem
-  font-weight: 800
-  color: cgwiregreen
-  line-height: 1
-
-.metric-title
-  font-size: 1.4rem
-  font-weight: 700
-  margin: 0.75rem 0 0.5rem
-
-.metric-text
-  font-size: 1rem
-  color: $text-light
-  line-height: 1.55
-  margin: 0
-
-// --- TEAM / SALARIES ---
-.team-count
-  margin-top: 1.75rem
-
-.team-count-label
-  display: block
-  font-size: 1rem
-  color: $text-light
-  margin-top: 0.35rem
-
-.pay-panel
-  flex: 1.1
-  min-width: 0
-  background: var(--pg-card, #fff)
-  border: 1px solid $border-soft
-  border-radius: 20px
-  padding: 1rem 1.75rem
-  box-shadow: 0 4px 18px rgba(20, 30, 50, 0.05)
-
-.pay-head
-  font-size: 0.8rem
-  text-transform: uppercase
-  letter-spacing: 0.08em
-  color: $text-light
-  font-weight: 700
-  padding: 0.75rem 0
-  border-bottom: 1px solid $border-soft
-
-.pay-row
-  display: grid
-  grid-template-columns: 1fr auto
-  align-items: center
-  gap: 1rem
-  padding: 0.9rem 0
-  border-bottom: 1px solid $border-soft
-
-  &:last-child
-    border-bottom: none
-
-.pay-role
-  font-weight: 600
-  color: $text-color
-  font-size: 1rem
-
-.pay-badge
-  display: inline-block
-  margin-left: 0.45rem
-  padding: 0.12rem 0.5rem
-  border-radius: 50px
-  background: (lightblue - 6%)
-  color: $text-light
-  font-size: 0.72rem
-  font-weight: 600
-  vertical-align: middle
-
-.pay-amount
-  font-weight: 700
-  color: $text-color
-  font-size: 1.05rem
-
-// --- SERVERS / BILL ---
-.server-bill
-  flex: 1
-  min-width: 0
-  background: var(--pg-card, #fff)
-  border: 1px solid $border-soft
-  border-radius: 20px
-  padding: 2rem
-  box-shadow: 0 4px 18px rgba(20, 30, 50, 0.05)
-  text-align: left
-
-.bill-label
-  display: block
-  font-size: 0.8rem
-  text-transform: uppercase
-  letter-spacing: 0.08em
-  color: $text-light
-  font-weight: 700
-  margin-bottom: 0.75rem
-
-.bill-value
-  font-size: 3.4rem
-  font-weight: 800
-  color: cgwiregreen
-  line-height: 1
-
-.bill-per
-  font-size: 1.1rem
-  font-weight: 600
-  color: $text-light
-  margin-left: 0.35rem
-
-.bill-rows
-  margin: 1.5rem 0 0
-  border-top: 1px solid $border-soft
-
-.bill-row
-  display: flex
-  justify-content: space-between
-  align-items: baseline
-  gap: 1rem
-  padding: 0.85rem 0
-  border-bottom: 1px solid $border-soft
-
-  &:last-child
-    border-bottom: none
-
-  dt
-    color: $text-light
-    font-size: 0.95rem
-
-  dd
-    margin: 0
-    font-weight: 600
-    color: $text-color
-    text-align: right
-
-// --- TOOLS ---
-.tools-grid
-  display: flex
-  flex-direction: column
-  gap: 1rem
-  max-width: 900px
-  margin: 0 auto
-  text-align: left
-
-.tools-group
-  display: flex
-  flex-wrap: wrap
-  align-items: center
-  gap: 0.5rem
-
-.tools-category
-  min-width: 130px
-  font-weight: 700
-  color: $text-color
-
-.tool-pill
-  padding: 0.35rem 0.85rem
-  border-radius: 50px
-  background: var(--pg-card, #fff)
-  border: 1px solid $border-soft
-  font-size: 0.9rem
-  color: var(--pg-text-mid, #3a4149)
-
-.costs-wrapper
-  max-width: 900px
-  margin: 2rem auto 0
-  overflow-x: auto
-  background: var(--pg-card, #fff)
-  border: 1px solid $border-soft
-  border-radius: 20px
-  box-shadow: 0 4px 18px rgba(20, 30, 50, 0.05)
-
-.costs-table
-  width: 100%
-  border-collapse: collapse
-  text-align: left
-
-  th, td
-    padding: 0.75rem 1.25rem
-    color: $text-color
-
-  thead th
-    padding-top: 1.25rem
-    font-size: 0.75rem
-    text-transform: uppercase
-    letter-spacing: 0.08em
-    color: $text-light
-    border-bottom: 1px solid $border-soft
-
-  tbody tr + tr td
-    border-top: 1px solid $border-soft
-
-  tbody tr:hover td
-    background: var(--pg-card-alt, #f7f9fb)
-
-  tfoot th, tfoot td
-    padding-block: 1.25rem
-    font-weight: 800
-    border-top: 2px solid $border-soft
-
-  tfoot td:last-child
-    font-size: 1.25rem
-    color: cgwiregreen
-
-  .num
-    text-align: right
-    white-space: nowrap
-
-.cost-name
-  font-weight: 700
-
-.cost-muted
-  color: $text-light !important
-
-.cost-type
-  padding: 0.2rem 0.65rem
-  border-radius: 50px
-  border: 1px solid $border-soft
-  font-size: 0.8rem
-  white-space: nowrap
-
-.cost-yearly
-  font-weight: 700
-
-// --- FUNDING ---
-.funding-list
-  position: relative
-  list-style: none
-  padding: 0
-  margin: 0 auto 2rem
-  max-width: 820px
-
-  &.is-collapsed::after
-    content: ''
-    position: absolute
-    left: 0
-    right: 0
-    bottom: 0
-    height: 150px
-    background: linear-gradient(to bottom, rgba(255, 255, 255, 0), var(--pg-bg, #fff))
-    pointer-events: none
-
-.funding-row
-  display: grid
-  grid-template-columns: 160px 1fr auto
-  align-items: center
-  gap: 1rem
-  padding: 1.1rem 1.5rem
-  margin-bottom: 0.5rem
-  background: var(--pg-blue, lightblue)
-  border-radius: 10px
-  text-align: left
-
-.funding-date
-  color: cgwiregreen
-  font-weight: 700
-  font-size: 0.95rem
-
-.funding-label
-  color: $text-color
-  min-width: 0
-  overflow: hidden
-  text-overflow: ellipsis
-  white-space: nowrap
-
-.funding-amount
-  font-weight: 700
-  color: $text-color
-  white-space: nowrap
-
-.see-all
-  background: var(--pg-card, #fff)
-  border: 2px solid $border-soft
-
-// --- WHY ---
-.why-cards
-  display: grid
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr))
-  gap: 1.5rem
-  max-width: 1000px
-  margin: 0 auto
-
-.why-card
-  padding: 1.5rem
-  border: 1px solid $border-soft
-  border-radius: 18px
-  background: var(--pg-card, #fff)
-  text-align: center
-
-.why-title
-  font-size: 1.2rem
-  font-weight: 700
-  margin-bottom: 0.5rem
-
-.why-text
-  font-size: 0.98rem
-  color: $text-light
-  line-height: 1.5
-
-// --- CARBON PROMO ---
-.carbon-promo
-  display: flex
-  align-items: center
-  gap: 2rem
-  background: $light-green
-  border-radius: 24px
-  padding: 2.5rem
-  text-align: left
-
-.carbon-promo-text
-  flex: 1.5
-
-.carbon-promo-img
-  flex: 1
-  max-width: 260px
-  height: auto
-
-// --- TOGGLE ---
-.toggle-buttons
-  display: inline-flex
-  gap: 0.25rem
-  margin: 0 auto 2.5rem
-  border-radius: 50px
-  border: 2px solid $border-soft
-  padding: 4px
-  background: var(--pg-card, #fff)
-
-  .btn
-    padding: 0.7rem 1.5rem
-
-// --- RESPONSIVE ---
-// Keep this block last: at equal specificity the base rules above would
-// override it otherwise.
-
-// On an iPad in landscape the corner art leaves less than the 720px of the
-// lead: the text was drawn over the pictures.
-@media (min-width: 861px) and (max-width: 1140px)
-  .hero-lead
-    max-width: calc(100vw - 420px)
-
-@media (max-width: 860px)
-  .pie-cards
-    grid-template-columns: 1fr
-
-  .hero
-    background-image: linear-gradient(180deg, $hero-top 0%, var(--pg-bg, #fff) 100%)
-    background-size: cover
-    background-position: center
-    min-height: auto
-    padding: 3.5rem 1rem 2.5rem
-
-  .band-light
-    width: calc(100% - 1.5rem)
-    border-radius: 20px
-
-  // With the section padding, the gutter is 1.5rem.
-  .container
-    padding: 0 0.5rem
-
-  .hero-title
-    font-size: 2.2rem
-    white-space: normal
-
-  .content-title
-    font-size: 1.8rem
+<style scoped>
+.metrics-page {
+  --text-color: var(--pg-text, #1b1e24);
+  --text-light: var(--pg-text-light, var(--text-slate));
+  --light-green: var(--pg-green, #ecffd9);
+  --light-band: var(--pg-blue, var(--lightblue));
+  --hero-top: var(--pg-hero-blue, #e3eefc); /* light tint of the CGWire blue */
+  --border-soft: var(--pg-border, #e4e9ef);
+
+  background: var(--pg-card, #fff);
+  color: var(--text-color);
+}
+
+.container {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section {
+  padding: 4.5rem 1rem;
+  text-align: center;
+}
+
+/* Centered at any viewport; auto margins keep the band centered where a
+   fixed side margin would pin it left. The 1400px cap overrides the global
+   .section max-width, shared with the about and carbon bands. */
+.band-light {
+  background: var(--light-band);
+  border-radius: 32px;
+  margin: 0 auto;
+  width: calc(100% - 3rem);
+  max-width: 1400px;
+}
+
+/* --- HERO --- */
+.hero {
+  background-image:
+    var(--art-left), var(--art-right),
+    linear-gradient(180deg, var(--hero-top) 0%, var(--pg-bg, #fff) 100%);
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-position:
+    top left,
+    top right,
+    center;
+  /* Size the corner art by a fixed HEIGHT (not width %): the images are tall, so a
+     width % made them overflow the hero on wide screens and clip at the bottom.
+     min-height must stay >= the taller image so nothing is cut. */
+  background-size:
+    auto 560px,
+    auto 400px,
+    cover;
+  padding: 5rem 1rem 3rem;
+  min-height: 580px;
+  text-align: center;
+}
+
+.hero-fade {
+  height: 1px;
+}
+
+.eyebrow {
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--cgwiregreen);
+  margin-bottom: 1rem;
+
+  &:first-child {
+    margin-top: 3em;
+  }
+}
+
+.hero-title {
+  /* Fluid size so the single line never overflows between 860px and 1200px. */
+  font-size: clamp(2.4rem, 4.3vw, 3rem);
+  font-weight: 900;
+  line-height: 1.1;
+  margin: 2.5rem auto 1.5rem;
+  white-space: nowrap;
+}
+
+.hero-lead {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  color: var(--pg-text-mid, #3a4149);
+  max-width: 720px;
+  margin: 0 auto 2rem;
+}
+
+.hero-cta {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.hero-updated {
+  margin-top: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+/* --- BUTTONS --- */
+.btn {
+  display: inline-block;
+  padding: 0.85rem 1.75rem;
+  border-radius: 50px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--cgwiregreen);
+  color: white;
+
+  &:hover {
+    filter: brightness(0.95);
+  }
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text-light);
+
+  &:hover {
+    background: var(--pg-card, #fff);
+  }
+}
+
+.btn-outline {
+  background: var(--pg-card, #fff);
+  color: var(--cgwiregreen);
+  border: 2px solid var(--cgwiregreen);
+
+  &:hover {
+    background: var(--light-green);
+  }
+}
+
+/* --- TITLES --- */
+.kicker {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+.content-title {
+  font-size: 2.3rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0 auto 1rem;
+  max-width: 760px;
+}
+
+.content-description {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--pg-text-mid, #3a4149);
+  max-width: 720px;
+  margin: 0 auto 2.5rem;
+}
+
+.left {
+  text-align: left;
+  margin-left: 0;
+}
+
+/* --- LATEST UPDATES --- */
+.update-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.update-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+  background: var(--pg-card, #fff);
+  text-align: left;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  }
+}
+
+.update-badge {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--cgwiregreen);
+  font-weight: 700;
+}
+
+.update-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.update-link {
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+/* --- CHARTS --- */
+.chart-card {
+  background: var(--pg-card, #fff);
+  border: 1px solid var(--border-soft);
+  border-radius: 20px;
+  padding: 1.5rem 1.25rem 1rem;
+  box-shadow: 0 4px 18px rgba(20, 30, 50, 0.05);
+}
+
+.two-col {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  text-align: left;
+}
+
+.two-col-text {
+  flex: 1;
+}
+
+.grow {
+  flex: 1.4;
+  min-width: 0;
+}
+
+/* --- DATA CARDS --- */
+.data-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+
+  &.captable {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+}
+
+.data-card {
+  border: 1px solid var(--border-soft);
+  border-radius: 18px;
+  padding: 1.75rem;
+  background: var(--pg-card, #fff);
+  text-align: left;
+  transition: transform 0.2s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
+
+.card-value {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: var(--text-color);
+  line-height: 1.1;
+}
+
+.card-role {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-top: 0.4rem;
+}
+
+.card-info {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  font-style: italic;
+}
+
+/* --- STAT CARD --- */
+.two-blocks {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  text-align: left;
+}
+
+.pie-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  text-align: left;
+}
+
+.pie-cards-single {
+  grid-template-columns: minmax(0, 560px);
+  justify-content: center;
+}
+
+.pie-heading {
+  margin-top: 3rem;
+}
+
+.pie-card {
+  padding: 1.5rem 1.75rem;
+}
+
+.pie-card-total {
+  border: 2px solid var(--cgwiregreen);
+}
+
+.pie-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+}
+
+.pie-foot {
+  margin: 1.25rem 0 0;
+  font-size: 0.9rem;
+  color: var(--text-light);
+}
+
+.metric-block {
+  background: var(--pg-card, #fff);
+  border: 1px solid var(--border-soft);
+  border-radius: 18px;
+  padding: 2rem;
+  transition: transform 0.2s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
+
+.metric-value {
+  display: block;
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: var(--cgwiregreen);
+  line-height: 1;
+}
+
+.metric-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0.75rem 0 0.5rem;
+}
+
+.metric-text {
+  font-size: 1rem;
+  color: var(--text-light);
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* --- TEAM / SALARIES --- */
+.team-count {
+  margin-top: 1.75rem;
+}
+
+.team-count-label {
+  display: block;
+  font-size: 1rem;
+  color: var(--text-light);
+  margin-top: 0.35rem;
+}
+
+.pay-panel {
+  flex: 1.1;
+  min-width: 0;
+  background: var(--pg-card, #fff);
+  border: 1px solid var(--border-soft);
+  border-radius: 20px;
+  padding: 1rem 1.75rem;
+  box-shadow: 0 4px 18px rgba(20, 30, 50, 0.05);
+}
+
+.pay-head {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-light);
+  font-weight: 700;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.pay-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--border-soft);
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.pay-role {
+  font-weight: 600;
+  color: var(--text-color);
+  font-size: 1rem;
+}
+
+.pay-badge {
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 0.12rem 0.5rem;
+  border-radius: 50px;
+  background: #d6e5ff; /* lightblue darkened 6% */
+  color: var(--text-light);
+  font-size: 0.72rem;
+  font-weight: 600;
+  vertical-align: middle;
+}
+
+.pay-amount {
+  font-weight: 700;
+  color: var(--text-color);
+  font-size: 1.05rem;
+}
+
+/* --- SERVERS / BILL --- */
+.server-bill {
+  flex: 1;
+  min-width: 0;
+  background: var(--pg-card, #fff);
+  border: 1px solid var(--border-soft);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 4px 18px rgba(20, 30, 50, 0.05);
+  text-align: left;
+}
+
+.bill-label {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-light);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.bill-value {
+  font-size: 3.4rem;
+  font-weight: 800;
+  color: var(--cgwiregreen);
+  line-height: 1;
+}
+
+.bill-per {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-light);
+  margin-left: 0.35rem;
+}
+
+.bill-rows {
+  margin: 1.5rem 0 0;
+  border-top: 1px solid var(--border-soft);
+}
+
+.bill-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--border-soft);
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  dt {
+    color: var(--text-light);
+    font-size: 0.95rem;
+  }
+
+  dd {
+    margin: 0;
+    font-weight: 600;
+    color: var(--text-color);
+    text-align: right;
+  }
+}
+
+/* --- TOOLS --- */
+.tools-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.tools-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tools-category {
+  min-width: 130px;
+  font-weight: 700;
+  color: var(--text-color);
+}
+
+.tool-pill {
+  padding: 0.35rem 0.85rem;
+  border-radius: 50px;
+  background: var(--pg-card, #fff);
+  border: 1px solid var(--border-soft);
+  font-size: 0.9rem;
+  color: var(--pg-text-mid, #3a4149);
+}
+
+.costs-wrapper {
+  max-width: 900px;
+  margin: 2rem auto 0;
+  overflow-x: auto;
+  background: var(--pg-card, #fff);
+  border: 1px solid var(--border-soft);
+  border-radius: 20px;
+  box-shadow: 0 4px 18px rgba(20, 30, 50, 0.05);
+}
+
+.costs-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+
+  th,
+  td {
+    padding: 0.75rem 1.25rem;
+    color: var(--text-color);
+  }
+
+  thead th {
+    padding-top: 1.25rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-light);
+    border-bottom: 1px solid var(--border-soft);
+  }
+
+  tbody tr + tr td {
+    border-top: 1px solid var(--border-soft);
+  }
+
+  tbody tr:hover td {
+    background: var(--pg-card-alt, #f7f9fb);
+  }
+
+  tfoot th,
+  tfoot td {
+    padding-block: 1.25rem;
+    font-weight: 800;
+    border-top: 2px solid var(--border-soft);
+  }
+
+  tfoot td:last-child {
+    font-size: 1.25rem;
+    color: var(--cgwiregreen);
+  }
+
+  .num {
+    text-align: right;
+    white-space: nowrap;
+  }
+}
+
+.cost-name {
+  font-weight: 700;
+}
+
+.cost-muted {
+  color: var(--text-light) !important;
+}
+
+.cost-type {
+  padding: 0.2rem 0.65rem;
+  border-radius: 50px;
+  border: 1px solid var(--border-soft);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.cost-yearly {
+  font-weight: 700;
+}
+
+/* --- FUNDING --- */
+.funding-list {
+  position: relative;
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 2rem;
+  max-width: 820px;
+
+  &.is-collapsed::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 150px;
+    background: linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0),
+      var(--pg-bg, #fff)
+    );
+    pointer-events: none;
+  }
+}
+
+.funding-row {
+  display: grid;
+  grid-template-columns: 160px 1fr auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 1.5rem;
+  margin-bottom: 0.5rem;
+  background: var(--pg-blue, var(--lightblue));
+  border-radius: 10px;
+  text-align: left;
+}
+
+.funding-date {
+  color: var(--cgwiregreen);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.funding-label {
+  color: var(--text-color);
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.funding-amount {
+  font-weight: 700;
+  color: var(--text-color);
+  white-space: nowrap;
+}
+
+.see-all {
+  background: var(--pg-card, #fff);
+  border: 2px solid var(--border-soft);
+}
+
+/* --- WHY --- */
+.why-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.why-card {
+  padding: 1.5rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 18px;
+  background: var(--pg-card, #fff);
+  text-align: center;
+}
+
+.why-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.why-text {
+  font-size: 0.98rem;
+  color: var(--text-light);
+  line-height: 1.5;
+}
+
+/* --- CARBON PROMO --- */
+.carbon-promo {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  background: var(--light-green);
+  border-radius: 24px;
+  padding: 2.5rem;
+  text-align: left;
+}
+
+.carbon-promo-text {
+  flex: 1.5;
+}
+
+.carbon-promo-img {
+  flex: 1;
+  max-width: 260px;
+  height: auto;
+}
+
+/* --- TOGGLE --- */
+.toggle-buttons {
+  display: inline-flex;
+  gap: 0.25rem;
+  margin: 0 auto 2.5rem;
+  border-radius: 50px;
+  border: 2px solid var(--border-soft);
+  padding: 4px;
+  background: var(--pg-card, #fff);
+
+  .btn {
+    padding: 0.7rem 1.5rem;
+  }
+}
+
+/* --- RESPONSIVE ---
+   Keep this block last: at equal specificity the base rules above would
+   override it otherwise. */
+
+/* On an iPad in landscape the corner art leaves less than the 720px of the
+   lead: the text was drawn over the pictures. */
+@media (min-width: 861px) and (max-width: 1140px) {
+  .hero-lead {
+    max-width: calc(100vw - 420px);
+  }
+}
+
+@media (max-width: 860px) {
+  .pie-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    background-image: linear-gradient(
+      180deg,
+      var(--hero-top) 0%,
+      var(--pg-bg, #fff) 100%
+    );
+    background-size: cover;
+    background-position: center;
+    min-height: auto;
+    padding: 3.5rem 1rem 2.5rem;
+  }
+
+  .band-light {
+    width: calc(100% - 1.5rem);
+    border-radius: 20px;
+  }
+
+  /* With the section padding, the gutter is 1.5rem. */
+  .container {
+    padding: 0 0.5rem;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+    white-space: normal;
+  }
+
+  .content-title {
+    font-size: 1.8rem;
+  }
 
   .two-col,
-  .carbon-promo
-    flex-direction: column
-    gap: 1.5rem
-    text-align: center
+  .carbon-promo {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+  }
 
-  .carbon-promo
-    padding-bottom 2em
-    padding-top 3em
+  .carbon-promo {
+    padding-bottom: 2em;
+    padding-top: 3em;
+  }
 
-  .two-blocks
-    grid-template-columns: 1fr
+  .two-blocks {
+    grid-template-columns: 1fr;
+  }
 
-  .pay-panel
-    width: 100%
-    text-align: left
+  .pay-panel {
+    width: 100%;
+    text-align: left;
+  }
 
-  .left
-    text-align: center
+  .left {
+    text-align: center;
+  }
 
-  .toggle-buttons
-    display: flex
-    width: 100%
+  .toggle-buttons {
+    display: flex;
+    width: 100%;
 
-    .btn
-      flex: 1
-      min-width: 0
-      padding: 0.7rem 0.4rem
-      font-size: 0.85rem
+    .btn {
+      flex: 1;
+      min-width: 0;
+      padding: 0.7rem 0.4rem;
+      font-size: 0.85rem;
+    }
+  }
 
-  .tools-category
-    flex-basis: 100%
-    min-width: 0
+  .tools-category {
+    flex-basis: 100%;
+    min-width: 0;
+  }
 
-  // One card per funding event: date and amount on top, label wrapping below.
-  .funding-row
-    grid-template-columns: 1fr auto
-    grid-template-areas: 'date amount' 'label label'
-    gap: 0.3rem 1rem
-    padding: 0.9rem 1.1rem
+  /* One card per funding event: date and amount on top, label wrapping below. */
+  .funding-row {
+    grid-template-columns: 1fr auto;
+    grid-template-areas: 'date amount' 'label label';
+    gap: 0.3rem 1rem;
+    padding: 0.9rem 1.1rem;
+  }
 
-  .funding-date
-    grid-area: date
+  .funding-date {
+    grid-area: date;
+  }
 
-  .funding-amount
-    grid-area: amount
+  .funding-amount {
+    grid-area: amount;
+  }
 
-  .funding-label
-    grid-area: label
-    white-space: normal
+  .funding-label {
+    grid-area: label;
+    white-space: normal;
+  }
+}
 </style>

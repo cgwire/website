@@ -248,515 +248,639 @@ useSEO({
 })
 </script>
 
-<style scoped lang="stylus">
-// Colors are sampled from the summit illustration so the page extends it.
-sky = #D4E5F7
-ink = #234E7F
-night = #16335A
-night-text = #C9DAF0
-fox = #BF5A01
-fox-tail = #934301
-giraffe = #C9BF68
-accent = var(--summit-accent, #BF5A01)
-surface-text = var(--pg-text, #16335A)
-muted-text = var(--pg-text-light, #4F6580)
-
-@font-face
-  font-family: 'Neucha'
-  font-display: swap
-  font-weight: 400
-  src: url('~/assets/fonts/neucha-400.woff2') format('woff2')
-
-h1, h2
-  font-family: 'Neucha', Lato, system-ui, sans-serif
-  font-weight: 400
-  text-transform: uppercase
-
-h2
-  color: surface-text
-  font-size: clamp(2.5rem, 5vw, 4rem)
-  line-height: 1.1
-
-// Neucha has no Japanese glyphs: mixing it with a fallback within a heading
-// looks broken, so Japanese headings use the body font.
-:lang(ja) h2
-  font-family: Lato, system-ui, sans-serif
-  font-size: clamp(2rem, 4vw, 3rem)
-  line-height: 1.3
-
-a:focus-visible
-  border-radius: 4px
-  outline: 3px solid accent
-  outline-offset: 3px
-
-section
-  position: relative
-
-// Filled with the color of the section that follows.
-.s-edge
-  bottom: -1px
-  display: block
-  height: clamp(36px, 6vw, 80px)
-  left: 0
-  pointer-events: none
-  position: absolute
-  width: 100%
-
-.s-edge-card
-  fill: var(--pg-card, white)
-
-.s-edge-alt
-  fill: var(--pg-card-alt, #EFF5FC)
-
-.s-edge-flip
-  transform: scaleX(-1)
-
-// Hanging from the section above, filled with its color.
-.s-edge-top
-  bottom: auto
-  top: -1px
-  transform: scaleY(-1)
-
-.s-container
-  margin: 0 auto
-  max-width: 1120px
-  padding: 0 1.5rem
-
-.s-lead
-  color: muted-text
-  font-size: 1.2rem
-  line-height: 1.6
-  margin-top: 1rem
-  max-width: 34em
-
-// The illustration stays on its own sky in both themes.
-.s-hero
-  background: sky
-  overflow: hidden
-
-.s-hero-inner
-  align-items: end
-  display: grid
-  column-gap: 2rem
-  grid-template-columns: 4fr 9fr
-  margin: 0 auto
-  max-width: 1168px
-  padding: 8rem 1.5rem 0 1.5rem
-
-  h1
-    color: ink
-    font-size: clamp(4rem, 10vw, 9.25rem)
-    grid-column: 1 / -1
-    line-height: 1
-    white-space: nowrap
-
-.s-hero-text
-  color: night
-  padding-bottom: 4rem
-
-.s-tagline
-  font-size: 1.75rem
-  font-weight: 700
-  line-height: 1.2
-  margin-bottom: 1.5rem
-
-.s-date
-  color: fox
-  font-size: 1.5rem
-  font-weight: 700
-
-.s-when
-  font-size: 1.1rem
-  line-height: 1.5
-  margin: 0.25rem 0 2rem 0
-
-.s-cta
-  background: fox
-  border-radius: 8px
-  color: white
-  display: inline-block
-  font-size: 1.1rem
-  font-weight: 700
-  padding: 1rem 1.75rem
-  transition: background 0.15s ease
-
-  &:hover
-    background: fox-tail
-    color: white
-
-  &:focus-visible
-    outline-color: ink
-
-// Seats rest on the straight edge of the next section.
-.s-hero-art
-  display: block
-  height: auto
-  margin-bottom: -2%
-  width: 100%
-
-@media (prefers-reduced-motion: no-preference)
-  .s-hero-art
-    animation: rise-in 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both
-
-@keyframes rise-in
-  from
-    opacity: 0
-    transform: translateY(32px)
-
-.s-past
-  background: var(--pg-card, white)
-
-// Soft landing after the hero: the seats keep their full height, a cloud edge
-// here would cover them.
-.s-about
-  background: linear-gradient(sky, var(--pg-card, white) 10rem)
-
-.s-about, .s-speakers, .s-schedule, .s-past
-  padding: 6rem 0
-
-// Content starts below the fade, it reads badly over it in dark mode.
-.s-about
-  padding-bottom: calc(6rem + clamp(36px, 6vw, 80px))
-  padding-top: 13rem
-
-.s-about-grid
-  align-items: center
-  display: grid
-  gap: 4rem
-  grid-template-columns: 1fr 1fr
-
-.s-video
-  color: surface-text
-  display: block
-
-  img
-    display: block
-    height: auto
-    transition: transform 0.25s ease
-    width: 100%
-
-  &:hover
-    color: surface-text
-
-    img
-      transform: scale(1.03)
-
-.s-video-frame
-  border-radius: 6px
-  display: block
-  overflow: hidden
-  position: relative
-
-.s-play
-  background: fox
-  border-radius: 50%
-  height: 84px
-  left: 50%
-  margin: -42px 0 0 -42px
-  position: absolute
-  top: 50%
-  width: 84px
-
-  &::after
-    border-bottom: 15px solid transparent
-    border-left: 25px solid white
-    border-top: 15px solid transparent
-    content: ''
-    left: 32px
-    position: absolute
-    top: 27px
-
-.s-video-intro
-  color: muted-text
-  display: block
-  line-height: 1.5
-  margin-top: 1rem
-
-.s-video-cta, .s-text-link
-  color: accent
-  display: inline-block
-  font-size: 1.15rem
-  font-weight: 700
-  margin-top: 0.5rem
-  text-decoration: underline
-  text-underline-offset: 4px
-
-.s-speakers
-  background: var(--pg-card-alt, #EFF5FC)
-
-.s-speaker-grid
-  display: grid
-  gap: 3.5rem 2.5rem
-  grid-template-columns: repeat(3, 1fr)
-  margin-top: 3.5rem
-
-.s-speaker
-  h3
-    color: surface-text
-    font-size: 1.35rem
-    font-weight: 700
-    margin-top: 1.25rem
-
-.s-portrait
-  border-radius: 50%
-  display: block
-  height: 180px
-  object-fit: cover
-  width: 180px
-
-.s-initials
-  align-items: center
-  background: sky
-  color: ink
-  display: flex
-  font-family: 'Neucha', Lato, sans-serif
-  font-size: 3.5rem
-  justify-content: center
-
-// An open seat: the speaker is still to be announced.
-.s-open-seat
-  background: transparent
-  border: 3px dashed var(--pg-text-light, #7E98B8)
-  color: var(--pg-text-light, #4F6580)
-
-.s-role
-  color: muted-text
-  font-size: 0.95rem
-
-.s-talk
-  color: surface-text
-  font-size: 1.1rem
-  font-weight: 700
-  margin-top: 0.75rem
-
-.s-subtitle
-  color: muted-text
-  font-style: italic
-  line-height: 1.4
-  margin-top: 0.25rem
-
-// The lights go down for the program, in both themes.
-.s-schedule
-  background: var(--summit-night, #16335A)
-  // Cloud edges overlap the top and the bottom of this section.
-  padding: calc(7rem + clamp(36px, 6vw, 80px)) 0
-
-  h2
-    color: white
-
-  .s-lead
-    color: night-text
-
-.s-schedule-grid
-  align-items: start
-  display: grid
-  gap: 3rem
-  grid-template-columns: 1fr 2fr
-
-.s-timeline
-  list-style: none
-
-  li
-    display: grid
-    grid-template-columns: 7rem 1fr
-
-    // One color per slot, picked from the animals in the illustration.
-    &:nth-child(1)
-      --slot-color: #45AAA6
-
-    &:nth-child(2)
-      --slot-color: #A3CF8D
-
-    &:nth-child(3)
-      --slot-color: #D8AB9B
-
-    &:nth-child(4)
-      --slot-color: #BBAFD8
-
-    &:nth-child(5)
-      --slot-color: #C9BF68
-
-    &:nth-child(6)
-      --slot-color: #99BDE2
-
-.s-time
-  color: var(--slot-color)
-  font-family: 'Neucha', Lato, sans-serif
-  font-size: 2.25rem
-  line-height: 1
-
-.s-slot
-  border-left: 2px solid ink
-  padding: 0 0 3rem 2rem
-  position: relative
-
-  &::before
-    background: var(--slot-color)
-    border-radius: 50%
-    content: ''
-    height: 14px
-    left: -8px
-    position: absolute
-    top: 0.75rem
-    width: 14px
-
-li:last-child .s-slot
-  padding-bottom: 0
-
-.s-slot-title
-  color: white
-  font-size: 1.5rem
-  font-weight: 700
-  line-height: 1.25
-
-.s-slot-subtitle
-  color: night-text
-  font-size: 1.05rem
-  font-style: italic
-  line-height: 1.4
-  margin-top: 0.25rem
-
-.s-slot-speaker
-  color: white
-  font-weight: 700
-  margin-top: 0.5rem
-
-  span, a
-    color: night-text
-    font-weight: 400
-    margin-left: 0.5rem
-
-.s-role a, .s-slot-speaker a
-  text-decoration: underline
-  text-underline-offset: 3px
-
-.s-role a
-  color: inherit
-
-.s-slot-open
-  .s-slot-title, .s-slot-speaker
-    color: night-text
-    font-weight: 400
-
-  .s-slot::before
-    background: var(--summit-night, #16335A)
-    border: 2px solid var(--slot-color)
-
-.s-mosaic
-  display: grid
-  gap: 1rem
-  grid-template-columns: 2fr 1fr
-  grid-template-rows: 1fr 1fr
-  margin: 3rem 0 1.5rem 0
-
-  img
-    border-radius: 6px
-    display: block
-    height: 100%
-    object-fit: cover
-    width: 100%
-
-    &:first-child
-      grid-row: span 2
-
-// Paris again: the 2026 room, ready for the next in-person edition.
-.s-next
-  background: url('~/assets/images/summit/2026/room-overview.jpg') no-repeat center 40%
-  background-size: cover
-
-.s-next-overlay
-  background: rgba(22, 51, 90, 0.72)
-  color: white
-  font-size: 1.2rem
-  padding: 7rem 1.5rem
-  text-align: center
-
-  h2
-    color: white
-
-.s-next-date
-  color: giraffe
-  font-size: 1.75rem
-  font-weight: 700
-  margin: 1rem 0 0.5rem 0
-
-@media (max-width: 900px)
-  .s-hero-inner, .s-about-grid, .s-schedule-grid
-    grid-template-columns: 1fr
-
-  .s-hero-inner
-    padding-top: 5.5rem
-
-  .s-hero-inner h1
-    font-size: clamp(2.1rem, 11vw, 5rem)
-    margin-bottom: 1rem
-
-  .s-hero-text
-    padding-bottom: 1.5rem
-
-  // Full bleed: the seats span the phone screen, past the page gutter.
-  .s-hero-art
-    margin-left: -1.5rem
-    width: calc(100% + 3rem)
-
-  .s-about, .s-speakers, .s-schedule, .s-past
-    padding: 4rem 0
-
-  .s-about
-    padding-bottom: calc(4rem + clamp(36px, 6vw, 80px))
-    padding-top: 12rem
-
-  .s-schedule
-    padding: calc(4rem + clamp(36px, 6vw, 80px)) 0
-
-  .s-about-grid
-    gap: 2.5rem
-
-  .s-speaker-grid
-    gap: 2.5rem 1.5rem
-    grid-template-columns: repeat(2, 1fr)
-
-@media (max-width: 600px)
-  // Long titles need the width: portrait beside the text, one speaker per row.
-  .s-speaker-grid
-    gap: 2rem
-    grid-template-columns: 1fr
-
-  .s-speaker
-    column-gap: 1.25rem
-    display: grid
-    grid-template-columns: 96px 1fr
-
-    h3, p
-      grid-column: 2
-      margin-top: 0
-
-    p.s-talk
-      margin-top: 0.5rem
-
-  .s-portrait
-    font-size: 2.25rem
-    grid-row: 1 / span 4
-    height: 96px
-    width: 96px
-
-  .s-timeline li
-    grid-template-columns: 1fr
-
-  .s-time
-    margin-bottom: 0.5rem
-
-  .s-slot
-    border-left: none
-    padding: 0 0 2.5rem 0
-
-    &::before
-      display: none
-
-  .s-mosaic
-    grid-template-columns: 1fr
-    grid-template-rows: auto
-
-    img:first-child
-      grid-row: auto
+<style scoped>
+.summit-page {
+  /* Colors are sampled from the summit illustration so the page extends it. */
+  --sky: #d4e5f7;
+  --ink: #234e7f;
+  --night: #16335a;
+  --night-text: #c9daf0;
+  --fox: #bf5a01;
+  --fox-tail: #934301;
+  --giraffe: #c9bf68;
+  --accent: var(--summit-accent, #bf5a01);
+  --surface-text: var(--pg-text, #16335a);
+  --muted-text: var(--pg-text-light, #4f6580);
+}
+
+@font-face {
+  font-family: 'Neucha';
+  font-display: swap;
+  font-weight: 400;
+  src: url('~/assets/fonts/neucha-400.woff2') format('woff2');
+}
+
+h1,
+h2 {
+  font-family: 'Neucha', Lato, system-ui, sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+h2 {
+  color: var(--surface-text);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.1;
+}
+
+/* Neucha has no Japanese glyphs: mixing it with a fallback within a heading
+   looks broken, so Japanese headings use the body font. */
+:lang(ja) h2 {
+  font-family: Lato, system-ui, sans-serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.3;
+}
+
+a:focus-visible {
+  border-radius: 4px;
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+section {
+  position: relative;
+}
+
+/* Filled with the color of the section that follows. */
+.s-edge {
+  bottom: -1px;
+  display: block;
+  height: clamp(36px, 6vw, 80px);
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  width: 100%;
+}
+
+.s-edge-card {
+  fill: var(--pg-card, white);
+}
+
+.s-edge-alt {
+  fill: var(--pg-card-alt, #eff5fc);
+}
+
+.s-edge-flip {
+  transform: scaleX(-1);
+}
+
+/* Hanging from the section above, filled with its color. */
+.s-edge-top {
+  bottom: auto;
+  top: -1px;
+  transform: scaleY(-1);
+}
+
+.s-container {
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: 0 1.5rem;
+}
+
+.s-lead {
+  color: var(--muted-text);
+  font-size: 1.2rem;
+  line-height: 1.6;
+  margin-top: 1rem;
+  max-width: 34em;
+}
+
+/* The illustration stays on its own sky in both themes. */
+.s-hero {
+  background: var(--sky);
+  overflow: hidden;
+}
+
+.s-hero-inner {
+  align-items: end;
+  display: grid;
+  column-gap: 2rem;
+  grid-template-columns: 4fr 9fr;
+  margin: 0 auto;
+  max-width: 1168px;
+  padding: 8rem 1.5rem 0 1.5rem;
+
+  h1 {
+    color: var(--ink);
+    font-size: clamp(4rem, 10vw, 9.25rem);
+    grid-column: 1 / -1;
+    line-height: 1;
+    white-space: nowrap;
+  }
+}
+
+.s-hero-text {
+  color: var(--night);
+  padding-bottom: 4rem;
+}
+
+.s-tagline {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1.5rem;
+}
+
+.s-date {
+  color: var(--fox);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.s-when {
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin: 0.25rem 0 2rem 0;
+}
+
+.s-cta {
+  background: var(--fox);
+  border-radius: 8px;
+  color: white;
+  display: inline-block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  padding: 1rem 1.75rem;
+  transition: background 0.15s ease;
+
+  &:hover {
+    background: var(--fox-tail);
+    color: white;
+  }
+
+  &:focus-visible {
+    outline-color: var(--ink);
+  }
+}
+
+/* Seats rest on the straight edge of the next section. */
+.s-hero-art {
+  display: block;
+  height: auto;
+  margin-bottom: -2%;
+  width: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .s-hero-art {
+    animation: rise-in 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+}
+
+.s-past {
+  background: var(--pg-card, white);
+}
+
+/* Soft landing after the hero: the seats keep their full height, a cloud edge
+   here would cover them. */
+.s-about {
+  background: linear-gradient(var(--sky), var(--pg-card, white) 10rem);
+}
+
+.s-about,
+.s-speakers,
+.s-schedule,
+.s-past {
+  padding: 6rem 0;
+}
+
+/* Content starts below the fade, it reads badly over it in dark mode. */
+.s-about {
+  padding-bottom: calc(6rem + clamp(36px, 6vw, 80px));
+  padding-top: 13rem;
+}
+
+.s-about-grid {
+  align-items: center;
+  display: grid;
+  gap: 4rem;
+  grid-template-columns: 1fr 1fr;
+}
+
+.s-video {
+  color: var(--surface-text);
+  display: block;
+
+  img {
+    display: block;
+    height: auto;
+    transition: transform 0.25s ease;
+    width: 100%;
+  }
+
+  &:hover {
+    color: var(--surface-text);
+
+    img {
+      transform: scale(1.03);
+    }
+  }
+}
+
+.s-video-frame {
+  border-radius: 6px;
+  display: block;
+  overflow: hidden;
+  position: relative;
+}
+
+.s-play {
+  background: var(--fox);
+  border-radius: 50%;
+  height: 84px;
+  left: 50%;
+  margin: -42px 0 0 -42px;
+  position: absolute;
+  top: 50%;
+  width: 84px;
+
+  &::after {
+    border-bottom: 15px solid transparent;
+    border-left: 25px solid white;
+    border-top: 15px solid transparent;
+    content: '';
+    left: 32px;
+    position: absolute;
+    top: 27px;
+  }
+}
+
+.s-video-intro {
+  color: var(--muted-text);
+  display: block;
+  line-height: 1.5;
+  margin-top: 1rem;
+}
+
+.s-video-cta,
+.s-text-link {
+  color: var(--accent);
+  display: inline-block;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-top: 0.5rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.s-speakers {
+  background: var(--pg-card-alt, #eff5fc);
+}
+
+.s-speaker-grid {
+  display: grid;
+  gap: 3.5rem 2.5rem;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 3.5rem;
+}
+
+.s-speaker {
+  h3 {
+    color: var(--surface-text);
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-top: 1.25rem;
+  }
+}
+
+.s-portrait {
+  border-radius: 50%;
+  display: block;
+  height: 180px;
+  object-fit: cover;
+  width: 180px;
+}
+
+.s-initials {
+  align-items: center;
+  background: var(--sky);
+  color: var(--ink);
+  display: flex;
+  font-family: 'Neucha', Lato, sans-serif;
+  font-size: 3.5rem;
+  justify-content: center;
+}
+
+/* An open seat: the speaker is still to be announced. */
+.s-open-seat {
+  background: transparent;
+  border: 3px dashed var(--pg-text-light, #7e98b8);
+  color: var(--pg-text-light, #4f6580);
+}
+
+.s-role {
+  color: var(--muted-text);
+  font-size: 0.95rem;
+}
+
+.s-talk {
+  color: var(--surface-text);
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-top: 0.75rem;
+}
+
+.s-subtitle {
+  color: var(--muted-text);
+  font-style: italic;
+  line-height: 1.4;
+  margin-top: 0.25rem;
+}
+
+/* The lights go down for the program, in both themes. */
+.s-schedule {
+  background: var(--summit-night, #16335a);
+  /* Cloud edges overlap the top and the bottom of this section. */
+  padding: calc(7rem + clamp(36px, 6vw, 80px)) 0;
+
+  h2 {
+    color: white;
+  }
+
+  .s-lead {
+    color: var(--night-text);
+  }
+}
+
+.s-schedule-grid {
+  align-items: start;
+  display: grid;
+  gap: 3rem;
+  grid-template-columns: 1fr 2fr;
+}
+
+.s-timeline {
+  list-style: none;
+
+  li {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+
+    /* One color per slot, picked from the animals in the illustration. */
+    &:nth-child(1) {
+      --slot-color: #45aaa6;
+    }
+
+    &:nth-child(2) {
+      --slot-color: #a3cf8d;
+    }
+
+    &:nth-child(3) {
+      --slot-color: #d8ab9b;
+    }
+
+    &:nth-child(4) {
+      --slot-color: #bbafd8;
+    }
+
+    &:nth-child(5) {
+      --slot-color: #c9bf68;
+    }
+
+    &:nth-child(6) {
+      --slot-color: #99bde2;
+    }
+  }
+}
+
+.s-time {
+  color: var(--slot-color);
+  font-family: 'Neucha', Lato, sans-serif;
+  font-size: 2.25rem;
+  line-height: 1;
+}
+
+.s-slot {
+  border-left: 2px solid var(--ink);
+  padding: 0 0 3rem 2rem;
+  position: relative;
+
+  &::before {
+    background: var(--slot-color);
+    border-radius: 50%;
+    content: '';
+    height: 14px;
+    left: -8px;
+    position: absolute;
+    top: 0.75rem;
+    width: 14px;
+  }
+}
+
+li:last-child .s-slot {
+  padding-bottom: 0;
+}
+
+.s-slot-title {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.s-slot-subtitle {
+  color: var(--night-text);
+  font-size: 1.05rem;
+  font-style: italic;
+  line-height: 1.4;
+  margin-top: 0.25rem;
+}
+
+.s-slot-speaker {
+  color: white;
+  font-weight: 700;
+  margin-top: 0.5rem;
+
+  span,
+  a {
+    color: var(--night-text);
+    font-weight: 400;
+    margin-left: 0.5rem;
+  }
+}
+
+.s-role a,
+.s-slot-speaker a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.s-role a {
+  color: inherit;
+}
+
+.s-slot-open {
+  .s-slot-title,
+  .s-slot-speaker {
+    color: var(--night-text);
+    font-weight: 400;
+  }
+
+  .s-slot::before {
+    background: var(--summit-night, #16335a);
+    border: 2px solid var(--slot-color);
+  }
+}
+
+.s-mosaic {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  margin: 3rem 0 1.5rem 0;
+
+  img {
+    border-radius: 6px;
+    display: block;
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+
+    &:first-child {
+      grid-row: span 2;
+    }
+  }
+}
+
+/* Paris again: the 2026 room, ready for the next in-person edition. */
+.s-next {
+  background: url('~/assets/images/summit/2026/room-overview.jpg') no-repeat
+    center 40%;
+  background-size: cover;
+}
+
+.s-next-overlay {
+  background: rgba(22, 51, 90, 0.72);
+  color: white;
+  font-size: 1.2rem;
+  padding: 7rem 1.5rem;
+  text-align: center;
+
+  h2 {
+    color: white;
+  }
+}
+
+.s-next-date {
+  color: var(--giraffe);
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 1rem 0 0.5rem 0;
+}
+
+@media (max-width: 900px) {
+  .s-hero-inner,
+  .s-about-grid,
+  .s-schedule-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .s-hero-inner {
+    padding-top: 5.5rem;
+  }
+
+  .s-hero-inner h1 {
+    font-size: clamp(2.1rem, 11vw, 5rem);
+    margin-bottom: 1rem;
+  }
+
+  .s-hero-text {
+    padding-bottom: 1.5rem;
+  }
+
+  /* Full bleed: the seats span the phone screen, past the page gutter. */
+  .s-hero-art {
+    margin-left: -1.5rem;
+    width: calc(100% + 3rem);
+  }
+
+  .s-about,
+  .s-speakers,
+  .s-schedule,
+  .s-past {
+    padding: 4rem 0;
+  }
+
+  .s-about {
+    padding-bottom: calc(4rem + clamp(36px, 6vw, 80px));
+    padding-top: 12rem;
+  }
+
+  .s-schedule {
+    padding: calc(4rem + clamp(36px, 6vw, 80px)) 0;
+  }
+
+  .s-about-grid {
+    gap: 2.5rem;
+  }
+
+  .s-speaker-grid {
+    gap: 2.5rem 1.5rem;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  /* Long titles need the width: portrait beside the text, one speaker per row. */
+  .s-speaker-grid {
+    gap: 2rem;
+    grid-template-columns: 1fr;
+  }
+
+  .s-speaker {
+    column-gap: 1.25rem;
+    display: grid;
+    grid-template-columns: 96px 1fr;
+
+    h3,
+    p {
+      grid-column: 2;
+      margin-top: 0;
+    }
+
+    p.s-talk {
+      margin-top: 0.5rem;
+    }
+  }
+
+  .s-portrait {
+    font-size: 2.25rem;
+    grid-row: 1 / span 4;
+    height: 96px;
+    width: 96px;
+  }
+
+  .s-timeline li {
+    grid-template-columns: 1fr;
+  }
+
+  .s-time {
+    margin-bottom: 0.5rem;
+  }
+
+  .s-slot {
+    border-left: none;
+    padding: 0 0 2.5rem 0;
+
+    &::before {
+      display: none;
+    }
+  }
+
+  .s-mosaic {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+
+    img:first-child {
+      grid-row: auto;
+    }
+  }
+}
 </style>

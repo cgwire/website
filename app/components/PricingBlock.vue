@@ -82,11 +82,12 @@ defineProps({
 })
 </script>
 
-<style lang="stylus" scoped>
-.for-info
-  font-size: 0.8em
-  color: text-medium
-  margin-top: 1em
-  padding: 1em 2em
-  font-style: italic
+<style scoped>
+.for-info {
+  font-size: 0.8em;
+  color: var(--text-medium);
+  margin-top: 1em;
+  padding: 1em 2em;
+  font-style: italic;
+}
 </style>

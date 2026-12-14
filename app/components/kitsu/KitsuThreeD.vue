@@ -55,7 +55,8 @@ defineProps({
 })
 </script>
 
-<style scoped lang="stylus">
-.best-supporter
-  margin-bottom: 8em
+<style scoped>
+.best-supporter {
+  margin-bottom: 8em;
+}
 </style>

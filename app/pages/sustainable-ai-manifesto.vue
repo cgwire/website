@@ -28,46 +28,53 @@ useSEO({
 })
 </script>
 
-<style lang="stylus" scoped>
-#manifest
-  max-width 800px
+<style scoped>
+#manifest {
+  max-width: 800px;
+}
 
-:deep(h1)
-  color text-slate
-  margin-bottom 2em
-  margin-top 2em
-  text-align center
-  text-transform uppercase
+:deep(h1) {
+  color: var(--text-slate);
+  margin-bottom: 2em;
+  margin-top: 2em;
+  text-align: center;
+  text-transform: uppercase;
+}
 
-.content :deep(h2)
-  margin-top 3em
-  text-align center
+.content :deep(h2) {
+  margin-top: 3em;
+  text-align: center;
+}
 
-:deep(a)
-  color text-slate
+:deep(a) {
+  color: var(--text-slate);
+}
 
-// Nuxt Content wraps headings in self-anchor links (<h2><a href="#..."></a></h2>).
-// On the manifesto we want plain titles, not clickable links.
-:deep(h1 a)
-:deep(h2 a)
-:deep(h3 a)
-  color inherit
-  text-decoration none
-  pointer-events none
-  cursor default
+/* Nuxt Content wraps headings in self-anchor links (<h2><a href="#..."></a></h2>).
+   On the manifesto we want plain titles, not clickable links. */
+:deep(h1 a),
+:deep(h2 a),
+:deep(h3 a) {
+  color: inherit;
+  text-decoration: none;
+  pointer-events: none;
+  cursor: default;
+}
 
-.content :deep(h3)
-  margin-bottom 6em
-  margin-top 6em
-  font-size 2em
-  text-align center
-  font-weight normal
-  font-style italic
+.content :deep(h3) {
+  margin-bottom: 6em;
+  margin-top: 6em;
+  font-size: 2em;
+  text-align: center;
+  font-weight: normal;
+  font-style: italic;
+}
 
-// Acknowledgment line at the very bottom of the page.
-.content :deep(p:last-child)
-  margin-bottom 4em
-  text-align center
-  font-size 0.9em
-  font-style italic
+/* Acknowledgment line at the very bottom of the page. */
+.content :deep(p:last-child) {
+  margin-bottom: 4em;
+  text-align: center;
+  font-size: 0.9em;
+  font-style: italic;
+}
 </style>

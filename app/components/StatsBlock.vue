@@ -41,35 +41,42 @@ const activeUsers = computed(() => {
 })
 </script>
 
-<style lang="stylus" scoped>
-div.body
-    .number-blocks
-        display grid
-        margin-top 4em
-        width 100%
-        grid-template-columns 1fr 1fr 1fr
-        gap 1em
+<style scoped>
+div.body {
+  .number-blocks {
+    display: grid;
+    margin-top: 4em;
+    width: 100%;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1em;
 
-        .number-block
-            align-items center
-            justify-content center
-            // The grid gap spaces the blocks: the margin of a flex row item
-            // moves each number off the middle of its column.
-            margin-right 0
+    .number-block {
+      align-items: center;
+      justify-content: center;
+      /* The grid gap spaces the blocks: the margin of a flex row item
+         moves each number off the middle of its column. */
+      margin-right: 0;
+    }
 
-        .number-block-title
-            color #888
-            font-size 1.2em
-            text-transform uppercase
-            font-weight bold
+    .number-block-title {
+      color: #888;
+      font-size: 1.2em;
+      text-transform: uppercase;
+      font-weight: bold;
+    }
 
-        .number-block-number
-            font-weight bold
-            font-size 3em
-            margin-bottom 0.2em
+    .number-block-number {
+      font-weight: bold;
+      font-size: 3em;
+      margin-bottom: 0.2em;
+    }
+  }
 
-    @media(max-width 800px)
-        .number-blocks
-            grid-template-columns 1fr
-            gap 2em
+  @media (max-width: 800px) {
+    .number-blocks {
+      grid-template-columns: 1fr;
+      gap: 2em;
+    }
+  }
+}
 </style>

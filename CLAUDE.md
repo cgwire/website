@@ -10,7 +10,7 @@ For the broader workspace (Kitsu, Zou, gazu and how they relate to this site), s
 - **Vue 3** with `<script setup>`.
 - **Nuxt Content v3** for the content collections (markdown + JSON sources), backed by `better-sqlite3`.
 - **Nuxt i18n v10** for EN / FR / JA with custom localized routes.
-- **Bulma 0.9.4** plus **Stylus** for styling. Bulma is not an npm dependency: `app/assets/styles/bulma.css` is a copy trimmed to the rules that can match a class the site uses (about 260 of 2,360). A Bulma class that the site does not use yet has no rule there: copy its rules from the full 0.9.4 file first.
+- **Bulma 0.9.4** plus **plain CSS** for styling (no preprocessor). Bulma is not an npm dependency: `app/assets/styles/bulma.css` is a copy trimmed to the rules that can match a class the site uses (about 260 of 2,360). A Bulma class that the site does not use yet has no rule there: copy its rules from the full 0.9.4 file first.
 
 ## Layout
 
@@ -21,7 +21,8 @@ app/
   data/              Static JS data (e.g. self-hosted-features.js)
   layouts/           Page layouts (tool-alternative, studio, ...)
   pages/             Top-level routes; dynamic ones via [slug].vue patterns
-  assets/styles/     Global Stylus and CSS
+  assets/styles/     Global CSS: app.css imports the partials, variables.css
+                     holds the palette, dark.css the dark theme
   assets/images/     One folder per usage: brand, icons, illustrations, backgrounds,
                      screenshots, customer-stories, spreadsheets, studios,
                      studios-inverted, productions, team, summit... No loose files
@@ -45,6 +46,14 @@ nuxt.config.ts             Build config + the explicit prerender route generator
 scripts/                   Tooling that is not part of the runtime
   deepl-translate.js       DeepL CLI wrapper used for first-pass translations
 ```
+
+## Styles
+
+- **Plain CSS with native nesting**, in the global sheets and in the `<style scoped>` blocks. Vite minifies the production CSS with lightningcss, which flattens the nesting for the browsers of its default target; in dev the nesting reaches the browser as written.
+- **The palette** is in `app/assets/styles/variables.css` as custom properties on `:root` (`var(--cgwiregreen)`, `var(--lightblue)`...). The dark theme has its own in `dark.css` (`var(--dark-bg)`...). A color derived from the palette (darker, lighter, transparent) is written as its value, with the source color in a comment.
+- **The global sheets** are imported by `app/assets/styles/app.css` in cascade order. Each one opens its own `html, body, div.body { ... }` block, the selector that lifts the site's rules above Bulma's.
+- **Variables of one component** are custom properties declared on its root element (see `metrics.vue`, `CarbonReport.vue`).
+- **Nesting in a `<style scoped>` block**: Vue adds the scope attribute to the innermost rules. Two cases go wrong. A rule with no rule directly inside it is scoped itself: `div.body { @media (...) { .a { } } }` becomes `div.body[data-v-…]`, which matches nothing since `div.body` is in `app.vue`, so put the `@media` outside (`@media (...) { div.body { .a { } } }`). A nested `:deep()` needs its `&`: `.a { & :deep(img) { } }`, not `.a { :deep(img) { } }`.
 
 ## Content system
 
@@ -81,14 +90,14 @@ In `content.config.ts`, `pagesSource.getItem` returns a JSON-stringified payload
 
 Rules that come from the phone, tablet and laptop passes of December 2026. The `responsive-pass` skill holds the method and the audit scripts.
 
-- **A class of device is not a breakpoint.** The layout switches at 800px (phone layout), 960px (tablet block of `responsive.styl`), 1024px (Bulma `.section` padding goes from 1.5rem to 3rem) and 1216px (the navbar collapses under it, a local change in `bulma.css`). An iPad at 768px gets the phone layout, one at 810 to 834px gets the desktop layout. Check a visual change at 390, 768, 820, 1024 and 1280px at least, and just above each switch point it touches.
+- **A class of device is not a breakpoint.** The layout switches at 800px (phone layout), 960px (tablet block of `responsive.css`), 1024px (Bulma `.section` padding goes from 1.5rem to 3rem) and 1216px (the navbar collapses under it, a local change in `bulma.css`). An iPad at 768px gets the phone layout, one at 810 to 834px gets the desktop layout. Check a visual change at 390, 768, 820, 1024 and 1280px at least, and just above each switch point it touches.
 - **One gutter per page.** The page `.section` gives the side padding (24px under 1024px, 48px above). A component or a nested `.section` inside it adds none. A block outside any `.section` needs its own gutter. The footer uses the padding Bulma gives to `.footer`.
 - **Nothing has a width the screen cannot take.** No `min-width` or fixed `width` without an override for small screens; an `<img>` with a `width` attribute needs `max-width: 100%` where its box can shrink; a row of fixed-size cards must shrink or wrap; a markdown table scrolls in its own box (`ProseTable.vue`); a hero under `transform: scale()` needs `overflow-x: clip` on the page.
 - **A grid spaces its items with `gap`.** The `margin-right` of `.flexrow-item`, or of the last card of a centered row, moves the content off the middle: reset it.
-- **The desktop bar must fit its 1200px container in English, French and Japanese** from 1216px up. After a new menu entry or a longer label, measure the right edge of the sign up button against the navbar at 1216 and 1280px in the three languages. The tighter spacing for French and Japanese lives in `header.styl` (`&:lang(fr)`, `&:lang(ja)`).
+- **The desktop bar must fit its 1200px container in English, French and Japanese** from 1216px up. After a new menu entry or a longer label, measure the right edge of the sign up button against the navbar at 1216 and 1280px in the three languages. The tighter spacing for French and Japanese lives in `header.css` (`&:lang(fr)`, `&:lang(ja)`).
 - **A responsive fix stays in its range.** A rule written for tablets with only `max-width` also applies to phones, and a rule on a shared component also applies to desktop. Bound it (`@media (min-width: 801px) and (max-width: N)`) or report the change it makes on the other screens. After a fix, measure the other classes of screens again.
-- **Where the rule goes**: the component's scoped block for a component, the page for its layout, `responsive.styl` for blocks shared by several pages. The global sheets are nested under `html, body, div.body`, so a scoped rule that must win starts with `div.body`. A scoped rule reaches the root element of a child component, not its inner elements (`:deep()`).
-- **Gotchas**: a `<header>` element in a page takes the fixed navbar styles (use a `div`); in Stylus, `background ... center / 28px` is parsed as a division and drops the declaration (write the longhand properties); Bulma navbar items are `display: block` when the menu is collapsed; `rem` is 16px and the body text 18px, so `1.5rem` is 24px and `1em` is 18px.
+- **Where the rule goes**: the component's scoped block for a component, the page for its layout, `responsive.css` for blocks shared by several pages. The global sheets are nested under `html, body, div.body`, so a scoped rule that must win starts with `div.body`. A scoped rule reaches the root element of a child component, not its inner elements (`:deep()`).
+- **Gotchas**: a `<header>` element in a page takes the fixed navbar styles (use a `div`); Bulma navbar items are `display: block` when the menu is collapsed; `rem` is 16px and the body text 18px, so `1.5rem` is 24px and `1em` is 18px.
 - **Proof**: no page may scroll sideways (`document.documentElement.scrollWidth` equals the viewport width). Measure it; do not judge from the diff.
 
 ## Editorial conventions

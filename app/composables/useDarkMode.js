@@ -1,4 +1,4 @@
-// Opts pages into the dark theme (app/assets/styles/dark.styl). Called from
+// Opts pages into the dark theme (app/assets/styles/dark.css). Called from
 // the default layout, so every page supports it. The theme follows the
 // browser's color scheme; visitors can override it with the header toggle
 // (app/components/ThemeToggle.vue), shown only when this class is present.

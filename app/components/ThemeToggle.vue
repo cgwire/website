@@ -56,51 +56,62 @@ function toggleTheme() {
 }
 </script>
 
-<style lang="stylus">
-// Global on purpose: visibility depends on classes on <html>.
-// Only pages that opted in with useDarkMode() show the toggle.
-.theme-toggle
-  display none
-  align-items center
-  background transparent
-  border none
-  color #BBB
-  cursor pointer
-  padding 0 0.5rem
-  margin-left 0.5rem
+<style>
+/* Global on purpose: visibility depends on classes on <html>.
+   Only pages that opted in with useDarkMode() show the toggle. */
+.theme-toggle {
+  display: none;
+  align-items: center;
+  background: transparent;
+  border: none;
+  color: #bbb;
+  cursor: pointer;
+  padding: 0 0.5rem;
+  margin-left: 0.5rem;
 
-  svg
-    width 18px
-    height 18px
+  svg {
+    width: 18px;
+    height: 18px;
+  }
 
-  &:hover
-    color cgwiregreen
+  &:hover {
+    color: var(--cgwiregreen);
+  }
+}
 
-.theme-toggle .icon-sun
-  display none
+.theme-toggle .icon-sun {
+  display: none;
+}
 
-html.has-dark-mode .theme-toggle
-  display flex
+html.has-dark-mode .theme-toggle {
+  display: flex;
+}
 
-// Mobile menu: the locales have their own line, keep the toggle at its end
-// (it comes before the Discord link in the markup, hence the order).
-// Selector matches the specificity of the header's .navbar-item rules, which
-// would otherwise make the icon near black. Same grey as the locales.
-html.has-dark-mode div.body header .navbar .navbar-item.top.theme-toggle
-  margin-right 0
-  color #BBB
+/* Mobile menu: the locales have their own line, keep the toggle at its end
+   (it comes before the Discord link in the markup, hence the order).
+   Selector matches the specificity of the header's .navbar-item rules, which
+   would otherwise make the icon near black. Same grey as the locales. */
+html.has-dark-mode div.body header .navbar .navbar-item.top.theme-toggle {
+  margin-right: 0;
+  color: #bbb;
 
-  &:hover
-    color cgwiregreen
+  &:hover {
+    color: var(--cgwiregreen);
+  }
 
-  @media (max-width: 1215px)
-    margin-left auto
-    order 1
+  @media (max-width: 1215px) {
+    margin-left: auto;
+    order: 1;
+  }
+}
 
-html.theme-dark .theme-toggle
-  .icon-sun
-    display block
+html.theme-dark .theme-toggle {
+  .icon-sun {
+    display: block;
+  }
 
-  .icon-moon
-    display none
+  .icon-moon {
+    display: none;
+  }
+}
 </style>
