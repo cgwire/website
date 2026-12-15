@@ -610,12 +610,12 @@
           },
           {
             "time": "15:30",
-            "company": "Xilam - 巴黎第八大学",
-            "speaker": "Swann Martinez",
+            "company": "Xilam",
+            "speaker": "Swann Martinez / Antoine Libert",
             "title": "用插件扩展 Kitsu",
-            "subtitle": "Xilam 如何在制作中使用 Kitsu 插件",
-            "role": "Xilam - 巴黎第八大学",
-            "file": "summit/swann.jpg",
+            "subtitle": "Xilam 如何根据制作需求定制 Kitsu",
+            "role": "Xilam",
+            "file": ["summit/swann.jpg", "summit/antoine.jpg"],
             "url": "https://xilam.com/"
           },
           {

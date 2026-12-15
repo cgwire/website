@@ -610,12 +610,12 @@
           },
           {
             "time": "15:30",
-            "company": "Xilam - パリ第8大学",
-            "speaker": "Swann Martinez",
+            "company": "Xilam",
+            "speaker": "Swann Martinez / Antoine Libert",
             "title": "プラグインでKitsuを拡張する",
-            "subtitle": "XilamはKitsuプラグインを制作現場でどう活用しているか",
-            "role": "Xilam - パリ第8大学",
-            "file": "summit/swann.jpg",
+            "subtitle": "Xilamは制作のニーズに合わせてKitsuをどうカスタマイズしているか",
+            "role": "Xilam",
+            "file": ["summit/swann.jpg", "summit/antoine.jpg"],
             "url": "https://xilam.com/"
           },
           {

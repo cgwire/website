@@ -610,12 +610,12 @@
           },
           {
             "time": "15:30",
-            "company": "Xilam - Universidad Paris 8",
-            "speaker": "Swann Martinez",
+            "company": "Xilam",
+            "speaker": "Swann Martinez / Antoine Libert",
             "title": "Ampliar Kitsu con plugins",
-            "subtitle": "Cómo Xilam usa los plugins de Kitsu en producción",
-            "role": "Xilam - Universidad Paris 8",
-            "file": "summit/swann.jpg",
+            "subtitle": "Cómo Xilam adapta Kitsu a las necesidades de sus producciones",
+            "role": "Xilam",
+            "file": ["summit/swann.jpg", "summit/antoine.jpg"],
             "url": "https://xilam.com/"
           },
           {

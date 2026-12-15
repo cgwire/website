@@ -610,12 +610,12 @@
           },
           {
             "time": "15:30",
-            "company": "Xilam - 파리 8대학",
-            "speaker": "Swann Martinez",
+            "company": "Xilam",
+            "speaker": "Swann Martinez / Antoine Libert",
             "title": "플러그인으로 Kitsu 확장하기",
-            "subtitle": "Xilam이 제작 현장에서 Kitsu 플러그인을 활용하는 방법",
-            "role": "Xilam - 파리 8대학",
-            "file": "summit/swann.jpg",
+            "subtitle": "Xilam이 작품 제작의 필요에 맞춰 Kitsu를 조정하는 방법",
+            "role": "Xilam",
+            "file": ["summit/swann.jpg", "summit/antoine.jpg"],
             "url": "https://xilam.com/"
           },
           {

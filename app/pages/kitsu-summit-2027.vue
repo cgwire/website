@@ -72,16 +72,19 @@
             v-for="(speaker, index) in speakers"
             :key="index"
           >
-            <NuxtImg
-              class="s-portrait"
-              :src="`/images/${speaker.file}`"
-              :alt="speaker.speaker"
-              format="webp"
-              width="360"
-              height="360"
-              loading="lazy"
-              v-if="speaker.file"
-            />
+            <div class="s-portraits" v-if="speaker.file">
+              <NuxtImg
+                class="s-portrait"
+                v-for="(file, fileIndex) in [speaker.file].flat()"
+                :key="file"
+                :src="`/images/${file}`"
+                :alt="speaker.speaker.split(' / ')[fileIndex]"
+                format="webp"
+                width="360"
+                height="360"
+                loading="lazy"
+              />
+            </div>
             <div
               class="s-portrait s-initials"
               :class="{ 's-open-seat': speaker.initials }"
@@ -558,6 +561,24 @@ section {
   width: 180px;
 }
 
+/* Two portraits overlap, and shrink together when the column is narrow. */
+.s-portraits {
+  align-items: center;
+  display: flex;
+  height: 180px;
+
+  .s-portrait {
+    aspect-ratio: 1;
+    height: auto;
+    min-width: 0;
+  }
+
+  .s-portrait + .s-portrait {
+    box-shadow: 0 0 0 4px var(--pg-card-alt, #eff5fc);
+    margin-left: -40px;
+  }
+}
+
 .s-initials {
   align-items: center;
   background: var(--sky);
@@ -855,6 +876,16 @@ li:last-child .s-slot {
     grid-row: 1 / span 4;
     height: 96px;
     width: 96px;
+  }
+
+  .s-portraits {
+    flex-direction: column;
+    grid-row: 1 / span 4;
+    height: auto;
+
+    .s-portrait + .s-portrait {
+      margin: -12px 0 0 0;
+    }
   }
 
   .s-timeline li {
